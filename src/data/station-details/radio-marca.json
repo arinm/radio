@@ -1,0 +1,40 @@
+{
+  "slug": "radio-marca",
+  "name": "Radio Marca",
+  "description": "Radio Marca, postul de sport din Madrid al Unidad Editorial, lansat în 2001 și legat de ziarul Marca, cu emisie în spaniolă.",
+  "city": "Madrid",
+  "region": "Comunidad de Madrid",
+  "country": "ES",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL.mp3",
+    "homepage": "https://www.marca.com/radio.html",
+    "genres": [
+      "sport"
+    ],
+    "language": "es",
+    "logoUrl": "/logos/radio-marca.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2001,
+  "owner": "Unidad Editorial",
+  "network": "RCS MediaGroup",
+  "history": [
+    "Radio Marca a început să emită la 1 februarie 2001, din Madrid. Este operată de Unidad Editorial, rezultată din fuziunea Recoletos și Unedisa și aparținând grupului italian RCS MediaGroup. Postul este dedicat sportului și poartă numele ziarului sportiv Marca. Emite în FM, DAB, televiziune digitală terestră, satelit și online, în limba spaniolă."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Radio_Marca",
+    "https://www.marca.com/radio.html"
+  ],
+  "checkedAt": "2026-12-18"
+}

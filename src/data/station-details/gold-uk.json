@@ -1,0 +1,41 @@
+{
+  "slug": "gold-uk",
+  "name": "Gold UK",
+  "description": "Rețeaua britanică de oldies a grupului Global, cu hituri clasice difuzate în toată țara pe DAB+ și online, sub sloganul „All Time Classics”.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://media-ssl.musicradio.com/GoldMP3",
+    "homepage": "https://www.mygoldmusic.co.uk/",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/gold-uk.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "All Time Classics",
+  "foundedYear": 2007,
+  "owner": "Global",
+  "network": "Global",
+  "history": [
+    "Rețeaua Gold a început la 3 august 2007, prin fuziunea posturilor Capital Gold și Classic Gold. Capital Gold a pornit la Londra în 1988, pe frecvența de unde medii a Capital Radio, iar Classic Gold s-a format din emisiile AM ale fostelor zone de licență GWR.",
+    "Postul aparține grupului Global. La 10 iunie 2019 a devenit național pe DAB+, prin multiplexul Digital One. A încheiat emisia AM la Londra pe 29 septembrie 2023 și la Manchester la sfârșitul lui aprilie 2024, iar la 12 septembrie 2024 s-a rebrandat ca Gold Radio. În septembrie 2024 raporta 1,8 milioane de ascultători pe săptămână."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gold_(British_radio_network)"
+  ],
+  "checkedAt": "2026-12-18"
+}

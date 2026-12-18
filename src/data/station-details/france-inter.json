@@ -1,0 +1,41 @@
+{
+  "slug": "france-inter",
+  "name": "France Inter",
+  "description": "Postul generalist al Radio France, cu știri, dezbateri, umor și muzică. Este unul dintre cele mai importante programe ale radioului public francez.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://icecast.radiofrance.fr/franceinter-hifi.aac",
+    "homepage": "https://www.radiofrance.fr/franceinter",
+    "genres": [
+      "stiri",
+      "pop"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/france-inter.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "France Inter 1ère radio de France",
+  "foundedYear": 1947,
+  "owner": "Radio France",
+  "network": "Radio France",
+  "history": [
+    "France Inter a fost înființat în 1947 sub numele Paris Inter, în cadrul reorganizării radiodifuziunii de stat de după al Doilea Război Mondial, ca serviciu generalist al radioului public francez. La sfârșitul anilor 1950 a fost redenumit France I, iar în octombrie 1963 France I și France II s-au unit sub numele RTF Inter.",
+    "Numele France Inter este folosit din 8 decembrie 1963. Postul este finanțat integral de Radio France și oferă știri, programe vorbite serioase și de divertisment, plus muzică variată. Emite în FM și DAB+ printr-o rețea națională de emițătoare, iar ultima transmisie pe unde lungi, 162 kHz, s-a încheiat la 31 decembrie 2016."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/France_Inter"
+  ],
+  "checkedAt": "2026-12-18"
+}

@@ -20,7 +20,7 @@ export function ConsentBanner() {
   // Kept compact on mobile: the banner paints after hydration, so if its text
   // block is larger than the page's H1/intro it becomes the LCP element.
   return (
-    <div className="fixed inset-x-0 bottom-0 z-[60] p-2 sm:p-4" role="dialog" aria-label="Consimtamant cookie-uri">
+    <div className="fixed inset-x-0 bottom-0 z-[60] p-2 sm:p-4" role="dialog" aria-label="Consimțământ cookie-uri">
       <div className="mx-auto max-w-3xl overflow-hidden rounded-2xl border border-border bg-card shadow-2xl">
         {/* Main banner */}
         {!showSettings ? (
@@ -29,11 +29,11 @@ export function ConsentBanner() {
               <Shield className="mt-0.5 hidden h-5 w-5 shrink-0 text-primary sm:block" />
               <div className="flex-1">
                 <h2 className="text-sm font-semibold text-card-foreground sm:text-base">
-                  Respectam confidentialitatea dumneavoastra
+                  Respectăm confidențialitatea dumneavoastră
                 </h2>
                 <p className="mt-1 text-xs text-muted-foreground sm:mt-1.5 sm:text-sm">
-                  Cookie-urile de analiza si marketing se activeaza doar cu acordul
-                  dumneavoastra.{' '}
+                  Cookie-urile de analiză și marketing se activează doar cu acordul
+                  dumneavoastră.{' '}
                   <Link href="/politica-cookies" className="text-primary underline">
                     Politica de cookie-uri
                   </Link>
@@ -43,20 +43,20 @@ export function ConsentBanner() {
                     onClick={acceptAll}
                     className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 sm:px-5 sm:py-2.5"
                   >
-                    Accepta toate
+                    Acceptă toate
                   </button>
                   <button
                     onClick={acceptNecessaryOnly}
                     className="rounded-lg border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-muted sm:px-5 sm:py-2.5"
                   >
-                    Doar esentiale
+                    Doar esențiale
                   </button>
                   <button
                     onClick={() => setShowSettings(true)}
                     className="flex items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
                   >
                     <Settings className="h-3.5 w-3.5" />
-                    Personalizeaza
+                    Personalizează
                   </button>
                 </div>
               </div>
@@ -66,11 +66,11 @@ export function ConsentBanner() {
           /* Granular settings */
           <div className="p-6">
             <div className="mb-4 flex items-center justify-between">
-              <h2 className="text-base font-semibold text-card-foreground">Preferinte cookie-uri</h2>
+              <h2 className="text-base font-semibold text-card-foreground">Preferințe cookie-uri</h2>
               <button
                 onClick={() => setShowSettings(false)}
                 className="flex h-8 w-8 items-center justify-center rounded-lg text-muted-foreground hover:bg-muted"
-                aria-label="Inchide"
+                aria-label="Închide"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -80,9 +80,9 @@ export function ConsentBanner() {
               {/* Necessary — always on */}
               <div className="flex items-center justify-between rounded-lg bg-muted/50 p-3">
                 <div>
-                  <p className="text-sm font-medium text-card-foreground">Esentiale</p>
+                  <p className="text-sm font-medium text-card-foreground">Esențiale</p>
                   <p className="text-xs text-muted-foreground">
-                    Necesare pentru functionarea site-ului. Nu pot fi dezactivate.
+                    Necesare pentru funcționarea site-ului. Nu pot fi dezactivate.
                   </p>
                 </div>
                 <div className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
@@ -95,7 +95,7 @@ export function ConsentBanner() {
                 <div>
                   <p className="text-sm font-medium text-card-foreground">Analitice</p>
                   <p className="text-xs text-muted-foreground">
-                    Ne ajuta sa intelegem cum este utilizat site-ul (Google Analytics).
+                    Ne ajută să înțelegem cum este utilizat site-ul (Google Analytics).
                   </p>
                 </div>
                 <input
@@ -111,7 +111,7 @@ export function ConsentBanner() {
                 <div>
                   <p className="text-sm font-medium text-card-foreground">Marketing</p>
                   <p className="text-xs text-muted-foreground">
-                    Permit afisarea de reclame personalizate (nu sunt utilizate momentan).
+                    Permit afișarea de reclame personalizate (nu sunt utilizate momentan).
                   </p>
                 </div>
                 <input
@@ -128,13 +128,13 @@ export function ConsentBanner() {
                 onClick={handleSavePreferences}
                 className="flex-1 rounded-lg bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
               >
-                Salveaza preferintele
+                Salvează preferințele
               </button>
               <button
                 onClick={() => setShowSettings(false)}
                 className="rounded-lg border border-border bg-background px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-muted"
               >
-                Anuleaza
+                Anulează
               </button>
             </div>
           </div>

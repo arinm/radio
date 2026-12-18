@@ -1,0 +1,41 @@
+{
+  "slug": "newstalk-irlanda",
+  "name": "Newstalk",
+  "description": "Singurul post comercial irlandez exclusiv de talk, cu știri, opinii, analize, dezbateri și sport, difuzat la nivel național și deținut de Bauer Media Audio Ireland.",
+  "city": "Dublin",
+  "region": "Dublin",
+  "country": "IE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://edge.audioxi.com/NT",
+    "homepage": "https://www.newstalk.com/",
+    "genres": [
+      "stiri",
+      "sport"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/newstalk-irlanda.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 2002,
+  "owner": "News 106 Limited",
+  "network": "Bauer Media Audio Ireland",
+  "history": [
+    "Newstalk (fost NewsTalk 106) este un post național independent din Irlanda, operat de News 106 Limited, filială a Bauer Media Audio Ireland. Este singurul radio comercial irlandez cu format exclusiv de talk: opinii, analize, divertisment și sport, cu buletine de știri în fiecare oră. Licența pentru un serviciu vorbit în Dublin a fost scoasă la concurs de autoritatea irlandeză a radiodifuziunii, iar firma News 106 a primit-o. Emisia a început la 9 aprilie 2002, sub numele NewsTalk 106, cu David McWilliams ca prim prezentator. În programul zilnic sunt emisiuni de dimineață, dezbateri la prânz și The Hard Shoulder, în intervalul de după-amiază."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Newstalk",
+    "https://www.newstalk.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

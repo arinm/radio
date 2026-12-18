@@ -5,7 +5,7 @@ import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from '@/lib/constants';
 import { breadcrumbJsonLd, openGraphMeta, ORG_ID } from '@/lib/seo';
 
 const CONTACT_TITLE = 'Contact';
-const CONTACT_DESCRIPTION = `Contacteaza echipa ${SITE_NAME}: propune un post de radio, semnaleaza un stream care nu functioneaza sau trimite o cerere din partea unui post.`;
+const CONTACT_DESCRIPTION = `Contactează echipa ${SITE_NAME}: propune un post de radio, semnalează un stream care nu funcționează sau trimite o cerere din partea unui post.`;
 const CONTACT_URL = `${SITE_URL}/contact`;
 
 export const metadata: Metadata = {
@@ -22,21 +22,21 @@ export const metadata: Metadata = {
 const TOPICS = [
   {
     title: 'Propune un post de radio',
-    text: 'Trimite numele postului, orasul si linkul catre site-ul oficial sau stream.',
+    text: 'Trimite numele postului, orașul și linkul către site-ul oficial sau stream.',
   },
   {
-    title: 'Stream care nu functioneaza',
-    text: 'Spune-ne ce post nu porneste si de pe ce dispozitiv si browser asculti.',
+    title: 'Stream care nu funcționează',
+    text: 'Spune-ne ce post nu pornește și de pe ce dispozitiv și browser asculți.',
   },
   {
-    title: 'Esti reprezentantul unui post',
+    title: 'Ești reprezentantul unui post',
     text: 'Pentru actualizarea datelor, a logo-ului sau pentru eliminarea postului din director.',
   },
 ];
 
 export default function ContactPage() {
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
+    { name: 'Acasă', url: SITE_URL },
     { name: 'Contact', url: CONTACT_URL },
   ];
 
@@ -64,7 +64,7 @@ export default function ContactPage() {
       <div className="mx-auto max-w-3xl px-4 py-12">
         <h1 className="text-foreground text-3xl font-bold sm:text-4xl">Contact</h1>
         <p className="text-muted-foreground mt-2 text-lg">
-          Ne poti scrie oricand pe email. Raspundem de obicei in cateva zile lucratoare.
+          Ne poți scrie oricând pe email. Răspundem de obicei în câteva zile lucrătoare.
         </p>
 
         <a
@@ -75,7 +75,7 @@ export default function ContactPage() {
           <span className="text-foreground font-medium">{CONTACT_EMAIL}</span>
         </a>
 
-        <h2 className="text-foreground mt-10 text-xl font-bold">Despre ce ne poti scrie</h2>
+        <h2 className="text-foreground mt-10 text-xl font-bold">Despre ce ne poți scrie</h2>
         <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {TOPICS.map((topic) => (
             <div key={topic.title} className="border-border bg-card rounded-lg border p-4">
@@ -86,7 +86,7 @@ export default function ContactPage() {
         </div>
 
         <p className="text-muted-foreground mt-10 text-sm">
-          Vrei sa afli mai multe despre proiect? Citeste pagina{' '}
+          Vrei să afli mai multe despre proiect? Citește pagina{' '}
           <Link href="/despre" className="text-primary hover:underline">
             Despre {SITE_NAME}
           </Link>

@@ -1,0 +1,42 @@
+{
+  "slug": "petofi-radio",
+  "name": "Petőfi Rádió",
+  "description": "Postul public maghiar de muzică ușoară, adresat în special tinerilor, cu muzică maghiară mainstream și underground, difuzat în toată Ungaria pe FM, prin satelit și online.",
+  "city": "Budapesta",
+  "region": "Budapesta",
+  "country": "HU",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://mr-stream.connectmedia.hu/4738/mr2.mp3",
+    "homepage": "https://mediaklikk.hu/petofi/",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/petofi-radio.png",
+    "frequency": "94.8 FM",
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1932,
+  "owner": "Magyar Rádió és Televízió",
+  "network": null,
+  "history": [
+    "Petőfi Rádió este unul dintre canalele naționale ale radioului public maghiar și se concentrează pe muzică, cu un public-țintă mai tânăr. Programul cuprinde de la hituri maghiare mainstream până la scena underground, cu atenție pentru tinerii artiști din Ungaria și din Bazinul Carpatic, alături de informații despre stilul de viață, cultură și viața publică. Postul a început emisia de probă la 14 februarie 1932 sub numele Budapest II., iar din 1 februarie 1949 poartă numele poetului Sándor Petőfi. În Budapesta se aude pe frecvența de 94,8 MHz, iar în toată țara pe FM, prin satelit și pe internet."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pet%C5%91fi_R%C3%A1di%C3%B3",
+    "https://hu.wikipedia.org/wiki/Pet%C5%91fi_R%C3%A1di%C3%B3",
+    "https://mediaklikk.hu/petofi/"
+  ],
+  "checkedAt": "2026-12-18"
+}

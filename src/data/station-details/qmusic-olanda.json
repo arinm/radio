@@ -1,0 +1,41 @@
+{
+  "slug": "qmusic-olanda",
+  "name": "Qmusic Olanda",
+  "description": "Post comercial olandez cu hituri recente și prezentări scurte și pozitive, deținut de DPG Media și lansat în 2005 pe frecvențele fostului Noordzee FM.",
+  "city": null,
+  "region": null,
+  "country": "NL",
+  "type": "national",
+  "icy": "title-artist",
+  "seed": {
+    "streamUrl": "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3",
+    "homepage": "https://www.qmusic.nl/",
+    "genres": [
+      "pop"
+    ],
+    "language": "nl",
+    "logoUrl": "/logos/qmusic-olanda.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 2005,
+  "owner": "DPG Media",
+  "network": null,
+  "history": [
+    "Qmusic (până în august 2015 scris Q-music) este un post comercial olandez, deținut de grupul media flamand DPG Media. Formatul se bazează pe multe hituri recente și pe prezentări scurte, cu ton pozitiv. Compania De Persgroep (azi DPG Media) a preluat la 1 iulie 2005 frecvențele de cablu și de eter ale postului Noordzee FM, de la Talpa Radio, pentru suma simbolică de un euro. Emisia Qmusic a început la 31 august 2005, cu puțin înainte de ora 20:30, folosind formatul care avusese deja succes în Flandra. Prima piesă difuzată a fost „Owner of a Lonely Heart” (Max Graham și Yes)."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Qmusic_(Nederland)",
+    "https://www.qmusic.nl/"
+  ],
+  "checkedAt": "2026-12-18"
+}

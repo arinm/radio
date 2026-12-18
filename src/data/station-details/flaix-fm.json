@@ -1,0 +1,41 @@
+{
+  "slug": "flaix-fm",
+  "name": "Flaix FM",
+  "description": "Flaix FM, post catalan din Barcelona, lansat în 1992, pentru ascultători de 18–25 de ani, cu dance, electro și muzică urbană latină, emis în catalană.",
+  "city": "Barcelona",
+  "region": "Catalunya",
+  "country": "ES",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://stream.flaixfm.cat/icecast",
+    "homepage": "https://flaixfm.cat/",
+    "genres": [
+      "dance",
+      "hip-hop"
+    ],
+    "language": "ca",
+    "logoUrl": "/logos/flaix-fm.png",
+    "frequency": "105.7 FM",
+    "popularity": "medium"
+  },
+  "slogan": "El Poder del Ritme",
+  "foundedYear": 1992,
+  "owner": "Grup Flaix",
+  "network": "Grup Flaix",
+  "history": [
+    "Flaix FM a început să emită la 1 iunie 1992 la Tarrasa (Terrassa), fondat de Miquel Calçada și Carles Cuní. Aparține Grup Flaix, din care face parte și Ràdio Flaixbac, iar sediul este la Barcelona. Se adresează mai ales ascultătorilor de 18–25 de ani și a pornit ca post de dance și electro; din 2019 a adăugat muzică urbană latină (reggaeton, trap, dembow), păstrând stilurile electronice. Emite în catalană, pe 105.7 FM în Barcelona. Sloganul este „El Poder del Ritme”."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Flaix_FM",
+    "https://flaixfm.cat/"
+  ],
+  "checkedAt": "2026-12-18"
+}

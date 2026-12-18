@@ -1,0 +1,41 @@
+{
+  "slug": "radio-sportiva",
+  "name": "Radio Sportiva",
+  "description": "Radio Sportiva, post privat de discuții sportive lansat în 2010, din grupul toscan Mediahit, cu acoperire interregională și emisie în limba italiană.",
+  "city": "Ponsacco",
+  "region": "Toscana",
+  "country": "IT",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://sportiva.inmystream.it/stream/sportiva",
+    "homepage": "https://www.radiosportiva.com/",
+    "genres": [
+      "sport",
+      "stiri"
+    ],
+    "language": "it",
+    "logoUrl": "/logos/radio-sportiva.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "Raccontiamo emozioni",
+  "foundedYear": 2010,
+  "owner": "Priverno S.a.s. di Boddi Marzia & C.",
+  "network": "Mediahit",
+  "history": [
+    "Radio Sportiva a început să emită la 1 decembrie 2010 și este un post privat de discuții sportive, cu acoperire interregională. Face parte din grupul editorial toscan Mediahit; sediul este la Ponsacco, în provincia Pisa, iar studiourile de emisie se află la Prato. La Roma se aude pe 105.8 MHz. Programul este vorbit în italiană, nu muzical, iar sloganul postului este „Raccontiamo emozioni”."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://it.wikipedia.org/wiki/Radio_Sportiva",
+    "https://www.radiosportiva.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

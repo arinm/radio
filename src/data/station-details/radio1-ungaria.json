@@ -1,0 +1,41 @@
+{
+  "slug": "radio1-ungaria",
+  "name": "Radio1",
+  "description": "Rețea comercială maghiară cu format Top 40 (CHR), axată pe hituri actuale europene și americane, mixuri și emisiuni dance, cu acoperire aproape națională.",
+  "city": "Budapesta",
+  "region": "Budapesta",
+  "country": "HU",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://icast.connectmedia.hu/5202/live.mp3",
+    "homepage": "https://radio1.hu/",
+    "genres": [
+      "pop",
+      "dance"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/radio1-ungaria.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1996,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio1 (Rádió 1) este o rețea comercială din Ungaria, cunoscută pentru formatul CHR/Top 40: hituri europene și americane de actualitate, plus mixuri și emisiuni de dance. Printre prezentatorii cei mai populari se numără Sebestyén Balázs și Cooky. Rețeaua a început să emită în 1996. În 2012 a pierdut frecvența din Budapesta, iar în anii următori rețeaua s-a destrămat. Emisia din capitală a revenit în 2016, după ce Vajna András a cumpărat brandul, iar de atunci au aderat din nou numeroase posturi regionale, astfel încât rețeaua acoperă aproape toată țara."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://hu.wikipedia.org/wiki/R%C3%A1di%C3%B3_1",
+    "https://radio1.hu/"
+  ],
+  "checkedAt": "2026-12-18"
+}

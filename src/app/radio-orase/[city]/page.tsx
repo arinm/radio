@@ -1,22 +1,58 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { MapPin } from 'lucide-react';
+import { MapPin, Radio } from 'lucide-react';
 import { StationGrid } from '@/components/StationGrid';
 import { FAQSection } from '@/components/FAQSection';
-import { CITIES, getCityBySlug } from '@/lib/cities';
+import { PlayMini } from '@/components/station/PlayMini';
+import { getCityPages, getCityPage, citiesInCounty, type CityPage } from '@/lib/city-pages';
 import { getAllActiveStations } from '@/lib/stations';
-import { SITE_URL, SITE_NAME } from '@/lib/constants';
-import { breadcrumbJsonLd, faqJsonLd, stationListJsonLd } from '@/lib/seo';
-import type { FAQItem } from '@/types';
+import { getStationDetails, formatFrequency } from '@/lib/station-details';
+import { slugify } from '@/lib/utils';
+import { SITE_URL, GENRES } from '@/lib/constants';
+import { breadcrumbJsonLd, faqJsonLd, openGraphMeta } from '@/lib/seo';
+import type { FAQItem, Station } from '@/types';
 
 export const revalidate = 3600;
 
-// Only slugs from generateStaticParams exist; anything else is a real 404.
+// Only cities from generateStaticParams exist; anything else is a real 404.
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return CITIES.map((c) => ({ city: c.slug }));
+  return getCityPages().map((c) => ({ city: c.slug }));
+}
+
+interface Row {
+  station: Station;
+  mhz: string;
+}
+
+/** Our active stations with an FM frequency in the city, by MHz, plus online-only stations based there. */
+async function loadCity(page: CityPage) {
+  const all = await getAllActiveStations();
+  const bySlug = new Map(all.map((s) => [s.slug, s]));
+  const rows: Row[] = page.entries
+    .filter((e) => bySlug.has(e.stationSlug))
+    .map((e) => ({ station: bySlug.get(e.stationSlug)!, mhz: e.mhz }));
+  const onAir = new Set(rows.map((r) => r.station.slug));
+  const online = all.filter((s) => s.city && slugify(s.city) === page.slug && !onAir.has(s.slug));
+  return { rows, online };
+}
+
+function cityTitle(page: CityPage): string {
+  return `Radio ${page.name} - Posturi și Frecvențe FM`;
+}
+
+function cityDescription(page: CityPage, rows: Row[]): string {
+  const names = rows
+    .slice()
+    .sort((a, b) => b.station.listenScore - a.station.listenScore)
+    .slice(0, 3)
+    .map((r) => r.station.name)
+    .join(', ');
+  const text = `${rows.length} posturi de radio cu frecvențe FM în ${page.name}: ${names}. Vezi pe ce frecvență se aude fiecare și ascultă-le live, gratuit, online.`;
+  return text.length <= 155 ? text : `${text.slice(0, 152).replace(/\s+\S*$/, '')}…`;
 }
 
 export async function generateMetadata({
@@ -24,186 +60,229 @@ export async function generateMetadata({
 }: {
   params: Promise<{ city: string }>;
 }): Promise<Metadata> {
-  const { city: citySlug } = await params;
-  const city = getCityBySlug(citySlug);
-  if (!city) return {};
-
+  const { city: slug } = await params;
+  const page = getCityPage(slug);
+  if (!page) return {};
+  const { rows } = await loadCity(page);
+  const title = cityTitle(page);
+  const description = cityDescription(page, rows);
+  const url = `${SITE_URL}/radio-orase/${page.slug}`;
   return {
-    title: `Radio Online din ${city.nameRo} - Posturi Live`,
-    description: city.description,
-    alternates: { canonical: `${SITE_URL}/radio-orase/${city.slug}` },
-    openGraph: {
-      type: 'website',
-      locale: 'ro_RO',
-      url: `${SITE_URL}/radio-orase/${city.slug}`,
-      siteName: SITE_NAME,
-      title: `Radio Online din ${city.nameRo}`,
-      description: city.description,
-      images: [
-        {
-          url: '/og-image.png',
-          width: 1200,
-          height: 630,
-          alt: `Radio Online din ${city.nameRo}`,
-        },
-      ],
-    },
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: openGraphMeta({ title, description, url }),
   };
 }
 
-export default async function CityPage({
-  params,
-}: {
-  params: Promise<{ city: string }>;
-}) {
-  const { city: citySlug } = await params;
-  const city = getCityBySlug(citySlug);
-  if (!city) notFound();
+function cityFaqs(page: CityPage, rows: Row[], online: Station[]): FAQItem[] {
+  const faqs: FAQItem[] = [];
+  const byScore = rows.slice().sort((a, b) => b.station.listenScore - a.station.listenScore);
+  if (rows.length > 0) {
+    faqs.push({
+      question: `Ce posturi de radio se prind în ${page.name}?`,
+      answer: `În ${page.name} poți asculta pe FM ${rows.length} dintre posturile de pe RadioVibe, între ${formatFrequency(rows[0].mhz)} și ${formatFrequency(rows[rows.length - 1].mhz)}: ${byScore
+        .slice(0, 8)
+        .map((r) => `${r.station.name} (${formatFrequency(r.mhz)})`)
+        .join(', ')}${rows.length > 8 ? ' și altele' : ''}.`,
+    });
+  }
+  for (const r of byScore.slice(0, 3)) {
+    faqs.push({
+      question: `Pe ce frecvență se aude ${r.station.name} în ${page.name}?`,
+      answer: `${r.station.name} emite în ${page.name} pe ${formatFrequency(r.mhz)}. Dacă nu ai semnal bun, îl poți asculta online, gratuit, pe pagina postului.`,
+    });
+  }
+  const local = rows.filter((r) => {
+    const t = getStationDetails(r.station.slug)?.type;
+    return t === 'local' || t === 'regional';
+  });
+  if (local.length > 0) {
+    faqs.push({
+      question: `Ce posturi de radio locale are ${page.name}?`,
+      answer: `Posturile locale și regionale care se aud în ${page.name} sunt ${local
+        .map((r) => `${r.station.name} (${formatFrequency(r.mhz)})`)
+        .join(', ')}${online.length > 0 ? `. Online, din ${page.name} emite și ${online.map((s) => s.name).join(', ')}` : ''}.`,
+    });
+  }
+  faqs.push({
+    question: `Pot asculta posturile din ${page.name} pe internet?`,
+    answer: `Da. Toate posturile de pe această pagină se pot asculta online, gratuit, de oriunde: apasă butonul de play din dreptul postului, pe telefon sau pe calculator.`,
+  });
+  return faqs;
+}
 
-  const allStations = await getAllActiveStations();
+export default async function CityPageView({ params }: { params: Promise<{ city: string }> }) {
+  const { city: slug } = await params;
+  const page = getCityPage(slug);
+  if (!page) notFound();
 
-  const localStations = allStations.filter(
-    (s) => s.city && city.dbMatchers.some((m) => s.city?.toLowerCase() === m.toLowerCase()),
-  );
-  const nationalStations = allStations.filter(
-    (s) => !localStations.some((l) => l.slug === s.slug),
-  );
-
-  const pageUrl = `${SITE_URL}/radio-orase/${city.slug}`;
+  const { rows, online } = await loadCity(page);
+  const pageUrl = `${SITE_URL}/radio-orase/${page.slug}`;
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
-    { name: 'Radio pe orase', url: `${SITE_URL}/radio-orase` },
-    { name: `Radio ${city.nameRo}`, url: pageUrl },
+    { name: 'Acasă', url: SITE_URL },
+    { name: 'Radio pe orașe', url: `${SITE_URL}/radio-orase` },
+    { name: `Radio ${page.name}`, url: pageUrl },
   ];
+  const faqs = cityFaqs(page, rows, online);
+  const neighbours = citiesInCounty(page).slice(0, 12);
+  const nationals = rows.filter((r) => getStationDetails(r.station.slug)?.type === 'national');
 
-  const faqs: FAQItem[] = [
-    {
-      question: `Ce posturi de radio pot asculta din ${city.nameRo}?`,
-      answer:
-        localStations.length > 0
-          ? `Din ${city.nameRo} poti asculta ${localStations.length} posturi locale (${localStations
-              .slice(0, 5)
-              .map((s) => s.name)
-              .join(', ')}) plus toate retelele nationale — Kiss FM, Europa FM, Pro FM, Radio ZU, Magic FM si altele, toate live si gratuit online.`
-          : `Din ${city.nameRo} poti asculta online toate posturile nationale de radio romanesti — Kiss FM, Europa FM, Pro FM, Radio ZU, Magic FM, Digi FM, Rock FM si multe altele. Streamul online nu are restrictii geografice.`,
+  const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: cityTitle(page),
+    url: pageUrl,
+    inLanguage: 'ro-RO',
+    about: { '@type': 'City', name: page.name, containedInPlace: { '@type': 'Country', name: 'România' } },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: rows.length + online.length,
+      itemListElement: [...rows.map((r) => r.station), ...online].map((s, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: `${SITE_URL}/radio/${s.slug}-online`,
+        name: s.name,
+      })),
     },
-    {
-      question: `Pot asculta radio din ${city.nameRo} gratuit?`,
-      answer: `Da, toate posturile de radio de pe platforma noastra sunt gratuite si nu necesita cont sau abonament. Apasa play pe orice post pentru a incepe streamul live imediat.`,
-    },
-    {
-      question: `Cum ascult radio din ${city.nameRo} pe telefon?`,
-      answer: `Deschide platforma in browserul telefonului (Chrome, Safari, Firefox) si apasa play pe postul preferat. Poti instala si aplicatia PWA pentru acces rapid din ecranul principal, fara App Store.`,
-    },
-    {
-      question: `Streamurile functioneaza in masina sau la drum?`,
-      answer: `Da, poti asculta radioul din ${city.nameRo} oriunde ai conexiune la internet — in masina (prin Android Auto sau CarPlay), in tren, la munte sau in calatorie. Streamurile sunt disponibile 24/7 fara intreruperi.`,
-    },
-  ];
+  };
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(breadcrumbs)) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            stationListJsonLd(
-              [...localStations, ...nationalStations].slice(0, 20),
-              `Posturi radio ${city.nameRo}`,
-              pageUrl,
-            ),
-          ),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(breadcrumbs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)) }} />
 
       <div className="mx-auto max-w-7xl px-4 py-12">
-        <nav className="mb-6 text-sm text-muted-foreground" aria-label="Breadcrumb">
-          <Link href="/" className="hover:text-foreground">Acasa</Link>
-          <span className="mx-2">/</span>
-          <Link href="/radio-orase" className="hover:text-foreground">Radio pe orase</Link>
-          <span className="mx-2">/</span>
-          <span className="text-foreground">Radio {city.nameRo}</span>
+        <nav className="text-muted-foreground mb-6 text-sm" aria-label="Breadcrumb">
+          <ol className="flex flex-wrap items-center gap-1.5">
+            <li>
+              <Link href="/" className="hover:text-foreground">Acasă</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li>
+              <Link href="/radio-orase" className="hover:text-foreground">Radio pe orașe</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li className="text-foreground font-medium">Radio {page.name}</li>
+          </ol>
         </nav>
 
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+          <div className="bg-primary/10 text-primary flex h-12 w-12 items-center justify-center rounded-xl">
             <MapPin className="h-6 w-6" />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-foreground sm:text-4xl">
-              Radio Online din {city.nameRo}
-            </h1>
-            <p className="text-sm text-muted-foreground">{city.region} • {city.population.toLocaleString('ro-RO')} locuitori</p>
+            <h1 className="text-foreground text-3xl font-bold sm:text-4xl">Radio {page.name}: posturi și frecvențe FM</h1>
+            <p className="text-muted-foreground text-sm">
+              {page.county && page.county !== page.name ? `Județul ${page.county} · ` : ''}
+              {rows.length} posturi pe FM{online.length > 0 ? ` · ${online.length} online` : ''}
+            </p>
           </div>
         </div>
 
-        <p className="mt-4 max-w-3xl text-lg text-muted-foreground">{city.description}</p>
-
-        {localStations.length > 0 && (
-          <section className="mt-10">
-            <h2 className="text-xl font-bold text-foreground sm:text-2xl">
-              Posturi de radio locale din {city.nameRo}
-            </h2>
-            <p className="mt-1 text-sm text-muted-foreground">
-              {localStations.length} {localStations.length === 1 ? 'post local' : 'posturi locale'} care emit din {city.nameRo}.
+        <div className="text-muted-foreground mt-6 max-w-3xl space-y-3 leading-relaxed">
+          {rows.length > 0 && (
+            <p>
+              În {page.name} se aud pe FM {rows.length} dintre posturile de pe RadioVibe, de la{' '}
+              {formatFrequency(rows[0].mhz)} la {formatFrequency(rows[rows.length - 1].mhz)}.
+              {nationals.length > 0 &&
+                ` Rețelele naționale cu emițător în oraș sunt ${nationals
+                  .slice(0, 6)
+                  .map((r) => r.station.name)
+                  .join(', ')}${nationals.length > 6 ? ' și altele' : ''}.`}{' '}
+              Mai jos găsești frecvența fiecărui post. Dacă semnalul e slab, apasă play și ascultă postul online.
             </p>
-            <div className="mt-6">
-              <StationGrid stations={localStations} />
+          )}
+          {page.info?.localContext && <p>{page.info.localContext}</p>}
+        </div>
+
+        {rows.length > 0 && (
+          <section aria-labelledby="frecvente" className="mt-10">
+            <h2 id="frecvente" className="text-foreground mb-4 text-2xl font-bold">
+              Frecvențe radio în {page.name}
+            </h2>
+            <div className="border-border overflow-x-auto rounded-2xl border">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-muted/50 text-muted-foreground text-xs uppercase">
+                  <tr>
+                    <th className="px-4 py-3 font-medium">Frecvență</th>
+                    <th className="px-4 py-3 font-medium">Post de radio</th>
+                    <th className="hidden px-4 py-3 font-medium sm:table-cell">Gen</th>
+                    <th className="px-4 py-3 text-right font-medium">Ascultă</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-border divide-y">
+                  {rows.map(({ station, mhz }) => (
+                    <tr key={`${station.slug}-${mhz}`}>
+                      <td className="text-primary whitespace-nowrap px-4 py-3 font-semibold tabular-nums">
+                        {formatFrequency(mhz)}
+                      </td>
+                      <td className="px-4 py-3">
+                        <Link href={`/radio/${station.slug}-online`} className="text-foreground flex items-center gap-3 font-medium hover:underline">
+                          <span className="bg-muted flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg">
+                            {station.logoUrl ? (
+                              <Image src={station.logoUrl} alt="" width={32} height={32} className="h-7 w-7 object-contain" />
+                            ) : (
+                              <Radio className="text-muted-foreground h-4 w-4" />
+                            )}
+                          </span>
+                          {station.name}
+                        </Link>
+                      </td>
+                      <td className="text-muted-foreground hidden px-4 py-3 sm:table-cell">
+                        {station.genres.map((g) => GENRES[g]?.nameRo || g).join(', ')}
+                      </td>
+                      <td className="px-4 py-3">
+                        <div className="flex justify-end">
+                          <PlayMini station={station} />
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </section>
         )}
 
-        <section className="mt-12">
-          <h2 className="text-xl font-bold text-foreground sm:text-2xl">
-            {localStations.length > 0
-              ? `Alte posturi nationale disponibile in ${city.nameRo}`
-              : `Toate posturile nationale disponibile in ${city.nameRo}`}
-          </h2>
-          <p className="mt-1 text-sm text-muted-foreground">
-            Peste {nationalStations.length} posturi de radio nationale care se pot asculta online din {city.nameRo}.
-          </p>
-          <div className="mt-6">
-            <StationGrid stations={nationalStations} />
-          </div>
-        </section>
+        {online.length > 0 && (
+          <section aria-labelledby="online" className="mt-12">
+            <h2 id="online" className="text-foreground mb-4 text-2xl font-bold">
+              Posturi online din {page.name}
+            </h2>
+            <StationGrid stations={online} />
+          </section>
+        )}
 
-        <section className="mt-12 max-w-3xl space-y-3 text-sm leading-relaxed text-muted-foreground">
-          <h2 className="text-lg font-bold text-foreground">Despre radioul din {city.nameRo}</h2>
-          <p>{city.localContext}</p>
-          <p>
-            Toate posturile listate pe aceasta pagina pot fi ascultate live online, gratuit si
-            fara cont. Streamul audio este transmis direct de catre fiecare post, asa cum este
-            difuzat pe FM. Poti folosi playerul nostru pe calculator, telefon sau tableta, iar
-            posturile favorite pot fi salvate pentru acces rapid.
-          </p>
-        </section>
+        <div className="border-border mt-12 border-t pt-12">
+          <FAQSection faqs={faqs} title={`Întrebări frecvente despre radio în ${page.name}`} />
+        </div>
 
-        <section className="mt-12">
-          <FAQSection faqs={faqs} title={`Intrebari frecvente despre radioul din ${city.nameRo}`} />
-        </section>
+        {neighbours.length > 0 && (
+          <section aria-labelledby="judet" className="border-border mt-12 border-t pt-12">
+            <h2 id="judet" className="text-foreground mb-4 text-xl font-bold">
+              Alte orașe din județul {page.county}
+            </h2>
+            <ul className="flex flex-wrap gap-2">
+              {neighbours.map((c) => (
+                <li key={c.slug}>
+                  <Link
+                    href={`/radio-orase/${c.slug}`}
+                    className="border-border bg-card hover:border-primary rounded-full border px-4 py-2 text-sm transition-colors"
+                  >
+                    Radio {c.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
-        <section className="mt-12 border-t border-border pt-8">
-          <h2 className="mb-4 text-lg font-bold text-foreground">Alte orase din Romania</h2>
-          <div className="flex flex-wrap gap-2">
-            {CITIES.filter((c) => c.slug !== city.slug).map((c) => (
-              <Link
-                key={c.slug}
-                href={`/radio-orase/${c.slug}`}
-                className="rounded-lg border border-border bg-card px-3 py-1.5 text-sm text-foreground transition-colors hover:border-primary hover:bg-primary/5"
-              >
-                Radio {c.nameRo}
-              </Link>
-            ))}
-          </div>
-        </section>
+        <p className="text-muted-foreground mt-12 text-xs">
+          Frecvențele provin din paginile oficiale ale posturilor și din Wikipedia; pot exista emițătoare mutate
+          sau oprite recent. Lista completă a licențelor este publicată de CNA.
+        </p>
       </div>
     </>
   );

@@ -1,0 +1,127 @@
+{
+  "slug": "rock-fm",
+  "type": "national",
+  "slogan": "It Rocks!",
+  "foundedYear": 2010,
+  "owner": "Antenna Entertainment",
+  "network": "ANT1 Group",
+  "history": [
+    "Rock FM a început să emită la 25 octombrie 2010, pe frecvențele pe care până atunci funcționa postul One FM. Din prima zi a mers pe formatul classic rock, cu piese din anii '60, '70, '80 și '90, completate cu muzică rock mai recentă. Jingle-urile postului folosesc chiar sintagma „Classic Rock”.",
+    "Postul aparține grupului Antenna Entertainment, ca și Kiss FM și Magic FM, și emite în București și în câteva orașe mari, plus online. Site-ul publică știri despre artiști rock, atât despre cei clasici, cât și despre cei apăruți recent, și are rubrici ca Rock News, Rock Reviews și Rock the Underground, alături de un calendar și un dicționar rock.",
+    "Grila de peste săptămână are patru tronsoane principale: Rock In the Morning cu Ciprian Muntele dimineața, apoi Rockaholic cu Alin Dincă, Rock This Way cu Lucian Boariu și Rock Driver cu Cristian Hrubaru la finalul zilei de lucru. În weekend se difuzează și Rock Weekend, prezentat tot de Alin Dincă, în intervalul de după-amiază."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "100.6"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "88.2"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "89.5"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "92.2"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "103.9"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "104.8"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "104.8"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "89.9"
+    },
+    {
+      "city": "Sighișoara",
+      "county": "Mureș",
+      "mhz": "105.4"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "107.7"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "88.4"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "91.2"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Rock In the Morning",
+      "hosts": [
+        "Ciprian Muntele"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Rockaholic",
+      "hosts": [
+        "Alin Dincă"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Rock This Way",
+      "hosts": [
+        "Lucian Boariu"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Rock Driver",
+      "hosts": [
+        "Cristian Hrubaru"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    }
+  ],
+  "contact": {
+    "phone": "021 318 8000",
+    "email": "publicitate@rockfm.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/rockfmro/",
+    "instagram": "https://www.instagram.com/rockfmromania/",
+    "youtube": "https://www.youtube.com/channel/UCMkw5MpZ4ApdRDOJMVAnrKA"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Rock_FM",
+    "https://www.rockfm.ro",
+    "https://www.rockfm.ro/retea",
+    "https://www.rockfm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Rock FM live, gratuit: „It Rocks!”, post de classic rock pornit pe 25 octombrie 2010, cu piese din anii ’60–’90 și rock mai recent. În București îl găsești pe 100.6 FM, sau online."
+}

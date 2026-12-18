@@ -1,0 +1,32 @@
+{
+  "slug": "napoca-fm",
+  "type": "local",
+  "slogan": "Spirit of Cluj",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Napoca FM este un post de radio din Cluj-Napoca care emite pe frecvența de 102,2 MHz și se prezintă cu sloganul „Spirit of Cluj”. Profilul muzical este orientat spre dance, pop și muzică electronică, iar site-ul postului găzduiește un player live, lista pieselor difuzate, secțiuni de podcast și de evenimente.",
+    "Site-ul este în curs de refacere și nu publică încă o pagină cu istoricul postului, cu deținătorul licenței sau cu echipa. Din acest motiv, anul începerii emisiei și datele despre proprietar rămân neconfirmate. Contactul public este un e-mail de redacție și un număr de telefon, disponibil și pe WhatsApp."
+  ],
+  "frequencies": [
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "102.2"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": "+40 723 323 640",
+    "email": "office@napocafm.ro",
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://napocafm.ro",
+    "https://streema.com/radios/Napoca_FM_102.2"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Napoca FM live, gratuit: „Spirit of Cluj”, postul din Cluj-Napoca de pe 102,2 MHz, cu dance, pop și muzică electronică, listă de piese difuzate, podcasturi și evenimente, și online."
+}

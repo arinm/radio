@@ -1,0 +1,42 @@
+{
+  "slug": "walm-2-hd",
+  "name": "WALM 2 HD",
+  "description": "Canal online al rețelei walmradio.com cu muzică creștină tradițională și clasică: coruri, imnuri și muzică orchestrală, difuzat non-stop la calitate ridicată.",
+  "city": null,
+  "region": null,
+  "country": "US",
+  "type": "online",
+  "icy": "title-by-artist",
+  "seed": {
+    "streamUrl": "https://icecast.walmradio.com:8443/walm2",
+    "homepage": "https://walmradio.com/walm2",
+    "genres": [
+      "religios",
+      "clasica"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/walm-2-hd.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": "walmradio.com",
+  "history": [
+    "WALM 2 este canalul de „Traditional Christian and Classical” din rețeaua online walmradio.com. Etichetele lui indică muzică corală, imnuri creștine, muzică orchestrală și muzică clasică, difuzate non-stop, fără pauze de emisie. Canalul face parte dintr-o rețea de șase stații online, printre care WALM1 (muzică creștină contemporană), Classic Vinyl, jazz și emisiuni radiofonice vechi. Varianta HD se transmite în format MP3 la 320 kbps."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://walmradio.com/",
+    "https://walmradio.com/walm2"
+  ],
+  "checkedAt": "2026-12-18"
+}

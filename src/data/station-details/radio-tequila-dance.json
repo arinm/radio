@@ -1,0 +1,35 @@
+{
+  "slug": "radio-tequila-dance",
+  "name": "Radio Tequila Dance",
+  "description": "Canalul de muzică dance al rețelei online Radio Tequila România, care emite non-stop și fără publicitate, alături de canalele de manele, hip-hop și petrecere.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://dance.radiotequila.ro/7000/stream",
+    "homepage": "https://www.radiotequila.ro/",
+    "genres": ["dance"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-tequila-dance.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": "Radio Tequila România",
+  "history": [
+    "Radio Tequila Dance este canalul de muzică dance al Radio Tequila România, un post care emite exclusiv online, cu muzică non-stop și fără reclame sau publicitate. Pe site-ul radiotequila.ro, canalul are un link de ascultare propriu, alături de cele de manele, hip-hop, petrecere, 100% RO și colinde.",
+    "Rețeaua poate fi ascultată pe site, prin Winamp și prin aplicații mobile pe Google Play, App Store și AppGallery. Site-ul nu indică anul lansării canalului și nu numește societatea care îl operează."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": "contact@radiotequila.ro", "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/radiotequilaromaniaoficial/",
+    "instagram": "https://www.instagram.com/radiotequilaromaniaoficial/"
+  },
+  "sources": ["https://www.radiotequila.ro/"],
+  "checkedAt": "2026-12-18"
+}

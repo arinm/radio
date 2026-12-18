@@ -1,0 +1,42 @@
+{
+  "slug": "rmc-info-talk-sport",
+  "name": "RMC Info Talk Sport",
+  "description": "Post francez de știri, dezbateri și sport al grupului RMC BFM, cu emisiuni de discuții în direct despre actualitate și fotbal.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
+    "homepage": "https://rmc.bfmtv.com/",
+    "genres": [
+      "stiri",
+      "sport"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/rmc-info-talk-sport.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "RMC BFM (NextRadioTV)",
+  "network": "NextRadioTV",
+  "history": [
+    "RMC Info Talk Sport este postul național francez de știri, discuții și sport al grupului RMC BFM, legat de NextRadioTV. Numele RMC provine de la Radio Monte Carlo, iar emisiunile alternează actualitatea, dezbaterile de radio și sportul.",
+    "Marca RMC s-a extins și spre televiziune: în 2016 a apărut canalul RMC Sport, născut ca SFR Sport și redenumit RMC Sport la 3 iulie 2018. Alături de el există canalele digitale RMC Découverte, RMC Life și RMC Story. Postul este difuzat în FM în Franța și online."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Radio_Monte_Carlo",
+    "https://rmc.bfmtv.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

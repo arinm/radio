@@ -1,0 +1,49 @@
+{
+  "slug": "top-radio-suceava",
+  "name": "Radio Top Suceava",
+  "description": "Post local din Suceava, pe 104 FM, cu muzică de tip top 40, știri scurte și un site de actualitate locală cu rubrici despre administrație, social, sport și timp liber.",
+  "city": "Suceava",
+  "region": "Suceava",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://live.radiotop.ro:8000/radio.mp3",
+    "homepage": "https://www.radiotop.ro/",
+    "genres": [
+      "pop",
+      "stiri"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/top-radio-suceava.png",
+    "frequency": "104.0 FM",
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio TOP Suceava emite pe 104 FM în Suceava și online. Site-ul se descrie ca „cool, fresh, funny și chilli”, cu știri scurte și muzică diferită față de media obișnuită. Portalul radiotop.ro publică articole de actualitate pe teme precum administrația, sănătatea, educația, socialul, sportul și timpul liber, și are o secțiune audio și un Top 10.",
+    "Site-ul are pagini despre noi, publicitate, cod de conduită și contact, dar nu indică anul înființării, proprietarul sau frecvențe în alte orașe."
+  ],
+  "frequencies": [
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "104.0"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioTopSuceava"
+  },
+  "sources": [
+    "https://www.radiotop.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

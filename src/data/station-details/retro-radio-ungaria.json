@@ -1,0 +1,41 @@
+{
+  "slug": "retro-radio-ungaria",
+  "name": "Retro Rádió",
+  "description": "Post comercial național din Ungaria care difuzează hituri din anii 1960–2010, cu accent pe muzica anilor 1980, 1990 și 2000, lansat la Budapesta în decembrie 2017.",
+  "city": "Budapesta",
+  "region": "Budapesta",
+  "country": "HU",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://icast.connectmedia.hu/5001/live.mp3",
+    "homepage": "https://www.retroradio.hu/",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/retro-radio-ungaria.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 2017,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Retro Rádió este un post comercial cu acoperire națională în Ungaria. Playlistul pornește din anii 1960 și ajunge până în anii 2010, dar cea mai mare parte a pieselor vin din deceniile opt, nouă și zero, adică exact genul de hituri la care ascultătorii se întorc cu nostalgie. Emisia a început la Budapesta la 18 decembrie 2017, în locul programului Rádió Q. Din 15 iunie 2018 se aude în toată țara, pe fostele frecvențe ale radiourilor Danubius și Class FM."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://hu.wikipedia.org/wiki/Retro_R%C3%A1di%C3%B3",
+    "https://retroradio.hu/"
+  ],
+  "checkedAt": "2026-12-18"
+}

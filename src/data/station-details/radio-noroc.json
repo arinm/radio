@@ -1,0 +1,46 @@
+{
+  "slug": "radio-noroc",
+  "name": "Radio Noroc",
+  "description": "Radio muzical din Republica Moldova cu emisiuni de dimineață, topuri de muzică ușoară și populară și o rețea de emițători FM în Chișinău, Bălți, Comrat, Orhei și alte orașe.",
+  "city": "Chișinău",
+  "region": null,
+  "country": "MD",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream.noroc.tv/radionoroc_aac",
+    "homepage": "https://www.radionoroc.md/",
+    "genres": [
+      "pop",
+      "muzica-populara"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-noroc.png",
+    "frequency": "99.7 FM",
+    "popularity": "medium"
+  },
+  "slogan": "Din Inima Moldovei!",
+  "foundedYear": 2005,
+  "owner": "Noroc Media",
+  "network": "Noroc Media",
+  "history": [
+    "Radio Noroc a început să emită la 16 noiembrie 2005, în limba română, din Chișinău. Formatul este de muzică de succes, cu piese românești și moldovenești, topuri de muzică ușoară și populară, dar și emisiuni de știri, discuții și stil de viață.",
+    "Postul face parte din Noroc Media, grup care mai include televiziunea Noroc TV. În iulie 2022, omul de afaceri Ces Ciuhrii a preluat Noroc Media. Radio Noroc emite pe 99.7 MHz la Chișinău, iar rețeaua sa numără aproximativ 16 emițători FM, printre care Bălți (107.2), Comrat (99.5), Orhei (98.3), Hîncești (106.2) și Ungheni (106.0)."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radionorocoficial",
+    "instagram": "https://www.instagram.com/radio.noroc",
+    "tiktok": "https://www.tiktok.com/@radio.noroc"
+  },
+  "sources": [
+    "https://www.radionoroc.md/",
+    "https://en.wikipedia.org/wiki/Radio_Noroc"
+  ],
+  "checkedAt": "2026-12-18"
+}

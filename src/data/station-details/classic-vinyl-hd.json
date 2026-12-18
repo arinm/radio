@@ -1,0 +1,42 @@
+{
+  "slug": "classic-vinyl-hd",
+  "name": "Classic Vinyl HD",
+  "description": "Canal online al rețelei walmradio.com, cu hituri clasice din anii 1930–1960, big band și muzică „frumoasă”, difuzat non-stop la calitate audio ridicată.",
+  "city": null,
+  "region": null,
+  "country": "US",
+  "type": "online",
+  "icy": "title-by-artist",
+  "seed": {
+    "streamUrl": "https://icecast.walmradio.com:8443/classic",
+    "homepage": "https://walmradio.com/classic",
+    "genres": [
+      "retro",
+      "jazz"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/classic-vinyl-hd.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": "walmradio.com",
+  "history": [
+    "Classic Vinyl este unul dintre cele șase canale non-stop ale rețelei online walmradio.com („We All Love Music”). Site-ul îl prezintă ca „hiturile pe care ți le amintești”, iar etichetele canalului indică muzică din anii 1930–1960, big band, „beautiful music” și clasice de epocă. Varianta HD se transmite la 320 kbps în format MP3. Alături de el, rețeaua mai are canale de muzică creștină contemporană, creștină tradițională și clasică, jazz, emisiuni radiofonice vechi (OTR) și un canal de Crăciun."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://walmradio.com/",
+    "https://walmradio.com/classic"
+  ],
+  "checkedAt": "2026-12-18"
+}

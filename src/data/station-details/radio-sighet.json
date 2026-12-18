@@ -1,0 +1,32 @@
+{
+  "slug": "radio-sighet",
+  "name": "Radio România Sighet",
+  "description": "Postul local al radioului public din Sighetu Marmației, Maramureș, înființat în 2004 pentru comunitatea de la granița cu Ucraina, cu emisiuni în română.",
+  "city": "Sighetu Marmației",
+  "region": "Maramureș",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://stream4.srr.ro:8443/radio-sighet",
+    "homepage": null,
+    "genres": ["stiri", "pop"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-sighet.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": 2004,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio Sighet a început emisia la 2 noiembrie 2004, ca post public al Societății Române de Radiodifuziune în Sighetu Marmației. Primele cuvinte în direct au fost „Aici Radio Sighet - România!”.",
+    "Societatea de radio a asigurat echipamentele, personalul și antena, iar administrația locală a pus la dispoziție spațiul. Scopul declarat a fost păstrarea limbii și culturii românilor din Maramureșul istoric. O relatare separată menționează și o emisiune zilnică de 20 de minute în maghiară."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://www.emaramures.ro/aici-radio-sighet-romania-15-ani-de-la-prima-emisiune"],
+  "checkedAt": "2026-12-18"
+}

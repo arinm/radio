@@ -1,0 +1,41 @@
+{
+  "slug": "energy-bern",
+  "name": "Energy Bern",
+  "description": "Post privat din Berna din rețeaua NRJ, lansat în 2010 pe frecvențele fostului Radio BE1, cu muzică pop și dance și cel mai mare public dintre radiourile private bernene.",
+  "city": "Berna",
+  "region": "Berna",
+  "country": "CH",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://energybern.ice.infomaniak.ch/energybern-high.mp3",
+    "homepage": "https://energy.ch/stations/energy-bern",
+    "genres": [
+      "pop",
+      "dance"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/energy-bern.png",
+    "frequency": "101.7 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2010,
+  "owner": null,
+  "network": "NRJ",
+  "history": [
+    "Energy Bern este un post privat elvețian, a doua stație din Elveția germană care folosește marca internațională NRJ. A început emisia la 9 aprilie 2010, pe frecvențele predecesorului Radio BE1. În a doua jumătate a anului 2024 avea în medie circa 144.000 de ascultători pe zi. Cu aceste cifre este cel mai ascultat radio privat din zona Berna, înaintea lui Radio Bern 1. În Berna și împrejurimi se aude pe 101,7 MHz din turnul Bantiger, iar semnalul mai ajunge pe 101,0 MHz în nordul orașului și pe 105,6 MHz în zona Mühleberg. Mai poate fi recepționat pe DAB+ și pe internet."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/Energy_Bern",
+    "https://energy.ch/stations/energy-bern"
+  ],
+  "checkedAt": "2026-12-18"
+}

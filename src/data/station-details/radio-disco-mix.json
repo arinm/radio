@@ -1,0 +1,39 @@
+{
+  "slug": "radio-disco-mix",
+  "name": "Radio Disco Mix",
+  "description": "Radio cu sediul în București, parte din proiectul Disco Mix care include și televiziune, cu hituri retro, disco și dance și sloganul „Muzică de calitate!”.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://play.discomix.ro/8002/stream",
+    "homepage": "https://discomix.ro/",
+    "genres": ["retro", "dance"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-disco-mix.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Radio – TV – Muzica de calitate!",
+  "foundedYear": null,
+  "owner": null,
+  "network": "Disco Mix",
+  "history": [
+    "Radio Disco Mix este componenta radio a proiectului Disco Mix din București, care difuzează și programe de televiziune. Site-ul propune muzică retro, de dans și din epoca disco, evenimente tematice precum petreceri în stil anii ’90 și secțiuni dedicate topului Top 40 și petrecerilor DJ Party Mix. În grilă apare și Funky Station, emisiune de televiziune de duminică.",
+    "Anul înființării și proprietarul nu sunt precizate pe pagina principală. Sediul indicat este la Romexpo, pavilionul G6, din București."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "0729 935 536",
+    "email": "contact@discomix.ro",
+    "address": "Romexpo, pavilion G6, Bd. Mărăști nr. 65–67, Sector 1, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/DiscoMixTV",
+    "instagram": "https://www.instagram.com/discomix.ro"
+  },
+  "sources": ["https://discomix.ro/"],
+  "checkedAt": "2026-12-18"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "radio-oradea-online",
+  "name": "Radio Oradea Online",
+  "description": "Radio online de folclor și muzică populară din Bihor, cu sloganul „Muzica Bihorului, oriunde te-ai afla”, difuzat 24/7 și disponibil și într-o aplicație Android.",
+  "city": "Oradea",
+  "region": "Bihor",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.radiooradea.ro:9500/stream",
+    "homepage": "https://www.radiooradea.ro/",
+    "genres": ["muzica-populara"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-oradea-online.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Muzica Bihorului, oriunde te-ai afla.",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Oradea Online este un post exclusiv online dedicat folclorului și muzicii populare din Bihor și din zonele apropiate. Slogan-ul de pe site este „Muzica Bihorului, oriunde te-ai afla”, iar postul poate fi ascultat pe web sau printr-o aplicație Android.",
+    "Grila orientativă împarte ziua în blocuri tematice: cântece de dor și de acasă noaptea, „Bună dimineața, Bihor!” dimineața, folclor bihorean la prânz, muzică populară îndrăgită după-amiaza, „Petrecere bihoreană” seara și melodii de suflet înainte de miezul nopții. Site-ul precizează că muzica este stabilită prin lista de redare a serverului. Anul lansării și proprietarul nu sunt menționate."
+  ],
+  "frequencies": [],
+  "shows": [
+    { "name": "Bună dimineața, Bihor!", "hosts": [], "days": "zilnic", "time": "06:00–10:00" },
+    { "name": "Folclor din Bihor și împrejurimi", "hosts": [], "days": "zilnic", "time": "10:00–14:00" },
+    { "name": "Petrecere bihoreană", "hosts": [], "days": "zilnic", "time": "18:00–22:00" }
+  ],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://www.radiooradea.ro/"],
+  "checkedAt": "2026-12-18"
+}

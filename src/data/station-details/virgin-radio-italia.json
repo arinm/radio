@@ -1,0 +1,41 @@
+{
+  "slug": "virgin-radio-italia",
+  "name": "Virgin Radio Italia",
+  "description": "Virgin Radio Italia, post de la Milano din grupul RadioMediaset, cu muzică rock internațională non-stop și sloganul „Style Rock”, cu emisie în italiană.",
+  "city": "Milano",
+  "region": "Lombardia",
+  "country": "IT",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://icy.unitedradio.it/Virgin.mp3",
+    "homepage": "https://www.virginradio.it/",
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "language": "it",
+    "logoUrl": "/logos/virgin-radio-italia.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "Style Rock",
+  "foundedYear": 2007,
+  "owner": "Virgin Radio Italy S.p.A.",
+  "network": "RadioMediaset",
+  "history": [
+    "Virgin Radio Italia a început să emită la 12 iulie 2007, după ce Finelco și Virgin Group au încheiat un acord pentru marca Virgin Radio, iar postul a preluat frecvențe rămase libere de la Play Radio. Azi este deținut de Virgin Radio Italy S.p.A., parte din RadioMediaset (grupul Mediaset), cu sediul la Milano. Programul este muzică rock internațională, 24 de ore din 24, iar prezentarea se face în italiană. Sloganul postului este „Style Rock”."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://it.wikipedia.org/wiki/Virgin_Radio_(Italia)",
+    "https://www.virginradio.it/"
+  ],
+  "checkedAt": "2026-12-18"
+}

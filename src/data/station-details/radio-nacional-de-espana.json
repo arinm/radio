@@ -1,0 +1,40 @@
+{
+  "slug": "radio-nacional-de-espana",
+  "name": "Radio Nacional de España",
+  "description": "Radio Nacional de España (RNE), radioul public spaniol din cadrul RTVE, cu programe generaliste de interes public și segmente regionale, emise în spaniolă.",
+  "city": "Madrid",
+  "region": "Comunidad de Madrid",
+  "country": "ES",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://d121.rndfnk.com/star/crtve/rne1/mad/mp3/128/stream.mp3?cid=01GEM7S23A9B744SKFN04XA893&sid=2HgEg5aD71G8EuEf67MKTba5AnL&token=n_qXJorii6EVsZ_IP-RSzQP8sRamUc8gqb1nDnqiNT8&tvf=HHgasgd8KBdkMTIxLnJuZGZuay5jb20",
+    "homepage": "https://www.rtve.es/play/audios/programa/rne_mad-live/3893534/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "es",
+    "logoUrl": "/logos/radio-nacional-de-espana.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1937,
+  "owner": "RTVE (Corporación Radiotelevisión Española)",
+  "network": null,
+  "history": [
+    "Radio Nacional de España a început să emită la 19 ianuarie 1937, la Salamanca, în timpul Războiului Civil Spaniol, fiind înființată de José Millán-Astray. Face parte din RTVE, radioteleviziunea publică, iar studiourile sunt la Prado del Rey, lângă Madrid. Postul a purtat până la 1 septembrie 2008 numele Radio 1. Programul este generalist, de serviciu public, cu segmente regionale și provinciale, iar emisia este în spaniolă. Streamul de aici este varianta pentru Madrid a canalului principal."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Radio_Nacional_de_Espa%C3%B1a",
+    "https://www.rtve.es/play/audios/programa/rne_mad-live/3893534/"
+  ],
+  "checkedAt": "2026-12-18"
+}

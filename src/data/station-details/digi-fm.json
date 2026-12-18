@@ -1,0 +1,244 @@
+{
+  "slug": "digi-fm",
+  "type": "national",
+  "slogan": "Newsic Radio",
+  "foundedYear": 2015,
+  "owner": "Digi Romania",
+  "network": "Digi",
+  "history": [
+    "Digi FM a fost lansat la 11 noiembrie 2015 de grupul RCS & RDS, azi Digi. Compania a cerut încă din 2013, la un concurs al CNA, peste 20 de frecvențe pentru a construi două rețele radio, una generalistă, Digi FM, și una sportivă, Digi Sport FM. În 2015 a preluat de la CME și rețeaua de frecvențe a postului InfoPro, închis în 2010, pe care a început să emită Digi FM.",
+    "Formatul este Hot AC, cu muzică din ultimele două decenii, și o redacție proprie: știrile apar din jumătate în jumătate de oră în timpul săptămânii și din oră în oră în weekend. Sloganul a fost „Puterea Radioului” în 2015–2016 și „Ca să știi” între 2017 și 2024, iar din 2024 postul se prezintă drept „Newsic Radio”, adică știri și muzică.",
+    "În grila actuală, dimineața este rezervată emisiunii Matinal Digi FM, prezentată de Oana Zamfir și Vlad Craioveanu, de luni până vineri de la ora 7:00. Pe site apar și alte producții, între care podcastul Lucian Mîndruță și discuția de vineri a lui Negruțiu și Naum, de la 13:00. Postul este în aceeași familie cu Pro FM, Dance FM și Digi 24 FM."
+  ],
+  "frequencies": [
+    {
+      "city": "Sighetu Marmației",
+      "county": "Maramureș",
+      "mhz": "88.4"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "88.5"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "89.1"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "90.0"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "91.3"
+    },
+    {
+      "city": "Miercurea Ciuc",
+      "county": "Harghita",
+      "mhz": "91.4"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "91.8"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "92.0"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "92.0"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "92.4"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Sighișoara",
+      "county": "Mureș",
+      "mhz": "94.0"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "94.3"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "94.7"
+    },
+    {
+      "city": "Târgu Cărbunești",
+      "county": "Gorj",
+      "mhz": "95.4"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "95.7"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "95.9"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "96.2"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "96.7"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "97.9"
+    },
+    {
+      "city": "Vatra Dornei",
+      "county": "Suceava",
+      "mhz": "98.2"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "98.5"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "98.5"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "99.2"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "100.7"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "100.7"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "102.3"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "103.4"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "104.0"
+    },
+    {
+      "city": "Voineasa",
+      "county": "Vâlcea",
+      "mhz": "104.2"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "104.5"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "104.8"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "105.3"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "105.3"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "105.5"
+    },
+    {
+      "city": "Negrești-Oaș",
+      "county": "Satu Mare",
+      "mhz": "107.4"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "107.6"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "107.8"
+    },
+    {
+      "city": "Drobeta-Turnu Severin",
+      "county": "Mehedinți",
+      "mhz": "107.9"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Matinal Digi FM",
+      "hosts": [
+        "Oana Zamfir",
+        "Vlad Craioveanu"
+      ],
+      "days": "luni–vineri",
+      "time": "de la 07:00"
+    }
+  ],
+  "contact": {
+    "phone": "031 400 29 29",
+    "email": "contact@digifm.ro",
+    "address": "Șoseaua Panduri nr. 71, Sector 5, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/digifmradio",
+    "instagram": "https://www.instagram.com/digifmradio",
+    "youtube": "https://www.youtube.com/channel/UCRWXfuZFnbyF5waJJao1YEg",
+    "twitter": "https://twitter.com/digifmradio"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Digi_FM",
+    "https://www.digifm.ro",
+    "https://www.digifm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Digi FM live, gratuit: „Newsic Radio”, postul Digi lansat în 2015, cu știri din jumătate în jumătate de oră și muzică Hot AC. În București îl găsești pe 97.9 FM, iar oriunde, online."
+}

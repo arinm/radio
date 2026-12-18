@@ -1,0 +1,32 @@
+{
+  "slug": "magic-party-mix",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "AG Radio Holding SRL",
+  "network": "Nova New Music Media (acționar majoritar al AG Radio Holding)",
+  "history": [
+    "Magic Party Mix are două înfățișări pe site-ul Magic FM: un canal de web radio de sine stătător, cu muzică de petrecere, și o emisiune pe postul principal, programată seara, între 20:00 și 23:00, când am consultat grila. Canalul se ascultă doar online și nu are frecvențe FM proprii.",
+    "Brandul aparține AG Radio Holding SRL, societatea care operează Magic FM. Pagina oficială nu indică data lansării canalului, motiv pentru care anul înființării rămâne necunoscut. Site-ul nu publică o descriere detaliată a formatului muzical al canalului și nici numele unor prezentatori."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "021 318 8000",
+    "email": "office@magicfm.ro",
+    "address": "Splaiul Unirii nr. 165, clădirea TN Offices 1, et. 10, sector 3, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiomagicfm/",
+    "instagram": "https://www.instagram.com/radiomagicfm/",
+    "youtube": "https://www.youtube.com/user/magicfmromania"
+  },
+  "sources": [
+    "https://www.magicfm.ro",
+    "https://www.magicfm.ro/magic-party-mix",
+    "https://www.magicfm.ro/retea",
+    "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Magic Party Mix live, gratuit: canalul online al Magic FM cu muzică de petrecere, fără frecvență FM. Seara îl găsești și ca emisiune pe postul principal, între 20:00 și 23:00."
+}

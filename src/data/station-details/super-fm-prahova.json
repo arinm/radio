@@ -1,0 +1,45 @@
+{
+  "slug": "super-fm-prahova",
+  "name": "Super FM Prahova",
+  "description": "Radio online din județul Prahova, cu emisie non-stop, manele și muzică de petrecere, știri locale și divertisment, cu peste 15 ani de activitate.",
+  "city": null,
+  "region": "Prahova",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://asculta.superfmradio.ro/9720/stream",
+    "homepage": "https://superfmradio.ro/",
+    "genres": [
+      "manele",
+      "muzica-populara"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/super-fm-prahova.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Radio-ul care te conectează cu Prahova",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Super FM Prahova se prezintă pe site ca radioul care conectează ascultătorii cu Prahova. Emite 24 de ore din 24, cu muzică, știri locale și divertisment, și susține că are peste 15 ani de activitate.",
+    "Se poate asculta pe site și în aplicație; un director extern îl asociază cu Ploieștiul, dar site-ul nu precizează orașul, frecvența sau societatea care îl deține. Are profiluri pe Facebook, TikTok și YouTube."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "0722 144 030",
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/SuperFmPrahovaOnline",
+    "tiktok": "https://www.tiktok.com/@superfmprahova",
+    "youtube": "https://www.youtube.com/@superfmprahova"
+  },
+  "sources": [
+    "https://superfmradio.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

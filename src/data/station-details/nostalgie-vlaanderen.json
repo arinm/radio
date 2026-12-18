@@ -1,0 +1,41 @@
+{
+  "slug": "nostalgie-vlaanderen",
+  "name": "Nostalgie Vlaanderen",
+  "description": "Post comercial național din Flandra cu hituri din anii 1970, 1980 și 1990, lansat în 2008 în parteneriat cu grupul francez NRJ și difuzat din Anvers.",
+  "city": "Anvers",
+  "region": "Flandra",
+  "country": "BE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWHATAFEELING.mp3?dist=radiobrowser",
+    "homepage": "https://nl.nostalgie.be/",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "nl",
+    "logoUrl": "/logos/nostalgie-vlaanderen.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2008,
+  "owner": null,
+  "network": "NRJ Group",
+  "history": [
+    "Nostalgie este un post comercial cu acoperire națională în Flandra (Belgia), axat pe hituri din anii 1970, 1980 și 1990. A fost înființat la 20 martie 2008 de grupurile Corelio și Concentra (ulterior Mediahuis), în colaborare cu grupul radiofonic internațional NRJ. Postul a apărut ca alternativă la radiourile comerciale Q-music și 4FM, iar emisia se realizează din clădirea Mediahuis din Anvers. Între august 2023 și august 2025 a purtat numele Play Nostalgie, după ce Play Media a preluat o parte din acțiuni."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Nostalgie_(Vlaanderen)",
+    "https://nl.nostalgie.be/"
+  ],
+  "checkedAt": "2026-12-18"
+}

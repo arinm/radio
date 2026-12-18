@@ -1,0 +1,74 @@
+{
+  "slug": "five-fm-romania",
+  "name": "Five FM România",
+  "description": "Radio online de muzică electronică din București, cu house, deep house, progressive, tech house și techno, DJ seturi și emisiuni cu DJ invitați, 24/7.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://c22.radioboss.fm:8700/stream",
+    "homepage": "https://5fm.ro/",
+    "genres": [
+      "dance"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/five-fm-romania.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Electronic Music. Without Compromise.",
+  "foundedYear": 2000,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Rădăcinile postului merg până în 2000, când DJ Sharpe a lansat la București Radio ENERGY, un proiect de radio FM independent și neoficial, pe 104,9 FM, care retransmitea cu acordul NRJ conținut al NRJ Franța. Emisia FM s-a încheiat în 2004, iar proiectul a continuat sub identitatea NRJ. În 2008, Maxx DJ a preluat conducerea, iar postul a început să emită online.",
+    "Apoi numele a fost schimbat de mai multe ori: Radio BPM și Radio Blue în 2009, Radio Cube DJ în 2010, după care proiectul a fost inactiv temporar. În 2011 a revenit online ca Radio 5 Romania, iar din 2012 se numește Five FM Romania (5FM.RO). Astăzi difuzează muzică electronică, cu seturi de DJ și emisiuni, între care Showland, Interaction Podcast, Digital Flight și Techno Journey."
+  ],
+  "frequencies": [],
+  "shows": [
+    {
+      "name": "Showland",
+      "hosts": [
+        "Swanky Tunes"
+      ],
+      "days": "miercuri",
+      "time": "19:00"
+    },
+    {
+      "name": "Interaction Podcast",
+      "hosts": [
+        "DJ Anidark"
+      ],
+      "days": "miercuri",
+      "time": "20:00"
+    },
+    {
+      "name": "Techno Journey",
+      "hosts": [
+        "DJ Meskina"
+      ],
+      "days": "vineri",
+      "time": "20:00"
+    },
+    {
+      "name": "Digital Flight",
+      "hosts": [
+        "DJ Rina Swan"
+      ],
+      "days": "sâmbătă",
+      "time": "20:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://5fm.ro/",
+    "https://5fm.ro/our-history/"
+  ],
+  "checkedAt": "2026-12-18"
+}

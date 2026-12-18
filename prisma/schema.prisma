@@ -46,3 +46,30 @@ model Station {
   @@index([region])
   @@index([status])
 }
+
+// One row per song heard on a station's stream (ICY "StreamTitle"), written by
+// the now-playing cron. Consecutive duplicates and ads are skipped at write time.
+model SongPlay {
+  id          String   @id @default(cuid())
+  stationSlug String
+  artist      String?
+  title       String
+  playedAt    DateTime @default(now())
+
+  @@index([stationSlug, playedAt])
+  @@index([playedAt])
+}
+
+// Listener feedback from the station page: a 1–5 rating and/or a problem report.
+// ipHash is a salted daily hash, used only to limit repeated votes.
+model StationFeedback {
+  id          String   @id @default(cuid())
+  stationSlug String
+  rating      Int?
+  issue       String?
+  ipHash      String
+  createdAt   DateTime @default(now())
+
+  @@index([stationSlug])
+  @@index([stationSlug, ipHash, createdAt])
+}

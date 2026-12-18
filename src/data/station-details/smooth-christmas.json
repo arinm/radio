@@ -1,0 +1,40 @@
+{
+  "slug": "smooth-christmas",
+  "name": "Smooth Christmas",
+  "description": "Canal sezonier britanic de muzică de Crăciun al Smooth Radio, operat de Global, cu hituri de sărbători non-stop, difuzat online, pe Global Player și pe DAB la Londra.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://media-ice.musicradio.com/SmoothXmasMP3",
+    "homepage": "https://www.smoothradio.com/",
+    "genres": ["craciun", "pop"],
+    "language": "en",
+    "logoUrl": "/logos/smooth-christmas.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Always the best Christmas music",
+  "foundedYear": 2011,
+  "owner": "Global",
+  "network": "Smooth Radio",
+  "history": [
+    "Smooth Christmas este canalul de sărbători al Smooth Radio din Marea Britanie. O primă versiune, numită Smooth Xmas, a rulat pe rețeaua națională DAB Digital One în 2011 și 2012, pe vremea când Smooth aparținea grupului GMG. Ulterior, marca a trecut la Global, care a readus canalul la viață în 2024.",
+    "Postul este sezonier și difuzează non-stop muzică de Crăciun, cu nume precum Elton John, Whitney Houston, Slade, Mariah Carey sau Wham!. În 2025 a revenit pe 29 septembrie, pe DAB în Londra, și se poate asculta și pe Global Player și online, ori prin boxe inteligente. Intervalul exact de emisie variază de la un an la altul."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "30 Leicester Square, Londra"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/smooth.radio",
+    "instagram": "https://instagram.com/smoothradio",
+    "youtube": "https://www.youtube.com/smoothradio"
+  },
+  "sources": ["https://radiotoday.co.uk/2025/09/heart-xmas-and-smooth-christmas-launch-on-dab-digital-radio/", "https://radiotoday.co.uk/2024/09/global-brings-back-heart-xmas-on-dab-and-revives-smooth-christmas/", "https://www.smoothradio.com/"],
+  "checkedAt": "2026-12-18"
+}

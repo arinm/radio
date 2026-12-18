@@ -1,0 +1,42 @@
+{
+  "slug": "radio-click-romania",
+  "name": "Radio Click România",
+  "description": "Radio online românesc cu muzică oldies, rock și romantică din anii '70–'90, care emite pe internet și poate fi ascultat de pe site-ul radioclick.ro.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.radioclick.ro:8008/radio.mp3",
+    "homepage": "https://www.radioclick.ro/",
+    "genres": [
+      "retro",
+      "rock"
+    ],
+    "language": "ro",
+    "logoUrl": null,
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Click Romania este un post care emite exclusiv online, cu site la radioclick.ro. Cataloagele de radio îl descriu ca difuzând muzică oldies, rock și romantică din anii '70, '80 și '90, cu un flux MP3 de 128 kbps.",
+    "Site-ul postului nu a putut fi consultat direct, deoarece este protejat împotriva accesului automat, așa că nu există informații confirmate despre anul înființării, proprietar, emisiuni sau contact. Nu trebuie confundat cu Radio Click Nebunia, un alt post online, de manele."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://radiohear.com/station/radio-click-romania-ro",
+    "https://radio.dubbeh.net/stations/radio-click-romania-41198"
+  ],
+  "checkedAt": "2026-12-18"
+}

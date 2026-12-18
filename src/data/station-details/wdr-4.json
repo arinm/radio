@@ -1,0 +1,41 @@
+{
+  "slug": "wdr-4",
+  "name": "WDR 4",
+  "description": "Postul WDR pentru ascultători de peste 50 de ani: oldies internaționale și evergreenuri, cu știri și servicii pentru Renania de Nord-Westfalia.",
+  "city": "Köln",
+  "region": "Renania de Nord-Westfalia",
+  "country": "DE",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
+    "homepage": "https://www1.wdr.de/index.html",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/wdr-4.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "Wir sind Heimat",
+  "foundedYear": 1984,
+  "owner": "Westdeutscher Rundfunk (WDR)",
+  "network": "ARD",
+  "history": [
+    "WDR 4 a început să emită la 1 ianuarie 1984, ca program al Westdeutscher Rundfunk. La început a rulat mai ales Schlager germane, un repertoriu care a rămas multă vreme semnul distinctiv al postului.",
+    "Din 2011, postul s-a orientat spre oldies internaționale, într-un format oldie-based adult contemporary, adresat ascultătorilor de peste 50 de ani. Emite în FM și DAB+ în Renania de Nord-Westfalia, iar în 2023 avea peste două milioane de ascultători zilnic. Sloganul postului este „Wir sind Heimat”."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/WDR_4"
+  ],
+  "checkedAt": "2026-12-18"
+}

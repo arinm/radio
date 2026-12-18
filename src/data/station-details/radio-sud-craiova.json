@@ -1,0 +1,76 @@
+{
+  "slug": "radio-sud-craiova",
+  "name": "Radio Sud Craiova",
+  "description": "Post local din Craiova, cu muzică adult contemporary din anii ’80 până azi, buletine de știri orare și dezbateri pe teme sociale, de sănătate, educație și sport.",
+  "city": "Craiova",
+  "region": "Dolj",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://radiosud.ro/stream/",
+    "homepage": "https://www.radiosud.ro/",
+    "genres": [
+      "pop",
+      "stiri"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-sud-craiova.png",
+    "frequency": "97.4 FM",
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "Media Sud Europa SA",
+  "network": null,
+  "history": [
+    "Radio Sud este un post local din Craiova, care emite pe 97,4 FM și poate fi recepționat în oraș și pe o rază de aproximativ 30 km. Pe pagina „Despre Radio Sud” se menționează o istorie de 18 ani în radioul local, fără un an exact al lansării. Postul aparține societății Media Sud Europa SA, cu sediul la București, aflată în insolvență, în care Praxis Investments One SRL deține aproximativ jumătate din acțiuni.",
+    "Formatul combină divertismentul cu buletine de știri la fiecare oră, între 09:00 și 19:00, dezbateri despre probleme sociale, sănătate, educație, cultură și sport, și interviuri cu personalități locale și muzicieni. Muzica este adult contemporary, din anii ’80 până în prezent, pentru ascultători între 18 și 45 de ani."
+  ],
+  "frequencies": [
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "97.4"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Matinal (News & Coffee)",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "07:00"
+    },
+    {
+      "name": "Happy Hours",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:00"
+    },
+    {
+      "name": "Siesta Radio Sud",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:00"
+    },
+    {
+      "name": "Povestea Serii",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "20:00"
+    }
+  ],
+  "contact": {
+    "phone": "0251 419 366",
+    "email": null,
+    "address": "Str. Câmpia Islaz nr. 97A, Craiova"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioSud97.4",
+    "instagram": "https://www.instagram.com/radiosudcraiova97.4fm"
+  },
+  "sources": [
+    "https://www.radiosud.ro/",
+    "https://www.radiosud.ro/despre-radio-sud/"
+  ],
+  "checkedAt": "2026-12-18"
+}

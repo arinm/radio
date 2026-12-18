@@ -1,0 +1,193 @@
+{
+  "slug": "radio-impuls",
+  "type": "national",
+  "slogan": "Mainscream radio - Nu te poți abține!",
+  "foundedYear": 2003,
+  "owner": "Dogan Media International SA",
+  "network": "Dogan Media International",
+  "history": [
+    "Radio Impuls a început să emită în 2003, ca post de muzică pop și dance, cu emisie în mai multe orașe ale țării. În 2019 a trecut în portofoliul Dogan Media International, compania care deține și televiziunea Kanal D România. Din 2025 sloganul postului este „Mainscream radio - Nu te poți abține!”, iar sediul indicat pe site se află în București, pe Bulevardul Mărăști.",
+    "Postul și-a extins rețeaua prin licențe noi: în noiembrie 2022 CNA a aprobat frecvențe la Ploiești, Câmpina, Sinaia, Alba Iulia și Câmpeni, iar în ianuarie 2024 a fost aprobat transferul licenței regionale de la Radio Boom, ceea ce a adus acoperire la Buzău, Bârlad, Focșani și Piatra Neamț. În fața publicului din București a ajuns pe 88.0 MHz.",
+    "În grilă, dimineața este rezervată emisiunii Brigada devreme, cu Ramona Dumitrescu și Andrei Tudorache, urmată de Trei ceasuri bune cu Andreea Remețan, Hit Siesta cu Greeg, Bară la Bară cu Mihai Hînda și Party Zone cu DJ Even Steven. Postul are și o secțiune de podcast, unde pot fi reascultate emisiunile pierdute, iar listele de frecvențe pe orașe sunt publicate pe site."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "88.0"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "99.7"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "88.8"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "104.9"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "97.3"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "91.1"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "91.9"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "96.7"
+    },
+    {
+      "city": "Câmpina",
+      "county": "Prahova",
+      "mhz": "88.6"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "101.5"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "96.9"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "92.0"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "95.3"
+    },
+    {
+      "city": "Piatra Neamț",
+      "county": "Neamț",
+      "mhz": "102.3"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "88.3"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "88.4"
+    },
+    {
+      "city": "Sinaia",
+      "county": "Prahova",
+      "mhz": "103.6"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "106.4"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "91.4"
+    },
+    {
+      "city": "Aiud",
+      "county": "Alba",
+      "mhz": "95.2"
+    },
+    {
+      "city": "Câmpeni",
+      "county": "Alba",
+      "mhz": "96.2"
+    },
+    {
+      "city": "Râșnov",
+      "county": "Brașov",
+      "mhz": "104.5"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Brigada devreme",
+      "hosts": [
+        "Ramona Dumitrescu",
+        "Andrei Tudorache"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Trei ceasuri bune",
+      "hosts": [
+        "Andreea Remețan"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Hit Siesta",
+      "hosts": [
+        "Greeg"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Bară la Bară",
+      "hosts": [
+        "Mihai Hînda"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Party Zone",
+      "hosts": [
+        "DJ Even Steven"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–22:00"
+    }
+  ],
+  "contact": {
+    "phone": "0754 222 999",
+    "email": null,
+    "address": "Bulevardul Mărăști nr. 65-67, Pavilion T, Sector 1, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioImpulsRomania/",
+    "instagram": "https://www.instagram.com/RadioImpulsRomania/",
+    "youtube": "https://www.youtube.com/@radioimpuls9813",
+    "tiktok": "https://www.tiktok.com/@radio_impuls"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Impuls",
+    "https://www.radioimpuls.ro",
+    "https://www.radioimpuls.ro/program.html",
+    "https://www.radioimpuls.ro/frecvente-radio-impuls-20109533",
+    "https://www.radioimpuls.ro/contact.html"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Impuls live, gratuit: „Mainscream radio – Nu te poți abține!”, post de pop și dance din 2003, azi în portofoliul Dogan Media. În București îl găsești pe 88.0 FM, sau online."
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "swr3",
+  "name": "SWR3",
+  "description": "Postul pop al Südwestrundfunk din Baden-Baden: hituri actuale, știri și divertisment pentru ascultători între 14 și 49 de ani din Baden-Württemberg și Renania-Palatinat.",
+  "city": "Baden-Baden",
+  "region": "Baden-Württemberg",
+  "country": "DE",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
+    "homepage": "https://swr3.de/",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/swr3.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "Einfach gute Musik. Einfach SWR3.",
+  "foundedYear": 1998,
+  "owner": "Südwestrundfunk (SWR)",
+  "network": "ARD",
+  "history": [
+    "SWR3 a pornit pe 30 august 1998, odată cu fuziunea dintre Süddeutscher Rundfunk și Südwestfunk în Südwestrundfunk. Postul a luat locul fostelor unde SDR 3 și SWF3, iar emisiunea inaugurală a fost un festival în Baden-Airpark, cu Herbert Grönemeyer ca invitat principal.",
+    "Formatul este Hot AC, adică muzică pop și rock actuală, într-un program live non-stop, cu ținta principală între 14 și 49 de ani. Emite din Baden-Baden, din Haus des Hörfunks, o clădire nouă folosită din august 2006. Sloganul actual este „Einfach gute Musik. Einfach SWR3.”"
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/SWR3",
+    "https://en.wikipedia.org/wiki/S%C3%BCdwestrundfunk"
+  ],
+  "checkedAt": "2026-12-18"
+}

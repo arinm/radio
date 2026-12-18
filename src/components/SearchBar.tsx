@@ -108,12 +108,12 @@ export function SearchBar({ size = 'default', autoFocus = false }: SearchBarProp
             type="search"
             value={query}
             onChange={(e) => handleChange(e.target.value)}
-            placeholder="Cauta posturi de radio..."
+            placeholder="Caută posturi de radio..."
             autoFocus={autoFocus}
             className={`w-full rounded-xl border border-border bg-background pl-10 pr-10 text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 ${
               size === 'large' ? 'h-14 text-lg' : 'h-10 text-sm'
             }`}
-            aria-label="Cauta posturi de radio"
+            aria-label="Caută posturi de radio"
             autoComplete="off"
           />
           {(query || isLoading) && (
@@ -121,7 +121,7 @@ export function SearchBar({ size = 'default', autoFocus = false }: SearchBarProp
               type="button"
               onClick={handleClear}
               className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
-              aria-label="Sterge cautarea"
+              aria-label="Șterge căutarea"
             >
               {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <X className="h-4 w-4" />}
             </button>
@@ -177,7 +177,7 @@ export function SearchBar({ size = 'default', autoFocus = false }: SearchBarProp
             </>
           ) : (
             <div className="px-4 py-6 text-center text-sm text-muted-foreground">
-              Niciun rezultat gasit pentru &quot;{query}&quot;
+              Niciun rezultat găsit pentru &quot;{query}&quot;
             </div>
           )}
         </div>

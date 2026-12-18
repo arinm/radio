@@ -1,0 +1,40 @@
+{
+  "slug": "rock-fm-spania",
+  "name": "Rock FM Spania",
+  "description": "Rock FM Spania, post din Madrid al grupului Ábside Media, dedicat muzicii rock și cunoscut sub sloganul „La casa del rock”, cu emisie în spaniolă.",
+  "city": "Madrid",
+  "region": "Comunidad de Madrid",
+  "country": "ES",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
+    "homepage": "https://www.rockfm.fm/",
+    "genres": [
+      "rock"
+    ],
+    "language": "es",
+    "logoUrl": "/logos/rock-fm-spania.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "La casa del rock",
+  "foundedYear": 2004,
+  "owner": "Conferencia Episcopal Española",
+  "network": "Ábside Media",
+  "history": [
+    "Rock FM a început să emită la 4 octombrie 2004, cu sediul la Madrid. Face parte din Ábside Media, grupul controlat de Conferința Episcopală Spaniolă, din care fac parte și COPE, Cadena 100 și MegaStar FM. Este o radiofórmula de muzică rock, cu sloganul „La casa del rock”, iar limba de emisie este spaniola. Este postul spaniol cu acest nume, nu cel din România."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Rock_FM",
+    "https://www.rockfm.fm/"
+  ],
+  "checkedAt": "2026-12-18"
+}

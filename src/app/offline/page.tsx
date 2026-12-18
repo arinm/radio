@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { WifiOff, RefreshCw } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Esti offline',
+  title: 'Ești offline',
   robots: { index: false, follow: false },
 };
 
@@ -14,10 +14,10 @@ export default function OfflinePage() {
         <WifiOff className="h-10 w-10 text-muted-foreground" />
       </div>
 
-      <h1 className="mt-6 text-2xl font-bold text-foreground">Esti offline</h1>
+      <h1 className="mt-6 text-2xl font-bold text-foreground">Ești offline</h1>
 
       <p className="mt-3 text-muted-foreground">
-        Nu exista conexiune la internet. Verifica conexiunea si incearca din
+        Nu există conexiune la internet. Verifică conexiunea și încearcă din
         nou.
       </p>
 
@@ -26,7 +26,7 @@ export default function OfflinePage() {
         className="mt-8 inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
       >
         <RefreshCw className="h-4 w-4" />
-        Reincearca
+        Reîncearcă
       </Link>
     </div>
   );

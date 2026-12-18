@@ -5,6 +5,7 @@ import { Calendar, Clock, User, ArrowLeft } from 'lucide-react';
 import { BLOG_POSTS, getPostBySlug } from '@/lib/blog';
 import { SITE_URL, SITE_NAME, GENRES } from '@/lib/constants';
 import { breadcrumbJsonLd, DEFAULT_OG_IMAGE, ORG_ID } from '@/lib/seo';
+import { getGenresWithCounts } from '@/lib/stations';
 
 export const revalidate = 86400;
 
@@ -44,22 +45,33 @@ export async function generateMetadata({
   };
 }
 
+// Inline markup: **bold** and internal links [text](/path). Only site-relative
+// paths become links, so article text can never point readers off-site.
+const INLINE = /(\*\*[^*]+\*\*|\[[^\]]+\]\(\/[^)\s]*\))/;
+
+function renderInline(line: string) {
+  return line.split(INLINE).map((chunk, j) => {
+    if (chunk.startsWith('**') && chunk.endsWith('**')) {
+      return <strong key={j}>{chunk.slice(2, -2)}</strong>;
+    }
+    const link = chunk.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+    if (link) {
+      return (
+        <Link key={j} href={link[2]} className="text-primary font-medium hover:underline">
+          {link[1]}
+        </Link>
+      );
+    }
+    return <span key={j}>{chunk}</span>;
+  });
+}
+
 function renderParagraph(text: string, key: number) {
-  // Support simple **bold** markdown + line breaks
-  const lines = text.split('\n');
   return (
     <p key={key} className="text-foreground/90 leading-relaxed">
-      {lines.map((line, i) => (
+      {text.split('\n').map((line, i) => (
         <span key={i} className="block">
-          {line
-            .split(/(\*\*[^*]+\*\*)/)
-            .map((chunk, j) =>
-              chunk.startsWith('**') && chunk.endsWith('**') ? (
-                <strong key={j}>{chunk.slice(2, -2)}</strong>
-              ) : (
-                <span key={j}>{chunk}</span>
-              ),
-            )}
+          {renderInline(line)}
         </span>
       ))}
     </p>
@@ -73,7 +85,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const url = `${SITE_URL}/blog/${post.slug}`;
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
+    { name: 'Acasă', url: SITE_URL },
     { name: 'Blog', url: `${SITE_URL}/blog` },
     { name: post.title, url },
   ];
@@ -100,6 +112,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     inLanguage: 'ro-RO',
   };
 
+  // A genre link only helps if the genre page exists, i.e. has stations.
+  const liveGenres = new Set(
+    await getGenresWithCounts()
+      .then((gs) => gs.map((g) => g.slug))
+      .catch(() => [] as string[]),
+  );
+  const genreLinks = (post.genreSlugs || []).filter((g) => liveGenres.has(g));
+
   const related = (post.relatedSlugs || [])
     .map((s) => BLOG_POSTS.find((p) => p.slug === s))
     .filter((p): p is NonNullable<typeof p> => !!p);
@@ -118,7 +138,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <article className="mx-auto max-w-3xl px-4 py-12">
         <nav className="text-muted-foreground mb-6 text-sm" aria-label="Breadcrumb">
           <Link href="/" className="hover:text-foreground">
-            Acasa
+            Acasă
           </Link>
           <span className="mx-2">/</span>
           <Link href="/blog" className="hover:text-foreground">
@@ -163,7 +183,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
 
         <div className="mt-8 space-y-6 text-base">
-          <p className="text-foreground text-lg leading-relaxed">{post.intro}</p>
+          <p className="text-foreground text-lg leading-relaxed">{renderInline(post.intro)}</p>
 
           {post.sections.map((section, si) => (
             <section key={si} className="mt-8">
@@ -176,14 +196,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
           <section className="border-primary/20 bg-primary/5 mt-8 rounded-xl border p-6">
             <h2 className="text-foreground mb-3 text-xl font-bold">Concluzie</h2>
-            <p className="text-foreground/90 leading-relaxed">{post.conclusion}</p>
+            <p className="text-foreground/90 leading-relaxed">{renderInline(post.conclusion)}</p>
           </section>
         </div>
 
-        {post.genreSlugs && post.genreSlugs.length > 0 && (
+        {genreLinks.length > 0 && (
           <section className="mt-8 flex flex-wrap items-center gap-2">
-            <span className="text-muted-foreground text-sm">Asculta acum:</span>
-            {post.genreSlugs.map((g) => (
+            <span className="text-muted-foreground text-sm">Ascultă acum:</span>
+            {genreLinks.map((g) => (
               <Link
                 key={g}
                 href={`/radio-genuri/${g}`}
@@ -222,7 +242,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             Toate articolele
           </Link>
           <Link href="/" className="text-primary text-sm font-medium hover:underline">
-            Asculta radio acum
+            Ascultă radio acum
           </Link>
         </div>
       </article>

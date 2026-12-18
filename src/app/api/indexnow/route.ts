@@ -3,7 +3,7 @@ import { timingSafeEqual } from 'node:crypto';
 import { submitToIndexNow } from '@/lib/indexnow';
 import { SITE_URL } from '@/lib/constants';
 import { getAllStationSlugs, getGenresWithCounts } from '@/lib/stations';
-import { CITIES } from '@/lib/cities';
+import { getCityPages } from '@/lib/city-pages';
 import { BLOG_POSTS } from '@/lib/blog';
 
 export const dynamic = 'force-dynamic';
@@ -42,7 +42,7 @@ export async function POST(request: Request) {
     `${SITE_URL}/instaleaza`,
     ...stationSlugs.map((slug) => `${SITE_URL}/radio/${slug}-online`),
     ...genres.map((g) => `${SITE_URL}/radio-genuri/${g.slug}`),
-    ...CITIES.map((c) => `${SITE_URL}/radio-orase/${c.slug}`),
+    ...getCityPages().map((c) => `${SITE_URL}/radio-orase/${c.slug}`),
     ...BLOG_POSTS.map((p) => `${SITE_URL}/blog/${p.slug}`),
   ];
 

@@ -1,0 +1,36 @@
+{
+  "slug": "adjud-fm",
+  "name": "Adjud FM",
+  "description": "Radio online din Adjud, județul Vrancea, realizat de Asociația Adjud FM ca omagiu adus comunității locale și ca legătură cu cei plecați din oraș.",
+  "city": "Adjud",
+  "region": "Vrancea",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.adjudfm.ro:8000/adjudfm.aac",
+    "homepage": "https://adjudfm.ro/",
+    "genres": ["pop", "rock", "dance"],
+    "language": "ro",
+    "logoUrl": "/logos/adjud-fm.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Sunet cu suflet",
+  "foundedYear": null,
+  "owner": "Asociația Adjud FM",
+  "network": null,
+  "history": [
+    "Adjud FM este un post care emite online din Adjud, județul Vrancea. Site-ul spune că a pornit din visul din copilărie al doi membri fondatori, care voiau să adune oamenii prin radio.",
+    "Postul se prezintă ca un omagiu adus comunității din Adjud și ca o legătură pentru cei care au plecat din oraș, iar echipa se descrie ca o familie unită de dragostea pentru muzică. Ascultătorii pot propune piese în afara emisiunilor în direct. Anul înființării nu este precizat pe site."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": "+40 744 671 709", "email": "contact@adjudfm.ro", "address": "Str. Republicii nr. 41, 625100 Adjud, Vrancea" },
+  "social": {
+    "facebook": "https://www.facebook.com/adjudfm",
+    "instagram": "https://www.instagram.com/adjudfm",
+    "tiktok": "https://www.tiktok.com/@adjudfm"
+  },
+  "sources": ["https://adjudfm.ro/"],
+  "checkedAt": "2026-12-18"
+}

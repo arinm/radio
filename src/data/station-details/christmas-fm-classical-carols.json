@@ -1,0 +1,36 @@
+{
+  "slug": "christmas-fm-classical-carols",
+  "name": "Christmas FM Classical & Carols",
+  "description": "Canal online al Christmas FM din Irlanda cu muzică clasică de Crăciun și colinde, difuzat doar pe internet, fără emisie FM, de postul sezonier de Crăciun din Dublin.",
+  "city": "Dublin",
+  "region": null,
+  "country": "IE",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://christmasfm.cdnstream1.com/2549_64.aac",
+    "homepage": "https://www.christmasfm.com/",
+    "genres": ["craciun", "clasica"],
+    "language": "en",
+    "logoUrl": "/logos/christmas-fm-classical-carols.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "Skylark Media Services",
+  "network": "Christmas FM",
+  "history": [
+    "Christmas FM Classical este unul dintre cele două canale online ale postului irlandez Christmas FM, alături de Christmas FM Classics. Pe site-ul oficial este descris ca „Classical and Carols”, adică muzică clasică și colinde.",
+    "Postul principal, înființat în 2008 la Dublin, emite pe FM între 28 noiembrie și 27 decembrie, cu aproximativ 100 de voluntari, și strânge fonduri pentru organizații caritabile irlandeze. Cele două canale sunt exclusiv online. Site-ul este administrat de Skylark Media Services."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": ["https://christmasfm.com/about-us/", "https://en.wikipedia.org/wiki/Christmas_FM"],
+  "checkedAt": "2026-12-18"
+}

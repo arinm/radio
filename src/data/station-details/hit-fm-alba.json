@@ -1,0 +1,45 @@
+{
+  "slug": "hit-fm-alba",
+  "name": "HIT FM Alba",
+  "description": "Rețea regională de radio cu muzică de top, știri locale și informații de trafic și evenimente, cu emisie în Alba, Brașov, Harghita și alte localități.",
+  "city": "Alba Iulia",
+  "region": "Alba",
+  "country": "RO",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://radio.sonicpanel.ro/8082/stream",
+    "homepage": "https://www.hitfm.ro/",
+    "genres": ["pop"],
+    "language": "ro",
+    "logoUrl": "/logos/hit-fm-alba.png",
+    "frequency": "88.6 FM",
+    "popularity": "medium"
+  },
+  "slogan": "Vocea care te ține mereu conectat!",
+  "foundedYear": null,
+  "owner": "SC HITFM GROUP SRL",
+  "network": "HIT FM",
+  "history": [
+    "HIT FM este o rețea regională de radio care îmbină muzica cu știri locale și naționale și cu informații despre trafic și evenimente. Postul își propune să devină o voce locală de încredere, printr-un conținut echilibrat și accesibil.",
+    "Pe site sunt listate frecvențe în Alba (88,6 la Alba Iulia), Brașov (94,2), Harghita (89,5 la Toplița și Borsec), Abrud, Horezu, Nehoiu și, din 2026, Craiova. Licența audiovizuală este deținută de SC HITFM GROUP SRL."
+  ],
+  "frequencies": [
+    { "city": "Alba Iulia", "county": "Alba", "mhz": "88.6" },
+    { "city": "Brașov", "county": "Brașov", "mhz": "94.2" },
+    { "city": "Toplița", "county": "Harghita", "mhz": "89.5" },
+    { "city": "Abrud", "county": "Alba", "mhz": "94.3" },
+    { "city": "Horezu", "county": "Vâlcea", "mhz": "95.1" },
+    { "city": "Nehoiu", "county": "Buzău", "mhz": "88.2" },
+    { "city": "Craiova", "county": "Dolj", "mhz": "96.8" }
+  ],
+  "shows": [],
+  "contact": { "phone": "0766 886 886", "email": "info@hitfm.ro", "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/hitfm.ro",
+    "instagram": "https://www.instagram.com/hitfm.ro",
+    "youtube": "https://www.youtube.com/@hitfmro",
+    "tiktok": "https://www.tiktok.com/@hitfmromania"
+  },
+  "sources": ["https://www.hitfm.ro/"],
+  "checkedAt": "2026-12-18"
+}

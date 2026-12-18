@@ -12,7 +12,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4">
         {/* Logo */}
-        <Link href="/" className="flex shrink-0 items-center gap-2" aria-label={`${SITE_NAME} - Acasa`}>
+        <Link href="/" className="flex shrink-0 items-center gap-2" aria-label={`${SITE_NAME} - Acasă`}>
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
             <Radio className="h-4 w-4 text-primary-foreground" />
           </div>
@@ -22,7 +22,7 @@ export function Header() {
         </Link>
 
         {/* Navigation */}
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Navigare principala">
+        <nav className="hidden items-center gap-1 md:flex" aria-label="Navigare principală">
           <Link
             href="/cauta-radio-romania"
             className="rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
@@ -34,6 +34,12 @@ export function Header() {
             className="rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
           >
             Genuri
+          </Link>
+          <Link
+            href="/radio-orase"
+            className="rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            Orașe
           </Link>
           <Link
             href="/radio-favorite"

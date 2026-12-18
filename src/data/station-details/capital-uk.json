@@ -1,0 +1,41 @@
+{
+  "slug": "capital-uk",
+  "name": "Capital UK",
+  "description": "Rețeaua britanică Capital, a grupului Global, cu muzică pop și hituri actuale pentru tineri. Marca provine de la postul londonez Capital Radio, din 1973.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://media-ssl.musicradio.com/CapitalUK",
+    "homepage": "https://www.capitalfm.com/",
+    "genres": [
+      "pop",
+      "dance"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/capital-uk.png",
+    "frequency": "95.8 FM",
+    "popularity": "high"
+  },
+  "slogan": "The UK's No.1 Hit Music Station",
+  "foundedYear": 1973,
+  "owner": "Global",
+  "network": "Global",
+  "history": [
+    "Capital a început ca post independent de muzică pentru Londra la începutul anilor 1970, iar postul londonez figurează în funcțiune din 1973. În ianuarie 2011 a fost creată rețeaua Capital, care i-a înlocuit pe Galaxy și The Hit Music Network. În noiembrie 2022 posturile au renunțat la „FM” din denumire.",
+    "Formatul este contemporary hit radio, iar sloganul rețelei este „The UK’s No.1 Hit Music Station”. Rețeaua aparține grupului Global, cu zece posturi deținute direct și două operate prin acorduri de franciză. La Londra, Capital emite pe 95,8 MHz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Capital_(radio_network)"
+  ],
+  "checkedAt": "2026-12-18"
+}

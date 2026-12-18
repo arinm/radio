@@ -1,0 +1,132 @@
+{
+  "type": "national",
+  "slogan": "Noi între ai noștri",
+  "foundedYear": 1991,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Rădăcinile postului sunt mai vechi decât numele lui: încă din 1930, la doi ani după apariția radiodifuziunii publice, la microfon se difuzau conferințe ale inginerilor agronomi, iar emisiunile „Săptămâna satului” și „Ora satului” au pregătit terenul pentru un canal dedicat lumii rurale. Postul de sine stătător a început să emită la 25 decembrie 1991, cu doar cinci ore pe zi, auzite în București și în județele Argeș și Dâmbovița.",
+    "La 1 martie 2006, Antena Satelor a devenit post național, iar în octombrie 2009 a lansat primul stream online de muzică populară din România. Grila de azi îmbină buletine agricole și rubrici utile pentru gospodării (Vrem să știi, Viața la țară, Fermier în România) cu muzică populară (Folcloria, Foaie verde radio, Aplauze pentru folclor), cu dedicații și cu teatru radiofonic. Semnalul se aude pe unde lungi și medii, completate de câteva emițătoare FM."
+  ],
+  "frequencies": [
+    {
+      "city": "Bod",
+      "county": "Brașov",
+      "mhz": "0.153"
+    },
+    {
+      "city": "Urziceni",
+      "county": "Ialomița",
+      "mhz": "0.531"
+    },
+    {
+      "city": "Voinești",
+      "county": "Dâmbovița",
+      "mhz": "0.630"
+    },
+    {
+      "city": "Valu lui Traian",
+      "county": "Constanța",
+      "mhz": "1.314"
+    },
+    {
+      "city": "Drăgășani",
+      "county": "Vâlcea",
+      "mhz": "88.0"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "89.0"
+    },
+    {
+      "city": "Sighetu Marmației",
+      "county": "Maramureș",
+      "mhz": "93.8"
+    },
+    {
+      "city": "Motru",
+      "county": "Gorj",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Târgu Bujor",
+      "county": "Galați",
+      "mhz": "99.7"
+    },
+    {
+      "city": "Sulina",
+      "county": "Tulcea",
+      "mhz": "103.2"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "106.9"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Bună dimineața, gospodari!",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "07:20–09:00"
+    },
+    {
+      "name": "Dedicații muzicale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "09:05–10:00"
+    },
+    {
+      "name": "Vrem să știi",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Căruța 4x4",
+      "hosts": [
+        "Florin Zegrea",
+        "Doru Pîrcălabu"
+      ],
+      "days": "luni–vineri",
+      "time": "11:05–12:00"
+    },
+    {
+      "name": "Foaie verde radio",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "14:00–15:00"
+    },
+    {
+      "name": "Lada de zestre",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:00–16:00"
+    },
+    {
+      "name": "Muzica Românilor",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "19:00–20:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. General Berthelot nr. 60-64, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioAntenaSatelor",
+    "instagram": "https://www.instagram.com/radioantenasatelor/"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_România_Antena_Satelor",
+    "https://www.antenasatelor.ro/program/",
+    "https://www.antenasatelor.ro"
+  ],
+  "slug": "radio-antena-satelor",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Antena Satelor live, gratuit: postul public Radio România pentru lumea rurală, pornit în 1991, cu buletine agricole, folclor, dedicații și teatru radiofonic. „Noi între ai noștri”."
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "west-city-radio",
+  "name": "West City Radio",
+  "description": "Post local din Timișoara, pe 88,8 FM și online, cu știrile zilei și emisiuni de discuții cu invitați, sub sloganul „Un radio pentru Timișoara”.",
+  "city": "Timișoara",
+  "region": "Timiș",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://live.westcityradio.ro:8000/mp3",
+    "homepage": "https://www.westcityradio.ro/",
+    "genres": [
+      "pop",
+      "stiri"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/west-city-radio.png",
+    "frequency": "88.8 FM",
+    "popularity": "low"
+  },
+  "slogan": "Un radio pentru Timișoara",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "West City Radio este un post local din Timișoara, care emite pe 88,8 FM și are și transmisie online, pe site-ul propriu.",
+    "Pe site apar știrile zilei și o emisiune de discuții cu invitați, „West Side Story”. Anul înființării și societatea care îl deține nu sunt precizate pe site."
+  ],
+  "frequencies": [
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "88.8"
+    }
+  ],
+  "shows": [
+    {
+      "name": "West Side Story",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/westcityradio"
+  },
+  "sources": [
+    "https://www.westcityradio.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

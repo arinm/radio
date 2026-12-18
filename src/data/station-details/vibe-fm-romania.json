@@ -1,0 +1,37 @@
+{
+  "slug": "vibe-fm-romania",
+  "name": "Vibe FM România",
+  "description": "Radio exclusiv online din România cu emisie non-stop, axat pe muzică dance, house și progressive, sub tagline-ul „Dancefloor Radio”.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.radiovibefm.eu/8052/stream",
+    "homepage": "https://www.radiovibefm.eu/",
+    "genres": ["dance"],
+    "language": "ro",
+    "logoUrl": "/logos/vibe-fm-romania.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Dancefloor Radio",
+  "foundedYear": 2008,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Vibe FM România se descrie pe site ca post cu emisie exclusiv online, 24 de ore din 24, din România. Potrivit aceluiași site, a fost lansat la 7 aprilie 2008.",
+    "Formatul este dance, cu accent pe muzică de club, house și progressive. Postul are aplicație Android și profiluri pe Facebook, Instagram, YouTube și TikTok."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": "+40 774 671 158", "email": "contact@radiovibefm.eu", "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioVibeRomania",
+    "instagram": "https://www.instagram.com/radioviberomania",
+    "youtube": "https://www.youtube.com/@DeejeyVibeOfficial",
+    "tiktok": "https://www.tiktok.com/@radiovibefm"
+  },
+  "sources": ["https://www.radiovibefm.eu/"],
+  "checkedAt": "2026-12-18"
+}

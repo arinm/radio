@@ -1,0 +1,70 @@
+{
+  "slug": "rve-cluj",
+  "name": "RVE Cluj",
+  "description": "Post creștin evanghelic din Cluj-Napoca, parte din rețeaua Radio Vocea Evangheliei, cu emisiuni biblice, știri locale și program în maghiară duminica, pe 88,3 FM.",
+  "city": "Cluj-Napoca",
+  "region": "Cluj",
+  "country": "RO",
+  "type": "regional",
+  "icy": "skip",
+  "seed": {
+    "streamUrl": "https://cj.rve.ro/rvecj.mp3",
+    "homepage": "https://rvecluj.ro/",
+    "genres": [
+      "religios"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/rve-cluj.png",
+    "frequency": "88.3 FM",
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": "Radio Vocea Evangheliei",
+  "history": [
+    "RVE Cluj este postul clujean al Radio Vocea Evangheliei, o rețea de zece posturi FM locale din România. Emite pe 88,3 FM în Cluj-Napoca și online, non-stop, pe rvecluj.ro și în aplicația RVE.",
+    "Postul spune că vrea să transmită Evanghelia și să contribuie, prin valorile Bibliei, la schimbarea spirituală, morală și culturală a societății. Programul include devoționale zilnice, „Itinerar biblic”, știri locale și o emisiune pentru copii, iar duminica, un program în limba maghiară."
+  ],
+  "frequencies": [
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "88.3"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Cuvântul lui Dumnezeu pentru astăzi",
+      "hosts": [],
+      "days": "zilnic",
+      "time": null
+    },
+    {
+      "name": "Itinerar biblic",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Cheițe pentru copii",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
+  ],
+  "contact": {
+    "phone": "+40 264 446 565",
+    "email": null,
+    "address": "Str. Inului nr. 5, 400636 Cluj-Napoca"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiovoceaevangheliei",
+    "instagram": "https://www.instagram.com/rvecluj",
+    "youtube": "https://www.youtube.com/@rve-cluj"
+  },
+  "sources": [
+    "https://rvecluj.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

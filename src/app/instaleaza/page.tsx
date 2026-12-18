@@ -15,9 +15,9 @@ import { SITE_NAME, SITE_URL } from '@/lib/constants';
 import { breadcrumbJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Instaleaza Aplicatia',
+  title: 'Instalează Aplicația',
   description:
-    `Instaleaza ${SITE_NAME} pe telefon sau calculator. Acces rapid la toate posturile de radio, fara App Store, direct din browser.`,
+    `Instalează ${SITE_NAME} pe telefon sau calculator. Acces rapid la toate posturile de radio, fără App Store, direct din browser.`,
   alternates: { canonical: `${SITE_URL}/instaleaza` },
 };
 
@@ -52,8 +52,8 @@ function StepCard({
 
 export default function InstaleazaPage() {
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
-    { name: 'Instaleaza aplicatia', url: `${SITE_URL}/instaleaza` },
+    { name: 'Acasă', url: SITE_URL },
+    { name: 'Instalează aplicația', url: `${SITE_URL}/instaleaza` },
   ];
 
   return (
@@ -71,11 +71,11 @@ export default function InstaleazaPage() {
           <ol className="flex items-center gap-1.5 text-sm text-muted-foreground">
             <li>
               <Link href="/" className="hover:text-foreground transition-colors">
-                Acasa
+                Acasă
               </Link>
             </li>
             <li aria-hidden="true">/</li>
-            <li className="font-medium text-foreground">Instaleaza aplicatia</li>
+            <li className="font-medium text-foreground">Instalează aplicația</li>
           </ol>
         </nav>
 
@@ -85,11 +85,11 @@ export default function InstaleazaPage() {
             <Download className="h-8 w-8 text-primary" />
           </div>
           <h1 className="mt-4 text-3xl font-bold text-foreground sm:text-4xl">
-            Instaleaza <span className="font-extrabold">radio</span><span className="font-normal">vibe</span>
+            Instalează <span className="font-extrabold">radio</span><span className="font-normal">vibe</span>
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-lg text-muted-foreground">
-            Adauga aplicatia pe ecranul principal al telefonului sau
-            calculatorului. Fara App Store, fara descarcare — direct din browser.
+            Adaugă aplicația pe ecranul principal al telefonului sau
+            calculatorului. Fără App Store, fără descărcare — direct din browser.
           </p>
         </div>
 
@@ -99,27 +99,27 @@ export default function InstaleazaPage() {
             <Zap className="mx-auto h-8 w-8 text-primary" />
             <h3 className="mt-3 font-semibold text-foreground">Acces rapid</h3>
             <p className="mt-1 text-sm text-muted-foreground">
-              Deschide aplicatia cu un singur tap, direct de pe ecranul
+              Deschide aplicația cu un singur tap, direct de pe ecranul
               principal.
             </p>
           </div>
           <div className="rounded-xl border border-border bg-card p-5 text-center">
             <WifiOff className="mx-auto h-8 w-8 text-primary" />
             <h3 className="mt-3 font-semibold text-foreground">
-              Functioneaza offline
+              Funcționează offline
             </h3>
             <p className="mt-1 text-sm text-muted-foreground">
-              Pagina principala se incarca chiar si fara internet. Streamul
-              radio necesita conexiune.
+              Pagina principală se încarcă chiar și fără internet. Streamul
+              radio necesită conexiune.
             </p>
           </div>
           <div className="rounded-xl border border-border bg-card p-5 text-center">
             <Radio className="mx-auto h-8 w-8 text-primary" />
             <h3 className="mt-3 font-semibold text-foreground">
-              Experienta nativa
+              Experiență nativă
             </h3>
             <p className="mt-1 text-sm text-muted-foreground">
-              Aplicatia se deschide pe tot ecranul, fara bara de adresa a
+              Aplicația se deschide pe tot ecranul, fără bara de adresă a
               browserului.
             </p>
           </div>
@@ -139,20 +139,20 @@ export default function InstaleazaPage() {
               <StepCard
                 step={1}
                 icon={Share}
-                title="Apasa butonul Share"
-                description="Deschide acest site in Safari, apoi apasa iconita de partajare (patrat cu sageata in sus) din bara de jos."
+                title="Apasă butonul Share"
+                description="Deschide acest site în Safari, apoi apasă iconița de partajare (pătrat cu săgeată în sus) din bara de jos."
               />
               <StepCard
                 step={2}
                 icon={PlusSquare}
-                title='Selecteaza "Adauga pe ecranul principal"'
-                description='Deruleaza in jos in meniul care apare si apasa pe "Adauga pe ecranul principal" (Add to Home Screen).'
+                title='Selectează "Adaugă pe ecranul principal"'
+                description='Derulează în jos în meniul care apare și apasă pe "Adaugă pe ecranul principal" (Add to Home Screen).'
               />
               <StepCard
                 step={3}
                 icon={Download}
-                title='Confirma cu "Adauga"'
-                description='Apasa "Adauga" in coltul din dreapta sus. Aplicatia va aparea pe ecranul principal, ca orice alta aplicatie.'
+                title='Confirmă cu "Adaugă"'
+                description='Apasă "Adaugă" în colțul din dreapta sus. Aplicația va apărea pe ecranul principal, ca orice altă aplicație.'
               />
             </div>
           </section>
@@ -169,20 +169,20 @@ export default function InstaleazaPage() {
               <StepCard
                 step={1}
                 icon={MoreVertical}
-                title="Apasa meniul cu 3 puncte"
-                description="Deschide acest site in Chrome, apoi apasa pe cele 3 puncte verticale din coltul din dreapta sus."
+                title="Apasă meniul cu 3 puncte"
+                description="Deschide acest site în Chrome, apoi apasă pe cele 3 puncte verticale din colțul din dreapta sus."
               />
               <StepCard
                 step={2}
                 icon={Download}
-                title='Selecteaza "Instaleaza aplicatia"'
-                description='Apasa pe "Instaleaza aplicatia" sau "Adauga pe ecranul principal" din meniul care apare.'
+                title='Selectează "Instalează aplicația"'
+                description='Apasă pe "Instalează aplicația" sau "Adaugă pe ecranul principal" din meniul care apare.'
               />
               <StepCard
                 step={3}
                 icon={PlusSquare}
-                title='Confirma cu "Instaleaza"'
-                description='Apasa "Instaleaza" in dialogul de confirmare. Aplicatia va aparea pe ecranul principal si in lista de aplicatii.'
+                title='Confirmă cu "Instalează"'
+                description='Apasă "Instalează" în dialogul de confirmare. Aplicația va apărea pe ecranul principal și în lista de aplicații.'
               />
             </div>
           </section>
@@ -199,14 +199,14 @@ export default function InstaleazaPage() {
               <StepCard
                 step={1}
                 icon={Download}
-                title="Cauta iconita de instalare"
-                description="Deschide acest site in Chrome sau Edge. In bara de adresa (dreapta) va aparea o iconita de instalare."
+                title="Caută iconița de instalare"
+                description="Deschide acest site în Chrome sau Edge. În bara de adresă (dreapta) va apărea o iconiță de instalare."
               />
               <StepCard
                 step={2}
                 icon={PlusSquare}
-                title='Apasa "Instaleaza"'
-                description='Apasa pe iconita si apoi pe "Instaleaza" in dialogul care apare. Aplicatia se va deschide intr-o fereastra separata.'
+                title='Apasă "Instalează"'
+                description='Apasă pe iconița și apoi pe "Instalează" în dialogul care apare. Aplicația se va deschide într-o fereastră separată.'
               />
             </div>
           </section>
@@ -216,7 +216,7 @@ export default function InstaleazaPage() {
         <div className="mt-16 rounded-xl border border-primary/20 bg-primary/5 p-8 text-center">
           <h2 className="text-xl font-bold text-foreground">Gata de ascultat?</h2>
           <p className="mt-2 text-muted-foreground">
-            Dupa instalare, deschide aplicatia si incepe sa asculti postul tau
+            După instalare, deschide aplicația și începe să asculți postul tău
             preferat.
           </p>
           <Link
@@ -224,7 +224,7 @@ export default function InstaleazaPage() {
             className="mt-4 inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
             <Radio className="h-4 w-4" />
-            Asculta radio acum
+            Ascultă radio acum
           </Link>
         </div>
       </div>

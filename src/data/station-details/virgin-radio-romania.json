@@ -1,0 +1,213 @@
+{
+  "slug": "virgin-radio-romania",
+  "type": "national",
+  "slogan": null,
+  "foundedYear": 2017,
+  "owner": "Radio XXI SRL",
+  "network": "Czech Media Invest",
+  "history": [
+    "Virgin Radio Romania a fost lansat la 9 ianuarie 2017 ca post de radio pentru public tânăr, cu muzică nouă și accent pe interacțiunea cu ascultătorii. Emite sub licență a mărcii Virgin Radio, deținută de Virgin Enterprises Limited, iar operatorul este societatea Radio XXI SRL. Postul face parte din grupul care mai deține Europa FM și Vibe FM, controlat de Czech Media Invest.",
+    "În grila actuală, postul are emisiunea de dimineață Virgin Radio Breakfast, cu Oana Paraschiv și Andreas Petrescu, apoi Tic Talk cu Oana Tache, Fix Ce Trebuie cu Valeriu Șerban și Drive Time cu Silviu Andrei. Postul promovează clasamente proprii, precum HOT 30 și DanceFloor Chart, și a fost partener al festivalului Tomorrowland.",
+    "Pe 10 decembrie 2026 grupul a anunțat că marca Radio 21 revine în FM la 1 ianuarie 2027, cu identitate nouă și muzică actuală, sub conducerea programatică a lui Cristi Stanciu. Potrivit Wikipediei în engleză, numele Virgin Radio Romania este folosit până la 31 decembrie 2026, ceea ce sugerează că postul de pe aceste frecvențe își schimbă numele la începutul lui 2027."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "100.2"
+    },
+    {
+      "city": "Adjud",
+      "county": "Vrancea",
+      "mhz": "94.4"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "97.7"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "99.8"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "105.4"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "92.1"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "103.2"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "104.2"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "92.5"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "98.7"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "93.2"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "91.6"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "88.5"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "102.6"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Negrești-Oaș",
+      "county": "Satu Mare",
+      "mhz": "96.0"
+    },
+    {
+      "city": "Pașcani",
+      "county": "Iași",
+      "mhz": "91.4"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "89.2"
+    },
+    {
+      "city": "Piatra Neamț",
+      "county": "Neamț",
+      "mhz": "105.9"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "91.5"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "94.8"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "105.4"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "97.1"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "88.9"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "92.7"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "90.8"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "107.9"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "97.7"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Virgin Radio Breakfast",
+      "hosts": [
+        "Oana Paraschiv",
+        "Andreas Petrescu"
+      ],
+      "days": "luni–vineri",
+      "time": "06:30–10:00"
+    },
+    {
+      "name": "Tic Talk",
+      "hosts": [
+        "Oana Tache"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Virgin Radio Fix Ce Trebuie",
+      "hosts": [
+        "Valeriu Șerban"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Virgin Radio Drive Time",
+      "hosts": [
+        "Silviu Andrei"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    }
+  ],
+  "contact": {
+    "phone": "0372 069 501",
+    "email": "salut@virginradio.ro",
+    "address": "Șoseaua Pipera nr. 46D-46E-48, Clădirea B, Oregon Park, Sector 2, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/VirginRadioRomania",
+    "instagram": "https://www.instagram.com/VirginRadioRomania/",
+    "youtube": "https://www.youtube.com/c/VirginRadioRomania",
+    "tiktok": "https://tiktok.com/@virginradioromania",
+    "twitter": "https://twitter.com/VirginRadioRO"
+  },
+  "sources": [
+    "https://virginradio.ro",
+    "https://virginradio.ro/frecvente-virgin-radio-romania/",
+    "https://virginradio.ro/program/",
+    "https://virginradio.ro/contact",
+    "https://www.radio21.ro",
+    "https://en.wikipedia.org/wiki/Virgin_Radio_Romania"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Virgin Radio România live, gratuit: post pentru public tânăr lansat pe 9 ianuarie 2017, cu muzică nouă și Virgin Radio Breakfast dimineața. În București îl găsești pe 100.2 FM, sau online.",
+  "name": "Virgin Radio România"
+}

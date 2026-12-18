@@ -1,0 +1,42 @@
+{
+  "slug": "radio-vocea-sperantei",
+  "name": "Radio Vocea Speranței",
+  "description": "Radio religios adventist, parte din Speranța Media Group, cu emisie online și aplicații, operat de Asociația Centrul Media Adventist din Voluntari.",
+  "city": "Voluntari",
+  "region": "Ilfov",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.rvs.ro/play",
+    "homepage": "https://rvs.ro/",
+    "genres": [
+      "religios"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-vocea-sperantei.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "Asociația Centrul Media Adventist",
+  "network": "Speranța Media Group",
+  "history": [
+    "Radio Vocea Speranței (RVS) face parte din Speranța Media Group, alături de Speranța TV și Hope Discovery. Este operat de Asociația Centrul Media Adventist, ai cărei asociați sunt uniunile de conferințe adventiste din Banat, Moldova, Muntenia, Oltenia, Transilvania de Nord și de Sud, plus uniunea națională.",
+    "Sediul este în Voluntari, județul Ilfov. Programul se ascultă pe internet, în aplicații și pe TuneIn."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": "rvs@rvs.ro",
+    "address": "Str. Erou Iancu Nicolae nr. 38-38 A, Voluntari, Ilfov"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/voceasperantei"
+  },
+  "sources": [
+    "https://rvs.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

@@ -19,6 +19,16 @@ export function slugify(text: string): string {
 }
 
 /**
+ * A station count in correct Romanian: "1 post", "7 posturi", "45 de posturi".
+ * Numbers whose last two digits are 00 or 20–99 take "de".
+ */
+export function postCount(n: number): string {
+  if (n === 1) return '1 post';
+  const lastTwo = n % 100;
+  return lastTwo >= 1 && lastTwo <= 19 ? `${n} posturi` : `${n} de posturi`;
+}
+
+/**
  * Format a number with locale-appropriate separators.
  */
 export function formatNumber(num: number): string {

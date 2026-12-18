@@ -1,0 +1,92 @@
+{
+  "type": "regional",
+  "slogan": "Suntem acasă în toată Moldova!",
+  "foundedYear": 1941,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România Regional",
+  "history": [
+    "Radio Iași a intrat în eter la 2 noiembrie 1941, sub numele Radio Moldova, cu emițătorul de 5 kW adus din Italia; primele cuvinte, „Aici Radio Moldova”, au fost rostite de crainicul Petre P. Andrei. Postul s-a oprit în 1944, odată cu sosirea trupelor sovietice, și a reapărut la 1 mai 1956 ca studio teritorial al Radiodifuziunii, de data aceasta cu numele Radio Iași.",
+    "Pe unde medii a folosit un emițător puternic, cu frecvența 1053 kHz, înlocuit în aprilie 2004 cu unul american Harris, de 400 kW. Ca toate studiourile regionale, a fost închis în ianuarie 1985 și a revenit la 22 decembrie 1989. În prezent emite și pe FM, în Iași, Huși și Câmpulung Moldovenesc, cu un format de radio generalist: matinal, Pulsul zilei, Sens unic, muzică și emisiuni pentru comunitățile etnice, iar semnalul pe unde medii vizează și Republica Moldova."
+  ],
+  "frequencies": [
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "96.3"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "90.8"
+    },
+    {
+      "city": "Huși",
+      "county": "Vaslui",
+      "mhz": "94.5"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Bună dimineața",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:03–10:00"
+    },
+    {
+      "name": "De zece ori România",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Pulsul zilei",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:03–14:00"
+    },
+    {
+      "name": "Pro Musica",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "14:03–15:00"
+    },
+    {
+      "name": "Sens unic",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:03–18:00"
+    },
+    {
+      "name": "Un cântec pentru fiecare",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "18:03–20:00"
+    },
+    {
+      "name": "Invitațiile Thaliei",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "21:03–22:00"
+    }
+  ],
+  "contact": {
+    "phone": "0232 200 500",
+    "email": "secretariat@radioiasi.ro",
+    "address": "Str. Lascăr Catargi nr. 44, Iași"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioIasi",
+    "instagram": "https://www.instagram.com/radioromaniaiasi/",
+    "youtube": "https://www.youtube.com/user/RadioIasiRomania",
+    "tiktok": "https://www.tiktok.com/@radioiasi"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Iași",
+    "https://www.radioiasi.ro/program/",
+    "https://www.radioiasi.ro/contact/"
+  ],
+  "slug": "radio-iasi",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Iași live, gratuit: postul public Radio România din Moldova, în eter din 1941, cu „Suntem acasă în toată Moldova!”, pe 96.3 FM la Iași, cu emisiuni locale și regionale, și online.",
+  "name": "Radio Iași"
+}

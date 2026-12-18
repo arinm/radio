@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { StationGrid } from '@/components/StationGrid';
 import { Pagination } from '@/components/Pagination';
-import { getStations } from '@/lib/stations';
+import { getStations, getStationCount } from '@/lib/stations';
 import { browseTitle, breadcrumbJsonLd, openGraphMeta, paginatedCanonical } from '@/lib/seo';
 import { SITE_URL, DEFAULT_PAGE_SIZE } from '@/lib/constants';
 
 export const revalidate = 300;
 
-const BROWSE_DESCRIPTION =
-  'Lista completa cu 60+ posturi de radio online din Romania. Cauta si asculta live muzica pop, rock, manele, dance, stiri si sport — gratuit, pe orice dispozitiv.';
+const browseDescription = (count: number) =>
+  `Lista completă cu ${count} de posturi de radio online din România. Caută și ascultă live pop, rock, manele, dance, știri și sport, gratuit, pe orice dispozitiv.`;
 
 interface BrowsePageProps {
   searchParams: Promise<{ page?: string }>;
@@ -21,12 +21,13 @@ export async function generateMetadata({ searchParams }: BrowsePageProps): Promi
   const baseTitle = browseTitle();
   const title = page > 1 ? `${baseTitle} - Pagina ${page}` : baseTitle;
   const canonical = paginatedCanonical(`${SITE_URL}/cauta-radio-romania`, page);
+  const description = browseDescription(await getStationCount());
 
   return {
     title,
-    description: BROWSE_DESCRIPTION,
+    description,
     alternates: { canonical },
-    openGraph: openGraphMeta({ title, description: BROWSE_DESCRIPTION, url: canonical }),
+    openGraph: openGraphMeta({ title, description, url: canonical }),
   };
 }
 
@@ -38,7 +39,7 @@ export default async function BrowsePage({ searchParams }: BrowsePageProps) {
   if (page > Math.max(1, totalPages)) notFound();
 
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
+    { name: 'Acasă', url: SITE_URL },
     { name: 'Toate posturile', url: `${SITE_URL}/cauta-radio-romania` },
   ];
 
@@ -51,10 +52,10 @@ export default async function BrowsePage({ searchParams }: BrowsePageProps) {
 
       <div className="mx-auto max-w-7xl px-4 py-12">
         <h1 className="text-foreground text-3xl font-bold sm:text-4xl">
-          Posturile de Radio Online din Romania
+          Posturile de Radio Online din România
         </h1>
         <p className="text-muted-foreground mt-2 text-lg">
-          {result.total} posturi de radio online din Romania.
+          {result.total} posturi de radio online din România.
         </p>
 
         <div className="mt-8">

@@ -1,0 +1,44 @@
+{
+  "slug": "radio-cuvantul-vietii",
+  "name": "Radio Cuvântul Vieții",
+  "description": "Radio online creștin, descris ca proiect personal cu misiune, care difuzează muzică și resurse spirituale pentru pace, credință și încurajare.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://c32.radioboss.fm:8908/stream",
+    "homepage": "https://www.rcvcluj.ro/",
+    "genres": [
+      "religios"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-cuvantul-vietii.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Unde muzica atinge inima",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Cuvântul Vieții este un radio online creștin, prezentat pe site ca „proiect personal cu misiune”. Scopul declarat este să ducă pace, credință și încurajare prin muzică și resurse spirituale.",
+    "Adresa site-ului, rcvcluj.ro, trimite la Cluj, dar pagina nu precizează orașul, anul înființării sau o frecvență FM. Postul are profiluri pe Facebook, Instagram și TikTok."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": "contact@rcvcluj.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiocuvantulvietii",
+    "instagram": "https://www.instagram.com/radio_cuvantulvietii",
+    "tiktok": "https://www.tiktok.com/@radio.cuvantul.vietii"
+  },
+  "sources": [
+    "https://www.rcvcluj.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

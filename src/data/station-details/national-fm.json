@@ -1,0 +1,219 @@
+{
+  "slug": "national-fm",
+  "type": "national",
+  "slogan": "Cea mai bună muzică românească",
+  "foundedYear": 2004,
+  "owner": "Ioan și Viorel Micula",
+  "network": "Centrul Național Media",
+  "history": [
+    "Național FM a început să emită la 2 august 2004, pe frecvențele pe care funcționa anterior Radio Son Vest. Postul este deținut de frații Ioan și Viorel Micula și face parte din Centrul Național Media, grup din care mai fac parte Național TV, Național 24 Plus, Favorit TV și ziarul Realitatea Românească. Are sediul în București și un post înrudit, Favorit FM.",
+    "Format ca post de muzică românească, Național FM difuzează non-stop piese vechi și noi ale artiștilor români, de la pop la rock, iar după ora 21:00 programul rămâne în principal muzical. Potrivit Wikipediei, rețeaua acoperă circa 60% din teritoriul țării prin frecvențe de putere mare, cu peste 30 de orașe în tabelul de emisie. Din grila actuală fac parte emisiuni ca Stația de 10 cu Mihai Dacin și Între noi fie vorba."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "91.7"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "95.5"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "107.4"
+    },
+    {
+      "city": "Beiuș",
+      "county": "Bihor",
+      "mhz": "99.9"
+    },
+    {
+      "city": "Blaj",
+      "county": "Alba",
+      "mhz": "99.4"
+    },
+    {
+      "city": "Brad",
+      "county": "Hunedoara",
+      "mhz": "101.2"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "95.8"
+    },
+    {
+      "city": "Câmpia Turzii",
+      "county": "Cluj",
+      "mhz": "98.2"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "95.1"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "94.2"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "107.6"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "98.6"
+    },
+    {
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "mhz": "107.1"
+    },
+    {
+      "city": "Lugoj",
+      "county": "Timiș",
+      "mhz": "95.5"
+    },
+    {
+      "city": "Marghita",
+      "county": "Bihor",
+      "mhz": "95.8"
+    },
+    {
+      "city": "Onești",
+      "county": "Bacău",
+      "mhz": "97.5"
+    },
+    {
+      "city": "Piatra Neamț",
+      "county": "Neamț",
+      "mhz": "100.7"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "107.2"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "100.8"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "97.9"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "107.4"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "88.9"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "90.4"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "89.2"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "102.2"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "96.1"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "95.8"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "107.0"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "107.0"
+    },
+    {
+      "city": "Zimnicea",
+      "county": "Teleorman",
+      "mhz": "94.0"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Stația de 10",
+      "hosts": [
+        "Mihai Dacin"
+      ],
+      "days": "luni, joi–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Ziua-i bună cu Roxana!",
+      "hosts": [
+        "Roxana"
+      ],
+      "days": "luni–marți",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Pauza de Masă",
+      "hosts": [],
+      "days": "miercuri–joi",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Între noi fie vorba",
+      "hosts": [
+        "Ioana Ginghina",
+        "Raluca Gaina"
+      ],
+      "days": "vineri",
+      "time": "19:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": "0725 333 033",
+    "email": "radio@nationalfm.ro",
+    "address": "Str. Fabricii nr. 46 B, Sector 6, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/nationalfm.ro/"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Național_FM",
+    "https://www.nationalfm.ro",
+    "https://www.nationalfm.ro/contact",
+    "https://www.nationalfm.ro/emisiuni-statia-de-10"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Național FM live, gratuit: „Cea mai bună muzică românească”, de la pop la rock, non-stop, din 2004. În București îl prinzi pe 91.7 FM, cu Stația de 10 și alte emisiuni, sau online.",
+  "name": "Național FM"
+}

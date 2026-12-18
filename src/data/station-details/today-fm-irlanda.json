@@ -1,0 +1,42 @@
+{
+  "slug": "today-fm-irlanda",
+  "name": "Today FM",
+  "description": "Post comercial irlandez cu muzică pop, rock și alternativă și un program zilnic de știri și actualitate, cu studiouri în Dublin, deținut de Bauer Media Audio Ireland.",
+  "city": "Dublin",
+  "region": "Dublin",
+  "country": "IE",
+  "type": "national",
+  "icy": "title-artist",
+  "seed": {
+    "streamUrl": "https://stream.audioxi.com/TD",
+    "homepage": "https://www.todayfm.com/",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/today-fm-irlanda.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1997,
+  "owner": "Bauer Media Audio Ireland",
+  "network": null,
+  "history": [
+    "Today FM este un post comercial irlandez de FM, deținut și operat de Bauer Media Audio Ireland. Difuzează în principal muzică, la care se adaugă o emisiune zilnică de știri și actualitate. Studiourile sunt în Marconi House, pe Digges Lane, în Dublin. Postul a început emisia la 17 martie 1997 (de Ziua Sfântului Patrick) sub numele Radio Ireland, cu o grilă mixtă. Fiindcă audiența era de doar 1%, a fost reconceput, iar la 1 ianuarie 1998 a devenit 100-102 Today FM, cu o politică muzicală complet schimbată. În iunie 2021 a trecut sub controlul Bauer Media Audio, odată cu preluarea grupului Communicorp din Irlanda."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Today_FM",
+    "https://www.todayfm.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

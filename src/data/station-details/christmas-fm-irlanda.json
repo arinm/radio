@@ -1,0 +1,42 @@
+{
+  "slug": "christmas-fm-irlanda",
+  "name": "Christmas FM Irlanda",
+  "description": "Postul sezonier irlandez de muzică de Crăciun, condus de voluntari și activ pe FM între 28 noiembrie și 27 decembrie; strânge fonduri pentru organizații de caritate.",
+  "city": "Dublin",
+  "region": null,
+  "country": "IE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://christmasfm.cdnstream1.com/2547_128.mp3",
+    "homepage": "https://www.christmasfm.com/",
+    "genres": [
+      "craciun",
+      "pop"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/christmas-fm-irlanda.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "Ireland's Christmas Station",
+  "foundedYear": 2008,
+  "owner": "Skylark Media Services",
+  "network": "Radiohub",
+  "history": [
+    "Christmas FM a început să emită în noiembrie 2008, la Dublin, cu licență temporară, iar de-a lungul anilor a primit emițători în toată Republica Irlanda. Pe FM și DAB+ emite în mod tradițional între 28 noiembrie și 27 decembrie, iar în restul anului poate fi ascultat doar online. Site-ul postului este administrat de Skylark Media Services.",
+    "Postul difuzează muzică de Crăciun în limba engleză, cu conținut sezonier adăugat, și funcționează non-stop pe durata licenței, cu aproximativ 100 de voluntari. Se finanțează din sponsorizări și colectează donații pentru organizații caritabile irlandeze, de exemplu Barnardos, Barretstown și Make-A-Wish. Pe lângă canalul principal, există și canalele online Christmas FM Classical și Christmas FM Classics."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://christmasfm.com/about-us/",
+    "https://en.wikipedia.org/wiki/Christmas_FM"
+  ],
+  "checkedAt": "2026-12-18"
+}

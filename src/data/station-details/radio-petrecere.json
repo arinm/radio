@@ -1,0 +1,35 @@
+{
+  "slug": "radio-petrecere",
+  "name": "Radio Petrecere",
+  "description": "Canal online de manele și muzică de petrecere din grupul FmRadioManele.ro, cu hituri noi și clasice, difuzat la 128 kbps, fără taxă pentru dedicații.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://ssl.servereradio.ro/8123/stream",
+    "homepage": "https://fmradiomanele.ro/",
+    "genres": ["manele", "muzica-populara"],
+    "language": "ro",
+    "logoUrl": null,
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Bucură-te în Fiecare Moment!",
+  "foundedYear": null,
+  "owner": null,
+  "network": "FmRadioManele.ro",
+  "history": [
+    "Radio Petrecere este un canal online prezentat pe site-ul FmRadioManele.ro, alături de Radio Manele. Postul difuzează manele, muzică de petrecere și populară, plus hituri noi și clasice, la 128 kbps. Site-ul spune că a fost creat din pasiune pentru românii de toate vârstele de pretutindeni și că nu percepe taxe pentru dedicații.",
+    "Pe pagină sunt menționați printre artiștii care au adus popularitate Nicolae Guță, Denisa, Florin Salam și Adrian Minune. Site-ul afișează anii 2008–2025 în subsol, dar nu precizează data exactă a lansării."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/FmRadioManele/",
+    "tiktok": "https://www.tiktok.com/@fmradiomanele"
+  },
+  "sources": ["https://fmradiomanele.ro/"],
+  "checkedAt": "2026-12-18"
+}

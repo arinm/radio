@@ -1,0 +1,41 @@
+{
+  "slug": "cadena-ser",
+  "name": "Cadena SER",
+  "description": "Cadena SER, una dintre cele mai vechi rețele radio din Spania, cu sediul la Madrid, în grupul Prisa Radio: știri, dezbateri și sport în spaniolă.",
+  "city": "Madrid",
+  "region": "Comunidad de Madrid",
+  "country": "ES",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3",
+    "homepage": "https://cadenaser.com/",
+    "genres": [
+      "stiri",
+      "sport"
+    ],
+    "language": "es",
+    "logoUrl": "/logos/cadena-ser.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "El poder de la conversación",
+  "foundedYear": 1924,
+  "owner": "Grupo Prisa",
+  "network": "Prisa Radio",
+  "history": [
+    "Prima emisie a Cadenei SER a avut loc la 15 octombrie 1924, prin Radio Barcelona (indicativ EAJ-1); numele Sociedad Española de Radiodifusión datează din 1940. Azi este o rețea generalistă cu acoperire națională, parte din Prisa Radio (Grupo Prisa), cu sediul pe Gran Vía 32, la Madrid. Emite în FM, TDT, DAB și online, în spaniolă, iar sloganul este „El poder de la conversación”. Streamul de aici este canalul „+ Madrid”, cu dezbateri și sport."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Cadena_SER",
+    "https://cadenaser.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

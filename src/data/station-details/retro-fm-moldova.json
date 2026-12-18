@@ -1,0 +1,40 @@
+{
+  "slug": "retro-fm-moldova",
+  "name": "Retro FM Moldova",
+  "description": "Post din Chișinău care difuzează hituri retro din anii '70, '80 și '90, atât occidentale, cât și locale, pe 89.1 FM și online, cu emisiunea de felicitări Felicita.",
+  "city": "Chișinău",
+  "region": null,
+  "country": "MD",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://efir.retrofm.md:8000/retro",
+    "homepage": "https://retrofm.md/",
+    "genres": ["retro", "pop"],
+    "language": "ro",
+    "logoUrl": "/logos/retro-fm-moldova.png",
+    "frequency": "89.1 FM",
+    "popularity": "low"
+  },
+  "slogan": "cea mai bună muzică din anii '70, '80 și '90",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Retro FM Chișinău emite pe 89.1 MHz în capitala Republicii Moldova și online, printr-un flux propriu de emisie directă. Site-ul postului este disponibil în română și rusă, iar sediul se află pe strada Frumușica nr. 1 din Chișinău.",
+    "Formatul este cel al hiturilor din anii '70, '80 și '90, un amestec de piese occidentale și locale pe care postul le descrie drept „testate în timp”. În grilă intră și Felicita, emisiune de felicitări și mesaje trimise de ascultători, difuzată zilnic de la 13:00 și de la 19:00, câte o oră."
+  ],
+  "frequencies": [],
+  "shows": [
+    { "name": "Felicita", "hosts": [], "days": "zilnic", "time": "13:00–14:00, 19:00–20:00" }
+  ],
+  "contact": {
+    "phone": "022 538-800",
+    "email": null,
+    "address": "str. Frumușica nr. 1, Chișinău"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/retrofmmd"
+  },
+  "sources": ["https://retrofm.md/"],
+  "checkedAt": "2026-12-18"
+}

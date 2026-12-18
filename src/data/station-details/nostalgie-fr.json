@@ -1,0 +1,41 @@
+{
+  "slug": "nostalgie-fr",
+  "name": "Nostalgie",
+  "description": "Post francez de muzică din a doua jumătate a secolului XX, cu accent pe anii ’80, parte din grupul NRJ, difuzat în toată Franța.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+    "homepage": "https://www.nostalgie.fr/",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/nostalgie-fr.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "Tous les tubes 80 !",
+  "foundedYear": 1983,
+  "owner": "NRJ Group",
+  "network": "NRJ Group",
+  "history": [
+    "Nostalgie a fost fondat la Lyon de Pierre Alberti împreună cu Frédéric Coste, sub numele Radio Nostalgie 105.1 FM; infoboxul indică data de 16 septembrie 1983. În anii ’80, RMC a intrat în capitalul postului și a ajuns ulterior acționar majoritar, iar după destrămarea grupului RMC proprietar a devenit NRJ Group.",
+    "Postul s-a recentrat pe melodii în 1998. Programul este dedicat cântecelor din a doua jumătate a secolului XX, cu circa 76% din muzică din anii ’80. În 2024 a ajuns pe locul trei ca cotă de audiență, iar sloganul actual este „Tous les tubes 80 !”. Sediul este la Paris."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nostalgie_(France)"
+  ],
+  "checkedAt": "2026-12-18"
+}

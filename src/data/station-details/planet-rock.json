@@ -1,0 +1,41 @@
+{
+  "slug": "planet-rock",
+  "name": "Planet Rock",
+  "description": "Postul britanic de clasic rock și heavy rock al grupului Bauer, difuzat în toată țara pe DAB+, online și platforme digitale, pentru fanii chitarelor.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "icy": "title-artist",
+  "seed": {
+    "streamUrl": "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
+    "homepage": "https://www.hellorayo.co.uk/planet-rock",
+    "genres": [
+      "rock"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/planet-rock.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1999,
+  "owner": "Bauer Media Audio UK",
+  "network": "Bauer Media",
+  "history": [
+    "Planet Rock a fost lansat la 15 noiembrie 1999 de grupul GWR, ca parte a primei serii de posturi de pe multiplexul Digital One. Formatul este clasic rock și heavy rock.",
+    "În 2008, GCap Media a anunțat că îl va închide dacă nu apare un cumpărător, iar în iunie acelui an a fost vândut unui consorțiu condus de Malcolm Bluemel. Bauer Media l-a preluat la 6 februarie 2013. În 2016 postul a trecut pe multiplexul Sound Digital, iar în octombrie 2023 a fost convertit la DAB+."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Planet_Rock_(radio_station)"
+  ],
+  "checkedAt": "2026-12-18"
+}

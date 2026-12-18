@@ -1,0 +1,192 @@
+{
+  "slug": "magic-fm",
+  "type": "national",
+  "slogan": "Always The Best Music",
+  "foundedYear": 1990,
+  "owner": "Antenna Entertainment",
+  "network": "ANT1 Group",
+  "history": [
+    "Rădăcinile postului merg până în 1990, când o echipă de studenți a pornit în București Uni Fan, apoi Uniplus Radio. Prima stație locală a rețelei a apărut în toamna lui 1994, la Suceava. În anul 2000 rețeaua a fost cumpărată de omul de afaceri Cristian Burci, fondatorul Prima TV, iar postul a devenit Radio Star.",
+    "În 2005 Radio Star a ajuns la grupul SBS Broadcasting, iar în februarie 2006 a fost relansat ca Magic FM, ca post-frate al lui Kiss FM, dar adresat unui public mai matur, în jur de 35–49 de ani. Astăzi face parte din grupul Antenna Entertainment, alături de Kiss FM și Rock FM, iar din 2016 are și un canal de televiziune, Magic TV.",
+    "Sloganul postului a trecut de la „The Real Magic” (2006–2009) la „Soft Music”, „Muzica inimii tale” și „Always Great Music”, iar din 2024 este „Always The Best Music”. În fiecare an, în perioada sărbătorilor de iarnă, din 2008 încoace, postul devine „Radioul lui Moș Crăciun” și difuzează melodii de Crăciun. Dimineața este prezentată de Liana Stanciu, în emisiunea Magic Morning."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "90.8"
+    },
+    {
+      "city": "Adjud",
+      "county": "Vrancea",
+      "mhz": "107.2"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "92.7"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "96.0"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "99.3"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "98.1"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "91.2"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "89.2"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "105.6"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "101.8"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "89.4"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "89.4"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "94.4"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "99.3"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "99.1"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "91.1"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "97.4"
+    },
+    {
+      "city": "Miercurea Ciuc",
+      "county": "Harghita",
+      "mhz": "89.3"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "98.2"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "91.2"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "94.9"
+    },
+    {
+      "city": "Sfântu Gheorghe",
+      "county": "Covasna",
+      "mhz": "103.0"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "93.8"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "89.8"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "99.0"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "91.2"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "101.2"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "96.4"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Magic Morning",
+      "hosts": [
+        "Liana Stanciu"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–10:00"
+    }
+  ],
+  "contact": {
+    "phone": "021 318 8000",
+    "email": "office@magicfm.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiomagicfm/",
+    "instagram": "https://www.instagram.com/radiomagicfm/",
+    "youtube": "https://www.youtube.com/user/magicfmromania"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Magic_FM",
+    "https://www.magicfm.ro",
+    "https://www.magicfm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Magic FM live, gratuit: „Always The Best Music”, radioul pentru un public matur, cu rădăcini din 1990 și relansat în 2006. În București ești pe 90.8 FM, cu Magic Morning dimineața, sau online."
+}

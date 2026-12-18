@@ -1,0 +1,121 @@
+{
+  "type": "regional",
+  "slogan": null,
+  "foundedYear": 1954,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România Regional",
+  "history": [
+    "Radio Cluj a început să emită la 15 martie 1954 și face parte din Societatea Română de Radiodifuziune. În ianuarie 1985, odată cu decizia regimului Ceaușescu de a închide posturile regionale, emisia a fost întreruptă; programele au reapărut imediat după evenimentele din decembrie 1989. Ulterior, Radio Cluj a fost primul canal regional al Radio România care a transmis 24 de ore din 24.",
+    "Postul emite în română și în maghiară, cea din urmă sub numele Kolozsvári Rádió, pe frecvențe FM distincte pentru minorități. Pe 95.6 FM, grila de zi cuprinde matinalul Bună dimineața, Pulsul zilei, Sens unic și Serile Radio Cluj, plus emisiunea comună rețelei regionale De zece ori România, urmate seara de Alternative muzicale cu jazz, muzică electronică și rock clasic. Weekendul aduce emisiuni de familie, dedicații de muzică populară și teatru radiofonic."
+  ],
+  "frequencies": [
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "95.6"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "98.8"
+    },
+    {
+      "city": "Huedin",
+      "county": "Cluj",
+      "mhz": "97.3"
+    },
+    {
+      "city": "Negrești-Oaș",
+      "county": "Satu Mare",
+      "mhz": "93.3"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "87.9"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "95.4"
+    },
+    {
+      "city": "Sighetu Marmației",
+      "county": "Maramureș",
+      "mhz": "101.7"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "89.6"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Bună dimineața",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "De zece ori România",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Pulsul zilei",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:00–15:00"
+    },
+    {
+      "name": "Sens unic",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:00–19:00"
+    },
+    {
+      "name": "Serile Radio Cluj",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Alternative muzicale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Sâmbăta împreună",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "La izvor de cânt și dor",
+      "hosts": [],
+      "days": "duminică",
+      "time": "08:00–11:00"
+    }
+  ],
+  "contact": {
+    "phone": "0264 420 030",
+    "email": null,
+    "address": "Str. Donat nr. 160, Cluj-Napoca"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioRomaniaCluj",
+    "instagram": "https://www.instagram.com/radiocluj/",
+    "youtube": "https://www.youtube.com/channel/UCA1nX2zq2vP_85wkU2TzBRQ"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Cluj",
+    "https://www.radiocluj.ro/2020/02/12/programul-radio-cluj-956-fm/",
+    "https://www.radiocluj.ro/contact/"
+  ],
+  "slug": "radio-cluj",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Cluj live, gratuit: postul public regional pornit în 1954, cu emisiuni în română și în maghiară (Kolozsvári Rádió), matinalul Bună dimineața și Pulsul zilei, pe 95.6 FM la Cluj-Napoca."
+}

@@ -1,0 +1,321 @@
+{
+  "slug": "radio-zu",
+  "type": "national",
+  "slogan": null,
+  "foundedYear": 2008,
+  "owner": "Intact Media Group",
+  "network": "Intact Media Group",
+  "history": [
+    "Radio ZU a început să emită la 29 septembrie 2008, ca proiect radio al trustului Intact Media Group. Lansarea a necesitat o investiție inițială de aproximativ jumătate de milion de euro. Postul a mizat de la început pe un program generalist, în care aproximativ 60% din conținut este producție proprie, iar sediul se află în București.",
+    "Formatul muzical este Contemporary Hit Radio, cu public țintă între 15 și 30 de ani. Fața postului este emisiunea de dimineață Morning ZU, prezentată de Mihai Morar și Daniel Buzdugan, cu Emma, în care muzica se amestecă cu glume, rubrici și concursuri. Printre rubricile cunoscute se numără „Bancul Zilei”, susținută de Daniel Buzdugan, iar emisiunea este considerată una dintre cele mai ascultate de pe intervalul ei orar.",
+    "Pe parcursul zilei urmează Adi Mihăilă „The Hitman”, Cristian Păun, duoul Popescu și Cuza, Raluca Benavides, iar noaptea Adrian Lup. Radio ZU, a fost în primăvara lui 2025 cel mai ascultat post din București după cum arată un top al audiențelor publicat de Paginademedia, cu aproximativ 194.000 de ascultători zilnici în medie. Programul de după-amiază și de seară rămâne bazat pe hiturile momentului și pe dialogul cu ascultătorii."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "89.0"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "98.5"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "98.0"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "97.3"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "97.2"
+    },
+    {
+      "city": "Bușteni",
+      "county": "Prahova",
+      "mhz": "90.5"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "92.5"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "93.1"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "94.3"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "107.5"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "90.3"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "95.9"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "89.3"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "89.4"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "94.8"
+    },
+    {
+      "city": "Găești",
+      "county": "Dâmbovița",
+      "mhz": "100.5"
+    },
+    {
+      "city": "Hârlău",
+      "county": "Iași",
+      "mhz": "105.3"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "104.0"
+    },
+    {
+      "city": "Mahmudia",
+      "county": "Tulcea",
+      "mhz": "88.9"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "100.6"
+    },
+    {
+      "city": "Medgidia",
+      "county": "Constanța",
+      "mhz": "95.1"
+    },
+    {
+      "city": "Moreni",
+      "county": "Dâmbovița",
+      "mhz": "94.4"
+    },
+    {
+      "city": "Moroeni",
+      "county": "Dâmbovița",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Negrești",
+      "county": "Vaslui",
+      "mhz": "105.5"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Piatra-Neamț",
+      "county": "Neamț",
+      "mhz": "89.3"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "88.3"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "105.7"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "105.9"
+    },
+    {
+      "city": "Predeal",
+      "county": "Brașov",
+      "mhz": "90.0"
+    },
+    {
+      "city": "Putna",
+      "county": "Suceava",
+      "mhz": "101.0"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "95.7"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "96.6"
+    },
+    {
+      "city": "Sighișoara",
+      "county": "Mureș",
+      "mhz": "105.9"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "92.4"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "90.9"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "95.3"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "98.5"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "97.3"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "98.0"
+    },
+    {
+      "city": "Tecuci",
+      "county": "Galați",
+      "mhz": "91.0"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "95.0"
+    },
+    {
+      "city": "Titu",
+      "county": "Dâmbovița",
+      "mhz": "91.9"
+    },
+    {
+      "city": "Topolog",
+      "county": "Tulcea",
+      "mhz": "90.6"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "101.8"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "107.2"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Morning ZU",
+      "hosts": [
+        "Mihai Morar",
+        "Daniel Buzdugan",
+        "Emma"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Adi Mihăilă „The Hitman”",
+      "hosts": [
+        "Adi Mihăilă"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Cristian Păun",
+      "hosts": [
+        "Cristian Păun"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Popescu și Cuza",
+      "hosts": [
+        "Răzvan Popescu",
+        "Cuza"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Raluca Benavides",
+      "hosts": [
+        "Raluca Benavides"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Adrian Lup",
+      "hosts": [
+        "Adrian Lup"
+      ],
+      "days": "luni–vineri",
+      "time": "22:00–01:00"
+    }
+  ],
+  "contact": {
+    "phone": "021 409 1900",
+    "email": "office@radiozu.ro",
+    "address": "Șoseaua București-Ploiești nr. 89A, Miro Offices, Clădirea C1, etaj 4, Sector 1, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiozu",
+    "instagram": "https://instagram.com/radiozuoficial/",
+    "youtube": "https://www.youtube.com/channel/UCCk2fsACFAxsCOZZjwW2_Pg",
+    "tiktok": "https://www.tiktok.com/@radiozuoficial"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_ZU",
+    "https://radiozu.ro",
+    "https://radiozu.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio ZU live, gratuit: postul pornit pe 29 septembrie 2008, cu hituri contemporane și Morning ZU cu Mihai Morar și Daniel Buzdugan. În București îl găsești pe 89.0 FM, sau online."
+}

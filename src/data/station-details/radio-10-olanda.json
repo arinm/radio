@@ -1,0 +1,42 @@
+{
+  "slug": "radio-10-olanda",
+  "name": "Radio 10",
+  "description": "Post comercial olandez cu hituri din anii 1970–2000, unul dintre cele mai vechi radiouri comerciale din Țările de Jos, lansat în 1988 la Amsterdam.",
+  "city": null,
+  "region": null,
+  "country": "NL",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO10.mp3",
+    "homepage": "https://www.radio10.nl/",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "nl",
+    "logoUrl": "/logos/radio-10-olanda.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1988,
+  "owner": "Talpa Network",
+  "network": null,
+  "history": [
+    "Radio 10 (fost Radio 10 Gold și Radio 10 FM) este un post comercial olandez, deținut de Talpa Network. Difuzează în principal piese din anii 1970–2000, cu puține hituri de la mijlocul anilor 1960 și din anii 2010, și este unul dintre cele mai vechi radiouri comerciale încă active din Țările de Jos.",
+    "Inițiativa i-a aparținut fostului DJ Jeroen Soer, iar emisia a început la 4 aprilie 1988 la Amsterdam. Cum radioul comercial nu era încă permis în Olanda, programul a ajuns pe cablu printr-o rută ocolitoare, prin Italia și Belgia. În 1990 a fost preluat de grupul Arcade și a devenit Radio 10 Gold, iar din 1 ianuarie 1999 a primit frecvența FM de 103 MHz și, în același an, numele Radio 10 FM."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Radio_10_(Nederland)",
+    "https://en.wikipedia.org/wiki/Radio_10_(Netherlands)"
+  ],
+  "checkedAt": "2026-12-18"
+}

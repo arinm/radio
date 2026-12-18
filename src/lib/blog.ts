@@ -2,6 +2,7 @@
  * Blog posts — SEO-oriented editorial content about Romanian radio.
  * Each post targets specific long-tail keywords and includes internal links.
  */
+import { SEASONAL_POSTS } from './blog-seasonal';
 
 export interface BlogSection {
   heading: string;
@@ -28,90 +29,90 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'top-10-radiouri-romania-2026',
-    title: 'Top 10 Posturi de Radio din Romania in 2026',
+    title: 'Top 10 Posturi de Radio din România în 2026',
     description:
-      'Descopera cele mai ascultate 10 posturi de radio din Romania in 2026. Kiss FM, Europa FM, Pro FM, Radio ZU si alte statii cu audienta record, toate live online.',
+      'Descoperă cele mai ascultate 10 posturi de radio din România în 2026. Kiss FM, Europa FM, Pro FM, Radio ZU și alte stații cu audiență record, toate live online.',
     publishedAt: '2026-04-15',
     updatedAt: '2026-06-26',
     author: 'Echipa RadioVibe',
     readingMinutes: 8,
     tags: ['top', 'radiouri', '2026'],
     intro:
-      'Cele mai ascultate posturi de radio din Romania in 2026 sunt Kiss FM, Europa FM, Pro FM, Radio ZU si Digi FM, urmate de Magic FM, Virgin Radio, Rock FM, Radio Romania Actualitati si National FM. Acest top acopera principalele genuri — pop-dance, stiri, rock, retro si manele — si reflecta retelele cu cea mai mare audienta la nivel national. Peisajul radiofonic romanesc ramane dominat de cateva retele puternice care s-au reinventat in era streamingului: in timp ce platformele on-demand precum Spotify castiga teren, posturile de radio isi pastreaza o audienta fidela datorita emisiunilor live, vocilor recognoscibile si mixului de muzica cu stiri.',
+      'Cele mai ascultate posturi de radio din România în 2026 sunt Kiss FM, Europa FM, Pro FM, Radio ZU și Digi FM, urmate de Magic FM, Virgin Radio, Rock FM, Radio România Actualități și Național FM. Acest top acoperă principalele genuri — pop-dance, știri, rock, retro și manele — și reflectă rețelele cu cea mai mare audiență la nivel național. Peisajul radiofonic românesc rămâne dominat de câteva rețele puternice care s-au reinventat în era streamingului: în timp ce platformele on-demand precum Spotify câștigă teren, posturile de radio își păstrează o audiență fidelă datorită emisiunilor live, vocilor recognoscibile și mixului de muzică cu știri.',
     sections: [
       {
         heading: '1. Kiss FM — liderul pop-dance',
         paragraphs: [
-          'Kiss FM ramane in 2026 postul preferat al tinerilor cu hituri pop si dance internationale. Emite din Bucuresti pe 96.1 FM si streaming online HQ, cu emisiuni de dimineata energice si mixuri DJ in weekend.',
-          'Formatul este consistent — playlist orientat pe topuri, cu piese de Dua Lipa, The Weeknd, Harry Styles, dar si artisti romani precum INNA, Delia sau Antonia. Kiss FM domina in continuare segmentul de ascultatori 18-34 ani.',
+          'Kiss FM rămâne în 2026 postul preferat al tinerilor cu hituri pop și dance internaționale. Emite din București pe 96.1 FM și streaming online HQ, cu emisiuni de dimineață energice și mixuri DJ în weekend.',
+          'Formatul este consistent — playlist orientat pe topuri, cu piese de Dua Lipa, The Weeknd, Harry Styles, dar și artiști români precum INNA, Delia sau Antonia. Kiss FM domină în continuare segmentul de ascultatori 18-34 ani.',
         ],
       },
       {
-        heading: '2. Europa FM — echilibru pop-rock si stiri',
+        heading: '2. Europa FM — echilibru pop-rock și știri',
         paragraphs: [
-          'Europa FM, fondat in 2000, este postul cu cea mai mare audienta generala din Romania. Mixeaza pop si rock international (Coldplay, Imagine Dragons, The Weeknd) cu stiri la fiecare ora si emisiuni matinale de referinta.',
-          'Franciza franceza a stiut sa se adapteze pietei romanesti si ramane alegerea ascultatorilor 25-45 ani care vor muzica de calitate plus informatie.',
+          'Europa FM, fondat în 2000, este postul cu cea mai mare audiență generală din România. Mixează pop și rock internațional (Coldplay, Imagine Dragons, The Weeknd) cu știri la fiecare oră și emisiuni matinale de referință.',
+          'Franciza franceză a știut să se adapteze pieței românești și rămâne alegerea ascultatorilor 25-45 ani care vor muzică de calitate plus informație.',
         ],
       },
       {
         heading: '3. Pro FM — energie pop-dance',
         paragraphs: [
-          'Pro FM este unul dintre posturile emblematice ale Romaniei, cu o istorie bogata de prezentatori celebri. Emite pe 102.8 FM in Bucuresti si online HQ la 128 kbps.',
-          'Playlistul alterneaza intre pop international si artisti romani, cu accent pe energie si ritm. Emisiunile de dimineata sunt o destinatie pentru cei care vor sa inceapa ziua cu optimism.',
+          'Pro FM este unul dintre posturile emblematice ale României, cu o istorie bogată de prezentatori celebri. Emite pe 102.8 FM în București și online HQ la 128 kbps.',
+          'Playlistul alternează între pop internațional și artiști români, cu accent pe energie și ritm. Emisiunile de dimineață sunt o destinație pentru cei care vor să înceapă ziua cu optimism.',
         ],
       },
       {
-        heading: '4. Radio ZU — personalitate si umor',
+        heading: '4. Radio ZU — personalitate și umor',
         paragraphs: [
-          'Radio ZU se diferentiaza prin continutul de personalitate — Morning ZU cu Daniel Buzdugan si Mihai Morar este cea mai ascultata emisiune matinala din Romania. Pe langa muzica pop-dance, postul ofera comedie, sketch-uri si interviuri.',
-          'In 2026, Radio ZU a capitalizat pe formatul conversational, care rezoneaza puternic cu audienta milenialsi Gen Z.',
+          'Radio ZU se diferențiază prin conținutul de personalitate — Morning ZU cu Daniel Buzdugan și Mihai Morar este cea mai ascultată emisiune matinală din România. Pe lângă muzica pop-dance, postul oferă comedie, sketch-uri și interviuri.',
+          'În 2026, Radio ZU a capitalizat pe formatul conversațional, care rezonează puternic cu publicul de mileniali și Gen Z.',
         ],
       },
       {
-        heading: '5. Digi FM — stiri la fiecare sfert',
+        heading: '5. Digi FM — știri la fiecare sfert',
         paragraphs: [
-          'Digi FM, parte din grupul Digi, ofera un format unic: stiri la fiecare sfert de ora si muzica pop light intre ele. Este alegerea celor care vor sa ramana informati fara sa asculte exclusiv stiri.',
-          'Emite pe 97.1 FM in Bucuresti si online la 128 kbps, cu calitate audio constanta.',
+          'Digi FM, parte din grupul Digi, oferă un format unic: știri la fiecare sfert de oră și muzică pop light între ele. Este alegerea celor care vor să rămână informați fără să asculte exclusiv știri.',
+          'Emite pe 97.1 FM în București și online la 128 kbps, cu calitate audio constantă.',
         ],
       },
       {
         heading: '6. Magic FM — pop retro pentru seri relaxate',
         paragraphs: [
-          'Magic FM s-a impus ca postul pentru iubitorii de muzica retro si pop din anii 80, 90 si 2000. Playlistul include Whitney Houston, Elton John, ABBA, dar si artisti contemporani cu sonoritate smooth.',
-          'Este radioul preferat pentru birou, cafenele si serile linistite acasa.',
+          'Magic FM s-a impus ca postul pentru iubitorii de muzică retro și pop din anii 80, 90 și 2000. Playlistul include Whitney Houston, Elton John, ABBA, dar și artiști contemporani cu sonoritate smooth.',
+          'Este radioul preferat pentru birou, cafenele și serile liniștite acasă.',
         ],
       },
       {
-        heading: '7. Virgin Radio Romania — pop international',
+        heading: '7. Virgin Radio România — pop internațional',
         paragraphs: [
-          'Parte din reteaua internationala Virgin Radio, postul romanesc transmite cele mai noi hituri britanice si americane. Playlist-ul este fresh, cu accent pe productii noi si artisti descoperiti.',
-          'Calitatea streamingului online este excelenta, HQ la 128 kbps in formate moderne (AAC).',
+          'Parte din rețeaua internațională Virgin Radio, postul românesc transmite cele mai noi hituri britanice și americane. Playlist-ul este fresh, cu accent pe producții noi și artiști descoperiți.',
+          'Calitatea streamingului online este excelentă, HQ la 128 kbps în formate moderne (AAC).',
         ],
       },
       {
         heading: '8. Rock FM — pentru rockeri',
         paragraphs: [
-          'Rock FM ramane postul de referinta pentru iubitorii de rock din Romania. Playlist-ul include clasici (Metallica, AC/DC, Queen, Nirvana) si rock romanesc (Holograf, Iris, Cargo).',
-          'In 2026, Rock FM a adaugat canale tematice: Rock FM Hard Rock pentru metalheads si Rock FM Blues pentru pasionatii de jazz si blues.',
+          'Rock FM rămâne postul de referință pentru iubitorii de rock din România. Playlist-ul include clasici (Metallica, AC/DC, Queen, Nirvana) și rock românesc (Holograf, Iris, Cargo).',
+          'În 2026, Rock FM a adăugat canale tematice: Rock FM Hard Rock pentru metalheads și Rock FM Blues pentru pasionații de jazz și blues.',
         ],
       },
       {
-        heading: '9. Radio Romania Actualitati — postul public',
+        heading: '9. Radio România Actualități — postul public',
         paragraphs: [
-          'Radio Romania Actualitati, parte din SRR, este postul public national cu cea mai mare credibilitate informativa. Ofera stiri la fiecare ora, analize politice, dezbateri economice si emisiuni culturale.',
-          'Este ascultat de un public matur care valorizeaza jurnalismul de calitate si informatia completa.',
+          'Radio România Actualități, parte din SRR, este postul public național cu cea mai mare credibilitate informativă. Oferă știri la fiecare oră, analize politice, dezbateri economice și emisiuni culturale.',
+          'Este ascultat de un public matur care valorizează jurnalismul de calitate și informația completă.',
         ],
       },
       {
-        heading: '10. National FM — manele si muzica populara',
+        heading: '10. Național FM — manele și muzică populară',
         paragraphs: [
-          'National FM este cel mai popular post cu manele si muzica populara din Romania. Transmite non-stop cele mai ascultate piese romanesti din topuri.',
-          'Pentru iubitorii genului, este alegerea numarul unu — atat la FM cat si in streaming online.',
+          'Național FM este cel mai popular post cu manele și muzică populară din România. Transmite non-stop cele mai ascultate piese românești din topuri.',
+          'Pentru iubitorii genului, este alegerea numărul unu — atât la FM cât și în streaming online.',
         ],
       },
     ],
     conclusion:
-      'Topul celor mai ascultate posturi de radio din Romania in 2026 reflecta diversitatea gusturilor muzicale ale romanilor. De la pop international la manele, de la rock la stiri, fiecare ascultator gaseste postul potrivit. Toate cele 10 posturi enumerate sunt disponibile pe platforma noastra, live si gratuit, pe orice dispozitiv.',
+      'Topul celor mai ascultate posturi de radio din România în 2026 reflectă diversitatea gusturilor muzicale ale românilor. De la pop internațional la manele, de la rock la știri, fiecare ascultator găsește postul potrivit. Toate cele 10 posturi enumerate sunt disponibile pe platforma noastră, live și gratuit, pe orice dispozitiv.',
     relatedSlugs: [
       'cele-mai-ascultate-melodii-radio-romania',
       'radiouri-pop-romania',
@@ -121,66 +122,66 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'radiouri-pop-romania',
     genreSlugs: ['pop'],
-    title: 'Cele Mai Bune Radiouri de Muzica Pop din Romania in 2026',
+    title: 'Cele Mai Bune Radiouri de Muzică Pop din România în 2026',
     description:
-      'Ghid complet al posturilor de radio pop din Romania. Europa FM, Kiss FM, Pro FM, Virgin Radio si alte statii cu cele mai noi hituri pop internationale si romanesti.',
+      'Ghid complet al posturilor de radio pop din România. Europa FM, Kiss FM, Pro FM, Virgin Radio și alte stații cu cele mai noi hituri pop internaționale și românești.',
     publishedAt: '2026-04-10',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
     tags: ['pop', 'radiouri', 'ghid'],
     intro:
-      'Muzica pop domina de decenii peisajul radiofonic romanesc, iar in 2026 oferta de posturi dedicate acestui gen este mai bogata ca niciodata. De la retele comerciale mari la canale tematice dedicate, iata ce posturi de radio pop merita ascultate si ce le diferentiaza.',
+      'Muzica pop domină de decenii peisajul radiofonic românesc, iar în 2026 oferta de posturi dedicate acestui gen este mai bogată ca niciodată. De la rețele comerciale mari la canale tematice dedicate, iată ce posturi de radio pop merită ascultate și ce le diferențiază.',
     sections: [
       {
-        heading: 'Europa FM — pop cu stiri, format matur',
+        heading: 'Europa FM — pop cu știri, format matur',
         paragraphs: [
-          'Europa FM este probabil cel mai ascultat post pop-rock din Romania. Playlist-ul combina hituri internationale mainstream (Coldplay, Ed Sheeran, Taylor Swift) cu artisti romani consacrati.',
-          'Diferenta fata de alte posturi pop este integrarea stirilor si a emisiunilor vorbite — un format care atrage un public matur, 25-45 ani.',
+          'Europa FM este probabil cel mai ascultat post pop-rock din România. Playlist-ul combină hituri internaționale mainstream (Coldplay, Ed Sheeran, Taylor Swift) cu artiști români consacrați.',
+          'Diferența față de alte posturi pop este integrarea știrilor și a emisiunilor vorbite — un format care atrage un public matur, 25-45 ani.',
         ],
       },
       {
         heading: 'Kiss FM — pop-dance pentru tineri',
         paragraphs: [
-          'Kiss FM se adreseaza unui public mai tanar, 18-34 ani, cu muzica pop-dance orientata pe topuri. Productiile noi ajung rapid in playlist, iar weekendul este dedicat mixurilor de DJ.',
-          'Emisiunile de dimineata sunt energice si interactive, cu concursuri, giveaway-uri si invitati.',
+          'Kiss FM se adresează unui public mai tânăr, 18-34 ani, cu muzică pop-dance orientată pe topuri. Producțiile noi ajung rapid în playlist, iar weekendul este dedicat mixurilor de DJ.',
+          'Emisiunile de dimineață sunt energice și interactive, cu concursuri, giveaway-uri și invitați.',
         ],
       },
       {
-        heading: 'Pro FM — energie si ritm',
+        heading: 'Pro FM — energie și ritm',
         paragraphs: [
-          'Pro FM are o istorie bogata in radio-ul romanesc si continua sa fie o alegere puternica pentru iubitorii de pop-dance. Calitatea audio online (128 kbps) este superioara fata de multe alte posturi.',
-          'Playlist-ul echilibreaza artisti romani si internationali, cu accent pe energie si ritm.',
+          'Pro FM are o istorie bogată în radio-ul românesc și continuă să fie o alegere puternică pentru iubitorii de pop-dance. Calitatea audio online (128 kbps) este superioară față de multe alte posturi.',
+          'Playlist-ul echilibrează artiști români și internaționali, cu accent pe energie și ritm.',
         ],
       },
       {
         heading: 'Radio ZU — pop cu personalitate',
         paragraphs: [
-          'Radio ZU adauga o dimensiune distinctiva formatelor pop: emisiunile conversationale si umorul. Morning ZU este cea mai iubita emisiune matinala din tara, iar muzica pop-dance intre sketch-uri creeaza un mix unic.',
+          'Radio ZU adaugă o dimensiune distinctivă formatelor pop: emisiunile conversaționale și umorul. Morning ZU este cea mai iubită emisiune matinală din țară, iar muzica pop-dance între sketch-uri creează un mix unic.',
         ],
       },
       {
-        heading: 'Virgin Radio Romania — pop international fresh',
+        heading: 'Virgin Radio România — pop internațional fresh',
         paragraphs: [
-          'Pentru cei care vor sa fie la curent cu ce se asculta in UK si US, Virgin Radio Romania este alegerea. Playlist-ul este rafinat, cu accent pe productii noi si descoperiri.',
+          'Pentru cei care vor să fie la curent cu ce se ascultă în UK și US, Virgin Radio România este alegerea. Playlist-ul este rafinat, cu accent pe producții noi și descoperiri.',
         ],
       },
       {
-        heading: 'Radio Impuls, CFM Radio si Radio Terra — alternative pop',
+        heading: 'Radio Impuls, CFM Radio și Radio Terra — alternative pop',
         paragraphs: [
-          'Pentru cei care vor sa exploreze dincolo de marile retele, posturi precum Radio Impuls, CFM Radio si Radio Terra ofera muzica pop romaneasca si internationala intr-un format mai relaxat, cu mai putine reclame.',
+          'Pentru cei care vor să exploreze dincolo de marile rețele, posturi precum Radio Impuls, CFM Radio și Radio Terra oferă muzică pop românească și internațională într-un format mai relaxat, cu mai puține reclame.',
         ],
       },
       {
-        heading: 'Cum sa alegi radioul pop potrivit',
+        heading: 'Cum să alegi radioul pop potrivit',
         paragraphs: [
-          'Alegerea depinde de ce cauti: energie pura si hituri noi (Kiss FM, Pro FM), pop cu personalitate (Radio ZU), pop matur cu stiri (Europa FM) sau pop international fresh (Virgin Radio).',
-          'Sfat practic: salveaza mai multe posturi la favorite si alterneaza in functie de momentul zilei — posturi energice dimineata, mai relaxate seara.',
+          'Alegerea depinde de ce cauți: energie pură și hituri noi (Kiss FM, Pro FM), pop cu personalitate (Radio ZU), pop matur cu știri (Europa FM) sau pop internațional fresh (Virgin Radio).',
+          'Sfat practic: salvează mai multe posturi la favorite și alternează în funcție de momentul zilei — posturi energice dimineața, mai relaxate seara.',
         ],
       },
     ],
     conclusion:
-      'Peisajul radiofonic pop din Romania ofera in 2026 o varietate reala, fiecare post avand personalitate proprie. Indiferent de preferinte — energie, stiri, personalitati sau productii noi — vei gasi postul potrivit. Toate sunt disponibile pe platforma noastra, live si gratuit.',
+      'Peisajul radiofonic pop din România oferă în 2026 o varietate reală, fiecare post având personalitate proprie. Indiferent de preferințe — energie, știri, personalități sau producții noi — vei găsi postul potrivit. Toate sunt disponibile pe platforma noastră, live și gratuit.',
     relatedSlugs: [
       'top-10-radiouri-romania-2026',
       'radiouri-dimineata-drum-noapte',
@@ -189,610 +190,610 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'asculta-radio-online-telefon',
-    title: 'Cum Asculti Radio Online pe Telefon — Ghid Complet 2026',
+    title: 'Cum Asculți Radio Online pe Telefon — Ghid Complet 2026',
     description:
-      'Ghid pas cu pas pentru a asculta radio online pe telefon Android si iPhone. Streaming live, instalare PWA, mod offline si sfaturi pentru calitate audio optima.',
+      'Ghid pas cu pas pentru a asculta radio online pe telefon Android și iPhone. Streaming live, instalare PWA, mod offline și sfaturi pentru calitate audio optimă.',
     publishedAt: '2026-04-08',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 6,
     tags: ['telefon', 'ghid', 'streaming'],
     intro:
-      'Telefonul a devenit dispozitivul principal pentru ascultat radio in Romania. Conform statisticilor din 2026, peste 70% din sesiunile de radio online se desfasoara pe mobil. Am pregatit un ghid complet despre cum sa asculti radio pe telefon, fara aplicatii complicate si cu o calitate audio buna.',
+      'Telefonul a devenit dispozitivul principal pentru ascultat radio în România. Conform statisticilor din 2026, peste 70% din sesiunile de radio online se desfășoară pe mobil. Am pregătit un ghid complet despre cum să asculți radio pe telefon, fără aplicații complicate și cu o calitate audio bună.',
     sections: [
       {
         heading: 'De ce radio online pe telefon',
         paragraphs: [
-          'Radio online pe telefon este mai flexibil decat varianta FM: ai acces la posturi care nu sunt pe frecventa in zona ta, calitatea audio este superioara (fara interferente), iar consumul de date este redus — aproximativ 30-60 MB pentru o ora de ascultare.',
-          'In plus, nu trebuie sa portezi un dispozitiv separat — totul se intampla in browserul telefonului.',
+          'Radio online pe telefon este mai flexibil decât varianta FM: ai acces la posturi care nu sunt pe frecvență în zona ta, calitatea audio este superioară (fără interferențe), iar consumul de date este redus — aproximativ 30-60 MB pentru o oră de ascultare.',
+          'În plus, nu trebuie să portezi un dispozitiv separat — totul se întâmplă în browserul telefonului.',
         ],
       },
       {
-        heading: 'Pasul 1 — deschide platforma in browser',
+        heading: 'Pasul 1 — deschide platforma în browser',
         paragraphs: [
-          'Deschide orice browser modern (Chrome, Safari, Firefox, Edge) si acceseaza radiovibe.ro. Pagina incarca in sub 2 secunde si lista cu toate posturile este imediat vizibila.',
+          'Deschide orice browser modern (Chrome, Safari, Firefox, Edge) și accesează radiovibe.ro. Pagina încarcă în sub 2 secunde și lista cu toate posturile este imediat vizibilă.',
           'Nu e necesar cont, nu e necesar download — doar o conexiune de internet (WiFi sau date mobile).',
         ],
       },
       {
-        heading: 'Pasul 2 — apasa play pe postul preferat',
+        heading: 'Pasul 2 — apasă play pe postul preferat',
         paragraphs: [
-          'Cauta postul preferat (dupa nume sau gen muzical) si apasa butonul play. Streamul porneste imediat, iar in bara de jos a ecranului apare mini-playerul care iti permite sa controlezi volumul si sa schimbi postul.',
+          'Caută postul preferat (după nume sau gen muzical) și apasă butonul play. Streamul pornește imediat, iar în bara de jos a ecranului apare mini-playerul care îți permite să controlezi volumul și să schimbi postul.',
         ],
       },
       {
-        heading: 'Pasul 3 — instaleaza aplicatia PWA (optional)',
+        heading: 'Pasul 3 — instalează aplicația PWA (opțional)',
         paragraphs: [
-          'Pentru acces rapid, poti adauga platforma pe ecranul principal al telefonului (PWA - Progressive Web App). Pe Android, Chrome afiseaza prompt-ul "Adauga pe ecranul principal". Pe iPhone, apasa butonul Share din Safari si selecteaza "Adauga pe ecranul principal".',
-          'Aplicatia PWA se deschide in mod fullscreen, arata identic cu o aplicatie nativa si nu ocupa spatiu in App Store.',
+          'Pentru acces rapid, poți adăuga platforma pe ecranul principal al telefonului (PWA - Progressive Web App). Pe Android, Chrome afișează prompt-ul "Adaugă pe ecranul principal". Pe iPhone, apasă butonul Share din Safari și selectează "Adaugă pe ecranul principal".',
+          'Aplicația PWA se deschide în mod fullscreen, arată identic cu o aplicație nativă și nu ocupă spațiu în App Store.',
         ],
       },
       {
-        heading: 'Streaming in fundal si cu ecran stins',
+        heading: 'Streaming în fundal și cu ecran stins',
         paragraphs: [
-          'Pe Android, streamingul continua in fundal cand ai ecranul stins. Controlul se face din notificarea media. Pe iPhone, streamingul ramane activ cand te intorci la home screen sau blochezi ecranul.',
-          'Integrarea cu sistemul iti permite sa controlezi playback-ul din ecranul de blocare sau din CarPlay / Android Auto.',
+          'Pe Android, streamingul continuă în fundal când ai ecranul stins. Controlul se face din notificarea media. Pe iPhone, streamingul rămâne activ când te întorci la home screen sau blochezi ecranul.',
+          'Integrarea cu sistemul îți permite să controlezi playback-ul din ecranul de blocare sau din CarPlay / Android Auto.',
         ],
       },
       {
-        heading: 'Consum de date — cat de mult?',
+        heading: 'Consum de date — cât de mult?',
         paragraphs: [
-          'Streamurile audio au bitrate intre 64 kbps (AAC) si 128 kbps (MP3). Pentru 1 ora de ascultare, consumul este aproximativ:',
-          '- 64 kbps: ~29 MB/ora\n- 96 kbps: ~43 MB/ora\n- 128 kbps: ~57 MB/ora',
-          'Pe o abonament obisnuit de date mobile (10-20 GB/luna), poti asculta radio online cateva ore zilnic fara probleme.',
+          'Streamurile audio au bitrate între 64 kbps (AAC) și 128 kbps (MP3). Pentru 1 oră de ascultare, consumul este aproximativ:',
+          '- 64 kbps: ~29 MB/oră\n- 96 kbps: ~43 MB/oră\n- 128 kbps: ~57 MB/oră',
+          'Pe un abonament obișnuit de date mobile (10-20 GB/lună), poți asculta radio online câteva ore zilnic fără probleme.',
         ],
       },
       {
-        heading: 'Probleme comune si solutii',
+        heading: 'Probleme comune și soluții',
         paragraphs: [
-          '**Streamul se intrerupe des:** probabil conexiune instabila. Incearca sa treci pe WiFi sau alege un post cu bitrate mai mic.',
-          '**Nu aud nimic dupa ce apas play:** verifica volumul telefonului si al browserului. Unele telefoane au volum separat pentru media.',
-          '**Nu pot asculta in fundal pe iPhone:** Safari este corect, dar daca folosesti alt browser (Chrome), verifica setarile de playback in fundal.',
+          '**Streamul se întrerupe des:** probabil conexiune instabilă. Încearcă să treci pe WiFi sau alege un post cu bitrate mai mic.',
+          '**Nu aud nimic după ce apas play:** verifică volumul telefonului și al browserului. Unele telefoane au volum separat pentru media.',
+          '**Nu pot asculta în fundal pe iPhone:** Safari este corect, dar dacă folosești alt browser (Chrome), verifică setările de playback în fundal.',
         ],
       },
     ],
     conclusion:
-      'Ascultatul radio pe telefon este in 2026 mai simplu si mai flexibil ca niciodata. Cu o platforma web optimizata pentru mobil, poti accesa peste 60 de posturi de radio romanesti oriunde ai fi, fara aplicatii si fara inregistrare. Incearca acum.',
+      'Ascultatul radio pe telefon este în 2026 mai simplu și mai flexibil ca niciodată. Cu o platformă web optimizată pentru mobil, poți accesa peste 60 de posturi de radio românești oriunde ai fi, fără aplicații și fără înregistrare. Încearcă acum.',
     relatedSlugs: ['top-10-radiouri-romania-2026', 'radio-vs-spotify'],
   },
   {
     slug: 'radio-vs-spotify',
-    title: 'Radio vs Spotify: Care e Alegerea Mai Buna in 2026?',
+    title: 'Radio vs Spotify: Care e Alegerea Mai Bună în 2026?',
     description:
-      'Compara radio online cu Spotify in 2026. Avantaje, dezavantaje, costuri, experienta live, descoperire muzicala. Ce sa alegi in functie de nevoi.',
+      'Compară radio online cu Spotify în 2026. Avantaje, dezavantaje, costuri, experiență live, descoperire muzicală. Ce să alegi în funcție de nevoi.',
     publishedAt: '2026-04-05',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 8,
-    tags: ['comparatie', 'spotify', 'streaming'],
+    tags: ['comparație', 'spotify', 'streaming'],
     intro:
-      'Ascultatorii de muzica din 2026 au mai multe optiuni ca niciodata: radiouri online, Spotify, Apple Music, YouTube Music, Deezer. In timp ce platformele on-demand ofera control total asupra playlist-ului, radio online isi pastreaza loialitatea datorita unor avantaje unice. Iata o comparatie onesta.',
+      'Ascultatorii de muzică din 2026 au mai multe opțiuni ca niciodată: radiouri online, Spotify, Apple Music, YouTube Music, Deezer. În timp ce platformele on-demand oferă control total asupra playlist-ului, radio online își păstrează loialitatea datorită unor avantaje unice. Iată o comparație onestă.',
     sections: [
       {
         heading: 'Cost — radio este gratuit, Spotify are limite',
         paragraphs: [
-          'Radio online este 100% gratuit. Nu exista cont, abonament sau plata. Singurele reclame sunt cele proprii ale postului de radio (intre piese), asa cum ar fi la FM.',
-          'Spotify Free are limitari severe: reclame la fiecare cateva piese, nu poti alege piesa, doar shuffle. Spotify Premium costa 24.99 lei/luna in Romania (2026), plan familial 39.99 lei.',
-          'Pentru cei care vor sa asculte muzica fara restrictii, radio online gratuit este alegerea cea mai rentabila.',
+          'Radio online este 100% gratuit. Nu există cont, abonament sau plată. Singurele reclame sunt cele proprii ale postului de radio (între piese), așa cum ar fi la FM.',
+          'Spotify Free are limitări severe: reclame la fiecare câteva piese, nu poți alege piesa, doar shuffle. Spotify Premium costă 24.99 lei/lună în România (2026), plan familial 39.99 lei.',
+          'Pentru cei care vor să asculte muzica fără restricții, radio online gratuit este alegerea cea mai rentabilă.',
         ],
       },
       {
-        heading: 'Experienta live — avantaj radio',
+        heading: 'Experiența live — avantaj radio',
         paragraphs: [
-          'Radio ofera o experienta live: prezentatori, emisiuni de dimineata cu banc si interviuri, concursuri, stiri la ore fixe, meteo, trafic. Este mai mult decat muzica — este o "companie" audio.',
-          'Spotify ofera doar muzica. Chiar daca are podcast-uri si playlist-uri bune, lipseste acel flux live care face radio-ul special.',
+          'Radio oferă o experiență live: prezentatori, emisiuni de dimineață cu banc și interviuri, concursuri, știri la ore fixe, meteo, trafic. Este mai mult decât muzică — este o "companie" audio.',
+          'Spotify oferă doar muzică. Chiar dacă are podcast-uri și playlist-uri bune, lipsește acel flux live care face radio-ul special.',
         ],
       },
       {
-        heading: 'Descoperire muzicala — egalitate',
+        heading: 'Descoperire muzicală — egalitate',
         paragraphs: [
-          'Amandoua ofera descoperire, dar diferit. Spotify foloseste algoritmi (Discover Weekly, Release Radar) bazati pe istoricul tau de ascultare — foarte personalizat.',
-          'Radio foloseste curatare umana — un DJ alege playlistul, iar tu descoperi piese pe care algoritmul nu ti le-ar fi recomandat niciodata. Ambele sunt valabile — depinde de gustul tau.',
+          'Amândouă oferă descoperire, dar diferit. Spotify folosește algoritmi (Discover Weekly, Release Radar) bazați pe istoricul tău de ascultare — foarte personalizat.',
+          'Radio folosește curățare umană — un DJ alege playlistul, iar tu descoperi piese pe care algoritmul nu ți le-ar fi recomandat niciodată. Ambele sunt valabile — depinde de gustul tău.',
         ],
       },
       {
-        heading: 'Control — Spotify castiga',
+        heading: 'Control — Spotify câștigă',
         paragraphs: [
-          'Spotify iti permite sa alegi exact piesa, sa faci playlist-uri, sa adaugi la coada de redare, sa asculti offline. Este ideal pentru momente cand vrei control total.',
-          'Radio nu iti da control — asculti ce programeaza postul. Poate fi un dezavantaj daca vrei o piesa anume, dar poate fi si un avantaj daca vrei sa fii surprins.',
+          'Spotify îți permite să alegi exact piesa, să faci playlist-uri, să adaugi la coada de redare, să asculți offline. Este ideal pentru momente când vrei control total.',
+          'Radio nu îți dă control — asculți ce programează postul. Poate fi un dezavantaj dacă vrei o piesă anume, dar poate fi și un avantaj dacă vrei să fii surprins.',
         ],
       },
       {
         heading: 'Calitate audio — depinde',
         paragraphs: [
-          'Spotify Premium ofera audio pana la 320 kbps (Ogg Vorbis). Radio online variaza: unele posturi transmit la 64 kbps (AAC), altele la 128 kbps (MP3) sau 192 kbps.',
-          'In practica, diferenta este audibila doar pe sistem audio bun. Pe casti obisnuite sau boxe de telefon, ambele suna OK.',
+          'Spotify Premium oferă audio până la 320 kbps (Ogg Vorbis). Radio online variază: unele posturi transmit la 64 kbps (AAC), altele la 128 kbps (MP3) sau 192 kbps.',
+          'În practică, diferența este audibilă doar pe sistem audio bun. Pe căști obișnuite sau boxe de telefon, ambele sună OK.',
         ],
       },
       {
-        heading: 'Consum de date — radio mai putin',
+        heading: 'Consum de date — radio mai puțin',
         paragraphs: [
-          'Radio online la 64 kbps: ~29 MB/ora. Spotify pe mobil: ~72 MB/ora (96 kbps standard), ~150 MB/ora pentru calitate inalta.',
-          'Pentru cei care asculta mult pe date mobile, radio este mai eficient.',
+          'Radio online la 64 kbps: ~29 MB/oră. Spotify pe mobil: ~72 MB/oră (96 kbps standard), ~150 MB/oră pentru calitate înaltă.',
+          'Pentru cei care ascultă mult pe date mobile, radio este mai eficient.',
         ],
       },
       {
-        heading: 'Cand alegi radio, cand alegi Spotify',
+        heading: 'Când alegi radio, când alegi Spotify',
         paragraphs: [
-          '**Alege radio** cand: vrei companie audio (ne-doar muzica), vrei stiri si informatii, vrei sa descoperi piese curatate uman, vrei totul gratuit, conduci si vrei ceva ce nu necesita interactiune.',
-          '**Alege Spotify** cand: vrei o piesa anume, vrei playlist personalizate, vrei offline, vrei audio premium, vrei sa-ti construiesti o biblioteca personala.',
-          'Ideal: foloseste-le pe amandoua. Radio dimineata si in masina, Spotify seara si la antrenament.',
+          '**Alege radio** când: vrei companie audio (ne-doar muzică), vrei știri și informații, vrei să descoperi piese curățate uman, vrei totul gratuit, conduci și vrei ceva ce nu necesită interacțiune.',
+          '**Alege Spotify** când: vrei o piesă anume, vrei playlist personalizate, vrei offline, vrei audio premium, vrei să-ți construiești o bibliotecă personală.',
+          'Ideal: folosește-le pe amândouă. Radio dimineața și în mașină, Spotify seara și la antrenament.',
         ],
       },
     ],
     conclusion:
-      'Radio online si Spotify nu sunt competitori reali — sunt servicii complementare. Fiecare are punctele lui forte. In 2026, cei mai fericiti ascultatori de muzica sunt cei care folosesc ambele. Noi iti oferim acces la cel mai bun radio romanesc online, gratuit. Iar pentru cand vrei control total, abonamentul Spotify e o optiune buna.',
+      'Radio online și Spotify nu sunt competitori reali — sunt servicii complementare. Fiecare are punctele lui forte. În 2026, cei mai fericiți ascultatori de muzică sunt cei care folosesc ambele. Noi îți oferim acces la cel mai bun radio românesc online, gratuit. Iar pentru când vrei control total, abonamentul Spotify e o opțiune bună.',
     relatedSlugs: ['top-10-radiouri-romania-2026', 'asculta-radio-online-telefon'],
   },
   {
     slug: 'istoria-radioului-romanesc',
-    title: 'Istoria Radioului Romanesc: De la 1928 la Streaming in 2026',
+    title: 'Istoria Radioului Românesc: De la 1928 la Streaming în 2026',
     description:
-      'Povestea radioului din Romania — de la primele transmisii SRR in 1928, prin epoca privatizarilor dupa 1990, pana la streaming online si podcast-uri in 2026.',
+      'Povestea radioului din România — de la primele transmisii SRR în 1928, prin epoca privatizărilor după 1990, până la streaming online și podcast-uri în 2026.',
     publishedAt: '2026-03-30',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 9,
-    tags: ['istorie', 'cultura', 'romania'],
+    tags: ['istorie', 'cultură', 'românia'],
     intro:
-      'Radioul in Romania implineste in 2026 aproape un secol de existenta. Este o poveste despre tehnologie, politica, cultura si inovatie, care a traversat doua razboaie mondiale, regimul comunist si revolutia digitala. Iata principalele etape.',
+      'Radioul în România împlinește în 2026 aproape un secol de existență. Este o poveste despre tehnologie, politică, cultură și inovație, care a traversat două războaie mondiale, regimul comunist și revoluția digitală. Iată principalele etape.',
     sections: [
       {
-        heading: '1928 — nasterea Radio Romania',
+        heading: '1928 — nașterea Radio România',
         paragraphs: [
-          'Pe 1 noiembrie 1928, Societatea de Difuziune Radiotelefonica din Romania (SRR) incepe primele emisiuni regulate din Bucuresti. Emisia acopera initial cateva ore pe zi si transmite muzica clasica, stiri si piese de teatru.',
-          'SRR este printre primele institutii de radio publica din Europa de Est si se dezvolta rapid.',
+          'Pe 1 noiembrie 1928, Societatea de Difuziune Radiotelefonică din România (SRR) începe primele emisiuni regulate din București. Emisia acoperă inițial câteva ore pe zi și transmite muzică clasică, știri și piese de teatru.',
+          'SRR este printre primele instituții de radio publică din Europa de Est și se dezvoltă rapid.',
         ],
       },
       {
-        heading: '1930-1945 — extindere si razboi',
+        heading: '1930-1945 — extindere și război',
         paragraphs: [
-          'In anii 30, SRR deschide studiouri regionale la Cluj, Iasi, Timisoara si Bucuresti. Programarea se diversifica — jurnale in limbi straine, emisiuni culturale, radiofonie politica.',
-          'In timpul celui de-al Doilea Razboi Mondial, SRR devine un instrument de propaganda si informare. Dupa razboi, institutia este preluata de regimul comunist.',
+          'În anii 30, SRR deschide studiouri regionale la Cluj, Iași, Timișoara și București. Programarea se diversifică — jurnale în limbi străine, emisiuni culturale, radiofonie politică.',
+          'În timpul celui de-al Doilea Război Mondial, SRR devine un instrument de propagandă și informare. După război, instituția este preluată de regimul comunist.',
         ],
       },
       {
         heading: '1948-1989 — radio sub comunism',
         paragraphs: [
-          'Radioul devine monopol de stat si instrument ideologic. Se creeaza posturi tematice (Program 1, Program 2, Program 3, Antena Satelor) care acopera segmente diferite — stiri oficiale, muzica populara, cultura, agricultura.',
-          'Audienta ramane mare — in lipsa alternativelor, radioul este o sursa majora de informatie si divertisment pentru romani.',
+          'Radioul devine monopol de stat și instrument ideologic. Se creează posturi tematice (Program 1, Program 2, Program 3, Antena Satelor) care acoperă segmente diferite — știri oficiale, muzică populară, cultură, agricultură.',
+          'Audiența rămâne mare — în lipsa alternativelor, radioul este o sursă majoră de informație și divertisment pentru români.',
         ],
       },
       {
-        heading: '1990-2000 — liberalizare si primul val comercial',
+        heading: '1990-2000 — liberalizare și primul val comercial',
         paragraphs: [
-          'Dupa 1989, sectorul radiofonic se deschide. In anii 90 apar primele posturi comerciale: Radio Contact (1990), Radio 21, Uniplus, Europa FM (1999), Pro FM.',
-          'Se instaleaza formatele muzicale moderne (pop, rock, dance) si apare conceptul de Morning Show cu prezentatori personalitate. Radioul comercial devine rapid lider de audienta in segmentele urbane.',
+          'După 1989, sectorul radiofonic se deschide. În anii 90 apar primele posturi comerciale: Radio Contact (1990), Radio 21, Uniplus, Europa FM (1999), Pro FM.',
+          'Se instalează formatele muzicale moderne (pop, rock, dance) și apare conceptul de Morning Show cu prezentatori personalitate. Radioul comercial devine rapid lider de audiență în segmentele urbane.',
         ],
       },
       {
         heading: '2000-2010 — era FM-urilor',
         paragraphs: [
-          'Anii 2000 sunt epoca de aur a FM-ului. Kiss FM (2005), Radio ZU (2007), Magic FM, Digi FM — toate apar si cuceresc audienta. Emisiunile de dimineata devin produse culturale — Morning ZU, Morning Glory, Dimineata Pro FM.',
-          'In paralel, radioul public SRR isi continua activitatea cu un public fidel, mai matur.',
+          'Anii 2000 sunt epoca de aur a FM-ului. Kiss FM (2005), Radio ZU (2007), Magic FM, Digi FM — toate apar și cuceresc audiența. Emisiunile de dimineață devin produse culturale — Morning ZU, Morning Glory, Dimineața Pro FM.',
+          'În paralel, radioul public SRR își continuă activitatea cu un public fidel, mai matur.',
         ],
       },
       {
-        heading: '2010-2020 — streaming si aplicatii',
+        heading: '2010-2020 — streaming și aplicații',
         paragraphs: [
-          'Incepe migrarea online. Posturile isi lanseaza site-uri cu streaming live, apar aplicatii mobile si ascultatorii tineri incep sa acceseze radioul prin internet. FM-ul ramane dominant, dar streamingul creste constant.',
-          'Apar agregatoare de radio (TuneIn, Radio Garden, Radio.ro) care permit acces la zeci de posturi din aceeasi interfata.',
+          'Începe migrarea online. Posturile își lansează site-uri cu streaming live, apar aplicații mobile și ascultatorii tineri încep să acceseze radioul prin internet. FM-ul rămâne dominant, dar streamingul crește constant.',
+          'Apar agregatoare de radio (TuneIn, Radio Garden, Radio.ro) care permit acces la zeci de posturi din aceeași interfață.',
         ],
       },
       {
-        heading: '2020-2026 — era digitala si hybrid',
+        heading: '2020-2026 — era digitală și hybrid',
         paragraphs: [
-          'Pandemia accelereaza streamingul online. In 2026, peste 50% din sesiunile de ascultare radio din Romania au loc pe dispozitive conectate la internet — telefoane, smart speakere, masini cu CarPlay/Android Auto.',
-          'Posturile adauga continut hybrid: podcast-uri derivate din emisiuni, canale tematice (Rock FM Hard Rock, Magic Sunset, Kiss Millennium Hits), difuzari live pe YouTube. Audio-ul AI si personalizarea incep sa apara in experiment.',
+          'Pandemia accelerează streamingul online. În 2026, peste 50% din sesiunile de ascultare radio din România au loc pe dispozitive conectate la internet — telefoane, smart speakere, mașini cu CarPlay/Android Auto.',
+          'Posturile adaugă conținut hybrid: podcast-uri derivate din emisiuni, canale tematice (Rock FM Hard Rock, Magic Sunset, Kiss Millennium Hits), difuzări live pe YouTube. Audio-ul AI și personalizarea încep să apară în experiment.',
         ],
       },
       {
-        heading: 'Radioul in 2026 — unde suntem',
+        heading: 'Radioul în 2026 — unde suntem',
         paragraphs: [
-          'Romania are in 2026 peste 60 de posturi nationale si locale accesibile online. Audientele FM raman mari in transportul public si in masini, dar streamingul online creste cu ~15% pe an.',
-          'Directiile de viitor: radio personalizat bazat pe AI, podcast-uri premium contra cost, emisiuni video pentru YouTube / TikTok, integrare cu smart speakere.',
+          'România are în 2026 peste 60 de posturi naționale și locale accesibile online. Audiențele FM rămân mari în transportul public și în mașini, dar streamingul online crește cu ~15% pe an.',
+          'Direcțiile de viitor: radio personalizat bazat pe AI, podcast-uri premium contra cost, emisiuni video pentru YouTube / TikTok, integrare cu smart speakere.',
         ],
       },
     ],
     conclusion:
-      'In aproape un secol, radioul romanesc a traversat transformari uriase — de la transmisii pe unde lungi la streaming 5G. Ce a ramas constant este functia lui sociala: sa tina oamenii informati, sa-i distreze si sa creeze comunitati de ascultatori. Indiferent de formatul tehnic, radioul continua sa fie parte din ADN-ul cultural romanesc.',
+      'În aproape un secol, radioul românesc a traversat transformări uriașe — de la transmisii pe unde lungi la streaming 5G. Ce a rămas constant este funcția lui socială: să țină oamenii informați, să-i distreze și să creeze comunități de ascultatori. Indiferent de formatul tehnic, radioul continuă să fie parte din ADN-ul cultural românesc.',
     relatedSlugs: ['top-10-radiouri-romania-2026'],
   },
   {
     slug: 'radiouri-dimineata-drum-noapte',
-    title: 'Radiouri Perfecte pentru Dimineata, Drum si Noapte',
+    title: 'Radiouri Perfecte pentru Dimineața, Drum și Noapte',
     description:
-      'Descopera posturile radio ideale pentru fiecare moment al zilei: dimineata cu energie, drum cu ritm, noapte cu relaxare. Ghid complet pentru 2026.',
+      'Descoperă posturile radio ideale pentru fiecare moment al zilei: dimineața cu energie, drum cu ritm, noapte cu relaxare. Ghid complet pentru 2026.',
     publishedAt: '2026-03-25',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
-    tags: ['ghid', 'dimineata', 'drum', 'noapte'],
+    tags: ['ghid', 'dimineața', 'drum', 'noapte'],
     intro:
-      'Radioul se consuma diferit la diferite ore. Dimineata vrei energie si informatie, in drumul spre serviciu vrei ritm si un pic de divertisment, iar seara vrei sa te relaxezi. Iata recomandarile noastre pentru fiecare moment.',
+      'Radioul se consumă diferit la diferite ore. Dimineața vrei energie și informație, în drumul spre serviciu vrei ritm și un pic de divertisment, iar seara vrei să te relaxezi. Iată recomandările noastre pentru fiecare moment.',
     sections: [
       {
-        heading: 'Dimineata 6:00-10:00 — energie si Morning Shows',
+        heading: 'Dimineața 6:00-10:00 — energie și Morning Shows',
         paragraphs: [
-          '**Radio ZU — Morning ZU cu Daniel Buzdugan si Mihai Morar.** Emisiunea matinala cu cea mai mare audienta din Romania. Umor, stiri, concursuri, invitati.',
-          '**Pro FM — Dimineata Pro FM.** Energie pop-dance, concursuri si voci recognoscibile.',
-          '**Europa FM — emisiunea matinala.** Mai asezata, cu stiri integrate si muzica pop-rock de calitate.',
-          '**Kiss FM — Kiss Morning.** Pop-dance energic pentru cei care vor sa inceapa ziua cu ritm.',
+          '**Radio ZU — Morning ZU cu Daniel Buzdugan și Mihai Morar.** Emisiunea matinală cu cea mai mare audiență din România. Umor, știri, concursuri, invitați.',
+          '**Pro FM — Dimineața Pro FM.** Energie pop-dance, concursuri și voci recognoscibile.',
+          '**Europa FM — emisiunea matinală.** Mai așezată, cu știri integrate și muzică pop-rock de calitate.',
+          '**Kiss FM — Kiss Morning.** Pop-dance energic pentru cei care vor să înceapă ziua cu ritm.',
         ],
       },
       {
-        heading: 'Drum spre serviciu 8:00-10:00 si 17:00-19:00 — ritm si trafic',
+        heading: 'Drum spre serviciu 8:00-10:00 și 17:00-19:00 — ritm și trafic',
         paragraphs: [
-          'Pentru drum, alege posturi cu trafic integrat si ritm uptempo:',
-          '**Digi FM** — stiri la fiecare sfert + muzica pop light, ideal pentru a ramane informat in trafic.',
-          '**Kiss FM / Pro FM** — ritm energic care te mentine alert.',
-          '**Rock FM** — pentru cei care vor chitara si rock la drum lung.',
+          'Pentru drum, alege posturi cu trafic integrat și ritm uptempo:',
+          '**Digi FM** — știri la fiecare sfert + muzică pop light, ideal pentru a rămâne informat în trafic.',
+          '**Kiss FM / Pro FM** — ritm energic care te menține alert.',
+          '**Rock FM** — pentru cei care vor chitară și rock la drum lung.',
         ],
       },
       {
-        heading: 'Munca de acasa 10:00-17:00 — fundal calm',
+        heading: 'Muncă de acasă 10:00-17:00 — fundal calm',
         paragraphs: [
-          'Daca lucrezi de acasa si vrei fundal muzical fara sa-ti distraga atentia:',
+          'Dacă lucrezi de acasă și vrei fundal muzical fără să-ți distragă atenția:',
           '**Chill FM** — ambient, lounge, piese chill-out.',
-          '**Magic Sunset** — canalul retro si smooth al Magic FM.',
-          '**Play Radio Cafe** — muzica de cafenea, pop acustic si lounge.',
-          '**Rock FM Blues** — jazz si blues de calitate, perfect pentru concentrare.',
+          '**Magic Sunset** — canalul retro și smooth al Magic FM.',
+          '**Play Radio Cafe** — muzică de cafenea, pop acustic și lounge.',
+          '**Rock FM Blues** — jazz și blues de calitate, perfect pentru concentrare.',
         ],
       },
       {
-        heading: 'Seara 19:00-23:00 — social si relaxare',
+        heading: 'Seara 19:00-23:00 — social și relaxare',
         paragraphs: [
-          'Seara e momentul pentru muzica mai introspectiva si continut de calitate:',
-          '**Magic FM** — pop retro si balade, perfect pentru cina sau conversatii.',
-          '**Romantic FM** — muzica de dragoste si balade.',
-          '**Radio Romania Cultural** — emisiuni culturale, jazz, clasica.',
-          '**Radio Guerrilla** — rock alternativ si emisiuni cu substanta.',
+          'Seara e momentul pentru muzică mai introspectivă și conținut de calitate:',
+          '**Magic FM** — pop retro și balade, perfect pentru cină sau conversații.',
+          '**Romantic FM** — muzică de dragoste și balade.',
+          '**Radio România Cultural** — emisiuni culturale, jazz, clasică.',
+          '**Radio Guerrilla** — rock alternativ și emisiuni cu substanță.',
         ],
       },
       {
-        heading: 'Noaptea 23:00-02:00 — chill si descoperire',
+        heading: 'Noaptea 23:00-02:00 — chill și descoperire',
         paragraphs: [
-          'Pentru ore tarzii, cauta posturi care nu te stimuleaza prea mult:',
-          '**Chill FM** — alegerea clasica pentru somn sau lectura.',
-          '**Magic Sunset** — lounge si smooth jazz.',
-          '**Radio Romania Muzical** — muzica clasica, perfect pentru somn profund.',
-          '**Rock FM Blues** — blues si jazz pentru cei care prefera muzica instrumentala.',
+          'Pentru ore târzii, caută posturi care nu te stimulează prea mult:',
+          '**Chill FM** — alegerea clasică pentru somn sau lectură.',
+          '**Magic Sunset** — lounge și smooth jazz.',
+          '**Radio România Muzical** — muzică clasică, perfect pentru somn profund.',
+          '**Rock FM Blues** — blues și jazz pentru cei care preferă muzica instrumentală.',
         ],
       },
       {
-        heading: 'Antrenament si sport — ritm intens',
+        heading: 'Antrenament și sport — ritm intens',
         paragraphs: [
-          'Pentru antrenament la sala sau alergare, cauta BPM inalt:',
-          '**Dance FM** — dance si EDM la ritm intens.',
+          'Pentru antrenament la sală sau alergare, caută BPM înalt:',
+          '**Dance FM** — dance și EDM la ritm intens.',
           '**Deep House Radio** — beat constant, ideal pentru alergare sau ciclism.',
-          '**Club Radio** — muzica de club, energie de petrecere.',
+          '**Club Radio** — muzică de club, energie de petrecere.',
         ],
       },
     ],
     conclusion:
-      'Radioul ideal pentru tine depinde de ce faci si cand. Salveaza la favorite 3-4 posturi pentru diferite momente si alterneaza in functie de context. Dimineata energic, ziua relaxant, seara sofisticat, noaptea linistit — radio-ul iti poate oferi soundtrack-ul perfect pentru fiecare moment al zilei.',
+      'Radioul ideal pentru tine depinde de ce faci și când. Salvează la favorite 3-4 posturi pentru diferite momente și alternează în funcție de context. Dimineața energic, ziua relaxant, seara sofisticat, noaptea liniștit — radio-ul îți poate oferi soundtrack-ul perfect pentru fiecare moment al zilei.',
     relatedSlugs: ['radiouri-pop-romania', 'top-10-radiouri-romania-2026'],
   },
   {
     slug: 'emisiuni-radio-romania-populare',
-    title: 'Cele Mai Populare Emisiuni de Radio din Romania in 2026',
+    title: 'Cele Mai Populare Emisiuni de Radio din România în 2026',
     description:
-      'Ghid cu cele mai ascultate emisiuni de radio din Romania: Morning ZU, Dimineata Pro FM, emisiunile de Europa FM si Kiss FM si altele.',
+      'Ghid cu cele mai ascultate emisiuni de radio din România: Morning ZU, Dimineața Pro FM, emisiunile de Europa FM și Kiss FM și altele.',
     publishedAt: '2026-03-20',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
     tags: ['emisiuni', 'morning-shows', 'prezentatori'],
     intro:
-      'Emisiunile cu personalitate sunt inima radioului comercial romanesc. In 2026, anumite show-uri s-au impus ca rituri zilnice pentru milioane de ascultatori. Iata cele mai populare emisiuni si ce le face speciale.',
+      'Emisiunile cu personalitate sunt inima radioului comercial românesc. În 2026, anumite show-uri s-au impus ca rituri zilnice pentru milioane de ascultatori. Iată cele mai populare emisiuni și ce le face speciale.',
     sections: [
       {
-        heading: 'Morning ZU — Daniel Buzdugan si Mihai Morar',
+        heading: 'Morning ZU — Daniel Buzdugan și Mihai Morar',
         paragraphs: [
-          'Morning ZU ramane emisiunea matinala cu cea mai mare audienta din Romania. Luni-vineri, 6:00-10:00, Daniel Buzdugan si Mihai Morar combina umorul, stirile, interviurile si muzica pop-dance intr-un format care a definit o generatie.',
-          'Rubricile iconice (Pranz la Radio, Caracter si Voce, Buzz-ul lui Buzdu) sunt repetate si pe social media, iar clipurile de pe YouTube au milioane de vizualizari.',
+          'Morning ZU rămâne emisiunea matinală cu cea mai mare audiență din România. Luni-vineri, 6:00-10:00, Daniel Buzdugan și Mihai Morar combină umorul, știrile, interviurile și muzica pop-dance într-un format care a definit o generație.',
+          'Rubricile iconice (Prânz la Radio, Caracter și Voce, Buzz-ul lui Buzdu) sunt repetate și pe social media, iar clipurile de pe YouTube au milioane de vizualizări.',
         ],
       },
       {
-        heading: 'Dimineata Pro FM',
+        heading: 'Dimineața Pro FM',
         paragraphs: [
-          'Pro FM are o emisiune matinala clasica — energic, muzica pop-dance, concursuri si prezentatori cu carisma. In 2026, emisiunea se adreseaza unui public 25-40 ani care vrea sa inceapa ziua cu optimism.',
+          'Pro FM are o emisiune matinală clasică — energic, muzică pop-dance, concursuri și prezentatori cu carismă. În 2026, emisiunea se adresează unui public 25-40 ani care vrea să înceapă ziua cu optimism.',
         ],
       },
       {
         heading: 'Kiss Morning',
         paragraphs: [
-          'Kiss Morning targeteaza ascultatorii tineri (18-30 ani). Format energic, muzica pop-dance orientata pe topuri si interactivitate ridicata cu audienta prin SMS si social.',
+          'Kiss Morning targetează ascultatorii tineri (18-30 ani). Format energic, muzică pop-dance orientată pe topuri și interactivitate ridicată cu audiența prin SMS și social.',
         ],
       },
       {
         heading: 'Emisiunile matinale de la Europa FM',
         paragraphs: [
-          'Europa FM are o abordare mai asezata — Morning Show cu stiri integrate, interviuri cu personalitati politice si culturale, si muzica pop-rock de calitate. Alegerea ascultatorilor maturi.',
+          'Europa FM are o abordare mai așezată — Morning Show cu știri integrate, interviuri cu personalități politice și culturale, și muzică pop-rock de calitate. Alegerea ascultatorilor maturi.',
         ],
       },
       {
-        heading: 'Drumul spre casa — Drive Time',
+        heading: 'Drumul spre casă — Drive Time',
         paragraphs: [
-          'Intre 17:00-19:00, emisiunile Drive Time castiga audienta celor care se intorc de la serviciu. Kiss FM, Pro FM, Radio ZU au toate programe dedicate acestui slot, cu hituri ale saptamanii si trafic integrat.',
+          'Între 17:00-19:00, emisiunile Drive Time câștigă audiența celor care se întorc de la serviciu. Kiss FM, Pro FM, Radio ZU au toate programe dedicate acestui slot, cu hituri ale săptămânii și trafic integrat.',
         ],
       },
       {
-        heading: 'Weekend — party mixes si special shows',
+        heading: 'Weekend — party mixes și special shows',
         paragraphs: [
-          'Weekendul este dominat de mixuri DJ. Kiss FM are The Kiss List cu topul saptamanii, Pro FM are Pro FM Dance Party, Radio ZU are emisiuni tematice. Pentru petreceri de acasa, sunt playlisturi live de calitate.',
+          'Weekendul este dominat de mixuri DJ. Kiss FM are The Kiss List cu topul săptămânii, Pro FM are Pro FM Dance Party, Radio ZU are emisiuni tematice. Pentru petreceri de acasă, sunt playlisturi live de calitate.',
         ],
       },
       {
-        heading: 'Emisiuni culturale si de stiri',
+        heading: 'Emisiuni culturale și de știri',
         paragraphs: [
-          'Radio Romania Cultural si Radio Romania Actualitati ofera continut mai substantial — dezbateri politice, analize economice, emisiuni despre arta si cultura. Pentru ascultatorii care vor informatie de profunzime, sunt alegerile de top.',
-          'Radio Guerrilla este o alternativa rock-intelectuala, cu dezbateri critice si emisiuni cu spirit liber.',
+          'Radio România Cultural și Radio România Actualități oferă conținut mai substanțial — dezbateri politice, analize economice, emisiuni despre artă și cultură. Pentru ascultatorii care vor informație de profunzime, sunt alegerile de top.',
+          'Radio Guerrilla este o alternativă rock-intelectuală, cu dezbateri critice și emisiuni cu spirit liber.',
         ],
       },
     ],
     conclusion:
-      'Emisiunile de radio sunt mai mult decat muzica — sunt vocile prietene care te insotesc in rutina zilnica. In 2026, radioul romanesc are talente reale si formate rafinate, care merita ascultate. Salveaza postul preferat la favorite si creeaza-ti rutina audio personala.',
+      'Emisiunile de radio sunt mai mult decât muzică — sunt vocile prietene care te însoțesc în rutina zilnică. În 2026, radioul românesc are talente reale și formate rafinate, care merită ascultate. Salvează postul preferat la favorite și creează-ți rutina audio personală.',
     relatedSlugs: ['top-10-radiouri-romania-2026', 'radiouri-dimineata-drum-noapte'],
   },
   {
     slug: 'radiouri-rock-metal-romania',
     genreSlugs: ['rock'],
-    title: 'Radiouri de Rock si Metal in Romania — Ghid Complet 2026',
+    title: 'Radiouri de Rock și Metal în România — Ghid Complet 2026',
     description:
-      'Ghid cu cele mai bune radiouri rock si metal din Romania. Rock FM, Radio Guerrilla, canale tematice hard rock si blues — toate live online.',
+      'Ghid cu cele mai bune radiouri rock și metal din România. Rock FM, Radio Guerrilla, canale tematice hard rock și blues — toate live online.',
     publishedAt: '2026-03-15',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 6,
     tags: ['rock', 'metal', 'ghid'],
     intro:
-      'Rock-ul este un gen cu public fidel in Romania. Desi pop-ul domina topurile comerciale, rock-ul are propriile lui posturi dedicate si propriul lui ethos. Iata unde sa gasesti rock si metal autentic in 2026.',
+      'Rock-ul este un gen cu public fidel în România. Deși pop-ul domină topurile comerciale, rock-ul are propriile lui posturi dedicate și propriul lui ethos. Iată unde să găsești rock și metal autentic în 2026.',
     sections: [
       {
         heading: 'Rock FM — postul clasic de rock',
         paragraphs: [
-          'Rock FM este postul principal de rock din Romania, cu o playlist care acopera rock-ul mainstream: Metallica, AC/DC, Queen, Guns N Roses, Bon Jovi, Nirvana, Foo Fighters.',
-          'De asemenea, promoveaza activ rock-ul romanesc — Holograf, Iris, Cargo, Vita de Vie, Vama Veche. Emite din Bucuresti si online HQ.',
+          'Rock FM este postul principal de rock din România, cu o playlist care acoperă rock-ul mainstream: Metallica, AC/DC, Queen, Guns N Roses, Bon Jovi, Nirvana, Foo Fighters.',
+          'De asemenea, promovează activ rock-ul românesc — Holograf, Iris, Cargo, Vita de Vie, Vama Veche. Emite din București și online HQ.',
         ],
       },
       {
         heading: 'Rock FM Hard Rock — pentru metalheads',
         paragraphs: [
-          'Canalul tematic Rock FM Hard Rock este dedicat rock-ului greu si metalului: Iron Maiden, Judas Priest, Pantera, Slayer, Metallica.',
-          'Pentru ascultatorii care vor chitara distorsionata si atitudine, este alegerea ideala.',
+          'Canalul tematic Rock FM Hard Rock este dedicat rock-ului greu și metalului: Iron Maiden, Judas Priest, Pantera, Slayer, Metallica.',
+          'Pentru ascultatorii care vor chitară distorsionată și atitudine, este alegerea ideală.',
         ],
       },
       {
         heading: 'Rock FM Blues — pentru conaisseuri',
         paragraphs: [
-          'In paralel cu canalul hard rock, Rock FM a lansat Rock FM Blues — dedicat blues-ului si jazz-ului. B.B. King, Muddy Waters, Eric Clapton, Gary Moore, si artisti contemporani.',
-          'Perfect pentru serile relaxate sau cand vrei muzica de calitate fara energia explozivă.',
+          'În paralel cu canalul hard rock, Rock FM a lansat Rock FM Blues — dedicat blues-ului și jazz-ului. B.B. King, Muddy Waters, Eric Clapton, Gary Moore, și artiști contemporani.',
+          'Perfect pentru serile relaxate sau când vrei muzică de calitate fără energia explozivă.',
         ],
       },
       {
-        heading: 'Radio Guerrilla — rock alternativ si spirit critic',
+        heading: 'Radio Guerrilla — rock alternativ și spirit critic',
         paragraphs: [
-          'Radio Guerrilla este o alegere diferita — rock alternativ, indie, dar si emisiuni cu substanta culturala si critica politica. Este postul pentru intelectualii rockeri.',
-          'Playlist-ul include trupe mai putin mainstream: Radiohead, Arctic Monkeys, Tame Impala, dar si productii romanesti alternative.',
+          'Radio Guerrilla este o alegere diferită — rock alternativ, indie, dar și emisiuni cu substanță culturală și critică politică. Este postul pentru intelectualii rockeri.',
+          'Playlist-ul include trupe mai puțin mainstream: Radiohead, Arctic Monkeys, Tame Impala, dar și producții românești alternative.',
         ],
       },
       {
         heading: 'Subgenurile rock — metal, punk, alternative',
         paragraphs: [
-          'Pentru subgenuri specifice (black metal, death metal, punk), radioul romanesc nu are inca posturi dedicate, dar canalele Rock FM Hard Rock si Radio Guerrilla acopera partial aceste nise.',
-          'Pentru continut de nisa, cauta playlist-uri tematice pe Spotify sau podcasturi dedicate.',
+          'Pentru subgenuri specifice (black metal, death metal, punk), radioul românesc nu are încă posturi dedicate, dar canalele Rock FM Hard Rock și Radio Guerrilla acoperă parțial aceste nișe.',
+          'Pentru conținut de nișă, caută playlist-uri tematice pe Spotify sau podcasturi dedicate.',
         ],
       },
       {
-        heading: 'Concerte si evenimente live',
+        heading: 'Concerte și evenimente live',
         paragraphs: [
-          "Rock FM si Radio Guerrilla transmit frecvent concerte live sau inregistrari din festivaluri (Artmania, Rockstadt Extreme Fest, B'estfest). Fii atent la programarea speciala de weekend.",
+          "Rock FM și Radio Guerrilla transmit frecvent concerte live sau înregistrări din festivaluri (Artmania, Rockstadt Extreme Fest, B'estfest). Fii atent la programarea specială de weekend.",
         ],
       },
     ],
     conclusion:
-      'Desi scena rock romaneasca este mai mica decat cea pop, oferta radio este solida in 2026. Rock FM si canalele ei tematice, impreuna cu Radio Guerrilla, acopera aproape tot spectrul. Pentru fanii de rock, streamurile online sunt accesibile gratuit, 24/7.',
+      'Deși scena rock românească este mai mică decât cea pop, oferta radio este solidă în 2026. Rock FM și canalele ei tematice, împreună cu Radio Guerrilla, acoperă aproape tot spectrul. Pentru fanii de rock, streamurile online sunt accesibile gratuit, 24/7.',
     relatedSlugs: ['top-10-radiouri-romania-2026', 'radiouri-pop-romania'],
   },
   {
     slug: 'radio-manele-online-romania',
     genreSlugs: ['manele'],
-    title: 'Radio Manele Online — Unde Asculti Manele in 2026',
+    title: 'Radio Manele Online — Unde Asculți Manele în 2026',
     description:
-      'Lista completa cu posturi de radio manele online din Romania. National FM, FM Radio Manele, Radio 1 Manele si alte statii dedicate. Gratuit, 24/7.',
+      'Lista completă cu posturi de radio manele online din România. Național FM, FM Radio Manele, Radio 1 Manele și alte stații dedicate. Gratuit, 24/7.',
     publishedAt: '2026-03-10',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 6,
     tags: ['manele', 'ghid'],
     intro:
-      'Manele sunt un gen muzical specific Romaniei, cu milioane de ascultatori loiali. In 2026, oferta de radiouri dedicate este ampla, cu posturi atat pentru clasici ai genului cat si pentru productii noi. Iata unde sa asculti manele online.',
+      'Manele sunt un gen muzical specific României, cu milioane de ascultatori loiali. În 2026, oferta de radiouri dedicate este amplă, cu posturi atât pentru clasici ai genului cât și pentru producții noi. Iată unde să asculți manele online.',
     sections: [
       {
-        heading: 'National FM — liderul manele si muzica populara',
+        heading: 'Național FM — liderul manele și muzică populară',
         paragraphs: [
-          'National FM este postul principal cu manele si muzica populara romaneasca. Transmite non-stop cele mai ascultate piese, de la clasicii genului (Florin Salam, Nicolae Guta) la artisti contemporani (Tzanca Uraganul, Jador, Costel Biju).',
-          'Este alegerea numarul unu pentru cei care vor atmosfera de petrecere romaneasca.',
+          'Național FM este postul principal cu manele și muzică populară românească. Transmite non-stop cele mai ascultate piese, de la clasicii genului (Florin Salam, Nicolae Guta) la artiști contemporani (Tzanca Uraganul, Jador, Costel Biju).',
+          'Este alegerea numărul unu pentru cei care vor atmosfera de petrecere românească.',
         ],
       },
       {
         heading: 'FM Radio Manele — dedicat 100% genului',
         paragraphs: [
-          'FM Radio Manele este un post specializat care transmite exclusiv manele. Fara muzica populara, fara pop — doar manele vechi si noi, in toate variatiile.',
-          'Productiile noi ajung rapid in playlist, iar hiturile de la nunti sunt mereu in rotatie.',
+          'FM Radio Manele este un post specializat care transmite exclusiv manele. Fără muzică populară, fără pop — doar manele vechi și noi, în toate variațiile.',
+          'Producțiile noi ajung rapid în playlist, iar hiturile de la nunți sunt mereu în rotație.',
         ],
       },
       {
-        heading: 'Radio Manele Premium — selectie rafinata',
+        heading: 'Radio Manele Premium — selecție rafinată',
         paragraphs: [
-          'Radio Manele Premium selecteaza cele mai bune productii de calitate — manele cu productie audio bine facuta, colaborari de top si piese cu potential de hit.',
+          'Radio Manele Premium selectează cele mai bune producții de calitate — manele cu producție audio bine făcută, colaborări de top și piese cu potențial de hit.',
           'Pentru ascultatori care vor manele, dar cu standard ridicat.',
         ],
       },
       {
         heading: 'Radio 1 Manele, Radio Flo Manele, Radio Tequila Manele',
         paragraphs: [
-          'Aceste posturi ofera alternative cu playlist-uri usor diferite. Radio 1 Manele se concentreaza pe manele clasice, Radio Flo pe productii noi, iar Radio Tequila Manele are un mix echilibrat.',
-          'Poti alterna intre ele pentru diversitate.',
+          'Aceste posturi oferă alternative cu playlist-uri ușor diferite. Radio 1 Manele se concentrează pe manele clasice, Radio Flo pe producții noi, iar Radio Tequila Manele are un mix echilibrat.',
+          'Poți alterna între ele pentru diversitate.',
         ],
       },
       {
         heading: 'Radio Petrecaretzu — pentru petreceri',
         paragraphs: [
-          'Radio Petrecaretzu combina manele cu muzica populara, totul in format "petrecere". Este postul ideal pentru nunti, botezuri sau reuniuni de familie — pur si simplu pornesti si lasi sa curga.',
+          'Radio Petrecaretzu combină manele cu muzică populară, totul în format "petrecere". Este postul ideal pentru nunți, botezuri sau reuniuni de familie — pur și simplu pornești și lași să curgă.',
         ],
       },
       {
-        heading: 'Artistii si hiturile anului 2026',
+        heading: 'Artiștii și hiturile anului 2026',
         paragraphs: [
-          'In 2026, manele continua sa evolueze. Tzanca Uraganul, Jador, Costel Biju si Nicolae Guta raman la top, dar apar generatii noi care aduc influente trap, electronic si pop in manele. Productiile sunt tot mai rafinate din punct de vedere audio.',
-          'Pentru a ramane la curent cu cele mai noi piese, posturile FM Radio Manele si Radio Manele Premium sunt sursele principale.',
+          'În 2026, manele continuă să evolueze. Tzanca Uraganul, Jador, Costel Biju și Nicolae Guta rămân la top, dar apar generații noi care aduc influențe trap, electronic și pop în manele. Producțiile sunt tot mai rafinate din punct de vedere audio.',
+          'Pentru a rămâne la curent cu cele mai noi piese, posturile FM Radio Manele și Radio Manele Premium sunt sursele principale.',
         ],
       },
     ],
     conclusion:
-      'Radioul cu manele in Romania este mai bogat ca niciodata in 2026. Indiferent de preferinta — clasici, productii noi, petrecere, premium — gasesti postul potrivit. Toate sunt disponibile live online, gratuit, pe platforma noastra.',
+      'Radioul cu manele în România este mai bogat ca niciodată în 2026. Indiferent de preferință — clasici, producții noi, petrecere, premium — găsești postul potrivit. Toate sunt disponibile live online, gratuit, pe platforma noastră.',
     relatedSlugs: ['top-10-radiouri-romania-2026', 'emisiuni-radio-romania-populare'],
   },
   {
     slug: 'radio-orase-romania-locala',
-    title: 'Radio pe Orase in Romania — Posturi Locale si Nationale 2026',
+    title: 'Radio pe Orașe în România — Posturi Locale și Naționale 2026',
     description:
-      'Ghid complet radio pe orase din Romania. Radio Cluj, Radio Timisoara, Napoca FM si cum asculti national si local din Bucuresti, Cluj, Iasi, Constanta.',
+      'Ghid complet radio pe orașe din România. Radio Cluj, Radio Timișoara, Napoca FM și cum asculți național și local din București, Cluj, Iași, Constanța.',
     publishedAt: '2026-03-05',
     updatedAt: '2026-04-15',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
-    tags: ['orase', 'local', 'national'],
+    tags: ['orașe', 'local', 'național'],
     intro:
-      'Radioul local joaca un rol important in cultura fiecarui oras romanesc — stirile locale, muzica regionala si personalitatile cunoscute local creeaza o conexiune unica cu audienta. Iata un ghid al posturilor de radio pe orase, atat locale cat si nationale.',
+      'Radioul local joacă un rol important în cultura fiecărui oraș românesc — știrile locale, muzica regională și personalitățile cunoscute local creează o conexiune unică cu audiența. Iată un ghid al posturilor de radio pe orașe, atât locale cât și naționale.',
     sections: [
       {
-        heading: 'Bucuresti — hub-ul national',
+        heading: 'București — hub-ul național',
         paragraphs: [
-          'Bucuresti concentreaza peste 40 de posturi de radio — aproape toate marile retele emit din capitala: Kiss FM, Europa FM, Pro FM, Radio ZU, Magic FM, Digi FM, Rock FM.',
-          'Toate aceste posturi sunt de fapt nationale, dar emit din Bucuresti. Pentru un bucurestean, oferta este quasi-infinita — orice gen muzical, orice format.',
+          'București concentrează peste 40 de posturi de radio — aproape toate marile rețele emit din capitala: Kiss FM, Europa FM, Pro FM, Radio ZU, Magic FM, Digi FM, Rock FM.',
+          'Toate aceste posturi sunt de fapt naționale, dar emit din București. Pentru un bucureștean, oferta este quasi-infinită — orice gen muzical, orice format.',
         ],
       },
       {
         heading: 'Cluj-Napoca — centrul media al Transilvaniei',
         paragraphs: [
-          'Cluj-Napoca este al doilea hub media al Romaniei. **Radio Cluj** (post public regional SRR) transmite stiri locale, muzica populara transilvaneana si emisiuni culturale. **Napoca FM** ofera pop si dance pentru tinerii clujeni. **EBS Radio** este o alternativa pop.',
-          'Pe langa posturile locale, toate retelele nationale sunt disponibile online.',
+          'Cluj-Napoca este al doilea hub media al României. **Radio Cluj** (post public regional SRR) transmite știri locale, muzică populară transilvăneană și emisiuni culturale. **Napoca FM** oferă pop și dance pentru tinerii clujeni. **EBS Radio** este o alternativă pop.',
+          'Pe lângă posturile locale, toate rețelele naționale sunt disponibile online.',
         ],
       },
       {
-        heading: 'Timisoara — vocea Banatului',
+        heading: 'Timișoara — vocea Banatului',
         paragraphs: [
-          '**Radio Timisoara** (post public regional SRR) este principalul post local, cu accent pe stiri din Banat si muzica populara banateana. Pentru timisoreni, este sursa principala de informatie locala.',
-          'Posturile nationale comerciale acopera restul nevoilor.',
+          '**Radio Timișoara** (post public regional SRR) este principalul post local, cu accent pe știri din Banat și muzică populară bănățeană. Pentru timișoreni, este sursa principală de informație locală.',
+          'Posturile naționale comerciale acoperă restul nevoilor.',
         ],
       },
       {
-        heading: 'Iasi, Constanta, Brasov si alte orase',
+        heading: 'Iași, Constanța, Brașov și alte orașe',
         paragraphs: [
-          'Aceste orase au acces online la toate retelele nationale, dar nu au posturi locale puternice in DB-ul nostru. Radio Iasi si Radio Constanta exista ca posturi publice regionale SRR si pot fi accesate prin streamurile SRR oficiale.',
-          'Pentru ascultatorii din aceste orase, radiourile nationale (Kiss FM, Europa FM, Pro FM, Radio ZU) acopera majoritatea nevoilor muzicale.',
+          'Aceste orașe au acces online la toate rețelele naționale, dar nu au posturi locale puternice în DB-ul nostru. Radio Iași și Radio Constanța există ca posturi publice regionale SRR și pot fi accesate prin streamurile SRR oficiale.',
+          'Pentru ascultatorii din aceste orașe, radiourile naționale (Kiss FM, Europa FM, Pro FM, Radio ZU) acoperă majoritatea nevoilor muzicale.',
         ],
       },
       {
-        heading: 'Avantajul streamingului — acces fara granite',
+        heading: 'Avantajul streamingului — acces fără granițe',
         paragraphs: [
-          'Streaming-ul online elimina limitarile geografice ale FM-ului. Daca traiesti in Constanta, dar vrei sa asculti Radio Cluj, poti. Daca esti in Iasi si vrei National FM, poti. Streamurile nu au restrictii teritoriale.',
-          'Pentru romanii din diaspora, este singura cale de a ramane conectati cu posturile de acasa.',
+          'Streaming-ul online elimină limitările geografice ale FM-ului. Dacă trăiești în Constanța, dar vrei să asculți Radio Cluj, poți. Dacă ești în Iași și vrei Național FM, poți. Streamurile nu au restricții teritoriale.',
+          'Pentru românii din diaspora, este singura cale de a rămâne conectați cu posturile de acasă.',
         ],
       },
       {
-        heading: 'Cum alegi intre local si national',
+        heading: 'Cum alegi între local și național',
         paragraphs: [
-          '**Alege local** daca vrei stiri specifice orasului tau, meteo local, trafic local, evenimente culturale locale.',
-          '**Alege national** daca vrei cea mai buna productie muzicala, cele mai populare emisiuni, cele mai noi hituri si stiri de importanta nationala.',
-          'Ideal: alterneaza. Dimineata radio local pentru stiri de trafic si meteo, restul zilei national pentru muzica.',
+          '**Alege local** dacă vrei știri specifice orașului tău, meteo local, trafic local, evenimente culturale locale.',
+          '**Alege național** dacă vrei cea mai bună producție muzicală, cele mai populare emisiuni, cele mai noi hituri și știri de importanță națională.',
+          'Ideal: alternează. Dimineața radio local pentru știri de trafic și meteo, restul zilei național pentru muzică.',
         ],
       },
     ],
     conclusion:
-      'Romania are in 2026 o oferta radio diversa, cu retele nationale puternice si posturi regionale de traditie. Platforma noastra iti ofera acces la toate — national si local, din orice oras. Exploreaza hub-urile pe orase din meniu pentru a descoperi ce este disponibil in zona ta.',
+      'România are în 2026 o ofertă radio diversă, cu rețele naționale puternice și posturi regionale de tradiție. Platforma noastră îți oferă acces la toate — național și local, din orice oraș. Explorează hub-urile pe orașe din meniu pentru a descoperi ce este disponibil în zona ta.',
     relatedSlugs: ['top-10-radiouri-romania-2026', 'emisiuni-radio-romania-populare'],
   },
   {
     slug: 'cele-mai-ascultate-melodii-radio-romania',
-    title: 'Cele Mai Ascultate Melodii si Artisti la Radio in Romania',
+    title: 'Cele Mai Ascultate Melodii și Artiști la Radio în România',
     description:
-      'Ce melodii si artisti domina radioul din Romania in 2026 — de la INNA, Smiley si Carla’s Dreams la Dua Lipa si The Weeknd. Cum functioneaza Airplay 100 si Media Forest.',
+      'Ce melodii și artiști domină radioul din România în 2026 — de la INNA, Smiley și Carla’s Dreams la Dua Lipa și The Weeknd. Cum funcționează Airplay 100 și Media Forest.',
     publishedAt: '2026-06-26',
     updatedAt: '2026-06-26',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
     tags: ['melodii', 'airplay', 'top'],
     intro:
-      'La radio in Romania domina un mix consistent de pop romanesc si international, cu artisti precum INNA, Smiley, Carla’s Dreams, The Motans, Delia si Antonia alaturi de nume globale ca Dua Lipa, The Weeknd, Coldplay si Ed Sheeran. Aceste piese se afla constant printre cele mai difuzate, conform clasamentului oficial Airplay 100, monitorizat de Media Forest. In articolul de fata explicam ce melodii se asculta la radio in Romania si de ce ajung ele in rotatie.',
+      'La radio în România domină un mix consistent de pop românesc și internațional, cu artiști precum INNA, Smiley, Carla’s Dreams, The Motans, Delia și Antonia alături de nume globale ca Dua Lipa, The Weeknd, Coldplay și Ed Sheeran. Aceste piese se află constant printre cele mai difuzate, conform clasamentului oficial Airplay 100, monitorizat de Media Forest. În articolul de față explicăm ce melodii se ascultă la radio în România și de ce ajung ele în rotație.',
     sections: [
       {
-        heading: 'Ce este Airplay 100 si cum ajunge o piesa la radio',
+        heading: 'Ce este Airplay 100 și cum ajunge o piesă la radio',
         paragraphs: [
-          'Airplay 100 este clasamentul oficial al difuzarilor radio din Romania, construit pe baza monitorizarii efectuate de Media Forest. Practic, un sistem urmareste automat ce piese sunt difuzate de zeci de posturi nationale si cat de des, iar din aceste date rezulta un top saptamanal al celor mai cantate melodii.',
-          'Spre deosebire de un top de vanzari sau de streaming, Airplay 100 reflecta strict prezenta la radio. O piesa urca atunci cand este preluata de cat mai multe posturi si rotita frecvent in playlist, nu neaparat cand este cea mai populara pe platformele on-demand.',
-          'Din acest motiv, clasamentul ofera o imagine fidela a ceea ce auzi efectiv cand deschizi radioul — fie ca asculti la FM, fie online.',
+          'Airplay 100 este clasamentul oficial al difuzărilor radio din România, construit pe baza monitorizării efectuate de Media Forest. Practic, un sistem urmărește automat ce piese sunt difuzate de zeci de posturi naționale și cât de des, iar din aceste date rezultă un top săptămânal al celor mai cântate melodii.',
+          'Spre deosebire de un top de vânzări sau de streaming, Airplay 100 reflectă strict prezența la radio. O piesă urcă atunci când este preluată de cât mai multe posturi și rotită frecvent în playlist, nu neapărat când este cea mai populară pe platformele on-demand.',
+          'Din acest motiv, clasamentul oferă o imagine fidelă a ceea ce auzi efectiv când deschizi radioul — fie că asculți la FM, fie online.',
         ],
       },
       {
-        heading: 'Artistii romani care domina airplay-ul',
+        heading: 'Artiștii români care domină airplay-ul',
         paragraphs: [
-          'Pe scena romaneasca, cateva nume revin constant printre cele mai difuzate. INNA ramane una dintre cele mai prezente artiste la radio, cu un format dance-pop care se preteaza perfect rotatiei. Smiley, Delia si Antonia sunt de ani buni piloni ai playlist-urilor pop, cu hituri care prind imediat la public.',
-          'Carla’s Dreams si The Motans aduc o sonoritate mai melancolica si versuri puternice, dar la fel de radio-friendly. Andra, Alexandra Stan, Minelli si Irina Rimes completeaza acest nucleu de artisti romani pe care ii auzi frecvent indiferent de postul ales.',
-          'Ce au in comun? Productii curate, refrene memorabile si o estetica pop adaptata exact la ce cauta posturile comerciale.',
+          'Pe scena românească, câteva nume revin constant printre cele mai difuzate. INNA rămâne una dintre cele mai prezente artiste la radio, cu un format dance-pop care se pretează perfect rotației. Smiley, Delia și Antonia sunt de ani buni piloni ai playlist-urilor pop, cu hituri care prind imediat la public.',
+          'Carla’s Dreams și The Motans aduc o sonoritate mai melancolică și versuri puternice, dar la fel de radio-friendly. Andra, Alexandra Stan, Minelli și Irina Rimes completează acest nucleu de artiști români pe care îi auzi frecvent indiferent de postul ales.',
+          'Ce au în comun? Producții curate, refrene memorabile și o estetică pop adaptată exact la ce caută posturile comerciale.',
         ],
       },
       {
-        heading: 'Hiturile internationale prezente pe radioul romanesc',
+        heading: 'Hiturile internaționale prezente pe radioul românesc',
         paragraphs: [
-          'Radioul din Romania ramane puternic conectat la scena pop internationala. Printre cele mai difuzate nume globale se afla Dua Lipa, The Weeknd, Coldplay, Ed Sheeran, Harry Styles, Taylor Swift si Imagine Dragons — artisti care apar in playlist-uri aproape pe orice post pop sau pop-dance.',
-          'Posturi precum Kiss FM, Pro FM sau Virgin Radio Romania construiesc o buna parte din rotatie in jurul acestor productii internationale, completate de lansari noi pe care le testeaza rapid in eter.',
-          'Aceasta deschidere catre hiturile globale face ca ascultatorul roman sa auda la radio practic aceleasi piese care domina si topurile internationale.',
+          'Radioul din România rămâne puternic conectat la scena pop internațională. Printre cele mai difuzate nume globale se află Dua Lipa, The Weeknd, Coldplay, Ed Sheeran, Harry Styles, Taylor Swift și Imagine Dragons — artiști care apar în playlist-uri aproape pe orice post pop sau pop-dance.',
+          'Posturi precum Kiss FM, Pro FM sau Virgin Radio România construiesc o bună parte din rotație în jurul acestor producții internaționale, completate de lansări noi pe care le testează rapid în eter.',
+          'Această deschidere către hiturile globale face ca ascultătorul român să audă la radio practic aceleași piese care domină și topurile internaționale.',
         ],
       },
       {
-        heading: 'Manelele si muzica populara — un airplay aparte',
+        heading: 'Manelele și muzica populară — un airplay aparte',
         paragraphs: [
-          'In afara segmentului pop-dance, manelele si muzica populara au propriul ecosistem de difuzare. Posturi specializate, precum National FM, transmit non-stop cele mai ascultate piese din aceste genuri, iar cererea publicului ramane uriasa.',
-          'Aceste melodii nu domina neaparat clasamentul Airplay 100 general, fiindca circula mai mult pe posturi dedicate si pe platforme video, insa la nivel de audienta reala sunt printre cele mai consumate productii muzicale din Romania.',
+          'În afara segmentului pop-dance, manelele și muzica populară au propriul ecosistem de difuzare. Posturi specializate, precum Național FM, transmit non-stop cele mai ascultate piese din aceste genuri, iar cererea publicului rămâne uriașă.',
+          'Aceste melodii nu domină neapărat clasamentul Airplay 100 general, fiindcă circulă mai mult pe posturi dedicate și pe platforme video, însă la nivel de audiență reală sunt printre cele mai consumate producții muzicale din România.',
         ],
       },
       {
-        heading: 'Crossover-urile dance si electronica',
+        heading: 'Crossover-urile dance și electronică',
         paragraphs: [
-          'Un fenomen constant la radioul romanesc este crossover-ul dintre dance, electronica si pop. Multe dintre cele mai difuzate piese sunt, de fapt, colaborari intre vocalisti pop si producatori de muzica electronica, gandite din start pentru club si pentru rotatie radio.',
-          'Artisti ca INNA, Alexandra Stan sau Minelli au construit cariere intregi pe acest format, iar productiile lor functioneaza la fel de bine in playlist-ul de zi al unui post comercial ca si in mixurile de weekend.',
-          'Acest tip de sound, energic si usor de recunoscut, explica de ce dance-pop-ul ramane coloana vertebrala a multor posturi din Romania.',
+          'Un fenomen constant la radioul românesc este crossover-ul dintre dance, electronică și pop. Multe dintre cele mai difuzate piese sunt, de fapt, colaborări între vocaliști pop și producători de muzică electronică, gândite din start pentru club și pentru rotație radio.',
+          'Artiști ca INNA, Alexandra Stan sau Minelli au construit cariere întregi pe acest format, iar producțiile lor funcționează la fel de bine în playlist-ul de zi al unui post comercial ca și în mixurile de weekend.',
+          'Acest tip de sound, energic și ușor de recunoscut, explică de ce dance-pop-ul rămâne coloana vertebrală a multor posturi din România.',
         ],
       },
       {
         heading: 'Cum sunt alese piesele din playlist',
         paragraphs: [
-          'Playlist-urile radio nu se construiesc la intamplare. Editorii muzicali aleg piesele in functie de profilul postului, de feedbackul publicului si de performanta in topuri precum Airplay 100. O melodie noua intra de obicei intr-o rotatie redusa si, daca prinde, urca treptat catre rotatia grea.',
-          'Conceptul de rotatie este esential: cele mai difuzate piese revin la cateva ore, tocmai pentru a se fixa in mintea ascultatorului. De aceea ai senzatia ca anumite hituri sunt peste tot intr-o anumita perioada.',
-          'Monitorizarea Media Forest ofera posturilor si caselor de discuri o radiografie clara a acestui proces si influenteaza deciziile de promovare a pieselor.',
+          'Playlist-urile radio nu se construiesc la întâmplare. Editorii muzicali aleg piesele în funcție de profilul postului, de feedbackul publicului și de performanța în topuri precum Airplay 100. O melodie nouă intră de obicei într-o rotație redusă și, dacă prinde, urcă treptat către rotația grea.',
+          'Conceptul de rotație este esențial: cele mai difuzate piese revin la câteva ore, tocmai pentru a se fixa în mintea ascultatorului. De aceea ai senzația că anumite hituri sunt peste tot într-o anumită perioadă.',
+          'Monitorizarea Media Forest oferă posturilor și caselor de discuri o radiografie clară a acestui proces și influențează deciziile de promovare a pieselor.',
         ],
       },
       {
-        heading: 'De ce se schimba topul, dar nucleul ramane',
+        heading: 'De ce se schimbă topul, dar nucleul rămâne',
         paragraphs: [
-          'Clasamentul de airplay se schimba de la o saptamana la alta, pe masura ce apar lansari noi si altele ies din rotatie. Cu toate acestea, exista un nucleu de artisti care raman an de an printre cele mai difuzate nume, fiindca au un public fidel si un sound compatibil cu radioul comercial.',
-          'Asa se face ca, dincolo de hitul momentului, vei auzi mereu artisti precum INNA, Smiley, The Weeknd sau Dua Lipa — repere stabile ale peisajului radiofonic romanesc.',
+          'Clasamentul de airplay se schimbă de la o săptămână la alta, pe măsură ce apar lansări noi și altele ies din rotație. Cu toate acestea, există un nucleu de artiști care rămân an de an printre cele mai difuzate nume, fiindcă au un public fidel și un sound compatibil cu radioul comercial.',
+          'Așa se face că, dincolo de hitul momentului, vei auzi mereu artiști precum INNA, Smiley, The Weeknd sau Dua Lipa — repere stabile ale peisajului radiofonic românesc.',
         ],
       },
       {
-        heading: 'Cum asculti aceste melodii pe platforma',
+        heading: 'Cum asculți aceste melodii pe platforma',
         paragraphs: [
-          'Cel mai simplu mod de a auzi piesele care domina radioul este sa asculti direct posturile care le difuzeaza. Pe platforma noastra gasesti principalele posturi pop, pop-dance si specializate din Romania, fiecare cu propriul playlist actualizat permanent.',
-          'Deschizi postul dorit, apesi play si asculti live exact ce se difuzeaza in acel moment in eter — inclusiv hiturile aflate in rotatia grea. Poti compara usor mai multe posturi pentru a gasi cel care reda cel mai des artistii tai preferati.',
+          'Cel mai simplu mod de a auzi piesele care domină radioul este să asculți direct posturile care le difuzează. Pe platforma noastră găsești principalele posturi pop, pop-dance și specializate din România, fiecare cu propriul playlist actualizat permanent.',
+          'Deschizi postul dorit, apeși play și asculți live exact ce se difuzează în acel moment în eter — inclusiv hiturile aflate în rotația grea. Poți compara ușor mai multe posturi pentru a găsi cel care redă cel mai des artiștii tăi preferați.',
         ],
       },
     ],
     conclusion:
-      'Cele mai ascultate melodii la radio in Romania raman un echilibru intre pop-ul romanesc semnat de INNA, Smiley, Carla’s Dreams sau Delia si hiturile internationale ale unor Dua Lipa, The Weeknd ori Coldplay, totul reflectat in clasamentul Airplay 100 monitorizat de Media Forest. Toate posturile care difuzeaza aceste piese sunt disponibile pe platforma noastra, live si gratuit, pe orice dispozitiv.',
+      'Cele mai ascultate melodii la radio în România rămân un echilibru între pop-ul românesc semnat de INNA, Smiley, Carla’s Dreams sau Delia și hiturile internaționale ale unor Dua Lipa, The Weeknd ori Coldplay, totul reflectat în clasamentul Airplay 100 monitorizat de Media Forest. Toate posturile care difuzează aceste piese sunt disponibile pe platforma noastră, live și gratuit, pe orice dispozitiv.',
     relatedSlugs: [
       'top-10-radiouri-romania-2026',
       'radiouri-pop-romania',
@@ -802,69 +803,69 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'radio-dance-electronica-online',
     genreSlugs: ['dance'],
-    title: 'Radio Dance si Electronica Online in Romania: Ghid Complet',
+    title: 'Radio Dance și Electronică Online în România: Ghid Complet',
     description:
-      'Ghid complet al posturilor de radio dance si electronica din Romania. Kiss FM, Dance FM, Deep House Radio, DJ Radio si alte statii cu house, techno si EDM, toate live online.',
+      'Ghid complet al posturilor de radio dance și electronică din România. Kiss FM, Dance FM, Deep House Radio, DJ Radio și alte stații cu house, techno și EDM, toate live online.',
     publishedAt: '2026-06-26',
     updatedAt: '2026-06-26',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
-    tags: ['dance', 'electronica', 'ghid'],
+    tags: ['dance', 'electronică', 'ghid'],
     intro:
-      'In Romania poti asculta radio dance si electronica online prin posturi precum Kiss FM, Pro FM, Radio ZU si Virgin Radio pentru pop-dance mainstream, Dance FM pentru dance dedicat, Deep House Radio si Radio Boom House Music pentru house, plus DJ Radio Romania si Club Radio pentru seturi de club. Toate transmit live si gratuit, acoperind un spectru larg de la EDM comercial pana la deep house si techno underground.',
+      'În România poți asculta radio dance și electronică online prin posturi precum Kiss FM, Pro FM, Radio ZU și Virgin Radio pentru pop-dance mainstream, Dance FM pentru dance dedicat, Deep House Radio și Radio Boom House Music pentru house, plus DJ Radio România și Club Radio pentru seturi de club. Toate transmit live și gratuit, acoperind un spectru larg de la EDM comercial până la deep house și techno underground.',
     sections: [
       {
-        heading: 'Ce defineste un radio dance si electronica',
+        heading: 'Ce definește un radio dance și electronică',
         paragraphs: [
-          'Radioul dance si electronica se distinge prin muzica construita pe ritmuri programate, sintetizatoare si productie de studio, nu pe instrumente live. Genul acopera o paleta larga: house, deep house, techno, EDM, trance si muzica de club, fiecare cu tempo si atmosfera proprie.',
-          'Spre deosebire de un post generalist, statiile orientate pe dance pun accent pe energie continua si pe tranzitii fluide intre piese, adesea sub forma de mixuri DJ. Acest format mentine un puls constant, ideal pentru momentele in care vrei un fundal ritmat fara pauze lungi de vorbire.',
+          'Radioul dance și electronică se distinge prin muzică construită pe ritmuri programate, sintetizatoare și producție de studio, nu pe instrumente live. Genul acoperă o paletă largă: house, deep house, techno, EDM, trance și muzică de club, fiecare cu tempo și atmosferă proprie.',
+          'Spre deosebire de un post generalist, stațiile orientate pe dance pun accent pe energie continuă și pe tranziții fluide între piese, adesea sub formă de mixuri DJ. Acest format menține un puls constant, ideal pentru momentele în care vrei un fundal ritmat fără pauze lungi de vorbire.',
         ],
       },
       {
-        heading: 'Pop-dance mainstream: Kiss FM, Pro FM, Radio ZU si Virgin',
+        heading: 'Pop-dance mainstream: Kiss FM, Pro FM, Radio ZU și Virgin',
         paragraphs: [
-          'Pentru cei care vor hituri dance accesibile, marile retele comerciale sunt punctul de plecare. Kiss FM, pe 96.1 FM in Bucuresti, este reperul pop-dance al Romaniei, cu playlist orientat pe topuri internationale si mixuri DJ in weekend. Pro FM, pe 102.8 FM, urmeaza aceeasi directie energica, alternand pop international cu artisti romani.',
-          'Radio ZU, pe 89.0 FM, completeaza segmentul cu un mix pop-dance dinamic si emisiuni matinale cunoscute, iar Virgin Radio Romania, pe 99.9 FM, aduce o selectie pop internationala cu inflexiuni dance. Aceste patru posturi sunt cele mai potrivite daca preferi piese recognoscibile, nu electronica de nisa.',
+          'Pentru cei care vor hituri dance accesibile, marile rețele comerciale sunt punctul de plecare. Kiss FM, pe 96.1 FM în București, este reperul pop-dance al României, cu playlist orientat pe topuri internaționale și mixuri DJ în weekend. Pro FM, pe 102.8 FM, urmează aceeași direcție energică, alternând pop internațional cu artiști români.',
+          'Radio ZU, pe 89.0 FM, completează segmentul cu un mix pop-dance dinamic și emisiuni matinale cunoscute, iar Virgin Radio România, pe 99.9 FM, aduce o selecție pop internațională cu inflexiuni dance. Aceste patru posturi sunt cele mai potrivite dacă preferi piese recognoscibile, nu electronică de nișă.',
         ],
       },
       {
-        heading: 'Statii dedicate exclusiv genului dance',
+        heading: 'Stații dedicate exclusiv genului dance',
         paragraphs: [
-          'Cand vrei dance non-stop, fara compromisuri de format, posturile specializate sunt alegerea naturala. Dance FM, pe 89.5 FM in Bucuresti, este postul dedicat dance din Romania, cu un flux continuu de hituri de ringul de dans si productii electronice actuale.',
-          'Magic Party Mix merge pe aceeasi linie festiva, cu o selectie party si dance gandita pentru atmosfera de petrecere. Aceste statii renunta la diversitatea generalista in favoarea unei singure directii clare, ceea ce le face usor de pus pe fundal pentru ore intregi.',
+          'Când vrei dance non-stop, fără compromisuri de format, posturile specializate sunt alegerea naturală. Dance FM, pe 89.5 FM în București, este postul dedicat dance din România, cu un flux continuu de hituri de ringul de dans și producții electronice actuale.',
+          'Magic Party Mix merge pe aceeași linie festivă, cu o selecție party și dance gândită pentru atmosfera de petrecere. Aceste stații renunță la diversitatea generalistă în favoarea unei singure direcții clare, ceea ce le face ușor de pus pe fundal pentru ore întregi.',
         ],
       },
       {
-        heading: 'House si deep house: pentru sunetul cald al cluburilor',
+        heading: 'House și deep house: pentru sunetul cald al cluburilor',
         paragraphs: [
-          'House-ul este coloana vertebrala a culturii de club, iar in Romania ai posturi care i se dedica integral. Deep House Radio se concentreaza pe deep house, sub-genul mai cald si mai atmosferic, cu linii de bas rotunde si voci filtrate, potrivit pentru ascultare relaxata sau seri tarzii.',
-          'Radio Boom House Music acopera house-ul in forma sa mai larga, de la nuante clasice pana la productii moderne de dancefloor. Daca iti place groove-ul constant de patru pe masura, fara excesele EDM-ului comercial, aceste doua statii ofera exact acel echilibru.',
+          'House-ul este coloana vertebrală a culturii de club, iar în România ai posturi care i se dedică integral. Deep House Radio se concentrează pe deep house, sub-genul mai cald și mai atmosferic, cu linii de bas rotunde și voci filtrate, potrivit pentru ascultare relaxată sau seri târzii.',
+          'Radio Boom House Music acoperă house-ul în forma sa mai largă, de la nuanțe clasice până la producții moderne de dancefloor. Dacă îți place groove-ul constant de patru pe măsură, fără excesele EDM-ului comercial, aceste două stații oferă exact acel echilibru.',
         ],
       },
       {
-        heading: 'Formate DJ si club: seturi mixate non-stop',
+        heading: 'Formate DJ și club: seturi mixate non-stop',
         paragraphs: [
-          'Pentru experienta cea mai apropiata de un club real, formatele bazate pe seturi DJ fac diferenta. DJ Radio Romania difuzeaza mixuri continue, in care piesele se leaga una de alta asa cum ar face-o un DJ live, eliminand pauzele dintre melodii.',
-          'Club Radio pune accent pe muzica de club in toata diversitatea ei, de la house si EDM pana la accente de techno. Acestor formate li se adauga posturi precum One FM, ProB Radio, Radio Hot Style si Napoca FM din Cluj-Napoca, care presara dance si electronica intr-o programare mai variata, utile cand vrei ritm fara sa stai exclusiv pe un singur sub-gen.',
+          'Pentru experiența cea mai apropiată de un club real, formatele bazate pe seturi DJ fac diferența. DJ Radio România difuzează mixuri continue, în care piesele se leagă una de alta așa cum ar face-o un DJ live, eliminând pauzele dintre melodii.',
+          'Club Radio pune accent pe muzica de club în toată diversitatea ei, de la house și EDM până la accente de techno. Acestor formate li se adaugă posturi precum One FM, ProB Radio, Radio Hot Style și Napoca FM din Cluj-Napoca, care presară dance și electronică într-o programare mai variată, utile când vrei ritm fără să stai exclusiv pe un singur sub-gen.',
         ],
       },
       {
-        heading: 'Cand sa asculti: workout, petrecere sau concentrare',
+        heading: 'Când să asculți: workout, petrecere sau concentrare',
         paragraphs: [
-          'Alegerea postului tine mult de context. La sala sau in timpul alergarii, tempo-ul ridicat al EDM-ului si al dance-ului mainstream de pe Kiss FM, Dance FM sau Magic Party Mix sustine ritmul efortului si mentine motivatia.',
-          'Pentru o petrecere acasa, formatele DJ de pe DJ Radio Romania si Club Radio creeaza o atmosfera continua, fara momente moarte. In schimb, daca lucrezi sau vrei un fundal discret, deep house-ul de pe Deep House Radio ofera energie ritmata, dar suficient de uniforma incat sa nu distraga atentia.',
+          'Alegerea postului ține mult de context. La sală sau în timpul alergării, tempo-ul ridicat al EDM-ului și al dance-ului mainstream de pe Kiss FM, Dance FM sau Magic Party Mix susține ritmul efortului și menține motivația.',
+          'Pentru o petrecere acasă, formatele DJ de pe DJ Radio România și Club Radio creează o atmosferă continuă, fără momente moarte. În schimb, dacă lucrezi sau vrei un fundal discret, deep house-ul de pe Deep House Radio oferă energie ritmată, dar suficient de uniformă încât să nu distragă atenția.',
         ],
       },
       {
-        heading: 'Cum asculti gratuit online',
+        heading: 'Cum asculți gratuit online',
         paragraphs: [
-          'Toate aceste posturi pot fi ascultate direct din browser, fara aplicatii suplimentare si fara cost. E suficient sa deschizi pagina statiei pe RadioVibe si sa apesi play; streamul porneste in cateva secunde, indiferent daca esti pe laptop sau pe telefon.',
-          'Avantajul fata de radioul FM clasic este ca nu depinzi de acoperirea unei frecvente locale. Poti asculta Dance FM sau Napoca FM de oriunde din tara sau din strainatate, atata timp cat ai conexiune la internet.',
+          'Toate aceste posturi pot fi ascultate direct din browser, fără aplicații suplimentare și fără cost. E suficient să deschizi pagina stației pe RadioVibe și să apeși play; streamul pornește în câteva secunde, indiferent dacă ești pe laptop sau pe telefon.',
+          'Avantajul față de radioul FM clasic este că nu depinzi de acoperirea unei frecvențe locale. Poți asculta Dance FM sau Napoca FM de oriunde din țară sau din străinătate, atâta timp cât ai conexiune la internet.',
         ],
       },
     ],
     conclusion:
-      'De la pop-dance comercial pana la deep house si seturi de club, scena radio dance si electronica din Romania ofera o varietate care acopera orice moment al zilei. Toate posturile mentionate aici, de la Kiss FM si Dance FM la Deep House Radio si DJ Radio Romania, sunt disponibile live si gratuit pe platforma, gata sa fie ascultate cu un singur click.',
+      'De la pop-dance comercial până la deep house și seturi de club, scena radio dance și electronică din România oferă o varietate care acoperă orice moment al zilei. Toate posturile menționate aici, de la Kiss FM și Dance FM la Deep House Radio și DJ Radio România, sunt disponibile live și gratuit pe platforma, gata să fie ascultate cu un singur click.',
     relatedSlugs: [
       'top-10-radiouri-romania-2026',
       'radiouri-pop-romania',
@@ -874,89 +875,90 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'radio-stiri-online-romania',
     genreSlugs: ['stiri'],
-    title: 'Radio Stiri Online in Romania: Ghidul Posturilor de Informatii',
+    title: 'Radio Știri Online în România: Ghidul Posturilor de Informații',
     description:
-      'Ghid complet al posturilor de radio cu stiri din Romania. Digi FM, Radio Romania Actualitati, Realitatea FM, RFI Romania si alte statii de informatii, toate live online si gratuit.',
+      'Ghid complet al posturilor de radio cu știri din România. Digi FM, Radio România Actualități, Realitatea FM, RFI România și alte stații de informații, toate live online și gratuit.',
     publishedAt: '2026-06-26',
     updatedAt: '2026-06-26',
     author: 'Echipa RadioVibe',
     readingMinutes: 7,
-    tags: ['stiri', 'informatii', 'ghid'],
+    tags: ['știri', 'informații', 'ghid'],
     intro:
-      'Cele mai importante posturi de radio cu stiri din Romania sunt Digi FM, Radio Romania Actualitati, Realitatea FM, Digi24 FM si RFI Romania, completate de statiile publice regionale Radio Cluj si Radio Timisoara. Acestea ofera buletine informative la fiecare ora sau la fiecare sfert de ora, analize, dezbateri si stiri locale, fiind alegerea ascultatorilor care vor sa ramana conectati la actualitate pe tot parcursul zilei.',
+      'Cele mai importante posturi de radio cu știri din România sunt Digi FM, Radio România Actualități, Realitatea FM, Digi24 FM și RFI România, completate de stațiile publice regionale Radio Cluj și Radio Timișoara. Acestea oferă buletine informative la fiecare oră sau la fiecare sfert de oră, analize, dezbateri și știri locale, fiind alegerea ascultatorilor care vor să rămână conectați la actualitate pe tot parcursul zilei.',
     sections: [
       {
-        heading: 'Radio cu stiri vs radio de muzica',
+        heading: 'Radio cu știri vs radio de muzică',
         paragraphs: [
-          'Diferenta fundamentala dintre un post de stiri si unul muzical este structura programului. In timp ce posturile pop sau dance ofera playlisturi continue intrerupte ocazional de un buletin scurt, radiourile de informatii pun textul vorbit in centru: buletine, reportaje, interviuri, analize si dezbateri ocupa cea mai mare parte a grilei.',
-          'Acest format, cunoscut international ca news/talk, atrage un public matur care valorizeaza informatia completa si contextul. Muzica, atunci cand exista, joaca un rol secundar, de legatura intre rubricile vorbite.',
+          'Diferența fundamentală dintre un post de știri și unul muzical este structura programului. În timp ce posturile pop sau dance oferă playlisturi continue întrerupte ocazional de un buletin scurt, radiourile de informații pun textul vorbit în centru: buletine, reportaje, interviuri, analize și dezbateri ocupă cea mai mare parte a grilei.',
+          'Acest format, cunoscut internațional ca news/talk, atrage un public matur care valorizează informația completă și contextul. Muzica, atunci când există, joacă un rol secundar, de legătură între rubricile vorbite.',
         ],
       },
       {
-        heading: 'Liderii informatiei: Digi FM si Radio Romania Actualitati',
+        heading: 'Liderii informației: Digi FM și Radio România Actualități',
         paragraphs: [
-          'Digi FM, parte din grupul Digi, emite pe 97.1 FM in Bucuresti si propune un format echilibrat: stiri la fiecare sfert de ora, cu muzica pop light intre buletine. Este alegerea celor care vor sa fie mereu la curent fara a renunta complet la o sonoritate placuta de fundal.',
-          'Radio Romania Actualitati, pe 105.1 FM, este postul public national cu cea mai mare credibilitate informativa. Ofera stiri la fiecare ora, analize, emisiuni culturale si dezbateri, fiind un reper pentru jurnalismul de serviciu public din Romania. Cele doua posturi reprezinta cele mai populare optiuni pentru ascultatorii de stiri.',
+          'Digi FM, parte din grupul Digi, emite pe 97.1 FM în București și propune un format echilibrat: știri la fiecare sfert de oră, cu muzică pop light între buletine. Este alegerea celor care vor să fie mereu la curent fără a renunța complet la o sonoritate plăcută de fundal.',
+          'Radio România Actualități, pe 105.1 FM, este postul public național cu cea mai mare credibilitate informativă. Oferă știri la fiecare oră, analize, emisiuni culturale și dezbateri, fiind un reper pentru jurnalismul de serviciu public din România. Cele două posturi reprezintă cele mai populare opțiuni pentru ascultatorii de știri.',
         ],
       },
       {
-        heading: 'Stiri comerciale: Realitatea FM si Digi24 FM',
+        heading: 'Știri comerciale: Realitatea FM și Digi24 FM',
         paragraphs: [
-          'Realitatea FM, pe 95.6 FM, mizeaza pe combinatia de stiri si dezbateri, cu un ton dinamic si emisiuni dedicate temelor de actualitate. Postul atrage ascultatori interesati de comentariul politic si de discutiile in direct pe subiectele zilei.',
-          'Digi24 FM aduce in radio fluxul informativ al grupului Digi, asociat brandului de stiri cunoscut din televiziune. Pentru cei obisnuiti cu acoperirea Digi24, varianta radio ofera aceeasi linie editoriala intr-un format audio, ideal pentru momentele cand ecranul nu este la indemana.',
+          'Realitatea FM, pe 95.6 FM, mizează pe combinația de știri și dezbateri, cu un ton dinamic și emisiuni dedicate temelor de actualitate. Postul atrage ascultatori interesați de comentariul politic și de discuțiile în direct pe subiectele zilei.',
+          'Digi24 FM aduce în radio fluxul informativ al grupului Digi, asociat brandului de știri cunoscut din televiziune. Pentru cei obișnuiți cu acoperirea Digi24, varianta radio oferă aceeași linie editorială într-un format audio, ideal pentru momentele când ecranul nu este la îndemână.',
         ],
       },
       {
-        heading: 'Perspectiva internationala: RFI Romania',
+        heading: 'Perspectiva internațională: RFI România',
         paragraphs: [
-          'RFI Romania, pe 93.5 FM, este postul franco-roman care imbina stirile internationale cu cele interne. Provenind din reteaua Radio France Internationale, RFI aduce o perspectiva externa asupra evenimentelor si o acoperire solida a actualitatii din Franta, Europa si restul lumii.',
-          'Pentru ascultatorii care vor sa inteleaga contextul global al stirilor romanesti, RFI Romania este o sursa pretioasa, completand informatia locala cu analize si corespondente din strainatate.',
+          'RFI România, pe 93.5 FM, este postul franco-român care îmbină știrile internaționale cu cele interne. Provenind din rețeaua Radio France Internationale, RFI aduce o perspectivă externă asupra evenimentelor și o acoperire solidă a actualității din Franța, Europa și restul lumii.',
+          'Pentru ascultatorii care vor să înțeleagă contextul global al știrilor românești, RFI România este o sursă prețioasă, completând informația locală cu analize și corespondente din străinătate.',
         ],
       },
       {
-        heading: 'Statii publice regionale: Radio Cluj si Radio Timisoara',
+        heading: 'Stații publice regionale: Radio Cluj și Radio Timișoara',
         paragraphs: [
-          'Radio Cluj, pe 95.6 FM in Cluj-Napoca, este postul public regional care acopera actualitatea din Transilvania. Stirile locale, evenimentele din comunitate si temele specifice zonei fac din el o sursa importanta pentru ascultatorii ardeleni.',
-          'Radio Timisoara, pe 105.9 FM, indeplineste acelasi rol pentru Banat, oferind stiri locale si emisiuni adaptate publicului din vestul tarii. Aceste statii regionale completeaza posturile nationale cu informatie de proximitate, relevanta pentru viata de zi cu zi.',
+          'Radio Cluj, pe 95.6 FM în Cluj-Napoca, este postul public regional care acoperă actualitatea din Transilvania. Știrile locale, evenimentele din comunitate și temele specifice zonei fac din el o sursă importantă pentru ascultatorii ardeleni.',
+          'Radio Timișoara, pe 105.9 FM, îndeplinește același rol pentru Banat, oferind știri locale și emisiuni adaptate publicului din vestul țării. Aceste stații regionale completează posturile naționale cu informație de proximitate, relevantă pentru viața de zi cu zi.',
         ],
       },
       {
-        heading: 'Stiri agricole si rural: Radio Antena Satelor',
+        heading: 'Știri agricole și rural: Radio Antena Satelor',
         paragraphs: [
-          'Radio Antena Satelor, pe 89.0 FM, este postul public dedicat mediului rural. Pe langa muzica populara si traditionala, ofera stiri agricole, informatii utile pentru fermieri si rubrici despre viata la sat.',
-          'Este un exemplu de radio cu o misiune informativa de nisa, care raspunde nevoilor unei comunitati specifice, deseori neglijate de posturile generaliste din marile orase.',
+          'Radio Antena Satelor, pe 89.0 FM, este postul public dedicat mediului rural. Pe lângă muzica populară și tradițională, oferă știri agricole, informații utile pentru fermieri și rubrici despre viața la sat.',
+          'Este un exemplu de radio cu o misiune informativă de nișă, care răspunde nevoilor unei comunități specifice, deseori neglijate de posturile generaliste din marile orașe.',
         ],
       },
       {
-        heading: 'Stiri la sfert de ora vs buletine la ora',
+        heading: 'Știri la sfert de oră vs buletine la oră',
         paragraphs: [
-          'Cele doua formate principale de difuzare a stirilor sunt buletinul orar si buletinul la sfert de ora. Radio Romania Actualitati foloseste ritmul clasic, cu un buletin complet la fiecare ora, urmat de analize si emisiuni tematice mai lungi.',
-          'Digi FM a popularizat in schimb formatul stirilor la fiecare sfert de ora, care ofera actualizari frecvente si scurte. Acest ritm rapid este ideal pentru ascultatorul aflat in trafic sau pentru cei care vor titlurile importante fara sa astepte ora fixa.',
+          'Cele două formate principale de difuzare a știrilor sunt buletinul orar și buletinul la sfert de oră. Radio România Actualități folosește ritmul clasic, cu un buletin complet la fiecare oră, urmat de analize și emisiuni tematice mai lungi.',
+          'Digi FM a popularizat în schimb formatul știrilor la fiecare sfert de oră, care oferă actualizări frecvente și scurte. Acest ritm rapid este ideal pentru ascultatorul aflat în trafic sau pentru cei care vor titlurile importante fără să aștepte ora fixă.',
         ],
       },
       {
-        heading: 'De ce asculta romanii radio cu stiri',
+        heading: 'De ce ascultă românii radio cu știri',
         paragraphs: [
-          'Motivele sunt practice si tin de stilul de viata. Naveta de dimineata si de seara este momentul ideal pentru buletine: in masina sau in transportul public, radioul ofera actualitatea hands-free, fara a distrage atentia de la drum.',
-          'In acelasi timp, radioul de stiri functioneaza excelent ca fundal informativ la birou sau acasa, lasand ascultatorul sa lucreze in timp ce ramane conectat. Nu in ultimul rand, credibilitatea conteaza: posturile publice si retelele consacrate ofera o sursa verificata, apreciata de un public care cauta informatie de incredere.',
+          'Motivele sunt practice și țin de stilul de viață. Naveta de dimineață și de seară este momentul ideal pentru buletine: în mașină sau în transportul public, radioul oferă actualitatea hands-free, fără a distrage atenția de la drum.',
+          'În același timp, radioul de știri funcționează excelent ca fundal informativ la birou sau acasă, lăsând ascultatorul să lucreze în timp ce rămâne conectat. Nu în ultimul rând, credibilitatea contează: posturile publice și rețelele consacrate oferă o sursă verificată, apreciată de un public care caută informație de încredere.',
         ],
       },
       {
-        heading: 'Cum asculti gratuit online',
+        heading: 'Cum asculți gratuit online',
         paragraphs: [
-          'Toate aceste posturi de stiri pot fi ascultate live, direct in browser, fara aplicatii suplimentare si fara cont. Pe platforma noastra gasesti streaming de calitate pentru Digi FM, Radio Romania Actualitati, Realitatea FM, Digi24 FM, RFI Romania, Radio Cluj, Radio Timisoara si Radio Antena Satelor.',
-          'Indiferent ca vrei stirile nationale, perspectiva internationala sau informatia locala din Transilvania ori Banat, le ai pe toate intr-un singur loc, accesibile de pe telefon, laptop sau tableta.',
+          'Toate aceste posturi de știri pot fi ascultate live, direct în browser, fără aplicații suplimentare și fără cont. Pe platforma noastră găsești streaming de calitate pentru Digi FM, Radio România Actualități, Realitatea FM, Digi24 FM, RFI România, Radio Cluj, Radio Timișoara și Radio Antena Satelor.',
+          'Indiferent că vrei știrile naționale, perspectiva internațională sau informația locală din Transilvania ori Banat, le ai pe toate într-un singur loc, accesibile de pe telefon, laptop sau tabletă.',
         ],
       },
     ],
     conclusion:
-      'Radioul de stiri ramane in 2026 o sursa esentiala de informatie pentru romani, de la liderii nationali Digi FM si Radio Romania Actualitati pana la posturile regionale precum Radio Cluj si Radio Timisoara. Fiecare format raspunde unei nevoi: stiri rapide la sfert de ora, analize la ora fixa, perspectiva internationala sau informatie de proximitate. Toate posturile mentionate sunt disponibile pe platforma noastra, live si gratuit, pe orice dispozitiv.',
+      'Radioul de știri rămâne în 2026 o sursă esențială de informație pentru români, de la liderii naționali Digi FM și Radio România Actualități până la posturile regionale precum Radio Cluj și Radio Timișoara. Fiecare format răspunde unei nevoi: știri rapide la sfert de oră, analize la ora fixă, perspectiva internațională sau informație de proximitate. Toate posturile menționate sunt disponibile pe platforma noastră, live și gratuit, pe orice dispozitiv.',
     relatedSlugs: [
       'top-10-radiouri-romania-2026',
       'emisiuni-radio-romania-populare',
       'radio-orase-romania-locala',
     ],
   },
+  ...SEASONAL_POSTS,
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

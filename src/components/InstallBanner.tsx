@@ -114,7 +114,7 @@ export function InstallBanner() {
         <button
           onClick={handleDismiss}
           className="absolute right-2 top-2 rounded-lg p-1.5 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-          aria-label="Inchide"
+          aria-label="Închide"
         >
           <X className="h-4 w-4" />
         </button>
@@ -125,7 +125,7 @@ export function InstallBanner() {
           </div>
           <div className="flex-1 pr-6">
             <p className="text-sm font-medium text-foreground">
-              Instaleaza RadioVibe
+              Instalează RadioVibe
             </p>
             <p className="text-xs text-muted-foreground">
               Acces rapid de pe ecranul principal
@@ -140,7 +140,7 @@ export function InstallBanner() {
               disabled={isInstalling}
               className="flex-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-50"
             >
-              {isInstalling ? 'Se instaleaza...' : 'Instaleaza'}
+              {isInstalling ? 'Se instalează...' : 'Instalează'}
             </button>
           ) : (
             <Link

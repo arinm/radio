@@ -1,0 +1,40 @@
+{
+  "slug": "radio-swiss-classic",
+  "name": "Radio Swiss Classic",
+  "description": "Radio public elvețian de muzică clasică non-stop, fără știri și fără cuvânt vorbit, cu piese anunțate în germană, franceză și alte limbi, parte din SRG SSR.",
+  "city": null,
+  "region": null,
+  "country": "CH",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
+    "homepage": "https://www.radioswissclassic.ch/de",
+    "genres": [
+      "clasica"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/radio-swiss-classic.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1956,
+  "owner": "SRG SSR (Swiss Satellite Radio)",
+  "network": null,
+  "history": [
+    "Radio Swiss Classic (fost „Classic”) este un post muzical al Swiss Satellite Radio, divizie a corporației publice elvețiene SRG SSR. Oferă muzică clasică non-stop, fără știri și fără intervenții vorbite, iar piesele sunt anunțate în mai multe limbi, între care germana și franceza. Zilnic ajunge la circa 125.000 de ascultători. Programul continuă o linie începută în 1956, când a existat ca program special al Telefonului Rundspruch elvețian, până în 1998. Surorile sale sunt Radio Swiss Pop și Radio Swiss Jazz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/Radio_Swiss_Classic",
+    "https://www.radioswissclassic.ch/de"
+  ],
+  "checkedAt": "2026-12-18"
+}

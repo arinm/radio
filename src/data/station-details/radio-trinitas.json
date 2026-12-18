@@ -1,0 +1,180 @@
+{
+  "type": "national",
+  "slogan": "Un radio pe frecvența sufletului tău.",
+  "foundedYear": 1998,
+  "owner": "Patriarhia Română",
+  "network": "Centrul de Presă „Basilica”",
+  "history": [
+    "Radio Trinitas a pornit din inițiativa lui Daniel Ciobotea, pe atunci mitropolitul Moldovei și Bucovinei, în baza unei licențe obținute în iulie 1996. Prima emisie a avut loc la 17 aprilie 1998, la Iași, pe 92.7 MHz, iar postul este considerat primul radio creștin-ortodox din România. Obiectivul lui este promovarea activității cultural-misionare a Bisericii Ortodoxe Române.",
+    "Din 2001 colaborează cu alte radiouri creștine europene, în cadrul Conferinței Radiourilor Creștine din Europa. De la sfârșitul lui 2002 poate fi ascultat pe internet, iar în iunie 2004 a început emisia prin satelit. În același an s-a extins rețeaua terestră, la Vaslui, apoi în județul Bacău, la Moinești și Bacău, și la Onești, într-un moment legat de aniversarea a cinci secole de la moartea lui Ștefan cel Mare.",
+    "Din octombrie 2007, odată cu inaugurarea studioului din București, Trinitas face parte din Centrul de Presă „Basilica” al Patriarhiei Române, căreia îi aparține. Rețeaua FM a ajuns să numere zeci de emițătoare, cu acoperire în mare parte a țării, mai ales în Moldova, Transilvania și Capitală, unde se aude pe 95.3 MHz."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "95.3"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "96.8"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "94.3"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "95.3"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "93.7"
+    },
+    {
+      "city": "Bicaz",
+      "county": "Neamț",
+      "mhz": "91.2"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "88.9"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "96.5"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "93.5"
+    },
+    {
+      "city": "Darabani",
+      "county": "Botoșani",
+      "mhz": "95.6"
+    },
+    {
+      "city": "Durău",
+      "county": "Neamț",
+      "mhz": "91.8"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "96.5"
+    },
+    {
+      "city": "Gura Humorului",
+      "county": "Suceava",
+      "mhz": "92.8"
+    },
+    {
+      "city": "Gheorgheni",
+      "county": "Harghita",
+      "mhz": "93.0"
+    },
+    {
+      "city": "Hațeg",
+      "county": "Hunedoara",
+      "mhz": "100.2"
+    },
+    {
+      "city": "Hârlău",
+      "county": "Iași",
+      "mhz": "92.2"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "92.7"
+    },
+    {
+      "city": "Moinești",
+      "county": "Bacău",
+      "mhz": "99.8"
+    },
+    {
+      "city": "Moldova Nouă",
+      "county": "Caraș-Severin",
+      "mhz": "104.3"
+    },
+    {
+      "city": "Onești",
+      "county": "Bacău",
+      "mhz": "88.4"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Piatra-Neamț",
+      "county": "Neamț",
+      "mhz": "93.3"
+    },
+    {
+      "city": "Putna",
+      "county": "Suceava",
+      "mhz": "94.8"
+    },
+    {
+      "city": "Rădăuți",
+      "county": "Suceava",
+      "mhz": "97.8"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "93.3"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "106.9"
+    },
+    {
+      "city": "Târgu-Neamț",
+      "county": "Neamț",
+      "mhz": "106.8"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "90.1"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "106.7"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "93.1"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Strada Sfânta Ecaterina nr. 2-4, Sector 4, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiotrinitas/"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Trinitas",
+    "https://www.radiotrinitas.ro/contact/"
+  ],
+  "slug": "radio-trinitas",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Trinitas live, gratuit: primul radio creștin-ortodox din România, pornit în 1998, al Patriarhiei Române. „Un radio pe frecvența sufletului tău”, în București pe 95.3 FM, și online."
+}

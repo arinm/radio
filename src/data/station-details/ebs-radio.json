@@ -1,0 +1,100 @@
+{
+  "slug": "ebs-radio",
+  "type": "regional",
+  "slogan": "Cluj Sounds Better",
+  "foundedYear": null,
+  "owner": "EBS REI S.R.L.",
+  "network": "Rețeaua EBS",
+  "history": [
+    "EBS Radio este un post cu sediul în Cluj-Napoca, operat de EBS REI S.R.L., firmă înmatriculată în 2017. Postul emite pe FM în cinci orașe: Cluj-Napoca (90,4 MHz), Dej (94,8), Alba Iulia (102,3), Brașov (106,4) și Sighișoara (94,5). Site-ul anunță inițial emisia în Cluj-Napoca și Dej, de unde a pornit rețeaua.",
+    "Platforma editorială declarată pune accent pe informarea corectă, pe moralitate și pe independență editorială, fără linie politică și fără anchete jurnalistice. Pe lângă fluxul principal, cu muzică și programe de dimineață, de după-amiază și de seară, postul are online zeci de canale tematice, între care Jazz, Lounge, Blues, Nostalgie, Romanian Gold, Magyar Zene și Classical."
+  ],
+  "frequencies": [
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "90.4"
+    },
+    {
+      "city": "Dej",
+      "county": "Cluj",
+      "mhz": "94.8"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "102.3"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "106.4"
+    },
+    {
+      "city": "Sighișoara",
+      "county": "Mureș",
+      "mhz": "94.5"
+    }
+  ],
+  "shows": [
+    {
+      "name": "The Breakfast Show",
+      "hosts": [
+        "Angel Rusu"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "City Drive",
+      "hosts": [
+        "Dan Apetrei"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–15:00"
+    },
+    {
+      "name": "Focus EBS",
+      "hosts": [
+        "Monica Avădănei"
+      ],
+      "days": "luni–vineri",
+      "time": "15:00–17:00"
+    },
+    {
+      "name": "Open Space",
+      "hosts": [
+        "Andrei Maxim"
+      ],
+      "days": "luni–vineri",
+      "time": "17:00–19:00"
+    },
+    {
+      "name": "Tonomatul de seară",
+      "hosts": [
+        "Iuliana Dabija"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": "+40 740 585 555",
+    "email": "contact@ebsradio.ro",
+    "address": "Str. Anton Pann nr. 28-30, corp B, parter, ap. 5, Cluj-Napoca 400146"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/ebsradio.ro",
+    "instagram": "https://www.instagram.com/ebsradio/",
+    "youtube": "https://www.youtube.com/channel/UCr8lKJK8PLPxN5A2pRrbj9A"
+  },
+  "sources": [
+    "https://ebsradio.ro",
+    "https://ebsradio.ro/despre-noi/",
+    "https://ebsradio.ro/contact/",
+    "https://ebsradio.ro/reteauaebs/",
+    "https://ebsradio.ro/program/"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă EBS Radio live, gratuit: postul din Cluj-Napoca cu sloganul „Cluj Sounds Better”, pe 90,4 MHz la Cluj și în Dej, Alba Iulia, Brașov și Sighișoara, cu The Breakfast Show, City Drive și Focus EBS."
+}

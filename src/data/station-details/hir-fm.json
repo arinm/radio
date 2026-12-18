@@ -1,0 +1,40 @@
+{
+  "slug": "hir-fm",
+  "name": "Hír FM",
+  "description": "Post maghiar de știri și actualitate publică, cu dezbateri politice, muzică, sport și cultură; emite din Budapesta și este postul-soră al canalului Hír TV.",
+  "city": "Budapesta",
+  "region": "Budapesta",
+  "country": "HU",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOvcEeJDw",
+    "homepage": "https://hirfm.hu/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/hir-fm.png",
+    "frequency": "95.3 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2016,
+  "owner": "Közép-európai Sajtó- és Média Alapítvány",
+  "network": null,
+  "history": [
+    "Hír FM este un post maghiar de actualitate, cu orientare de dreapta, a cărui ofertă se bazează pe știri, emisiuni de dezbatere și politică, dar include și muzică, sport și cultură. Este postul-soră al televiziunii Hír TV și pune accent pe contextul din spatele știrilor. A început emisia la 15 februarie 2016 sub numele Karc FM, pe 105,9 MHz în Budapesta. În 2016 a fost cumpărat de omul de afaceri Liszkay Gábor, iar din 2018 aparține Fundației Central-Europene pentru Presă și Media (KESMA). Din mai 2021 se aude în capitală pe 95,3 MHz, iar numele actual l-a primit la 1 iunie 2023."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://hu.wikipedia.org/wiki/H%C3%ADr_FM",
+    "https://hirfm.hu/"
+  ],
+  "checkedAt": "2026-12-18"
+}

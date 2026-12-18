@@ -1,0 +1,40 @@
+{
+  "slug": "bayern-3",
+  "name": "Bayern 3",
+  "description": "Postul pop al Bayerischer Rundfunk, cu hituri actuale, știri și divertisment pentru Bavaria. Este unul dintre cele mai ascultate programe de radio din landul german.",
+  "city": "München",
+  "region": "Bavaria",
+  "country": "DE",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+    "homepage": "https://www.bayern3.de/",
+    "genres": [
+      "pop"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/bayern-3.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1971,
+  "owner": "Bayerischer Rundfunk (BR)",
+  "network": "ARD",
+  "history": [
+    "Bayern 3 a început să emită la 1 aprilie 1971, ca al treilea program de radio al Bayerischer Rundfunk, radiodifuzorul public al landului Bavaria.",
+    "Formatul este Hot AC (adult contemporary), cu accent pe muzica pop. Postul anunță peste două milioane de ascultători zilnic și poate fi recepționat prin zeci de frecvențe FM, precum și pe DAB+. În 2021, un prezentator al postului a stârnit o controversă publică după remarci despre trupa sud-coreeană BTS, iar conducerea postului a fost criticată pentru reacția inițială."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bayern_3"
+  ],
+  "checkedAt": "2026-12-18"
+}

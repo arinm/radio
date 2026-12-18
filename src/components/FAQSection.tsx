@@ -10,7 +10,7 @@ interface FAQSectionProps {
   title?: string;
 }
 
-export function FAQSection({ faqs, title = 'Intrebari frecvente' }: FAQSectionProps) {
+export function FAQSection({ faqs, title = 'Întrebări frecvente' }: FAQSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggle = (index: number) => {

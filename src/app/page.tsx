@@ -4,7 +4,17 @@ import { ArrowRight } from 'lucide-react';
 import { StationGrid } from '@/components/StationGrid';
 import { GenreStories } from '@/components/GenreStories';
 import { FavoritesRow } from '@/components/FavoritesRow';
-import { getAllActiveStations, getGenresWithCounts, getStationCount } from '@/lib/stations';
+import { StationTabs } from '@/components/StationTabs';
+import { countryPath } from '@/components/country/CountryStations';
+import {
+  getAllActiveStations,
+  getForeignActiveStations,
+  getGenresWithCounts,
+  getStationCount,
+} from '@/lib/stations';
+import { COUNTRIES } from '@/lib/countries';
+import { postCount } from '@/lib/utils';
+import type { Station } from '@/types';
 import { FAQSection } from '@/components/FAQSection';
 import {
   websiteJsonLd,
@@ -25,9 +35,51 @@ export const metadata: Metadata = {
   alternates: { canonical: SITE_URL },
 };
 
+/** The "Străine" tab: foreign stations grouped by country, in the order of COUNTRIES (Moldova first). */
+function ForeignByCountry({ stations }: { stations: Station[] }) {
+  const groups = COUNTRIES.map((country) => ({
+    country,
+    stations: stations.filter((s) => s.country === country.code),
+  })).filter((g) => g.stations.length > 0);
+  // A country without a hub in COUNTRIES still counts in the tab, so it must still be listed.
+  const others = stations.filter((s) => !COUNTRIES.some((c) => c.code === s.country));
+
+  return (
+    <div className="space-y-8">
+      {groups.map(({ country, stations: list }) => (
+        <div key={country.code}>
+          <div className="mb-3 flex items-center justify-between gap-4">
+            <h3 className="text-foreground text-lg font-semibold">
+              {country.code === 'MD' ? 'Radio Moldova' : `Radio ${country.name}`}{' '}
+              <span className="text-muted-foreground text-sm font-normal">({postCount(list.length)})</span>
+            </h3>
+            <Link
+              href={countryPath(country)}
+              className="text-primary flex shrink-0 items-center gap-1 text-sm font-medium hover:underline"
+            >
+              Pagina țării
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+          <StationGrid stations={list} />
+        </div>
+      ))}
+      {others.length > 0 && (
+        <div>
+          <h3 className="text-foreground mb-3 text-lg font-semibold">
+            Alte țări <span className="text-muted-foreground text-sm font-normal">({postCount(others.length)})</span>
+          </h3>
+          <StationGrid stations={others} />
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default async function HomePage() {
-  const [allStations, genres, stationCount] = await Promise.all([
+  const [allStations, foreignStations, genres, stationCount] = await Promise.all([
     getAllActiveStations(),
+    getForeignActiveStations(),
     getGenresWithCounts(),
     getStationCount(),
   ]);
@@ -53,10 +105,10 @@ export default async function HomePage() {
       {/* Title */}
       <section className="mx-auto max-w-7xl px-4 pt-6 sm:pt-10">
         <h1 className="text-foreground text-2xl font-bold tracking-tight sm:text-4xl">
-          Radio Online Romania - Asculta Posturi de Radio Live Gratuit
+          Radio Online România - Ascultă Posturi de Radio Live Gratuit
         </h1>
         <p className="text-muted-foreground mt-2 text-base sm:text-lg">
-          Peste {stationCount} posturi de radio romanesti live. Muzica, stiri, sport si divertisment
+          Peste {stationCount} posturi de radio românești live. Muzică, știri, sport și divertisment
           — 24/7, gratuit.
         </p>
       </section>
@@ -68,13 +120,14 @@ export default async function HomePage() {
 
       {/* Favorites Row - only shows if user has favorites */}
       <section className="py-4">
-        <FavoritesRow allStations={allStations} />
+        {/* Favorites may be foreign stations too. */}
+        <FavoritesRow allStations={[...allStations, ...foreignStations]} />
       </section>
 
-      {/* All Stations */}
+      {/* All Stations: Romanian by default, foreign ones behind the "Străine" filter */}
       <section className="mx-auto max-w-7xl px-4 py-6">
         <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-foreground text-xl font-bold sm:text-2xl">Toate posturile</h2>
+          <h2 className="text-foreground text-xl font-bold sm:text-2xl">Posturi de radio</h2>
           <Link
             href="/cauta-radio-romania"
             className="text-primary flex items-center gap-1 text-sm font-medium hover:underline"
@@ -83,12 +136,16 @@ export default async function HomePage() {
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <StationGrid stations={allStations} />
+        <StationTabs
+          counts={{ ro: allStations.length, foreign: foreignStations.length }}
+          romanian={<StationGrid stations={allStations} />}
+          foreign={<ForeignByCountry stations={foreignStations} />}
+        />
       </section>
 
       {/* FAQ Section */}
       <section className="mx-auto max-w-7xl px-4 py-12">
-        <FAQSection faqs={homeFaqs} title={`Intrebari frecvente despre ${BRAND_NAME}`} />
+        <FAQSection faqs={homeFaqs} title={`Întrebări frecvente despre ${BRAND_NAME}`} />
       </section>
 
       {/* Popular Genres - internal linking */}
@@ -113,49 +170,49 @@ export default async function HomePage() {
       {/* SEO content block */}
       <section className="border-border bg-muted/30 border-t">
         <div className="mx-auto max-w-7xl px-4 py-12">
-          <h2 className="text-foreground text-xl font-bold">Asculta radio online din Romania</h2>
+          <h2 className="text-foreground text-xl font-bold">Ascultă radio online din România</h2>
           <div className="text-muted-foreground mt-4 max-w-3xl space-y-3 text-sm leading-relaxed">
             <p>
-              {BRAND_NAME} este platforma ta de radio online unde poti asculta cele mai bune posturi
-              de radio din Romania. Fie ca preferi muzica pop, rock, manele, muzica populara, dance
-              sau stiri, gasesti toate posturile tale favorite intr-un singur loc. Avem
-              peste {stationCount} posturi de radio romanesti disponibile pentru streaming live.
+              {BRAND_NAME} este platforma ta de radio online unde poți asculta cele mai bune posturi
+              de radio din România. Fie că preferi muzică pop, rock, manele, muzică populară, dance
+              sau știri, găsești toate posturile tale favorite într-un singur loc. Avem
+              peste {stationCount} posturi de radio românești disponibile pentru streaming live.
             </p>
             <p>
-              Toate streamurile sunt gratuite si disponibile 24/7. Asculta radio live de pe
-              calculator, telefon sau tableta. Nu este necesara instalarea niciunei aplicatii — doar
-              apasa butonul de play si bucura-te de muzica preferata.
+              Toate streamurile sunt gratuite și disponibile 24/7. Ascultă radio live de pe
+              calculator, telefon sau tabletă. Nu este necesară instalarea niciunei aplicații — doar
+              apasă butonul de play și bucură-te de muzică preferată.
             </p>
 
             <h3 className="text-foreground pt-2 text-base font-semibold">
               Radio online pentru orice gust
             </h3>
             <p>
-              Descopera posturi de radio din cele mai populare genuri muzicale din Romania: radio
-              pop cu hiturile momentului, radio rock cu muzica clasica si alternativa, radio manele
-              cu cele mai noi piese, radio muzica populara si folclor romanesc, radio dance si
-              electronica, radio jazz si blues, radio retro cu hituri din anii
-              80 si 90, si posturi de stiri cu informatii in timp real.
+              Descoperă posturi de radio din cele mai populare genuri muzicale din România: radio
+              pop cu hiturile momentului, radio rock cu muzică clasică și alternativă, radio manele
+              cu cele mai noi piese, radio muzică populară și folclor românesc, radio dance și
+              electronică, radio jazz și blues, radio retro cu hituri din anii
+              80 și 90, și posturi de știri cu informații în timp real.
             </p>
 
             <h3 className="text-foreground pt-2 text-base font-semibold">
-              Radio live din cele mai mari orase
+              Radio live din cele mai mari orașe
             </h3>
             <p>
-              Asculta posturi de radio din Bucuresti, Cluj-Napoca, Timisoara, Iasi, Constanta,
-              Brasov, Craiova, Galati, Sibiu si din toate regiunile Romaniei. Indiferent unde te
-              afli, poti asculta radioul tau preferat online, gratuit si fara intreruperi.
+              Ascultă posturi de radio din București, Cluj-Napoca, Timișoara, Iași, Constanța,
+              Brașov, Craiova, Galați, Sibiu și din toate regiunile României. Indiferent unde te
+              afli, poți asculta radioul tău preferat online, gratuit și fără întreruperi.
             </p>
 
             <h3 className="text-foreground pt-2 text-base font-semibold">
-              De ce sa alegi {BRAND_NAME}?
+              De ce să alegi {BRAND_NAME}?
             </h3>
             <p>
-              Platforma noastra ofera streaming radio de inalta calitate, fara reclame proprii si
-              fara a fi nevoie de cont sau abonament. Interfata este simpla, rapida si optimizata
-              pentru orice dispozitiv. Poti salva posturile favorite, naviga pe genuri muzicale si
-              descoperi posturi noi recomandate. Folosim tehnologie moderna pentru a asigura o
-              experienta de ascultare fluida si placuta.
+              Platforma noastră oferă streaming radio de înaltă calitate, fără reclame proprii și
+              fără a fi nevoie de cont sau abonament. Interfața este simplă, rapidă și optimizată
+              pentru orice dispozitiv. Poți salva posturile favorite, naviga pe genuri muzicale și
+              descoperi posturi noi recomandate. Folosim tehnologie modernă pentru a asigura o
+              experiență de ascultare fluidă și plăcută.
             </p>
           </div>
         </div>

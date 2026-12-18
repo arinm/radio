@@ -1,0 +1,40 @@
+{
+  "slug": "rtbf-la-premiere",
+  "name": "RTBF La Première",
+  "description": "Primul program al radioului public francofon belgian RTBF: radio generalist cu informație și cultură, difuzat pe FM, DAB+ și online din Bruxelles.",
+  "city": "Bruxelles",
+  "region": "Bruxelles",
+  "country": "BE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://radios.rtbf.be/laprem1ere-64.aac",
+    "homepage": "https://www.rtbf.be/lapremiere/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/rtbf-la-premiere.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1923,
+  "owner": "RTBF",
+  "network": null,
+  "history": [
+    "La Première (în prezent „La 1ère”, fostă „Radio Une”) este primul post al radioului public belgian francofon RTBF. Programul este generalist, centrat pe informație și cultură, și poate fi ascultat pe FM, DAB+, DVB-T și pe internet. Istoria postului începe la 24 noiembrie 1923, când Société Belge Radio-électrique a lansat Radio Belgique. După crearea INR în 1930 și reluarea emisiei după război, programul a purtat succesiv numele INR Bruxelles I, RTB Premier Programme (1960–1967) și RTB 1, înainte de denumirile actuale."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://fr.wikipedia.org/wiki/La_Premi%C3%A8re_(radio_belge)",
+    "https://www.rtbf.be/lapremiere/"
+  ],
+  "checkedAt": "2026-12-18"
+}

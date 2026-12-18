@@ -64,7 +64,7 @@ export function StationCard({ station }: StationCardProps) {
                   ? 'bg-red-50 text-red-500 dark:bg-red-950'
                   : 'bg-black/20 text-white sm:opacity-0 sm:group-hover:opacity-100',
               )}
-              aria-label={isFavorite(station.slug) ? 'Sterge din favorite' : 'Adauga la favorite'}
+              aria-label={isFavorite(station.slug) ? 'Șterge din favorite' : 'Adaugă la favorite'}
             >
               <Heart
                 className={cn('h-3.5 w-3.5', isFavorite(station.slug) && 'fill-current')}
@@ -82,7 +82,7 @@ export function StationCard({ station }: StationCardProps) {
                 : 'bg-primary text-primary-foreground sm:scale-90 sm:opacity-0 sm:group-hover:scale-100 sm:group-hover:opacity-100',
               isThisLoading && 'sm:scale-100 sm:opacity-100',
             )}
-            aria-label={isThisPlaying ? `Opreste ${station.name}` : `Asculta ${station.name}`}
+            aria-label={isThisPlaying ? `Oprește ${station.name}` : `Ascultă ${station.name}`}
           >
             {isThisLoading ? (
               <Loader2 className="h-5 w-5 animate-spin" />

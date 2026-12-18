@@ -1,0 +1,88 @@
+{
+  "type": "regional",
+  "slogan": null,
+  "foundedYear": 1955,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România Regional",
+  "history": [
+    "Ideea unui radio la Timișoara apare în 1930, dar războiul și apoi comunismul au amânat-o. Din vara lui 1952 au mers la microfon programe de seară realizate de o subredacție a postului central, iar la 5 mai 1955 a ieșit în eter prima emisiune a Studioului Regional Radio Timișoara. Din noiembrie 1956 au apărut emisiuni în sârbă și în germană, iar după Revoluție s-a adăugat maghiara.",
+    "În ianuarie 1985 emisia a fost oprită, ca la toate studiourile regionale, și a revenit la 22 decembrie 1989. La 3 august 2006 a început primul program FM distinct, pe 105.9 MHz, ca alternativă la unde medii. Mai târziu au venit emițătoare la Făget, Arad (primul program dedicat arădenilor, în noiembrie 2011) și Petroșani, pe Parâng (ianuarie 2017). Radio Timișoara emite în zece limbi, fiind cel mai multietnic radio românesc, iar matinalul Bună dimineața, vest! rămâne emisiunea sa cea mai cunoscută."
+  ],
+  "frequencies": [
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "105.9"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "102.9"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "101.5"
+    },
+    {
+      "city": "Făget",
+      "county": "Timiș",
+      "mhz": "103.6"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Bună dimineața, vest!",
+      "hosts": [
+        "Lavinius Petreanu"
+      ],
+      "days": "vineri",
+      "time": "06:03–10:00"
+    },
+    {
+      "name": "Dezbaterea zilei",
+      "hosts": [
+        "Mihaela Ioncelescu"
+      ],
+      "days": "vineri",
+      "time": "11:03–12:00"
+    },
+    {
+      "name": "Pulsul zilei",
+      "hosts": [],
+      "days": "vineri",
+      "time": "12:10–16:00"
+    },
+    {
+      "name": "Sens unic",
+      "hosts": [],
+      "days": "vineri",
+      "time": "16:03–17:00"
+    },
+    {
+      "name": "Din suflet pentru tine",
+      "hosts": [],
+      "days": "vineri",
+      "time": "22:00–00:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": "comunicare@radiotimisoara.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiotimisoara",
+    "instagram": "https://www.instagram.com/radiotimisoara/",
+    "youtube": "https://www.youtube.com/channel/UC7dYZbx-fbGhd299sTl6AWQ"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Timișoara",
+    "https://www.radiotimisoara.ro/program-radio-timisoara-fm",
+    "http://radiotimisoara.ro/contact/"
+  ],
+  "slug": "radio-timisoara",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Timișoara live, gratuit: postul public regional din vest, la microfon din 1955, cu matinalul Bună dimineața, vest! și emisiuni în zece limbi, pe 105.9 FM la Timișoara, și online.",
+  "name": "Radio Timișoara"
+}

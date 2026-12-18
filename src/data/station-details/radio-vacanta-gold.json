@@ -1,0 +1,34 @@
+{
+  "slug": "radio-vacanta-gold",
+  "name": "Radio Vacanța Gold",
+  "description": "Canal online al brandului estival Radio Vacanța, produs de Radio România Constanța pentru litoral, difuzat pe internet prin site-ul radiovacanta.ro.",
+  "city": "Constanța",
+  "region": "Constanța",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://stream4.srr.ro:8443/gold_rv",
+    "homepage": "https://www.radiovacanta.ro",
+    "genres": ["retro"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-vacanta-gold.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": 1966,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio Vacanța este programul de vară al radioului public pentru litoralul românesc. Prima emisie experimentală a avut loc la 29 iunie 1966, iar din iulie 1967 postul a funcționat ca stație oficială de sezon. În prezent este realizat de Radio România Constanța.",
+    "În 2023 brandul a primit un site propriu, radiovacanta.ro, și fluxuri muzicale online, între care Gold și Fresh. Stilul muzical al canalului Gold nu este descris pe site."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioVacanta"
+  },
+  "sources": ["https://ro.wikipedia.org/wiki/Radio_Vacanța", "https://www.radiovacanta.ro"],
+  "checkedAt": "2026-12-18"
+}

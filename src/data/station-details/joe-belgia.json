@@ -1,0 +1,40 @@
+{
+  "slug": "joe-belgia",
+  "name": "JOE",
+  "description": "Post comercial național din Flandra, deținut de DPG Media, cu hituri din anii 1980 până azi; a înlocuit în 2009 radioul 4FM și are o cotă de piață de peste 11%.",
+  "city": null,
+  "region": "Flandra",
+  "country": "BE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://streams.radio.dpgmedia.cloud/redirect/joe_fm/aac",
+    "homepage": "https://joe.be/",
+    "genres": [
+      "pop"
+    ],
+    "language": "nl",
+    "logoUrl": "/logos/joe-belgia.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 2009,
+  "owner": "DPG Media",
+  "network": null,
+  "history": [
+    "JOE (fost JOE FM) este un post comercial belgian din Flandra, aparținând companiei media DPG Media. Difuzează în special hituri din anii 1980 până în prezent, iar în perioada septembrie–decembrie 2023 a avut o cotă de piață zilnică medie de aproape 12%. A fost lansat la 1 aprilie 2009 și a înlocuit 4FM, care emitea ca post comercial național din 27 octombrie 2001. 4FM trecuse prin mâinile Talpa Media (2005) și ale Vlaamse Media Maatschappij (2007), iar după apariția concurentului Nostalgie, în 2008, postul a fost reinventat."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://nl.wikipedia.org/wiki/JOE_(Vlaanderen)",
+    "https://joe.be/"
+  ],
+  "checkedAt": "2026-12-18"
+}

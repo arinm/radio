@@ -2,7 +2,7 @@ export const SITE_NAME = 'RadioVibe';
 export const BRAND_NAME = SITE_NAME;
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://radiovibe.ro';
 export const SITE_DESCRIPTION =
-  'Asculta radio online din Romania gratuit. Peste 60 de posturi de radio romanesti live — muzica pop, rock, manele, dance, stiri si sport, 24/7, fara inregistrare.';
+  'Ascultă radio online gratuit: posturile din România live, cu frecvențe FM pe orașe și ce melodie se aude acum. Pop, rock, manele, știri, fără cont.';
 
 export const DEFAULT_LOCALE = 'ro';
 export const DEFAULT_LANGUAGE = 'ro-RO';
@@ -55,72 +55,77 @@ export const GENRES: Record<string, { name: string; nameRo: string; description:
   pop: {
     name: 'Pop',
     nameRo: 'Pop',
-    description: 'Posturi de radio cu muzica pop romaneasca si internationala',
+    description: 'Posturi de radio cu muzică pop românească și internațională',
   },
   rock: {
     name: 'Rock',
     nameRo: 'Rock',
-    description: 'Radio rock - rock clasic, alternativ, indie si metal',
+    description: 'Radio rock: rock clasic, alternativ, indie și metal',
   },
   manele: {
     name: 'Manele',
     nameRo: 'Manele',
-    description: 'Cele mai bune posturi de radio cu manele',
+    description: 'Cele mai ascultate posturi de radio cu manele',
   },
   'muzica-populara': {
     name: 'Folk',
-    nameRo: 'Muzica Populara',
-    description: 'Radio cu muzica populara romaneasca si folclor',
+    nameRo: 'Muzică Populară',
+    description: 'Radio cu muzică populară românească și folclor',
   },
   dance: {
     name: 'Dance',
-    nameRo: 'Dance / Electronica',
-    description: 'Muzica dance, house, techno si electronica',
+    nameRo: 'Dance / Electronică',
+    description: 'Muzică dance, house, techno și electronică',
   },
   'hip-hop': {
     name: 'Hip Hop',
     nameRo: 'Hip Hop / Rap',
-    description: 'Radio hip hop si rap romanesc si international',
+    description: 'Radio hip hop și rap românesc și internațional',
   },
   jazz: {
     name: 'Jazz',
     nameRo: 'Jazz & Blues',
-    description: 'Muzica jazz, blues si soul',
+    description: 'Muzică jazz, blues și soul',
   },
   clasica: {
     name: 'Classical',
-    nameRo: 'Muzica Clasica',
-    description: 'Muzica clasica si opera',
+    nameRo: 'Muzică Clasică',
+    description: 'Muzică clasică și operă',
   },
   stiri: {
     name: 'News',
-    nameRo: 'Stiri',
-    description: 'Posturi de radio cu stiri si informatii',
+    nameRo: 'Știri',
+    description: 'Posturi de radio cu știri și informații',
   },
   sport: {
-    name: 'Sports',
+    name: 'Sport',
     nameRo: 'Sport',
-    description: 'Radio sport - comentarii live si dezbateri sportive',
+    description: 'Radio sport: comentarii live și dezbateri sportive',
   },
   religios: {
     name: 'Religious',
     nameRo: 'Religios',
-    description: 'Posturi de radio cu muzica si emisiuni religioase',
+    description: 'Posturi de radio cu muzică și emisiuni religioase',
   },
   relaxare: {
     name: 'Chill',
     nameRo: 'Relaxare',
-    description: 'Muzica de relaxare, ambient si lounge',
+    description: 'Muzică de relaxare, ambient și lounge',
   },
   retro: {
-    name: 'Retro',
+    name: 'Oldies',
     nameRo: 'Retro / Oldies',
-    description: 'Muzica retro, oldies si hituri din anii 70, 80, 90',
+    description: 'Muzică retro, oldies și hituri din anii 70, 80 și 90',
   },
   'pentru-copii': {
     name: 'Kids',
     nameRo: 'Pentru Copii',
-    description: 'Radio pentru copii - muzica si povesti',
+    description: 'Radio pentru copii: muzică și povești',
+  },
+  craciun: {
+    name: 'Christmas',
+    nameRo: 'Crăciun și Colinde',
+    description: 'Colinde românești și muzică de Crăciun, non-stop',
   },
 };
 

@@ -1,0 +1,40 @@
+{
+  "slug": "bbc-world-service",
+  "name": "BBC World Service",
+  "description": "Serviciul internațional de radio al BBC, cu știri, reportaje și dezbateri în engleză, 24 de ore din 24, pentru ascultători din întreaga lume.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+    "genres": [
+      "stiri"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/bbc-world-service.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1932,
+  "owner": "BBC",
+  "network": "BBC",
+  "history": [
+    "BBC World Service a fost lansat la 19 decembrie 1932 sub numele Empire Short Wave Service, pentru vorbitorii de engleză din Imperiul Britanic. Primul serviciu într-o limbă străină, în arabă, a apărut în 1938; în 1939 serviciul a devenit BBC Overseas Service, iar numele actual l-a primit în 1965.",
+    "Este operat de BBC și are sediul la Broadcasting House, în Londra, unde personalul s-a mutat din Bush House în 2012. Oferă știri, reportaje și dezbateri non-stop. În 2024, serviciile BBC World Service au ajuns la o medie de 450 de milioane de oameni pe săptămână, pe radio, televiziune și online."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/BBC_World_Service"
+  ],
+  "checkedAt": "2026-12-18"
+}

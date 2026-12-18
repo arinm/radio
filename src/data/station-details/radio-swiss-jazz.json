@@ -1,0 +1,40 @@
+{
+  "slug": "radio-swiss-jazz",
+  "name": "Radio Swiss Jazz",
+  "description": "Radio public elvețian dedicat jazzului, cu aproximativ 70% jazz, plus soul și blues, difuzat non-stop de Swiss Satellite Radio, divizie a SRG SSR.",
+  "city": "Berna",
+  "region": "Berna",
+  "country": "CH",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192",
+    "homepage": "https://www.radioswissjazz.ch/de",
+    "genres": [
+      "jazz"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/radio-swiss-jazz.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1998,
+  "owner": "SRG SSR (Swiss Satellite Radio)",
+  "network": null,
+  "history": [
+    "Radio Swiss Jazz este un post muzical al Swiss Satellite Radio, o divizie a corporației publice elvețiene SRG SSR. Programul este un amestec de jazz (circa 70%), soul și blues, iar canalul are ca surori pe Radio Swiss Pop și Radio Swiss Classic. Postul a început la 1 septembrie 1998 la Berna, sub numele Swiss Culture & Jazz, ca program mixt de cuvânt și muzică, născut din programul în limba engleză Channel1. Din 2001 a trecut la 100% muzică și poartă numele actual. Împreună cu festivalul JazzAscona, acordă anual Swiss Jazz Award."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "https://www.radioswissjazz.ch/de"
+  ],
+  "checkedAt": "2026-12-18"
+}

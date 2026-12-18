@@ -1,0 +1,43 @@
+{
+  "slug": "radio-bucuresti-fm",
+  "name": "Radio România București FM",
+  "description": "Postul Radio România pentru capitală, difuzat pe 98,3 FM, cu muzică de top din ultimii ani, știri locale și emisiuni despre comunitatea bucureșteană.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://stream4.srr.ro:8443/bucuresti-fm",
+    "homepage": "https://www.bucurestifm.ro",
+    "genres": ["pop", "stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-bucuresti-fm.png",
+    "frequency": "98.3 FM",
+    "popularity": "medium"
+  },
+  "slogan": "Aici e Capitala!",
+  "foundedYear": 1990,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "București FM a început emisia la 17 aprilie 1990 sub numele Antena Bucureștilor, în cadrul radioului public. La început a folosit frecvența de 70,4 MHz; ulterior a trecut pe 98,3 MHz, unde se aude și astăzi în capitală.",
+    "Postul face parte din Societatea Română de Radiodifuziune și are un format de tip Contemporary Hit Radio: muzică actuală din ultimul deceniu, alături de emisiuni de actualitate locală și de interviuri, precum „Bună dimineața, București!”, „În Comunitate” sau „Fabricat în București”."
+  ],
+  "frequencies": [
+    { "city": "București", "county": "București", "mhz": "98.3" }
+  ],
+  "shows": [
+    { "name": "Bună dimineața, București!", "hosts": [], "days": null, "time": null },
+    { "name": "În Comunitate", "hosts": [], "days": null, "time": null },
+    { "name": "Fabricat în București", "hosts": [], "days": null, "time": null }
+  ],
+  "contact": { "phone": null, "email": null, "address": "Str. General Berthelot nr. 60-64, 010165 București" },
+  "social": {
+    "facebook": "https://www.facebook.com/bucurestifm",
+    "instagram": "https://www.instagram.com/bucurestifm",
+    "youtube": "https://www.youtube.com/user/BucurestiFmRadio",
+    "tiktok": "https://www.tiktok.com/@bucuresti.fm"
+  },
+  "sources": ["https://ro.wikipedia.org/wiki/Radio_București_FM", "https://www.bucurestifm.ro"],
+  "checkedAt": "2026-12-18"
+}

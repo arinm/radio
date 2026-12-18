@@ -1,0 +1,93 @@
+{
+  "slug": "sport-total-fm",
+  "type": "national",
+  "slogan": null,
+  "foundedYear": 2007,
+  "owner": "Publivol Creativ SA",
+  "network": null,
+  "history": [
+    "Sport Total FM a început să emită la 13 martie 2007 și se prezintă ca singurul post de radio din România specializat pe informații din lumea sportului. A fost lansat de omul de afaceri Nicolae Bara, iar în 2008 a primit licențe suplimentare pentru Botoșani și Galați. Din 2021, potrivit Wikipediei, postul a fost preluat de Publivol Creativ SA, care apare și pe site-ul postului drept titular al licenței naționale.",
+    "Programul este construit în jurul emisiunilor de comentariu și discuții despre fotbal și alte sporturi. Dimineața rulează Execuții Matinale, cu Gabriel Maricescu și Daniel Nazare, urmată de 1 Solist, Bârfe și sport, Trafic Sport în intervalul de după-amiază și Fluier final seara. În weekend grila a avut emisiunea Liga de weekend, cu invitați din presa sportivă, potrivit Wikipediei.",
+    "Frecvențele confirmate pe site sunt 105.8 MHz în București, 96.4 MHz în Brașov, 101.1 MHz în Predeal, 102.0 MHz în Focșani și 92.8 MHz în Victoria. Postul poate fi ascultat și online, iar site-ul publică interviuri audio cu sportivi și antrenori, plus o rubrică zilnică despre evenimentele zilei în sport."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "105.8"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "96.4"
+    },
+    {
+      "city": "Predeal",
+      "county": "Brașov",
+      "mhz": "101.1"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "102.0"
+    },
+    {
+      "city": "Victoria",
+      "county": "Brașov",
+      "mhz": "92.8"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Execuții Matinale",
+      "hosts": [
+        "Gabriel Maricescu",
+        "Daniel Nazare"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "1 Solist",
+      "hosts": [
+        "Florin Chivulete"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Bârfe și sport",
+      "hosts": [
+        "Vasile Constantin",
+        "Viorel Grigoroiu"
+      ],
+      "days": "luni–vineri",
+      "time": "11:00–13:00"
+    },
+    {
+      "name": "Fluier final",
+      "hosts": [
+        "Narcis Drejan",
+        "Viorel Grigoroiu"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. Mihai Viteazul nr. 34, Voluntari, județul Ilfov (sediul societății titulare a licenței)"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/SportTotalFm"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Sport_Total_FM",
+    "https://sptfm.ro",
+    "https://sptfm.ro/program/",
+    "https://sptfm.ro/contact/"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Sport Total FM live, gratuit: se prezintă ca singurul radio românesc specializat pe sport, pornit pe 13 martie 2007, cu comentarii și discuții despre fotbal. În București, pe 105.8 FM, și online."
+}

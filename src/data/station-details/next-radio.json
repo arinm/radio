@@ -1,0 +1,40 @@
+{
+  "slug": "next-radio",
+  "name": "Next Radio",
+  "description": "Radio online cu sunet modern și prezentatori proprii pe intervale orare, cu rubrici muzicale precum Jam Hot și Beats Timeline, realizat de pe litoralul Mării Negre.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://stream.nextradio.live/listen/nextradio/NextHD",
+    "homepage": "https://nextradio.live/",
+    "genres": ["pop"],
+    "language": "ro",
+    "logoUrl": "/logos/next-radio.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Then. Now. Next!",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Next Radio este un radio online care spune despre sine că a pornit din pasiunea pentru radio, nu dintr-un plan de afaceri. Se prezintă drept un post gratuit, cu sunet modern și o echipă cu personalitate, iar ca loc de realizare site-ul indică litoralul Mării Negre din România.",
+    "Programul de pe site include prezentatori pe intervale orare: Cătălin (09:00–12:00), Grațiela (12:00–15:00), Nico (15:00–17:00) și Ramona (17:00–19:00), plus segmente muzicale precum Jam Hot, Beats Timeline și Rotations. Anul înființării nu este menționat."
+  ],
+  "frequencies": [],
+  "shows": [
+    { "name": "Emisiune Cătălin", "hosts": ["Cătălin"], "days": null, "time": "09:00–12:00" },
+    { "name": "Emisiune Grațiela", "hosts": ["Grațiela"], "days": null, "time": "12:00–15:00" },
+    { "name": "Emisiune Nico", "hosts": ["Nico"], "days": "luni–vineri", "time": "15:00–17:00" },
+    { "name": "Drive time", "hosts": ["Ramona"], "days": null, "time": "17:00–19:00" }
+  ],
+  "contact": { "phone": null, "email": "office@nextradio.live", "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/nextradio.live",
+    "instagram": "https://www.instagram.com/nextradio.live"
+  },
+  "sources": ["https://nextradio.live/"],
+  "checkedAt": "2026-12-18"
+}

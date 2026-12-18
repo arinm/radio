@@ -1,0 +1,40 @@
+{
+  "slug": "radio-cuore",
+  "name": "Radio Cuore",
+  "description": "Radio Cuore, post cu sediul la Carpi și acoperire FM în Emilia-Romagna, Toscana și Sicilia, cu muzică italiană, dedicații pentru ascultători și știri.",
+  "city": "Carpi",
+  "region": "Emilia-Romagna",
+  "country": "IT",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://stream10.xdevel.com/audio32s975552-1839/stream/icecast.audio",
+    "homepage": "https://www.radiocuore.it/",
+    "genres": [
+      "pop"
+    ],
+    "language": "it",
+    "logoUrl": "/logos/radio-cuore.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "La radio delle grandi emozioni italiane",
+  "foundedYear": 1986,
+  "owner": "Multiradio S.r.l.",
+  "network": null,
+  "history": [
+    "Radio Cuore a început să emită în 1986, în Valdera (Toscana), și este azi editat de Multiradio S.r.l., cu sediul la Carpi, lângă Modena. Difuzează în principal muzică italiană, noutăți muzicale și rubrici tematice, plus dedicații pentru ascultători sub titlul „Canzoni a richiesta” și știri naționale și locale. Acoperirea FM este parțială, în Emilia-Romagna, Toscana și Sicilia. Sloganul este „La radio delle grandi emozioni italiane”, iar limba de emisie este italiana."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://it.wikipedia.org/wiki/Radio_Cuore",
+    "https://www.radiocuore.it/"
+  ],
+  "checkedAt": "2026-12-18"
+}

@@ -1,0 +1,30 @@
+{
+  "type": "online",
+  "slogan": null,
+  "foundedYear": 2008,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Creștin Aripi Spre Cer este un post online care a pornit în 2008 sub numele Radio Wings2Heaven. În 2010, echipa a hotărât să continue sub numele actual. Difuzează muzică creștină contemporană, clasică, worship și populară, plus predici, mărturii, interviuri și poezii creștine, într-un format gândit pentru ascultătorii care caută conținut religios non-stop, direct pe internet.",
+    "Pe lângă muzică, site-ul propune emisiuni și concursuri în care ascultătorii pot intra în direct, precum și discuții pe teme biblice. Ascultătorii pot alege melodii din playlist și le pot cere la radio sau dedica unor cunoscuți. Există mai multe fluxuri: Popular, Worship, International, Instrumental și Predici, iar postul are aplicații pentru Android și iOS."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/aripisprecer.ro/",
+    "instagram": "https://www.instagram.com/aripisprecer.ro/",
+    "youtube": "https://www.youtube.com/channel/UCxDyeO_poUL1wxls-ToZP2Q"
+  },
+  "sources": [
+    "https://aripisprecer.ro",
+    "https://www.aripisprecer.ro/despre-radio/"
+  ],
+  "slug": "aripi-spre-cer",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Aripi spre Cer live, gratuit: radio creștin online născut în 2008, cu muzică worship și creștină contemporană, predici, mărturii și poezii creștine, non-stop, direct pe internet."
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "vocea-basarabiei",
+  "name": "Vocea Basarabiei",
+  "description": "Radio și televiziune din Republica Moldova cu știri, opinie, cultură și emisiuni de actualitate, cu emisie FM în Chișinău și în alte localități.",
+  "city": "Chișinău",
+  "region": null,
+  "country": "MD",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream.noroc.tv/radiovb_aac",
+    "homepage": "https://voceabasarabiei.md/",
+    "genres": ["stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/vocea-basarabiei.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "Vocea care ne unește",
+  "foundedYear": 2000,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Vocea Basarabiei a început să emită la 18 iunie 2000, în orașul Nisporeni. Consiliul Coordonator al Audiovizualului a refuzat să o înregistreze în 2002 și în 2003, iar din 15 ianuarie 2005 postul emite din Chișinău. Este un post în limba română, cu acoperire în mai multe localități.",
+    "Astăzi Vocea Basarabiei funcționează ca radio și televiziune, cu un profil de știri, opinie, cultură, sport și actualitate. Printre emisiunile din grilă se numără Retrospectiva Săptămânii, Dimensiuni Culturale, Forum, Studio Politic și Economia Reală. Postul emite FM în Chișinău, Nisporeni, Soroca, Rezina și Strășeni, printre altele."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/voceabasarabiei.radiotv",
+    "instagram": "https://www.instagram.com/vocea.basarabiei/",
+    "youtube": "https://www.youtube.com/@vocea.basarabiei",
+    "tiktok": "https://www.tiktok.com/@vocea.basarabiei00"
+  },
+  "sources": ["https://voceabasarabiei.md/", "https://en.wikipedia.org/wiki/Vocea_Basarabiei"],
+  "checkedAt": "2026-12-18"
+}

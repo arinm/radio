@@ -1,0 +1,40 @@
+{
+  "slug": "klubradio",
+  "name": "Klubrádió",
+  "description": "Post maghiar de știri și dezbateri din Budapesta, înființat în 1999 ca radioul Automobil Clubului; din 2021 emite doar pe internet, după pierderea frecvenței FM.",
+  "city": "Budapesta",
+  "region": "Budapesta",
+  "country": "HU",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://a7.asurahosting.com:8160/radio.mp3",
+    "homepage": "https://www.klubradio.hu/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/klubradio.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1999,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Klubrádió a început emisia în 1999, pe frecvența de 95,3 MHz din Budapesta, ca radio al Automobil Clubului Maghiar. În 2001 a fost preluat de Monográf Rt., iar de atunci funcționează ca post de opinii și știri. În anii următori și-a extins rețeaua, ajungând în 2010 să acopere jumătate din țară. Între 2011 și 2014 a pierdut majoritatea frecvențelor din provincie. În februarie 2014 s-a mutat pe 92,9 MHz, dar și această frecvență a dispărut în 2021. Din 15 februarie 2021 postul poate fi ascultat doar pe platforme de internet."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://hu.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
+    "https://en.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3"
+  ],
+  "checkedAt": "2026-12-18"
+}

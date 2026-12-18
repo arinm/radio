@@ -2,18 +2,18 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
-import {
-  Globe,
-  MapPin,
-  Signal,
-  Share2,
-  ExternalLink,
-  Radio,
-} from 'lucide-react';
+import { Globe, MapPin, Signal, ExternalLink, Radio } from 'lucide-react';
 import { getStationBySlug, getSimilarStations, getAllStationSlugs } from '@/lib/stations';
 import { StationGrid } from '@/components/StationGrid';
 import { FAQSection } from '@/components/FAQSection';
 import { StationPlayButton } from './StationPlayButton';
+import { ShareButton } from '@/components/station/ShareButton';
+import { NowPlaying } from '@/components/station/NowPlaying';
+import { StationFeedback } from '@/components/station/StationFeedback';
+import { StationDetailsSections } from '@/components/station/StationDetailsSections';
+import { getStationDetails } from '@/lib/station-details';
+import { getNowPlaying, getRecentSongs } from '@/lib/now-playing';
+import { getRatingSummary, MIN_RATINGS_SHOWN } from '@/lib/feedback';
 import {
   stationTitle,
   stationDescription,
@@ -23,11 +23,13 @@ import {
   openGraphMeta,
   faqJsonLd,
   generateStationFAQs,
+  primaryFrequency,
 } from '@/lib/seo';
 import { SITE_URL, GENRES } from '@/lib/constants';
 import { sanitizeUrl } from '@/lib/url-sanitizer';
 
-export const revalidate = 3600;
+// 10 minutes: keeps the server-rendered "Acum se aude" list reasonably fresh.
+export const revalidate = 600;
 
 interface StationPageProps {
   params: Promise<{ slug: string }>;
@@ -50,8 +52,9 @@ export async function generateMetadata({ params }: StationPageProps): Promise<Me
   const station = await getStationBySlug(dbSlug);
   if (!station || !station.isActive) return { title: 'Post de radio negasit' };
 
-  const title = stationTitle(station);
-  const description = stationDescription(station);
+  const details = getStationDetails(station.slug);
+  const title = stationTitle(station, details);
+  const description = stationDescription(station, details);
   const canonical = stationCanonical(station.slug);
 
   return {
@@ -70,10 +73,21 @@ export default async function StationPage({ params }: StationPageProps) {
   // Unknown or deactivated station: real 404 (no loading.tsx, so the status sticks)
   if (!station || !station.isActive) notFound();
 
-  const similarStations = await getSimilarStations(station);
+  const details = getStationDetails(station.slug);
+  const [similarStations, nowPlaying, recentSongs, rating] = await Promise.all([
+    getSimilarStations(station),
+    getNowPlaying(station.slug),
+    getRecentSongs(station.slug, 10),
+    getRatingSummary(station.slug),
+  ]);
+  const toJson = (s: { artist: string | null; title: string; playedAt: Date }) => ({
+    artist: s.artist,
+    title: s.title,
+    playedAt: s.playedAt.toISOString(),
+  });
 
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
+    { name: 'Acasă', url: SITE_URL },
     { name: 'Posturi radio', url: `${SITE_URL}/cauta-radio-romania` },
     { name: station.name, url: stationCanonical(station.slug) },
   ];
@@ -83,14 +97,30 @@ export default async function StationPage({ params }: StationPageProps) {
   // Brand color for dynamic theming (fallback to primary-like blue)
   const bc = station.brandColor || '#6366f1';
 
-  const stationFaqs = generateStationFAQs(station);
+  // The "what's playing" question only where we actually have a playlist.
+  const stationFaqs = generateStationFAQs(station, details).filter(
+    (f) => recentSongs.length > 0 || !f.question.startsWith('Ce melodie'),
+  );
+  const frequency = primaryFrequency(station, details);
+  const ld = stationJsonLd(station, details);
+  if (rating && rating.count >= MIN_RATINGS_SHOWN) {
+    Object.assign(ld['@graph'][0], {
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: rating.average,
+        ratingCount: rating.count,
+        bestRating: 5,
+        worstRating: 1,
+      },
+    });
+  }
 
   return (
     <>
       {/* Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(stationJsonLd(station)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
       />
       <script
         type="application/ld+json"
@@ -153,7 +183,7 @@ export default async function StationPage({ params }: StationPageProps) {
           <nav aria-label="Breadcrumb">
             <ol className="flex items-center gap-1.5 text-sm text-muted-foreground">
               <li>
-                <Link href="/" className="hover:text-foreground transition-colors">Acasa</Link>
+                <Link href="/" className="hover:text-foreground transition-colors">Acasă</Link>
               </li>
               <li aria-hidden="true">/</li>
               <li>
@@ -198,7 +228,7 @@ export default async function StationPage({ params }: StationPageProps) {
               {/* Station Info */}
               <div className="text-center sm:text-left">
                 <h1 className="text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl">
-                  Asculta {station.name} <span className="text-primary">Live Online</span>
+                  Ascultă {station.name} <span className="text-primary">Live Online</span>
                 </h1>
 
                 <div className="mt-3 flex flex-wrap items-center justify-center gap-3 text-sm text-muted-foreground sm:justify-start">
@@ -208,11 +238,15 @@ export default async function StationPage({ params }: StationPageProps) {
                       {station.city}{station.region ? `, ${station.region}` : ''}
                     </span>
                   )}
-                  {station.frequency && (
-                    <span className="flex items-center gap-1.5 rounded-full bg-card/50 px-3 py-1 backdrop-blur-sm">
+                  {frequency && (
+                    <a
+                      href={details && details.frequencies.length > 1 ? '#frecvente' : undefined}
+                      className="flex items-center gap-1.5 rounded-full bg-card/50 px-3 py-1 backdrop-blur-sm"
+                    >
                       <Signal className="h-4 w-4" style={{ color: bc }} />
-                      {station.frequency}
-                    </span>
+                      {frequency}
+                      {details && details.frequencies.length > 1 && ` · ${details.frequencies.length} orașe`}
+                    </a>
                   )}
                   {station.codec && station.bitrate && (
                     <span className="rounded-full bg-card/50 px-3 py-1 backdrop-blur-sm">
@@ -264,13 +298,11 @@ export default async function StationPage({ params }: StationPageProps) {
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   )}
-                  <button
+                  <ShareButton
+                    url={stationCanonical(station.slug)}
+                    title={`Ascultă ${station.name} live`}
                     className="flex items-center gap-1.5 rounded-xl border border-border/50 bg-card/50 px-4 py-2.5 text-sm font-medium text-muted-foreground backdrop-blur-sm transition-all hover:bg-card hover:text-foreground hover:shadow-lg"
-                    aria-label="Distribuie"
-                  >
-                    <Share2 className="h-4 w-4" />
-                    Distribuie
-                  </button>
+                  />
                 </div>
               </div>
             </div>
@@ -296,11 +328,29 @@ export default async function StationPage({ params }: StationPageProps) {
         <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-background to-transparent" />
       </section>
 
+      {/* Now playing, details, feedback */}
+      <div className="mx-auto max-w-7xl space-y-14 px-4 py-8">
+        <NowPlaying
+          slug={station.slug}
+          urlSlug={urlSlug}
+          stationName={station.name}
+          initialNow={nowPlaying ? toJson(nowPlaying) : null}
+          initialRecent={recentSongs.map(toJson)}
+        />
+        {details && <StationDetailsSections station={station} details={details} />}
+        <StationFeedback
+          slug={station.slug}
+          stationName={station.name}
+          initialSummary={rating}
+          minShown={MIN_RATINGS_SHOWN}
+        />
+      </div>
+
       {/* FAQ Section */}
       <section className="mx-auto max-w-7xl px-4 py-12">
         <FAQSection
           faqs={stationFaqs}
-          title={`Intrebari frecvente despre ${station.name}`}
+          title={`Întrebări frecvente despre ${station.name}`}
         />
       </section>
 

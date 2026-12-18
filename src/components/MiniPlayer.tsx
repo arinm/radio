@@ -47,9 +47,9 @@ export function MiniPlayer() {
             <p className="truncate text-sm font-semibold text-card-foreground">{station.name}</p>
             <p className="truncate text-xs text-muted-foreground">
               {isLoading
-                ? 'Se incarca...'
+                ? 'Se încarcă...'
                 : isBuffering
-                  ? 'Se incarca buffer...'
+                  ? 'Se încarcă buffer...'
                   : error
                     ? error
                     : isPlaying
@@ -66,7 +66,7 @@ export function MiniPlayer() {
             <button
               onClick={retry}
               className="flex h-9 w-9 items-center justify-center rounded-full text-destructive transition-colors hover:bg-destructive/10"
-              aria-label="Reincearca"
+              aria-label="Reîncearcă"
             >
               <RotateCcw className="h-4 w-4" />
             </button>
@@ -80,7 +80,7 @@ export function MiniPlayer() {
               'flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground transition-all hover:scale-105 hover:bg-primary/90',
               isLoading && 'opacity-75',
             )}
-            aria-label={isPlaying ? 'Pauza' : 'Reda'}
+            aria-label={isPlaying ? 'Pauză' : 'Redă'}
           >
             {isLoading ? (
               <Loader2 className="h-5 w-5 animate-spin" />
@@ -97,7 +97,7 @@ export function MiniPlayer() {
           <button
             onClick={stop}
             className="flex h-9 w-9 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-            aria-label="Opreste"
+            aria-label="Oprește"
           >
             <Square className="h-4 w-4" />
           </button>
@@ -107,7 +107,7 @@ export function MiniPlayer() {
             <button
               onClick={toggleMute}
               className="flex h-9 w-9 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-              aria-label={isMuted ? 'Activeaza sunetul' : 'Dezactiveaza sunetul'}
+              aria-label={isMuted ? 'Activează sunetul' : 'Dezactivează sunetul'}
             >
               {isMuted || volume === 0 ? (
                 <VolumeX className="h-4 w-4" />

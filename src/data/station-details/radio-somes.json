@@ -1,0 +1,39 @@
+{
+  "slug": "radio-somes",
+  "name": "Radio Someș",
+  "description": "Post regional din Bistrița, pe 96,6 FM, cu știri din Cluj, Sălaj, Bistrița-Năsăud și Maramureș, muzică populară, tradiții și folclor.",
+  "city": "Bistrița",
+  "region": "Bistrița-Năsăud",
+  "country": "RO",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://radio.mediacp.eu/stream/radiosomes",
+    "homepage": "https://radiosomes.ro/",
+    "genres": ["muzica-populara", "stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-somes.png",
+    "frequency": "96.6 FM",
+    "popularity": "low"
+  },
+  "slogan": "Tradiție și folclor pentru Cluj, Sălaj, Bistrița-Năsăud și Maramureș.",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Someș emite pe 96,6 FM în zona Bistrița-Năsăud și are acoperire anunțată și în Mureș. Site-ul îl prezintă ca post cu știri din Cluj, Sălaj, Bistrița-Năsăud și Maramureș, cu muzică populară, tradiții și folclor.",
+    "Postul are profiluri pe Facebook, YouTube, Instagram, TikTok și TuneIn. Anul înființării și deținătorul licenței nu sunt precizate pe pagina principală."
+  ],
+  "frequencies": [
+    { "city": "Bistrița", "county": "Bistrița-Năsăud", "mhz": "96.6" }
+  ],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/radioSOMES",
+    "instagram": "https://www.instagram.com/radiosomes",
+    "youtube": "https://www.youtube.com/@radiosomes",
+    "tiktok": "https://www.tiktok.com/@radiosomes"
+  },
+  "sources": ["https://radiosomes.ro/"],
+  "checkedAt": "2026-12-18"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "sky-radio-olanda",
+  "name": "Sky Radio",
+  "description": "Post comercial olandez cu format adult contemporary „feel good”, fără DJ, cu pop din anii 1980 până azi; emite din 1988 și aparține grupului Talpa.",
+  "city": null,
+  "region": null,
+  "country": "NL",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://www.mp3streams.nl/zender/skyradio/stream/8-mp3-128",
+    "homepage": "https://www.skyradio.nl/",
+    "genres": [
+      "pop"
+    ],
+    "language": "nl",
+    "logoUrl": "/logos/sky-radio-olanda.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1988,
+  "owner": "Talpa Network",
+  "network": null,
+  "history": [
+    "Sky Radio este un post comercial olandez, programat în format adult contemporary. Ascultătorii aud în principal muzică „feel good” din anii 1980 încoace, fără rap, hard rock sau dance prea dur, iar fără DJ: muzica este întreruptă doar de reclame, știri, meteo și informații de trafic. Publicul-țintă este format din persoane de 18 până la 54 de ani.",
+    "Postul a început să emită la 30 septembrie 1988, inițial doar pe cablu, deoarece radioul comercial nu era încă permis. În februarie 1992 a primit temporar o frecvență FM în vestul țării. Din 2016 Sky Radio Group s-a unit cu Grupul 538, iar de la 9 ianuarie 2017 activează sub numele Talpa Radio."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Sky_Radio",
+    "https://en.wikipedia.org/wiki/Sky_Radio"
+  ],
+  "checkedAt": "2026-12-18"
+}

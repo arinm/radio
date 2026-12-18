@@ -18,13 +18,13 @@ export function Footer() {
               <span className="text-lg text-foreground"><span className="font-bold">Radio</span>Vibe</span>
             </Link>
             <p className="mt-3 text-sm text-muted-foreground">
-              Asculta cele mai bune posturi de radio din Romania, live si gratuit. Muzica, stiri, sport si divertisment.
+              Ascultă cele mai bune posturi de radio din România, live și gratuit. Muzică, știri, sport și divertisment.
             </p>
           </div>
 
           {/* Browse */}
           <div>
-            <p className="text-sm font-semibold text-foreground">Descopera</p>
+            <p className="text-sm font-semibold text-foreground">Descoperă</p>
             <ul className="mt-3 space-y-2">
               <li>
                 <Link href="/cauta-radio-romania" className="text-sm text-muted-foreground hover:text-foreground">
@@ -38,7 +38,22 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/radio-orase" className="text-sm text-muted-foreground hover:text-foreground">
-                  Radio pe orase
+                  Radio pe orașe
+                </Link>
+              </li>
+              <li>
+                <Link href="/radio-moldova" className="text-sm text-muted-foreground hover:text-foreground">
+                  Radio Moldova
+                </Link>
+              </li>
+              <li>
+                <Link href="/radio-international" className="text-sm text-muted-foreground hover:text-foreground">
+                  Radio internațional
+                </Link>
+              </li>
+              <li>
+                <Link href="/mod-condus" className="text-sm text-muted-foreground hover:text-foreground">
+                  Mod condus
                 </Link>
               </li>
               <li>
@@ -53,7 +68,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/instaleaza" className="text-sm text-muted-foreground hover:text-foreground">
-                  Instaleaza aplicatia
+                  Instalează aplicația
                 </Link>
               </li>
             </ul>
@@ -80,7 +95,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/radio-genuri/stiri" className="text-sm text-muted-foreground hover:text-foreground">
-                  Stiri
+                  Știri
                 </Link>
               </li>
               <li>
@@ -93,7 +108,7 @@ export function Footer() {
 
           {/* About + legal */}
           <div>
-            <p className="text-sm font-semibold text-foreground">Informatii</p>
+            <p className="text-sm font-semibold text-foreground">Informații</p>
             <ul className="mt-3 space-y-2">
               <li>
                 <Link href="/despre" className="text-sm text-muted-foreground hover:text-foreground">
@@ -107,7 +122,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/politica-confidentialitate" className="text-sm text-muted-foreground hover:text-foreground">
-                  Politica de confidentialitate
+                  Politica de confidențialitate
                 </Link>
               </li>
               <li>
@@ -117,7 +132,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/termeni-conditii" className="text-sm text-muted-foreground hover:text-foreground">
-                  Termeni si conditii
+                  Termeni și condiții
                 </Link>
               </li>
               <li>
@@ -133,7 +148,7 @@ export function Footer() {
         <div className="mt-10 border-t border-border pt-6">
           <p className="text-center text-xs text-muted-foreground">
             &copy; {currentYear} {BRAND_NAME}. Toate drepturile rezervate.
-            Streamurile audio apartin posturilor de radio respective.
+            Streamurile audio aparțin posturilor de radio respective.
           </p>
         </div>
       </div>

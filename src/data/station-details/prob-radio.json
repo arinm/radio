@@ -1,0 +1,41 @@
+{
+  "slug": "prob-radio",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": 1997,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Pro-B a început emisia în 1997 în cartierul Berceni din București, pe frecvența 103,5 FM. În 2007 a trecut în mediul online, ceea ce l-a făcut accesibil în toată țara și pentru românii din diaspora; în prezent emite doar pe internet, iar frecvența FM nu mai este menționată ca activă pe site.",
+    "Formatul actual se bazează pe house, afro house, melodic techno și deep vibes, cu influențe mai vechi. Din 2023 postul este prezent și pe TikTok, unde are o comunitate numeroasă și a obținut locuri 1 și 2 la competiții precum Community Fest și Live Fest, potrivit site-ului. DJ Zet moderează emisiunea BPM Sensation, difuzată joia de la 19:00, cu piese popcorn și house mai vechi."
+  ],
+  "frequencies": [],
+  "shows": [
+    {
+      "name": "BPM Sensation",
+      "hosts": [
+        "DJ Zet"
+      ],
+      "days": "joi",
+      "time": "de la 19:00"
+    }
+  ],
+  "contact": {
+    "phone": "0744 301 501",
+    "email": null,
+    "address": "Berceni, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radioprobromania",
+    "instagram": "https://www.instagram.com/radioprob/",
+    "youtube": "https://www.youtube.com/@djzetofficial",
+    "tiktok": "https://www.tiktok.com/@radioprob"
+  },
+  "sources": [
+    "https://www.radioprob.ro/musicblog/povestea-noastra",
+    "https://www.radioprob.ro/user-menu/emisiuni",
+    "https://www.radioprob.ro/user-menu/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă ProB Radio live, gratuit: pornit în 1997 în Berceni, pe 103,5 FM, și mutat pe internet în 2007. Azi rulează house, afro house, melodic techno și deep vibes, pentru ascultători din țară și diaspora."
+}

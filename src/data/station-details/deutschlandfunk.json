@@ -1,0 +1,41 @@
+{
+  "slug": "deutschlandfunk",
+  "name": "Deutschlandfunk",
+  "description": "Postul public național german de știri și actualitate al Deutschlandradio, cu reportaje, dezbateri și programe culturale, difuzat în toată Germania.",
+  "city": "Köln",
+  "region": "Renania de Nord-Westfalia",
+  "country": "DE",
+  "type": "national",
+  "icy": "skip",
+  "seed": {
+    "streamUrl": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+    "homepage": "https://www.deutschlandfunk.de/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/deutschlandfunk.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1962,
+  "owner": "Deutschlandradio",
+  "network": "Deutschlandradio",
+  "history": [
+    "Deutschlandfunk a fost înființat de guvernul federal german la 29 noiembrie 1960 și a început să emită la 1 ianuarie 1962. Inițial, postul avea rolul de a transmite imaginea Germaniei în exterior, iar departamentul său european producea emisiuni în limbi străine pentru țările vecine.",
+    "După reunificare, postul și-a pierdut independența, iar departamentul european a trecut la Deutsche Welle în 1993. Restul a fost integrat în Deutschlandradio la 1 ianuarie 1994, cu redacția și studiourile din Köln. Astăzi este unul dintre cele patru canale naționale ale Deutschlandradio, axat pe știri și actualitate; noaptea și în weekend rulează și muzică."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Deutschlandfunk"
+  ],
+  "checkedAt": "2026-12-18"
+}

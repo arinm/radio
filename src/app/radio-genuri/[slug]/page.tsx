@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { StationGrid } from '@/components/StationGrid';
 import { Pagination } from '@/components/Pagination';
 import { FAQSection } from '@/components/FAQSection';
-import { getStations, getGenresWithCounts } from '@/lib/stations';
+import { getStations, getGenresWithCounts, getForeignStationsByGenre } from '@/lib/stations';
 import { getPostsByGenre } from '@/lib/blog';
 import {
   genreTitle,
@@ -18,6 +18,7 @@ import {
   generateGenreFAQs,
 } from '@/lib/seo';
 import { GENRES, SITE_URL, DEFAULT_PAGE_SIZE } from '@/lib/constants';
+import { postCount } from '@/lib/utils';
 
 export const revalidate = 300;
 
@@ -74,22 +75,28 @@ export default async function GenrePage({ params, searchParams }: GenrePageProps
   if (!genreInfo) notFound();
 
   const page = Math.max(1, parseInt(pageStr || '1', 10) || 1);
-  const result = await getStations({ genre: slug }, page, DEFAULT_PAGE_SIZE);
+  const [result, foreign, genreCounts] = await Promise.all([
+    getStations({ genre: slug }, page, DEFAULT_PAGE_SIZE),
+    page === 1 ? getForeignStationsByGenre(slug) : Promise.resolve([]),
+    getGenresWithCounts(),
+  ]);
   const totalPages = Math.ceil(result.total / DEFAULT_PAGE_SIZE);
   // The route renders dynamically (searchParams), so dynamicParams alone doesn't
   // reject unknown params: a genre without stations is out of the sitemap and 404s.
-  if (totalPages === 0 || page > totalPages) notFound();
+  if ((totalPages === 0 && foreign.length === 0) || page > Math.max(1, totalPages)) notFound();
 
   const genre = {
     slug,
     name: genreInfo.name,
     nameRo: genreInfo.nameRo,
     description: genreInfo.description,
-    stationCount: result.total,
+    // Every country, as on /radio-genuri: the Romanian list plus the "din alte țări"
+    // section. result.total alone said "1 posturi" on /radio-genuri/craciun, which shows 7.
+    stationCount: genreCounts.find((g) => g.slug === slug)?.stationCount ?? result.total,
   };
 
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
+    { name: 'Acasă', url: SITE_URL },
     { name: 'Genuri muzicale', url: `${SITE_URL}/radio-genuri` },
     { name: genre.nameRo, url: genreCanonical(slug) },
   ];
@@ -122,7 +129,7 @@ export default async function GenrePage({ params, searchParams }: GenrePageProps
           <ol className="text-muted-foreground flex items-center gap-1.5 text-sm">
             <li>
               <Link href="/" className="hover:text-foreground">
-                Acasa
+                Acasă
               </Link>
             </li>
             <li aria-hidden="true">/</li>
@@ -140,20 +147,32 @@ export default async function GenrePage({ params, searchParams }: GenrePageProps
           Radio {genre.nameRo} Online
         </h1>
         <p className="text-muted-foreground mt-2 text-lg">
-          {genre.description} ({genre.stationCount} posturi)
+          {genre.description} ({postCount(genre.stationCount)})
         </p>
         <p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed">
-          Asculta cele mai bune posturi de radio {genre.nameRo.toLowerCase()} din Romania, live si
-          gratuit. Alege din {genre.stationCount} posturi disponibile si apasa play pentru a incepe
-          sa asculti direct din browser, fara aplicatii sau inregistrare.
+          Ascultă cele mai bune posturi de radio {genre.nameRo.toLowerCase()} din România, live și
+          gratuit. Alege din {postCount(genre.stationCount)} și apasă play: pornește direct în browser,
+          fără aplicații sau înregistrare.
         </p>
 
         <div className="mt-8">
           <StationGrid
             stations={result.stations}
-            emptyMessage={`Nu au fost gasite posturi de radio cu genul ${genre.nameRo}.`}
+            emptyMessage={`Nu avem încă posturi românești cu genul ${genre.nameRo}.`}
           />
         </div>
+
+        {foreign.length > 0 && (
+          <section aria-labelledby="alte-tari" className="mt-12">
+            <h2 id="alte-tari" className="text-foreground mb-2 text-2xl font-bold">
+              Radio {genre.nameRo.toLowerCase()} din alte țări
+            </h2>
+            <p className="text-muted-foreground mb-6 text-sm">
+              Posturi {genre.nameRo.toLowerCase()} din Republica Moldova și din străinătate, la fel de ușor de ascultat.
+            </p>
+            <StationGrid stations={foreign} />
+          </section>
+        )}
 
         {totalPages > 1 && (
           <div className="mt-8">
@@ -191,7 +210,7 @@ export default async function GenrePage({ params, searchParams }: GenrePageProps
         <div className="border-border mt-12 border-t pt-12">
           <FAQSection
             faqs={genreFaqs}
-            title={`Intrebari frecvente despre radio ${genre.nameRo.toLowerCase()}`}
+            title={`Întrebări frecvente despre radio ${genre.nameRo.toLowerCase()}`}
           />
         </div>
       </div>

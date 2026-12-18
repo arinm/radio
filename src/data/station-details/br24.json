@@ -1,0 +1,40 @@
+{
+  "slug": "br24",
+  "name": "BR24",
+  "description": "Programul de știri al Bayerischer Rundfunk, cu informații non-stop din Bavaria, Germania și lume. Până în 2021 s-a numit B5 aktuell.",
+  "city": "München",
+  "region": "Bavaria",
+  "country": "DE",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://dispatcher.rndfnk.com/br/br24/live/mp3/mid",
+    "homepage": "https://www.br.de/radio/br24/index.html",
+    "genres": [
+      "stiri"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/br24.png",
+    "frequency": "90.0 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1991,
+  "owner": "Bayerischer Rundfunk (BR)",
+  "network": "ARD",
+  "history": [
+    "Postul a început să emită la 6 mai 1991 sub numele B5 aktuell, ca program de știri al Bayerischer Rundfunk, cu un concept inspirat de postul francez France Info. Din noiembrie 1995 programul este distribuit și online.",
+    "La 1 iulie 2021, B5 aktuell a fost redenumit BR24, în cadrul unei identități comune a mărcii. Oferă știri pe tot parcursul zilei, iar între orele 22 și 6 preia programul ARD-Infonacht. La München emite pe 90,0 MHz din locația Ismaning, iar din 2015 există și portalul BR24."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/B5_aktuell"
+  ],
+  "checkedAt": "2026-12-18"
+}

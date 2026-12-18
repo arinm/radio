@@ -1,0 +1,41 @@
+{
+  "slug": "kiss-uk",
+  "name": "Kiss UK",
+  "description": "Postul britanic Kiss, născut din radioul pirat londonez din 1985: hituri pop, dance și R&B, difuzat digital în toată țara de grupul Bauer.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858",
+    "homepage": "https://www.hellorayo.co.uk/kiss",
+    "genres": [
+      "dance",
+      "pop"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/kiss-uk.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1985,
+  "owner": "Bauer Media Audio UK",
+  "network": "Bauer Media",
+  "history": [
+    "Kiss a început ca post pirat la Londra, la 7 octombrie 1985, pe 94 FM. În 1988 și-a închis emisia ilegală pentru a cere o licență, pe care a primit-o de la IBA la 17 decembrie 1989, iar la 1 septembrie 1990 a început să emită legal ca Kiss 100.",
+    "Postul a fost deținut de EMAP, apoi a ajuns la Bauer, care îl operează acum prin Bauer Media Audio UK. Formatul este contemporary hit radio. Frecvența FM din Londra, 100.0 MHz, a fost preluată de Hits Radio, iar din 22 septembrie 2024 Kiss emite doar digital."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kiss_(UK_radio_station)"
+  ],
+  "checkedAt": "2026-12-18"
+}

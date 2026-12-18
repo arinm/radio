@@ -1,0 +1,48 @@
+{
+  "slug": "radio-brasov-fm",
+  "name": "Radio România Brașov FM",
+  "description": "Postul regional al Societății Române de Radiodifuziune pentru Brașov, parte din rețeaua Radio România, difuzat pe 93,3 FM din 2019 și online prin streamul SRR.",
+  "city": "Brașov",
+  "region": "Brașov",
+  "country": "RO",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://stream4.srr.ro:8443/radio-brasov",
+    "homepage": null,
+    "genres": [
+      "stiri",
+      "pop"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-brasov-fm.png",
+    "frequency": "93.3 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2019,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio România Brașov FM este postul regional al radioului public din Brașov, parte din rețeaua Radio România. Potrivit unui material publicat de Radio România în februarie 2019, emisia pe 93,3 FM a început la 1 martie 2019.",
+    "Postul are sediul în Brașov, pe bulevardul Eroilor. Nu trebuie confundat cu postul privat Radio Brașov, care emite pe 87,8 FM și are site-ul radiobrasov.ro."
+  ],
+  "frequencies": [
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "93.3"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Bd. Eroilor nr. 17, clădirea Modarom, et. 5, Brașov"
+  },
+  "social": {},
+  "sources": [
+    "https://romania-actualitati.ro/news-in-english/radio-romania-brasov-starts-broadcasting-on-1-march-on-93-3-fm-id120571.html",
+    "https://static.srr.ro/files/DOCUMENT/2024/2024-05/2024-05-26/regulament_concurs_big_little_festival.pdf"
+  ],
+  "checkedAt": "2026-12-18"
+}

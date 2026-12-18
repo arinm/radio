@@ -1,0 +1,32 @@
+{
+  "slug": "aria-ambient-radio",
+  "name": "Aria Ambient Radio",
+  "description": "Radio online non-stop, fără reclame și fără DJ, cu muzică ambientală, jazz, lounge și downtempo ca fundal pentru birou, cafenea sau acasă.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://malaimare.eu/listen/aria_ambient_radio/radio.mp3",
+    "homepage": "https://malaimare.eu/",
+    "genres": ["relaxare", "jazz"],
+    "language": "en",
+    "logoUrl": "/logos/aria-ambient-radio.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Aria Ambient Radio este un canal online non-stop, fără reclame și fără prezentatori, găzduit pe malaimare.eu și disponibil și pe TuneIn. Muzica provine de la artiști independenți, sub licențe Creative Commons, din Jamendo și Internet Archive, iar fiecare piesă este creditată cu artistul și licența.",
+    "Programul urmează momentul zilei: jazz și bossa nova dimineața, lounge și lo-fi în timpul zilei, downtempo seara, ambient și pian noaptea. Site-ul afișează mențiunea de drepturi ARIA Radio 2024–2026; proprietarul, locația și data înființării nu sunt precizate."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://malaimare.eu/"],
+  "checkedAt": "2026-12-18"
+}

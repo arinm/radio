@@ -1,0 +1,57 @@
+{
+  "type": "national",
+  "slogan": "Vocile lumii",
+  "foundedYear": 1990,
+  "owner": "France Médias Monde",
+  "network": "Radio France Internationale",
+  "history": [
+    "RFI România a pornit în noiembrie 1990, la București, ca proiect de radio bilingv în parteneriat cu Institutul Politehnic. În decembrie 1992, CNA a atribuit Universității Politehnica o licență pe 93.5 MHz pentru Radio Școala Delta. Acordul prevedea preluarea emisiunilor RFI și ale redacției române de la Paris, precum și formarea de specialiști; până în 1998 a existat și un parteneriat cu Facultatea de Jurnalism a Universității București.",
+    "Postul s-a numit Radio Delta, apoi Radio Delta RFI (1998), iar din 2006 RFI România, pentru a marca integrarea deplină în grupul francez. A devenit cea mai mare filială a RFI din afara Franței și, la un moment dat, avea parteneriate cu zeci de stații FM din țară. Programele în română se difuzează ziua, iar seara și noaptea postul preia actualitatea internațională în limba franceză de la redacția RFI. Se aude pe FM în București (93.5), Cluj-Napoca, Craiova, Iași, Sibiu și Timișoara."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "93.5"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "91.7"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "94.0"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "97.9"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "89.0"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "96.9"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://ro.wikipedia.org/wiki/RFI_România"
+  ],
+  "slug": "rfi-romania",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă RFI România live, gratuit: „Vocile lumii”, postul France Médias Monde în limba română, pornit în 1990 la București. În capitală îl găsești pe 93.5 FM, iar oriunde, online.",
+  "name": "RFI România"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "one-fm",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "One FM se prezintă astăzi pe site-ul propriu drept „Dance Station”, un post online de muzică dance. Potrivit Wikipedia (articol marcat ca având nevoie de surse), brandul vine dintr-un post de club apărut ca Radio Tinerama, redenumit Mix FM în 2001 și One FM în 2007; pe 23 octombrie 2010 frecvența FM a fost preluată de Rock FM, iar One FM a rămas pe internet.",
+    "Pe site apar un cod deontologic și pagini despre societate, dar nu am citit o sursă clară despre proprietar sau despre frecvențe FM actuale. Un director de radiouri listează 100,6 FM București, informație contradictorie față de restul surselor, pe care nu o preluăm."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": "office@onefm.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/onefmdance/",
+    "instagram": "https://www.instagram.com/onefmdance/"
+  },
+  "sources": [
+    "https://www.onefm.ro",
+    "https://en.wikipedia.org/wiki/OneFM"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă One FM live, gratuit: „Dance Station”, post online de muzică dance care a trecut pe internet după ce frecvența FM a fost preluată în 2010 de Rock FM. Energie de club, non-stop, de oriunde."
+}

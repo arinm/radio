@@ -1,0 +1,41 @@
+{
+  "slug": "eveniment-fm-sibiu",
+  "name": "Eveniment FM Sibiu",
+  "description": "Post local din Sibiu, pe 103,2 FM, cu sloganul „Radio la maxim!”, cu matinal de știri, emisiuni de dedicații și magazin și muzică dance și de petrecere seara.",
+  "city": "Sibiu",
+  "region": "Sibiu",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://live.gofm.ro:2000/stream/eveniment",
+    "homepage": "https://evenimentfm.ro/",
+    "genres": ["pop", "dance", "stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/eveniment-fm-sibiu.png",
+    "frequency": "103.2 FM",
+    "popularity": "low"
+  },
+  "slogan": "Radio la maxim!",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Eveniment FM este un post de radio local din Sibiu, care emite pe 103,2 FM și online, sub sloganul „Radio la maxim!”. Pe site, echipa îl menționează drept proprietar pe Alin Calin, iar printre parteneri apar Eveniment TV, Sweet FM și Sweet TV. Anul lansării și istoricul postului nu sunt prezentate pe site.",
+    "Grila orientativă începe cu Info Matinal, între 7:00 și 10:00, continuă cu emisiuni de dedicații, magazin și știri, iar seara trece la muzică dance și de petrecere. Din echipă fac parte, printre alții, DJ-ii Ana Maria Voina și Diana Cerciu."
+  ],
+  "frequencies": [
+    { "city": "Sibiu", "county": "Sibiu", "mhz": "103.2" }
+  ],
+  "shows": [
+    { "name": "Info Matinal", "hosts": [], "days": "zilnic", "time": "07:00–10:00" },
+    { "name": "Muzica ta", "hosts": [], "days": "zilnic", "time": "10:00–11:00" },
+    { "name": "Radio Mall", "hosts": [], "days": "zilnic", "time": "11:00–12:00" },
+    { "name": "Salut Sibiu", "hosts": [], "days": "zilnic", "time": "14:00–16:00" },
+    { "name": "Drive time", "hosts": [], "days": "zilnic", "time": "16:00–18:00" },
+    { "name": "Orele Serii", "hosts": [], "days": "zilnic", "time": "19:00–22:00" }
+  ],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://evenimentfm.ro/"],
+  "checkedAt": "2026-12-18"
+}

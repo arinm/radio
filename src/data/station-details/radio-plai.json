@@ -1,0 +1,36 @@
+{
+  "slug": "radio-plai",
+  "name": "Radio Plai",
+  "description": "Post de radio în limba română din Republica Moldova, cu muzică ușoară și populară, difuzat pe 97.2 FM la Chișinău și pe frecvențe locale în mai multe raioane.",
+  "city": "Chișinău",
+  "region": null,
+  "country": "MD",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream.radioplai.md/live",
+    "homepage": "https://www.radioplai.md/",
+    "genres": ["muzica-populara", "pop"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-plai.png",
+    "frequency": "97.2 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Plai este un post de radio în limba română din Republica Moldova, cu un repertoriu de muzică ușoară și populară. Pe lângă transmisia online, emite pe unde ultrascurte la Chișinău, pe 97.2 MHz, și în alte localități din țară.",
+    "Rețeaua sa FM include, printre altele, Orhei (92.6), Cahul (98.2), Briceni (100.5), Ștefan Vodă (100.6), Căușeni (101.5), Criuleni (104.6) și Florești (106.8). Un comunicat despre licențele de frecvență acordate de autoritatea de reglementare a audiovizualului menționează și acest post printre beneficiarii unor frecvențe noi."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": ["https://ro.wikipedia.org/wiki/Radio_Plai", "https://www.radioplai.md/"],
+  "checkedAt": "2026-12-18"
+}

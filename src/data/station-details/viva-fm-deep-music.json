@@ -1,0 +1,44 @@
+{
+  "slug": "viva-fm-deep-music",
+  "name": "Viva FM Deep Music",
+  "description": "Canalul online Viva Deep Music al rețelei VIVA FM, cu muzică deep, difuzat pe site-ul vivafm.ro, sub sloganul „Trăiește-ți muzica”.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://cloud.radiosonicpanel.ro/8024/stream",
+    "homepage": "https://vivafm.ro/",
+    "genres": [
+      "dance",
+      "relaxare"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/viva-fm-deep-music.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Trăiește-ți muzica",
+  "foundedYear": null,
+  "owner": null,
+  "network": "VIVA FM",
+  "history": [
+    "Viva Deep Music este unul dintre canalele de muzică de pe site-ul VIVA FM, alături de postul principal. VIVA FM are secțiuni regionale pentru Iași, Suceava, Botoșani și Bacău/Neamț.",
+    "Pe site mai sunt podcasturi, evenimente și concursuri. Anul lansării canalului și societatea care îl deține nu sunt precizate pe pagina principală."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/vivafm.ro",
+    "youtube": "https://www.youtube.com/@vivafmro"
+  },
+  "sources": [
+    "https://vivafm.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

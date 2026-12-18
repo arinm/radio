@@ -1,0 +1,402 @@
+{
+  "type": "national",
+  "slogan": null,
+  "foundedYear": 1928,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio România Actualități este continuatoarea canalului de bază al radiodifuziunii publice, care a început să emită la 1 noiembrie 1928, pe vremea când instituția se numea Societatea de Difuziune Radio-Telefonică. Printre fondatori s-a numărat profesorul Dragomir Hurmuzescu, primul președinte al consiliului de administrație. Înainte de a primi numele actual, canalul era cunoscut ca Programul I.",
+    "De-a lungul deceniilor, postul a transmis în direct momente care au schimbat țara: anunțul asasinării premierului Armand Călinescu din 21 septembrie 1939, ordinul de trecere a Prutului din iunie 1941, întoarcerea armelor din 23 august 1944 și zilele Revoluției din decembrie 1989. Tot aici a avut loc, la 11 iunie 1933, prima transmisiune radiofonică în direct a unui meci de fotbal din România, România–Iugoslavia, iar Maria Tănase a debutat la microfon în februarie 1937.",
+    "Astăzi RRA este un post de informare cu format infotainment: buletine de știri la fiecare oră, Radiojurnalul ca emisiune-reper, rubrici de sport, trafic și meteo, dezbateri și transmisiuni sportive în exclusivitate. Se difuzează non-stop, pe unde medii și pe o rețea FM care acoperă peste 99% din teritoriu. Într-un studiu de audiență din 2023, postul a apărut pe locul al doilea în București."
+  ],
+  "frequencies": [
+    {
+      "city": "Bicaz",
+      "county": "Neamț",
+      "mhz": "87.7"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "88.1"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "88.1"
+    },
+    {
+      "city": "Gheorgheni",
+      "county": "Harghita",
+      "mhz": "88.5"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "88.7"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "88.8"
+    },
+    {
+      "city": "Negrești-Oaș",
+      "county": "Satu Mare",
+      "mhz": "89.4"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "89.5"
+    },
+    {
+      "city": "Făget",
+      "county": "Timiș",
+      "mhz": "89.8"
+    },
+    {
+      "city": "Zimnicea",
+      "county": "Teleorman",
+      "mhz": "90.1"
+    },
+    {
+      "city": "Calafat",
+      "county": "Dolj",
+      "mhz": "90.2"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "90.7"
+    },
+    {
+      "city": "Oltenița",
+      "county": "Călărași",
+      "mhz": "91.1"
+    },
+    {
+      "city": "Drobeta-Turnu-Severin",
+      "county": "Mehedinți",
+      "mhz": "91.4"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "91.8"
+    },
+    {
+      "city": "Novaci",
+      "county": "Gorj",
+      "mhz": "92.9"
+    },
+    {
+      "city": "Târgu-Mureș",
+      "county": "Mureș",
+      "mhz": "93.6"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "96.0"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "96.3"
+    },
+    {
+      "city": "Băile Herculane",
+      "county": "Caraș-Severin",
+      "mhz": "97.3"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "98.8"
+    },
+    {
+      "city": "Bechet",
+      "county": "Dolj",
+      "mhz": "99.1"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "99.4"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "99.6"
+    },
+    {
+      "city": "Mahmudia",
+      "county": "Tulcea",
+      "mhz": "100.5"
+    },
+    {
+      "city": "Vatra Dornei",
+      "county": "Suceava",
+      "mhz": "100.7"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "100.8"
+    },
+    {
+      "city": "Sulina",
+      "county": "Tulcea",
+      "mhz": "100.9"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "101.0"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "101.1"
+    },
+    {
+      "city": "Medgidia",
+      "county": "Constanța",
+      "mhz": "101.4"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "101.4"
+    },
+    {
+      "city": "Huși",
+      "county": "Vaslui",
+      "mhz": "101.7"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "101.8"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "102.5"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "102.5"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "102.5"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "102.5"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "102.7"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "102.7"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "103.4"
+    },
+    {
+      "city": "Râmnicu-Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "103.4"
+    },
+    {
+      "city": "Gheorgheni",
+      "county": "Harghita",
+      "mhz": "103.4"
+    },
+    {
+      "city": "Piatra-Neamț",
+      "county": "Neamț",
+      "mhz": "103.6"
+    },
+    {
+      "city": "Bran",
+      "county": "Brașov",
+      "mhz": "103.7"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "103.8"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "103.9"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "103.9"
+    },
+    {
+      "city": "Orșova",
+      "county": "Mehedinți",
+      "mhz": "104.1"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "104.1"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "104.3"
+    },
+    {
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "mhz": "104.6"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "104.7"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "105.0"
+    },
+    {
+      "city": "Turnu Măgurele",
+      "county": "Teleorman",
+      "mhz": "105.1"
+    },
+    {
+      "city": "Moldova Nouă",
+      "county": "Caraș-Severin",
+      "mhz": "105.1"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "105.3"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "105.5"
+    },
+    {
+      "city": "Roman",
+      "county": "Neamț",
+      "mhz": "105.7"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "105.9"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "106.1"
+    },
+    {
+      "city": "Lehliu-Gară",
+      "county": "Călărași",
+      "mhz": "106.2"
+    },
+    {
+      "city": "Sighetu Marmației",
+      "county": "Maramureș",
+      "mhz": "106.2"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "106.4"
+    },
+    {
+      "city": "Băneasa",
+      "county": "Constanța",
+      "mhz": "106.6"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "107.0"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Bună dimineața, România!",
+      "hosts": [
+        "Ion Marinescu",
+        "Dragoș Stoica"
+      ],
+      "days": "vineri",
+      "time": "05:05–06:00"
+    },
+    {
+      "name": "Matinal",
+      "hosts": [
+        "Cătălin Cîrnu"
+      ],
+      "days": "vineri",
+      "time": "07:20–10:00"
+    },
+    {
+      "name": "Prietenii de la radio",
+      "hosts": [
+        "Daniela Mihai"
+      ],
+      "days": "vineri",
+      "time": "10:10–13:00"
+    },
+    {
+      "name": "Probleme la zi – Dezbaterea RRA",
+      "hosts": [],
+      "days": "vineri",
+      "time": "13:20–14:00"
+    },
+    {
+      "name": "Agenda globală",
+      "hosts": [],
+      "days": "vineri",
+      "time": "22:10–23:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. General Berthelot nr. 60-64, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/romaniaactualitati",
+    "instagram": "https://www.instagram.com/radio.romania.actualitati/",
+    "youtube": "https://youtube.com/channel/UCj1r3WieeUqYH_4INYrgs0A"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_România_Actualități",
+    "https://www.romania-actualitati.ro/program/",
+    "https://www.romania-actualitati.ro"
+  ],
+  "slug": "radio-romania-actualitati",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio România Actualități live, gratuit: canalul de bază al radiodifuziunii publice, în eter din 1 noiembrie 1928, cu știri, dezbateri și matinalul Bună dimineața, România! În București, pe 105.3 FM.",
+  "name": "Radio România Actualități"
+}

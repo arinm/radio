@@ -1,0 +1,40 @@
+{
+  "slug": "europe-1",
+  "name": "Europe 1",
+  "description": "Post francez de știri și dezbateri, înființat în 1955, cu emisiuni de actualitate, politică și cultură. Emite în Paris pe 104,7 MHz.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://europe1.lmn.fm/europe1.mp3",
+    "homepage": "https://www.europe1.fr/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/europe-1.png",
+    "frequency": "104.7 FM",
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1955,
+  "owner": "Lagardère News",
+  "network": "Lagardère",
+  "history": [
+    "Europe 1 a fost creat în 1955 în Saarland, pentru a ocoli interdicția postbelică a Franței asupra radiodifuziunii comerciale. A emis ca stație pirat până în 1957, când transmisiunile sale au fost legalizate. În 1959, statul francez a cumpărat o parte din societatea de radiodifuziune.",
+    "În anii 1990 a devenit post de știri și dezbateri. Aparține Lagardère News, din grupul Lagardère, iar în ianuarie 2022 Vincent Bolloré a preluat controlul asupra postului. La Paris emite pe 104,7 MHz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Europe_1"
+  ],
+  "checkedAt": "2026-12-18"
+}

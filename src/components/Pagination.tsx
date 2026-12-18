@@ -39,15 +39,15 @@ export function Pagination({ currentPage, totalPages, basePath, searchParams = {
         <Link
           href={buildHref(currentPage - 1)}
           className="flex h-9 items-center gap-1 rounded-lg border border-border px-3 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-          aria-label="Pagina anterioara"
+          aria-label="Pagina anterioară"
         >
           <ChevronLeft className="h-4 w-4" />
-          <span className="hidden sm:inline">Inapoi</span>
+          <span className="hidden sm:inline">Înapoi</span>
         </Link>
       ) : (
         <span className="flex h-9 items-center gap-1 rounded-lg border border-border px-3 text-sm text-muted-foreground opacity-50">
           <ChevronLeft className="h-4 w-4" />
-          <span className="hidden sm:inline">Inapoi</span>
+          <span className="hidden sm:inline">Înapoi</span>
         </span>
       )}
 
@@ -80,14 +80,14 @@ export function Pagination({ currentPage, totalPages, basePath, searchParams = {
         <Link
           href={buildHref(currentPage + 1)}
           className="flex h-9 items-center gap-1 rounded-lg border border-border px-3 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-          aria-label="Pagina urmatoare"
+          aria-label="Pagina următoare"
         >
-          <span className="hidden sm:inline">Inainte</span>
+          <span className="hidden sm:inline">Înainte</span>
           <ChevronRight className="h-4 w-4" />
         </Link>
       ) : (
         <span className="flex h-9 items-center gap-1 rounded-lg border border-border px-3 text-sm text-muted-foreground opacity-50">
-          <span className="hidden sm:inline">Inainte</span>
+          <span className="hidden sm:inline">Înainte</span>
           <ChevronRight className="h-4 w-4" />
         </span>
       )}

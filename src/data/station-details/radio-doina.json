@@ -1,0 +1,85 @@
+{
+  "slug": "radio-doina",
+  "type": "local",
+  "slogan": "Viața e frumoasă!",
+  "foundedYear": null,
+  "owner": "Sud-Est Press S.R.L.",
+  "network": null,
+  "history": [
+    "Radio Doina FM este un post local din Constanța, care emite pe 94,7 MHz și este operat de Sud-Est Press S.R.L., societate înmatriculată în anul 2000, cu sediul în Constanța. Responsabilitatea editorială îi aparține lui Mihai Laza, iar acționarii sunt Eugenia Elena Munteanu și firma Meganutriție S.R.L., al cărei asociat unic este tot ea.",
+    "Formatul general combină știri, informații, talk-show și divertisment, cu muzică ușoară și populară românească și muzică de petrecere a etniilor din zonă. Publicul-țintă are între 25 și 65 de ani. Postul spune că ocupă primul loc la categoria „Entertainment Radio” pe acest segment și invocă o cotă de piață de 17%, conform unui sondaj INSOMAR, dar sondajul nu este datat pe site."
+  ],
+  "frequencies": [
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "94.7"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Dimineața la putere!",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "08:00–11:00"
+    },
+    {
+      "name": "Caleidoscop muzical",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:00–12:00"
+    },
+    {
+      "name": "Acorduri muzicale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Fuse fuse și se duse",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "13:00–14:30"
+    },
+    {
+      "name": "Dedicații muzicale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:00–16:00"
+    },
+    {
+      "name": "Schimbul 2",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Genuri și generații",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "18:00–20:00"
+    },
+    {
+      "name": "Serata muzicală",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "20:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": "0241 660 330",
+    "email": "office@radiodoina.ro",
+    "address": "Constanța (sediul social al Sud-Est Press S.R.L.: Bd. Ferdinand nr. 17, et. 1, ap. 3)"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioDoinaFM/"
+  },
+  "sources": [
+    "http://www.radiodoina.ro",
+    "https://www.radiodoina.ro/contact/"
+  ],
+  "checkedAt": "2026-12-18",
+  "city": "Constanța",
+  "region": "Constanța",
+  "description": "Ascultă Radio Doina live, gratuit: post local din Constanța de pe 94,7 MHz, cu știri, talk-show și divertisment, muzică ușoară și populară românească și de petrecere. „Viața e frumoasă!”, și online."
+}

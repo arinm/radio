@@ -1,0 +1,280 @@
+{
+  "type": "national",
+  "slogan": null,
+  "foundedYear": 1952,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio România Cultural este al doilea canal național al Societății Române de Radiodifuziune și funcționează din 1952. Postul este dedicat vieții culturale: știri din domeniu, transmisiuni și corespondențe de la festivaluri și gale, emisiuni pentru copii și pentru elevi, precum și teatru radiofonic, de la piese celebre până la biografii scenarizate.",
+    "Grila de azi urmărește aceeași linie. Teatrul Național Radiofonic are ferestre în fiecare zi, dimineața începe cu Crossover, urmat de Orașul vorbește, iar după-amiaza sunt dezbateri și rubrici despre știință, film și teatru. Seara se difuzează Stagiunea Muzicală Radio și concerte live, iar noaptea se aud Ambient și Lounge Music. Programul se transmite non-stop, exclusiv pe unde ultrascurte, printr-o rețea FM națională."
+  ],
+  "frequencies": [
+    {
+      "city": "Băneasa",
+      "county": "Constanța",
+      "mhz": "89.1"
+    },
+    {
+      "city": "Novaci",
+      "county": "Gorj",
+      "mhz": "89.5"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "89.7"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "90.6"
+    },
+    {
+      "city": "Bechet",
+      "county": "Dolj",
+      "mhz": "91.2"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "92.7"
+    },
+    {
+      "city": "Moldova Nouă",
+      "county": "Caraș-Severin",
+      "mhz": "93.8"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "96.1"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "98.4"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "98.7"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "100.1"
+    },
+    {
+      "city": "Piatra Neamț",
+      "county": "Neamț",
+      "mhz": "100.3"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "100.7"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "101.0"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "101.0"
+    },
+    {
+      "city": "Turnu Măgurele",
+      "county": "Teleorman",
+      "mhz": "101.1"
+    },
+    {
+      "city": "Calafat",
+      "county": "Dolj",
+      "mhz": "101.1"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "101.3"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "101.3"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "101.4"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "101.8"
+    },
+    {
+      "city": "Mahmudia",
+      "county": "Tulcea",
+      "mhz": "102.0"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "102.4"
+    },
+    {
+      "city": "Râmnicu-Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "102.5"
+    },
+    {
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "mhz": "102.6"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "102.8"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "103.0"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "103.1"
+    },
+    {
+      "city": "Huși",
+      "county": "Vaslui",
+      "mhz": "103.7"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "103.7"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "103.7"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "104.5"
+    },
+    {
+      "city": "Târgu-Mureș",
+      "county": "Mureș",
+      "mhz": "104.9"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "105.0"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "105.0"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "105.0"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "105.4"
+    },
+    {
+      "city": "Drobeta-Turnu-Severin",
+      "county": "Mehedinți",
+      "mhz": "105.8"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "106.0"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "106.8"
+    },
+    {
+      "city": "Vatra Dornei",
+      "county": "Suceava",
+      "mhz": "107.7"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Dimineața Crossover",
+      "hosts": [],
+      "days": "vineri",
+      "time": "07:00–09:00"
+    },
+    {
+      "name": "Orașul vorbește",
+      "hosts": [],
+      "days": "vineri",
+      "time": "09:00–11:00"
+    },
+    {
+      "name": "Soundcheck",
+      "hosts": [],
+      "days": "vineri",
+      "time": "11:00–12:00"
+    },
+    {
+      "name": "Știința 360",
+      "hosts": [],
+      "days": "vineri",
+      "time": "14:00–15:00"
+    },
+    {
+      "name": "GPS Cultural",
+      "hosts": [],
+      "days": "vineri",
+      "time": "17:00–18:00"
+    },
+    {
+      "name": "Stagiunea Muzicală Radio",
+      "hosts": [],
+      "days": "vineri",
+      "time": "19:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. General Berthelot nr. 60-64, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radioromaniacultural/",
+    "instagram": "https://www.instagram.com/radioromaniacultural/",
+    "youtube": "https://www.youtube.com/@RadioromaniaculturalRo1"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_România_Cultural",
+    "https://www.radioromaniacultural.ro/program/",
+    "https://www.radioromaniacultural.ro"
+  ],
+  "slug": "radio-romania-cultural",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio România Cultural live, gratuit: al doilea canal național al SRR, din 1952, cu teatru radiofonic, știri culturale, emisiuni pentru copii și elevi și Orașul vorbește. În București, pe 101.3 FM.",
+  "name": "Radio România Cultural"
+}

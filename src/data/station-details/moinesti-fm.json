@@ -1,0 +1,38 @@
+{
+  "slug": "moinesti-fm",
+  "name": "Moinești FM",
+  "description": "Post de radio local din Moinești, județul Bacău, care emite pe 100,8 MHz și online, cu hituri locale, muzică și știri din zonă.",
+  "city": "Moinești",
+  "region": "Bacău",
+  "country": "RO",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://listen.moinestifm.ro/radio.mp3",
+    "homepage": "https://moinestifm.ro/",
+    "genres": ["pop", "stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/moinesti-fm.png",
+    "frequency": "100.8 FM",
+    "popularity": "low"
+  },
+  "slogan": "Cele mai bune hituri locale!",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Moinești FM este un post de radio local care acoperă orașul Moinești și zona înconjurătoare din județul Bacău. Pe site-ul propriu indică frecvența de 100,8 MHz și folosește sloganul „Cele mai bune hituri locale!”.",
+    "Emisia poate fi ascultată și online, prin fluxul de pe site. Postul are o pagină de contact și publicitate, un grup de Facebook, un cont de Instagram și unul de TikTok. Site-ul nu oferă o istorie a postului și nu precizează anul înființării sau societatea care îl deține."
+  ],
+  "frequencies": [
+    { "city": "Moinești", "county": "Bacău", "mhz": "100.8" }
+  ],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/groups/8701572396592413",
+    "instagram": "https://www.instagram.com/moinestifm",
+    "tiktok": "https://www.tiktok.com/@moinestifm"
+  },
+  "sources": ["https://moinestifm.ro/"],
+  "checkedAt": "2026-12-18"
+}

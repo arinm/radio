@@ -1,0 +1,47 @@
+{
+  "slug": "romantic-fm",
+  "type": "regional",
+  "slogan": "Muzică, nu zgomot!",
+  "foundedYear": 1994,
+  "owner": "Grupul Media Camina (GMC) SRL",
+  "network": "Intact Media Group",
+  "history": [
+    "Romantic FM a intrat în emisie la 4 ianuarie 1994. La început emitea la București pe 72 MHz, în banda OIRT, apoi, în 1995, pe 101.7 MHz, iar din 1997 pe actuala frecvență de 101.9 MHz. Emisia pe 72 MHz s-a încheiat definitiv în 2006, odată cu eliminarea acestei benzi.",
+    "Postul difuzează în principal muzică ușoară și melodii de dragoste din anii '60, '70, '80 și '90, iar în ultima vreme și muzică latino. Din 2002 a renunțat la știri și a rămas exclusiv muzical, sub sloganul „Muzică, nu zgomot!”. Pe lângă București, se aude la Iași pe 98.6 MHz și la Bacău pe 98.0 MHz.",
+    "În 2008 Romantic FM a lansat mai multe radiouri exclusiv online, între care Extra, Twist, Fresh și Disco'Teck, plus Xmas, activ doar în sărbătorile de iarnă, și Romantic Estival, varianta de vară. Postul este operat de Grupul Media Camina, care apare în datele de contact și în site ca societate ce îl administrează, fiind în același grup cu Radio ZU."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "101.9"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "98.6"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "98.0"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": "021 409 19 01",
+    "email": "office@romanticfm.ro",
+    "address": "Șoseaua București-Ploiești nr. 89A, Miro Offices, Clădirea C1, etaj 4, Sector 1, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RomanticFM/",
+    "instagram": "https://www.instagram.com/romanticfm/",
+    "youtube": "https://www.youtube.com/channel/UCh7T78zAFzZ_Z9OpPliQSsw"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Romantic_FM",
+    "https://romanticfm.ro"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Romantic FM live, gratuit: „Muzică, nu zgomot!”, din 1994, cu melodii de dragoste din anii ’60–’90 și muzică latino, fără știri. În București ești pe 101.9 FM, sau online."
+}

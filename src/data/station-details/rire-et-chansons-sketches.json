@@ -1,0 +1,40 @@
+{
+  "slug": "rire-et-chansons-sketches",
+  "name": "Rire & Chansons Sketches",
+  "description": "Webradio al postului francez Rire & Chansons, dedicat exclusiv sketch-urilor umoristice, în limba franceză, din grupul NRJ, cu programe non-stop.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://streaming.nrjaudio.fm/ou8oqegk7oiu?aw_0_1st.station=Rire-Chansons-SKETCHES&origine=mytuner",
+    "homepage": "https://www.rireetchansons.fr/webradios/mur-des-radios/rire-et-chansons-sketches",
+    "genres": [
+      "pop"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/rire-et-chansons-sketches.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "La radio du rire",
+  "foundedYear": 1989,
+  "owner": "NRJ Group",
+  "network": "NRJ Group",
+  "history": [
+    "Rire & Chansons a fost creat la 14 noiembrie 1989 de Jean-Paul Baudecroux, la Paris, pe frecvența rețelei Pacific FM, cumpărată de grupul NRJ. Postul principal este tematic și național, iar programul alternează sketch-uri sau farse telefonice cu muzică pop/rock și șanson.",
+    "Sketches este una dintre cele aproximativ douăzeci de webradiouri specializate ale mărcii, alături de Canulars, Blagues, Stand-Up sau One Woman Show. Sloganul postului principal este „La radio du rire”. În anii 2003–2012, farsele telefonice ale lui Gérald Dahan i-au adus notorietate."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Rire_et_Chansons"
+  ],
+  "checkedAt": "2026-12-18"
+}

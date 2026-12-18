@@ -1,0 +1,51 @@
+{
+  "slug": "activ-fm",
+  "name": "Activ FM",
+  "description": "Post regional cu studiouri la Iași și Suceava, care combină muzică feel good cu știri locale și emisiuni despre oamenii și locurile din Moldova.",
+  "city": "Iași",
+  "region": "Iași",
+  "country": "RO",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://stream.clever-host.ro/8008/stream",
+    "homepage": "https://activ.fm/",
+    "genres": ["pop", "stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/activ-fm.png",
+    "frequency": "88.4 FM",
+    "popularity": "medium"
+  },
+  "slogan": "Feel gooood oriunde ești",
+  "foundedYear": null,
+  "owner": "Activ Media Services SRL",
+  "network": "Activ Media Services",
+  "history": [
+    "Activ FM este un post de radio regional din nordul Moldovei, operat de compania Activ Media Services SRL. Site-ul îl prezintă drept „Feel Good Station”, cu accent pe știri locale, pe oameni și locuri, alături de muzică. Postul are studiouri și frecvențe la Iași, Suceava, Vatra Dornei, Gura Humorului și Câmpulung Moldovenesc și poate fi ascultat și online.",
+    "Compania Activ Media Services mai include publicația Metroul de munte, o agenție de media și proiectul RegioImpact. Grila include un matinal, emisiuni de zi cu informații și muzică, ediții de știri și canalul muzical Activ Vibe."
+  ],
+  "frequencies": [
+    { "city": "Iași", "county": "Iași", "mhz": "88.4" },
+    { "city": "Suceava", "county": "Suceava", "mhz": "92.4" },
+    { "city": "Vatra Dornei", "county": "Suceava", "mhz": "91.4" },
+    { "city": "Gura Humorului", "county": "Suceava", "mhz": "93.5" },
+    { "city": "Câmpulung Moldovenesc", "county": "Suceava", "mhz": "107.2" }
+  ],
+  "shows": [
+    { "name": "Matinal Activ", "hosts": ["Ioana Rață"], "days": "luni–vineri", "time": "05:00–10:00" },
+    { "name": "Feel Good Station", "hosts": ["Liviu Macovei"], "days": "luni–vineri", "time": "10:00–13:00" },
+    { "name": "Activ Siesta", "hosts": ["Ștefan Coroyoung"], "days": "luni–vineri", "time": "13:00–16:00" },
+    { "name": "Drive Time", "hosts": ["Sorin Cimbru"], "days": "luni–vineri", "time": "16:00–18:00" },
+    { "name": "Hit Experience", "hosts": ["Adi Jara"], "days": "joi–sâmbătă", "time": "19:30–21:30" }
+  ],
+  "contact": {
+    "phone": "+40 742 383 518",
+    "email": null,
+    "address": "Str. Hatman Șendrea nr. 42, etaj 1, Iași"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/p/ACTIV-FM-61556321649830/",
+    "instagram": "https://www.instagram.com/activ.fm/"
+  },
+  "sources": ["https://activ.fm/"],
+  "checkedAt": "2026-12-18"
+}

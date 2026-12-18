@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X, Heart, Music, Download, Sun, Moon, Search } from 'lucide-react';
+import { Menu, X, Heart, Music, Download, Sun, Moon, Search, MapPin, Car } from 'lucide-react';
 import { useTheme } from 'next-themes';
 
 export function MobileMenu() {
@@ -64,7 +64,7 @@ export function MobileMenu() {
             <button
               onClick={closeMenu}
               className="flex h-10 w-10 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-              aria-label="Inchide meniul"
+              aria-label="Închide meniul"
             >
               <X className="h-5 w-5" />
             </button>
@@ -97,12 +97,32 @@ export function MobileMenu() {
                 </li>
                 <li>
                   <Link
+                    href="/radio-orase"
+                    onClick={closeMenu}
+                    className="flex items-center gap-4 rounded-xl px-4 py-4 text-lg text-foreground transition-colors hover:bg-muted active:bg-muted"
+                  >
+                    <MapPin className="h-6 w-6 text-muted-foreground" />
+                    Radio pe orașe
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/radio-favorite"
                     onClick={closeMenu}
                     className="flex items-center gap-4 rounded-xl px-4 py-4 text-lg text-foreground transition-colors hover:bg-muted active:bg-muted"
                   >
                     <Heart className="h-6 w-6 text-muted-foreground" />
                     Favorite
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/mod-condus"
+                    onClick={closeMenu}
+                    className="flex items-center gap-4 rounded-xl px-4 py-4 text-lg text-foreground transition-colors hover:bg-muted active:bg-muted"
+                  >
+                    <Car className="h-6 w-6 text-muted-foreground" />
+                    Mod condus
                   </Link>
                 </li>
               </ul>
@@ -121,7 +141,7 @@ export function MobileMenu() {
               ) : (
                 <Moon className="h-6 w-6 text-muted-foreground" />
               )}
-              {theme === 'dark' ? 'Tema deschisa' : 'Tema inchisa'}
+              {theme === 'dark' ? 'Tema deschisă' : 'Tema închisă'}
             </button>
 
             {/* Divider */}
@@ -134,7 +154,7 @@ export function MobileMenu() {
               className="flex items-center justify-center gap-3 rounded-xl bg-primary px-6 py-4 text-base font-medium text-primary-foreground transition-colors hover:bg-primary/90 active:bg-primary/80"
             >
               <Download className="h-5 w-5" />
-              Instaleaza aplicatia
+              Instalează aplicația
             </Link>
           </div>
         </div>

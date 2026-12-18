@@ -1,0 +1,41 @@
+{
+  "slug": "los40",
+  "name": "LOS40",
+  "description": "LOS40, postul muzical al grupului Prisa Radio din Madrid, cu pop, dance, electropop, electrolatino și reggaeton actual, cu emisie în spaniolă.",
+  "city": "Madrid",
+  "region": "Comunidad de Madrid",
+  "country": "ES",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://20103.live.streamtheworld.com/LOS40_SC",
+    "homepage": "https://los40.com/",
+    "genres": [
+      "pop",
+      "dance"
+    ],
+    "language": "es",
+    "logoUrl": "/logos/los40.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "Todos los éxitos",
+  "foundedYear": 1966,
+  "owner": "Grupo Prisa",
+  "network": "Prisa Radio",
+  "history": [
+    "LOS40, cunoscut inițial ca Los 40 Principales, a început la 18 iulie 1966 ca program în Radio Madrid, din Cadena SER. Azi este un post muzical al grupului Prisa Radio, cu sediul la Madrid, și are 139 de frecvențe FM în Spania. Playlistul adună muzică actuală: pop, dance, electropop, electrolatino și reggaeton, iar emisia este în spaniolă. Sloganul „Todos los éxitos” a fost reluat în aprilie 2018. Este un punct de pornire bun pentru cine vrea să audă hiturile momentului din Spania."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Los_40_(Espa%C3%B1a)",
+    "https://los40.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "urban-fm",
+  "name": "Urban FM",
+  "description": "Post de radio din București, prezentat pe site ca „The City's #1 Urban Music Station”, dedicat muzicii urbane, hip-hop și R&B, cu emisie online și pe 92,7 FM.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "local",
+  "icy": "title-artist",
+  "seed": {
+    "streamUrl": "https://urbanfm.ro:8777/live",
+    "homepage": "https://urbanfm.ro/",
+    "genres": ["hip-hop", "pop"],
+    "language": "ro",
+    "logoUrl": "/logos/urban-fm.png",
+    "frequency": "92.7 FM",
+    "popularity": "low"
+  },
+  "slogan": "The City's #1 Urban Music Station",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Urban FM este un post de radio axat pe muzică urbană, hip-hop și R&B, cu sediul în București și cu emisie online. Site-ul propriu îl descrie drept „The City's #1 Urban Music Station”. Mai multe cataloage de radio îl listează pe 92,7 FM în București, frecvență care apare și în anexa la Decizia CNA nr. 489 din 21 mai 2025 privind un concurs radio.",
+    "Datele despre proprietar, echipă și data exactă a lansării nu sunt publicate pe pagina principală, așa că nu pot fi confirmate dintr-o sursă oficială."
+  ],
+  "frequencies": [
+    { "city": "București", "county": "București", "mhz": "92.7" }
+  ],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://urbanfm.ro/", "https://cna.ro/IMG/pdf/Anexa_la_Decizia_489-21.05.2025_concurs_radio.pdf"],
+  "checkedAt": "2026-12-18"
+}

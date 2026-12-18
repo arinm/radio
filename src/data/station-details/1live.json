@@ -1,0 +1,41 @@
+{
+  "slug": "1live",
+  "name": "1LIVE",
+  "description": "Postul pentru tineri al WDR din Köln: muzică pop actuală, rock și emisiuni de divertisment pentru ascultători între 14 și 39 de ani din Renania de Nord-Westfalia.",
+  "city": "Köln",
+  "region": "Renania de Nord-Westfalia",
+  "country": "DE",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+    "homepage": "https://einslive.de/",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/1live.png",
+    "frequency": "102.4 FM",
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1995,
+  "owner": "Westdeutscher Rundfunk (WDR)",
+  "network": "ARD",
+  "history": [
+    "1LIVE a fost lansat la 1 aprilie 1995 de Westdeutscher Rundfunk, ca un serviciu mai tânăr care să înlocuiască WDR 1, al cărui public îmbătrânea. Formatul este contemporary hit radio, cu accent pe muzica populară de acum.",
+    "Postul vizează ascultători între 14 și 39 de ani, cu o vârstă medie de aproximativ 34 de ani. A fost reconfigurat în 2000 și din nou în 2007, când majoritatea emisiunilor de zi au primit numele prezentatorilor. În 2023 era ascultat zilnic de peste 2,5 milioane de oameni; la Köln emite pe 102,4 MHz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/1Live"
+  ],
+  "checkedAt": "2026-12-18"
+}

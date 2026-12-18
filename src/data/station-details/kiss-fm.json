@@ -1,0 +1,373 @@
+{
+  "slug": "kiss-fm",
+  "type": "national",
+  "slogan": "#1 Hit Radio",
+  "foundedYear": 1990,
+  "owner": "Antenna Entertainment",
+  "network": "ANT1 Group",
+  "history": [
+    "Postul a început să emită la 25 februarie 1990 sub numele Radio Contact, într-o colaborare cu o firmă belgiană din domeniul radioului. În noiembrie 1993, omul de afaceri Călin Popescu-Tăriceanu a devenit acționar majoritar, după ce a preluat acțiunile deținute de partenerul belgian. Rețeaua s-a extins ulterior prin stații locale în numeroase orașe din țară.",
+    "La 5 noiembrie 2003, Radio Contact și-a schimbat numele în Kiss FM, după ce rețeaua belgiană Radio Contact a renunțat la stațiile din România. În 2005 postul a ajuns în portofoliul grupului SBS Broadcasting, iar la 23 decembrie 2013 ANT1 Group a cumpărat rețeaua de radiouri deținută până atunci de ProSiebenSat.1 în România, din care Kiss FM face parte alături de Magic FM și Rock FM.",
+    "Formatul muzical este Contemporary Hit Radio, adică hiturile momentului. De-a lungul timpului sloganul a trecut de la „Hit Music Station” la „Asculți doar hituri”, apoi la „Feel your Music”, iar din 2017 este „#1 Hit Radio”. Dimineața este prezentată de Cătălin Oprișan, Corina Băcanu și Ciprian Dinu, iar postul difuzează săptămânal topul Kiss TOP 40. Din 2021 Kiss FM a adăugat și canale online tematice, cum sunt Kiss FM Latino și Kiss FM Energy."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "96.1"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "94.0"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "91.2"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "97.0"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "95.1"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "88.5"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "88.0"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "92.0"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "89.7"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "101.5"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "98.8"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "91.3"
+    },
+    {
+      "city": "Caracal",
+      "county": "Olt",
+      "mhz": "93.8"
+    },
+    {
+      "city": "Caransebeș",
+      "county": "Caraș-Severin",
+      "mhz": "93.8"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "98.5"
+    },
+    {
+      "city": "Câmpia Turzii",
+      "county": "Cluj",
+      "mhz": "97.8"
+    },
+    {
+      "city": "Câmpulung Muscel",
+      "county": "Argeș",
+      "mhz": "95.9"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "89.8"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "91.1"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "98.0"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "91.6"
+    },
+    {
+      "city": "Drobeta-Turnu Severin",
+      "county": "Mehedinți",
+      "mhz": "101.1"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "88.7"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "92.8"
+    },
+    {
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "mhz": "96.5"
+    },
+    {
+      "city": "Harghita-Băi",
+      "county": "Harghita",
+      "mhz": "104.7"
+    },
+    {
+      "city": "Hârlău",
+      "county": "Iași",
+      "mhz": "87.6"
+    },
+    {
+      "city": "Hunedoara",
+      "county": "Hunedoara",
+      "mhz": "92.1"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "91.9"
+    },
+    {
+      "city": "Lugoj",
+      "county": "Timiș",
+      "mhz": "91.9"
+    },
+    {
+      "city": "Mahmudia",
+      "county": "Tulcea",
+      "mhz": "96.8"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "89.0"
+    },
+    {
+      "city": "Miercurea Ciuc",
+      "county": "Harghita",
+      "mhz": "104.7"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "99.1"
+    },
+    {
+      "city": "Pașcani",
+      "county": "Iași",
+      "mhz": "102.7"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "104.1"
+    },
+    {
+      "city": "Piatra Neamț",
+      "county": "Neamț",
+      "mhz": "88.1"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "99.2"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "92.8"
+    },
+    {
+      "city": "Predeal",
+      "county": "Brașov",
+      "mhz": "92.1"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "99.2"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "97.1"
+    },
+    {
+      "city": "Roman",
+      "county": "Neamț",
+      "mhz": "92.9"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "107.9"
+    },
+    {
+      "city": "Sfântu Gheorghe",
+      "county": "Covasna",
+      "mhz": "91.6"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "91.8"
+    },
+    {
+      "city": "Sighișoara",
+      "county": "Mureș",
+      "mhz": "107.3"
+    },
+    {
+      "city": "Sinaia",
+      "county": "Prahova",
+      "mhz": "104.7"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "102.2"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "93.3"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "94.6"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "98.0"
+    },
+    {
+      "city": "Târgu Bujor",
+      "county": "Galați",
+      "mhz": "90.8"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "104.1"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "90.3"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "99.0"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "104.5"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "88.5"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "91.5"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Fresh",
+      "hosts": [
+        "Andreea Berghea"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–07:00"
+    },
+    {
+      "name": "DesKiss Dimineața",
+      "hosts": [
+        "Cătălin Oprișan",
+        "Corina Băcanu",
+        "Ciprian Dinu"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Nico, Baby",
+      "hosts": [
+        "Nicoleta de la Radio"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Kiss @ Work",
+      "hosts": [
+        "Marian Soci"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Drive Time",
+      "hosts": [
+        "Ana Moga"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    }
+  ],
+  "contact": {
+    "phone": "021 318 8000",
+    "email": "office@kissfm.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/kissfmromania/",
+    "instagram": "https://www.instagram.com/kissfmromania/",
+    "youtube": "https://www.youtube.com/channel/UCzS4LfHcIHa0Xwxulq2gr7Q",
+    "tiktok": "https://www.tiktok.com/@kissfmromania"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Kiss_FM",
+    "https://www.kissfm.ro",
+    "https://www.kissfm.ro/contact",
+    "https://www.kissfm.ro/grila"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Kiss FM live, gratuit: „#1 Hit Radio” din 1990, cu hiturile momentului, DesKiss Dimineața și topul Kiss TOP 40. În București îl găsești pe 96.1 FM, iar oriunde, online."
+}

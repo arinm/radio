@@ -1,0 +1,36 @@
+{
+  "slug": "clasic-radio-chopin",
+  "name": "Radio Clasic Chopin",
+  "description": "Canal de muzică clasică din platforma online Radio Clasic, care are 37 de fluxuri tematice; Chopin este canalul dedicat repertoriului clasic, transmis la 128 kbps.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.radioclasic.com/listen/radio_clasic_chopin/live.mp3",
+    "homepage": "https://www.clasicradio.ro/",
+    "genres": ["clasica"],
+    "language": "ro",
+    "logoUrl": "/logos/clasic-radio-chopin.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": "Radio Clasic",
+  "history": [
+    "Radio Clasic Chopin este unul dintre fluxurile online ale platformei Radio Clasic, care, potrivit site-ului, oferă utilizatorilor autentificați 37 de posturi. Canalul Chopin difuzează muzică clasică și are propria siglă pe site.",
+    "Pagina „Despre Radio Clasic” descrie platforma drept un proiect media finanțat din fonduri private și îl numește fondator pe Andrei Enescu, cu un interes pentru radio început în 1990. Anul lansării, proprietarul legal și frecvențele nu sunt precizate pe site."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/clasicradioromania",
+    "instagram": "https://www.instagram.com/radioclasicfm",
+    "youtube": "https://www.youtube.com/@RadioClasic"
+  },
+  "sources": ["https://www.clasicradio.ro/", "https://www.clasicradio.ro/despre-radio-clasic"],
+  "checkedAt": "2026-12-18"
+}

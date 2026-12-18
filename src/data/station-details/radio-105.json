@@ -1,0 +1,41 @@
+{
+  "slug": "radio-105",
+  "name": "Radio 105",
+  "description": "Postul comercial italian Radio 105, înființat în 1976 la Milano și deținut de Mediaset, cu muzică pop și urban contemporan, difuzat în italiană.",
+  "city": "Milano",
+  "region": "Lombardia",
+  "country": "IT",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://icecast.unitedradio.it/Radio105.mp3",
+    "homepage": "https://105.net/",
+    "genres": [
+      "pop",
+      "hip-hop"
+    ],
+    "language": "it",
+    "logoUrl": "/logos/radio-105.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1976,
+  "owner": "Mediaset",
+  "network": "RadioMediaset",
+  "history": [
+    "Radio 105 a început să emită în 1976, sub numele Radio Studio 105, și este azi unul dintre cele mai cunoscute posturi comerciale din Italia. Aparține grupului Mediaset, din care fac parte și Virgin Radio Italia și Radio Monte Carlo. Formatul este pop și urban contemporan, iar emisia este în limba italiană. Postul se aude pe unde FM în Italia și în Monaco, pe DAB și prin internet, așa că poate fi urmărit de oriunde, inclusiv de românii stabiliți în Italia."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Radio_105_Network",
+    "https://105.net/"
+  ],
+  "checkedAt": "2026-12-18"
+}

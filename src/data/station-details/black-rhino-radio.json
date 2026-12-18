@@ -1,0 +1,34 @@
+{
+  "slug": "black-rhino-radio",
+  "name": "Black Rhino Radio",
+  "description": "Radio independent online din București, cu emisiuni tematice și invitați din zona muzicii electronice, hip-hop, jazz, soul și experimentale.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a",
+    "homepage": "https://blackrhinoradio.com/",
+    "genres": ["dance", "jazz", "hip-hop"],
+    "language": "en",
+    "logoUrl": "/logos/black-rhino-radio.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Black Rhino Radio este un proiect de radio independent cu sediul în București, care promovează artiști, muzică și cultura din jurul sunetului. Provine din platforma de evenimente și editorială Black Rhino Music, ulterior transformată în radio. Emite online, la 192 kbps, o paletă largă de stiluri: ambient, electronic, experimental, hip-hop, house, indie, jazz, reggae, soul și techno.",
+    "Grila include emisiuni tematice și invitați, precum Coffee & Flowers, o emisiune matinală săptămânală, iar emisiunile pot fi ascultate și pe Mixcloud și în podcasturi. Site-ul are și un proiect de artist în rezidență."
+  ],
+  "frequencies": [],
+  "shows": [
+    { "name": "Coffee & Flowers", "hosts": [], "days": "săptămânal", "time": null }
+  ],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://blackrhinoradio.com/", "https://www.mixcloud.com/BlackRhinoRadio"],
+  "checkedAt": "2026-12-18"
+}

@@ -1,0 +1,81 @@
+{
+  "type": "national",
+  "slogan": "Muzică clasică pentru toți",
+  "foundedYear": 1997,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio România Muzical „George Enescu” a intrat în eter la 24 martie 1997 și este singurul post românesc dedicat exclusiv muzicii clasice și de jazz. A fost și primul radio din țară cu acest profil care a transmis și pe internet. Programul rulează non-stop și cuprinde muzică simfonică și de cameră, operă, operetă, muzică corală, tradițională și de film.",
+    "Noaptea, între 01:00 și 07:00, canalul preia programul EuroClassic Notturno al Uniunii Europene de Radio-Televiziune. Ziua, grila include emisiuni proprii precum Musica viva, Arpeggio, Polifonii sau Concerte de 5 stele, iar seara transmite adesea concerte în direct de la Sala Radio, cu Orchestra Națională Radio, în cadrul Stagiunii muzicale Radio. Programul e difuzat și online, pe site-ul postului.",
+    "Radio România Muzical organizează sau susține și evenimente: festivalurile Chopin și Dinu Lipatti, „București – oraș al muzicii” și, alături de alte instituții, Festivalul Internațional „George Enescu”. Semnalul se recepționează pe FM la București (104.8), Iași (95.4) și, pe 97.6, dinspre Vârful Coștila din Bucegi, în mai multe județe din sudul și centrul țării."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "104.8"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "95.4"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Musica viva",
+      "hosts": [
+        "Gabriel Marica"
+      ],
+      "days": "vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Arpeggio",
+      "hosts": [
+        "Ștefan Costache"
+      ],
+      "days": "vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Polifonii",
+      "hosts": [
+        "Sorina Bobeico"
+      ],
+      "days": "vineri",
+      "time": "13:05–15:25"
+    },
+    {
+      "name": "Concerte de 5 stele",
+      "hosts": [
+        "Ana Voinescu"
+      ],
+      "days": "vineri",
+      "time": "15:30–17:00"
+    },
+    {
+      "name": "Stagiunea muzicală Radio",
+      "hosts": [],
+      "days": "vineri",
+      "time": "19:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. General Berthelot nr. 60-64, București"
+  },
+  "social": {
+    "facebook": "http://www.facebook.com/pages/Radio-Rom%C3%A2nia-Muzical/227784404990"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_România_Muzical",
+    "https://www.romania-muzical.ro/program",
+    "https://www.romania-muzical.ro"
+  ],
+  "slug": "radio-romania-muzical",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio România Muzical live, gratuit: „Muzică clasică pentru toți”, postul „George Enescu” din 1997, cu simfonic, cameral, operă și jazz non-stop. În București îl găsești pe 104.8 FM.",
+  "name": "Radio România Muzical"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "muz-fm-moldova",
+  "name": "Muz FM Moldova",
+  "description": "Post muzical din Chișinău cu hituri de top și piese populare, difuzat pe 88.0 FM și online sub sloganul „Hituri la maxim”.",
+  "city": "Chișinău",
+  "region": null,
+  "country": "MD",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://live.muzfm.md/muzfm",
+    "homepage": "https://muzfm.md/",
+    "genres": ["pop", "dance"],
+    "language": "ro",
+    "logoUrl": "/logos/muz-fm-moldova.png",
+    "frequency": "88.0 FM",
+    "popularity": "low"
+  },
+  "slogan": "Hituri la maxim",
+  "foundedYear": null,
+  "owner": "XPAND BROADCAST S.R.L.",
+  "network": null,
+  "history": [
+    "Muz FM este un post muzical din Chișinău, care emite pe 88.0 MHz și online. Site-ul indică drept operator compania XPAND BROADCAST S.R.L., iar postul se prezintă cu sloganul „Hituri la maxim”.",
+    "Formatul este cel al hiturilor de top și al pieselor populare. Într-un articol din martie 2025, agenția Moldpres îl enumeră printre cele trei posturi noi care urmau să intre pe piața audiovizuală din Republica Moldova, cu emisie în capitală pe 88.0 MHz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "+373 60 40 55 28",
+    "email": "muz@muzfm.md",
+    "address": null
+  },
+  "social": {},
+  "sources": ["https://muzfm.md/", "https://www.moldpres.md/eng/society/three-new-radio-stations-present-on-moldova-s-market"],
+  "checkedAt": "2026-12-18"
+}

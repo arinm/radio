@@ -1,0 +1,41 @@
+{
+  "slug": "lattemiele",
+  "name": "Lattemiele",
+  "description": "Lattemiele, post de muzică italiană înființat în 1982 la Bologna, cu sediul la Milano, cu hituri clasice și actuale, horoscop și sloganul „La tua musica italiana”.",
+  "city": "Milano",
+  "region": "Lombardia",
+  "country": "IT",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://sr15.inmystream.it:8000/stream",
+    "homepage": "https://lattemiele.com/",
+    "genres": [
+      "pop",
+      "retro"
+    ],
+    "language": "it",
+    "logoUrl": "/logos/lattemiele.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "La tua musica italiana",
+  "foundedYear": 1982,
+  "owner": "PRS S.r.l.",
+  "network": "PRS Mediagroup",
+  "history": [
+    "Lattemiele a început să emită în 1982, la Bologna. Azi este editat de PRS S.r.l., din grupul PRS Mediagroup, cu sediul la Milano. Programul se bazează în principal pe muzică italiană, atât clasici, cât și hituri actuale, și include rubrici precum horoscopul lui Paolo Fox. Emisia este în limba italiană, iar sloganul postului este „La tua musica italiana”. Se aude pe FM în Italia și prin internet."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://it.wikipedia.org/wiki/Lattemiele",
+    "https://lattemiele.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

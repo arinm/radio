@@ -1,0 +1,40 @@
+{
+  "slug": "classic-fm-uk",
+  "name": "Classic FM",
+  "description": "Postul britanic de muzică clasică al grupului Global, cu repertoriu de la Beethoven la coloane sonore de film și jocuri video, difuzat în toată țara.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80",
+    "homepage": "https://www.classicfm.com/",
+    "genres": [
+      "clasica"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/classic-fm-uk.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1992,
+  "owner": "Global",
+  "network": "Global",
+  "history": [
+    "Classic FM a fost lansat la 7 septembrie 1992, la ora 6:00, după două luni de emisii de test. A fost primul post național de muzică clasică apărut în Marea Britanie după BBC Radio 3, deschis în 1967. Ideea a pornit de la o încercare de succes a grupului GWR, cu un program clasic în intervalul de trafic de dimineață.",
+    "Postul aparține astăzi grupului Global și emite din studiourile din Leicester Square, Londra, din martie 2006. Mixează muzica clasică cu muzică orchestrală modernă, precum coloane sonore de film și de televiziune. Pe FM se aude între aproximativ 100 și 102 MHz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Classic_FM_(UK)"
+  ],
+  "checkedAt": "2026-12-18"
+}

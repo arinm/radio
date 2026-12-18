@@ -1,0 +1,40 @@
+{
+  "slug": "cfm-radio",
+  "type": "local",
+  "slogan": "92,9 – Frecvența care face diferența",
+  "foundedYear": 2008,
+  "owner": "Rado Prest S.R.L.",
+  "network": null,
+  "history": [
+    "Radio CFM (C FM) este un post local din Constanța care emite pe 92,9 MHz și se prezintă ca „Proud to be different”. Licența aparține firmei Rado Prest S.R.L., cu sediul pe bulevardul Alexandru Lăpușneanu din Constanța, al cărei asociat unic este Lavinia Grigorescu. Un registru public al posturilor din Constanța indică 2008 ca an de lansare, dar anul nu este afirmat pe site-ul postului.",
+    "Programul este orientat spre muzică dance, house și hituri de club, organizat în blocuri precum Feel Good Mix, Chill Out Day Time Playlist, C FM Drive Time, Friday Drop, In Session și Fresh Hits (clasament săptămânal). Echipa include numeroși DJ, iar în timpul zilei postul are trei tronsoane live cu informații și divertisment, plus știri locale și interviuri cu invitați, publicate zilnic pe site."
+  ],
+  "frequencies": [
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "92.9"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": "0786 661 661",
+    "email": "office@radiocfm.ro",
+    "address": "B-dul Alexandru Lăpușneanu nr. 104, bl. TS 15II, Constanța 900648"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/cfmconstanta",
+    "instagram": "https://www.instagram.com/cfmconstanta/",
+    "youtube": "https://www.youtube.com/@CFMRadioConstanta"
+  },
+  "sources": [
+    "https://radiocfm.ro",
+    "https://radiocfm.ro/contact/",
+    "https://radiocfm.ro/echipa/",
+    "https://en.wikipedia.org/wiki/Media_in_Constan%C8%9Ba"
+  ],
+  "checkedAt": "2026-12-18",
+  "city": "Constanța",
+  "region": "Constanța",
+  "description": "Ascultă CFM Radio live, gratuit: post local din Constanța de pe 92,9 MHz, cu muzică dance, house și hituri de club, sub sloganul „Frecvența care face diferența”, și online, de oriunde."
+}

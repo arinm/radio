@@ -1,0 +1,40 @@
+{
+  "slug": "catalunya-informacio",
+  "name": "Catalunya Informació",
+  "description": "Catalunya Informació, postul public de știri non-stop al CCMA din Barcelona, lansat în 1992 și redenumit 3Cat Info în 2025, emis în catalană.",
+  "city": "Barcelona",
+  "region": "Catalunya",
+  "country": "ES",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://shoutcast.ccma.cat/ccma/catalunyainformacioHD.mp3",
+    "homepage": "https://www.catradio.cat/catinfo",
+    "genres": [
+      "stiri"
+    ],
+    "language": "ca",
+    "logoUrl": "/logos/catalunya-informacio.png",
+    "frequency": "92.0 FM",
+    "popularity": "medium"
+  },
+  "slogan": "La ràdio de referència",
+  "foundedYear": 1992,
+  "owner": "Corporació Catalana de Mitjans Audiovisuals (CCMA)",
+  "network": "CCMA",
+  "history": [
+    "Catalunya Informació a început să emită regulat la 11 septembrie 1992 și este un post de știri difuzat în FM, în televiziunea digitală terestră și pe internet. Aparține Corporación Catalana de Medios Audiovisuales (CCMA), radiodifuzorul public catalan, alături de Catalunya Ràdio, Catalunya Música și iCat. Sediul este la Barcelona, iar în oraș se aude pe 92.0 FM. La 17 septembrie 2025 a fost redenumit 3CatInfo. Emisia este în catalană."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Catalunya_Informaci%C3%B3",
+    "https://www.catradio.cat/catinfo"
+  ],
+  "checkedAt": "2026-12-18"
+}

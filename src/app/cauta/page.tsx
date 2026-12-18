@@ -15,10 +15,10 @@ export async function generateMetadata({ searchParams }: SearchPageProps): Promi
   const query = q ? sanitizeSearchQuery(q) : '';
 
   return {
-    title: query ? `Rezultate pentru "${query}"` : 'Cauta posturi de radio',
+    title: query ? `Rezultate pentru "${query}"` : 'Caută posturi de radio',
     description: query
-      ? `Rezultatele cautarii pentru "${query}" - posturi de radio online din Romania.`
-      : 'Cauta posturi de radio online din Romania dupa nume, gen muzical sau oras.',
+      ? `Rezultatele căutării pentru "${query}" - posturi de radio online din România.`
+      : 'Caută posturi de radio online din România după nume, gen muzical sau oraș.',
     robots: { index: false, follow: true }, // Don't index search results
     alternates: { canonical: `${SITE_URL}/cauta` },
   };
@@ -37,7 +37,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12">
-      <h1 className="text-3xl font-bold text-foreground sm:text-4xl">Cauta posturi de radio</h1>
+      <h1 className="text-3xl font-bold text-foreground sm:text-4xl">Caută posturi de radio</h1>
 
       <div className="mt-6 max-w-xl">
         <SearchBar size="large" autoFocus />
@@ -50,7 +50,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           </p>
           <StationGrid
             stations={result.stations}
-            emptyMessage={`Nu au fost gasite posturi de radio pentru "${query}".`}
+            emptyMessage={`Nu au fost găsite posturi de radio pentru "${query}".`}
           />
 
           {totalPages > 1 && (

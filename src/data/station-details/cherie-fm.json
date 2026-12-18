@@ -1,0 +1,41 @@
+{
+  "slug": "cherie-fm",
+  "name": "Chérie FM",
+  "description": "Post francez din grupul NRJ, cu muzică adult contemporary pentru public matur, lansat la Paris în 1987 și difuzat apoi în toată țara.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
+    "homepage": null,
+    "genres": [
+      "pop",
+      "retro"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/cherie-fm.png",
+    "frequency": "91.3 FM",
+    "popularity": "medium"
+  },
+  "slogan": "La Playlist 2000",
+  "foundedYear": 1987,
+  "owner": "NRJ Group",
+  "network": "NRJ Group",
+  "history": [
+    "Chérie FM a fost lansat în 1987 la Paris, de omul de afaceri Jean-Paul Baudecroux, pe frecvența fostului post Gilda la Radiopolitaine. În 1989 a început să emită la nivel național, după ce NRJ Group a achiziționat frecvențele Pacific FM, iar cele mai multe dintre frecvențele regionale ale acestora au fost realocate lui Chérie FM.",
+    "În 1992 a lansat Chérie FM Belgique pentru publicul francofon din Valonia și Bruxelles, închis în mai 2008. În 2012, grupul a lansat canalul de televiziune Chérie 25. Formatul este adult contemporary, iar sloganul actual, din februarie 2026, este „La Playlist 2000”. La Paris emite pe 91,3 MHz."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ch%C3%A9rie_FM"
+  ],
+  "checkedAt": "2026-12-18"
+}

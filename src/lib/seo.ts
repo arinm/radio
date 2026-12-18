@@ -9,7 +9,9 @@ import {
   ORG_SAME_AS,
   CONTACT_EMAIL,
 } from './constants';
-import type { Station, Genre, FAQItem } from '@/types';
+import type { Station, Genre, FAQItem, StationDetails } from '@/types';
+import { formatFrequency } from './station-details';
+import { postCount } from './utils';
 
 // Stable @id for the brand Organization entity, referenced across pages so
 // search engines and AI crawlers resolve every mention to one entity.
@@ -26,9 +28,35 @@ const WEBSITE_ID = `${SITE_URL}/#website`;
 
 // Title patterns. The root layout's template appends ` | ${SITE_NAME}`, so
 // these return the page part only (except homeTitle, used as an absolute title).
-export function stationTitle(station: Station): string {
-  const city = station.city ? ` din ${station.city}` : '';
-  return `${station.name}${city} - Asculta Live Online`;
+/**
+ * The frequency people search with ("magic fm 90.8"): the curated one (Bucharest
+ * first for national networks), else the older DB value.
+ */
+export function primaryFrequency(station: Station, details?: StationDetails | null): string | null {
+  // Curated, sourced data wins over the older DB value (e.g. RRA is 105.3 in București).
+  const freqs = details?.frequencies ?? [];
+  const main = freqs.find((f) => f.city === 'București') ?? freqs[0];
+  if (main) return formatFrequency(main.mhz);
+  return station.frequency;
+}
+
+// Title budget before the " | RadioVibe" template suffix (60 - 12).
+const TITLE_BUDGET = 48;
+
+export function stationTitle(station: Station, details?: StationDetails | null): string {
+  const freq = primaryFrequency(station, details);
+  // National networks are not "from" their head-office city; local stations are.
+  const local = details?.type === 'local' || details?.type === 'regional';
+  const city = local && station.city ? ` ${station.city}` : '';
+  const f = freq ? ` ${freq}` : '';
+  const variants = [
+    `${station.name}${f}${city} - Ascultă Live Online`,
+    `${station.name}${f}${city} - Ascultă Live`,
+    `${station.name}${f} - Ascultă Live`,
+    `${station.name} - Ascultă Live Online`,
+    `${station.name} Live`,
+  ];
+  return variants.find((v) => v.length <= TITLE_BUDGET) ?? variants[variants.length - 1];
 }
 
 // Kept short so that, with the template suffix, the longest genre name
@@ -38,7 +66,7 @@ export function genreTitle(genre: Genre): string {
 }
 
 export function homeTitle(): string {
-  return `Radio Online Romania - Asculta Radio Live | ${SITE_NAME}`;
+  return `Radio Online România - Ascultă Radio Live | ${SITE_NAME}`;
 }
 
 export function browseTitle(): string {
@@ -46,19 +74,27 @@ export function browseTitle(): string {
 }
 
 // Description patterns
-export function stationDescription(station: Station): string {
-  const genres = station.genres.length > 0 ? ` - ${station.genres.join(', ')}` : '';
-  const city = station.city ? ` din ${station.city}` : '';
-  return `Asculta ${station.name}${city} live online, gratuit${genres}. Apasa play si bucura-te de muzica preferata, non-stop, 24/7.`.slice(
-    0,
-    160,
-  );
+function clip(text: string, max = 155): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(' '))}…`;
+}
+
+export function stationDescription(station: Station, details?: StationDetails | null): string {
+  const genreNames = station.genres.map((g) => GENRES[g]?.nameRo || g).join(', ');
+  const parts = [`Ascultă ${station.name} live online, gratuit și fără cont.`];
+  if (details?.slogan) parts.push(`„${details.slogan}”.`);
+  const nFreq = details?.frequencies.length ?? 0;
+  if (nFreq > 1) parts.push(`Frecvențe FM în ${nFreq} orașe,`);
+  else if (nFreq === 1) parts.push(`${formatFrequency(details!.frequencies[0].mhz)} în ${details!.frequencies[0].city},`);
+  else if (genreNames) parts.push(`${genreNames},`);
+  parts.push(details?.history.length ? 'istoric și ce melodie se aude acum.' : 'non-stop, 24/7.');
+  return clip(parts.join(' '));
 }
 
 export function genreDescription(genre: Genre): string {
-  return `Asculta cele mai bune posturi de radio ${genre.nameRo.toLowerCase()} online din Romania. ${genre.description}`.slice(
-    0,
-    160,
+  return clip(
+    `Ascultă cele mai bune posturi de radio ${genre.nameRo.toLowerCase()} online din România. ${genre.description}`,
   );
 }
 
@@ -124,56 +160,74 @@ export function organizationJsonLd() {
  * help Google and AI assistants understand the page is a live-audio entry
  * point ("where can I listen to X online?").
  */
-export function stationJsonLd(station: Station) {
+export function stationJsonLd(station: Station, details?: StationDetails | null) {
+  const id = `${stationCanonical(station.slug)}#station`;
+  const sameAs = [station.homepage, ...Object.values(details?.social ?? {})].filter(
+    (u): u is string => typeof u === 'string' && u.startsWith('http'),
+  );
+  const freqs = details?.frequencies ?? [];
+  const parent = details?.network || details?.owner;
   return {
     '@context': 'https://schema.org',
-    '@type': 'RadioStation',
-    '@id': `${stationCanonical(station.slug)}#station`,
-    name: station.name,
-    url: stationCanonical(station.slug),
-    description: station.description || `Asculta ${station.name} live online`,
-    ...(station.logoUrl && {
-      logo: absoluteUrl(station.logoUrl),
-      image: absoluteUrl(station.logoUrl),
-    }),
-    ...(station.homepage && { sameAs: station.homepage }),
-    ...(station.city && {
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: station.city,
-        ...(station.region && { addressRegion: station.region }),
-        addressCountry: 'RO',
+    '@graph': [
+      {
+        '@type': 'RadioStation',
+        '@id': id,
+        name: station.name,
+        url: stationCanonical(station.slug),
+        description: details?.history[0] || station.description || `Ascultă ${station.name} live online`,
+        ...(station.logoUrl && {
+          logo: absoluteUrl(station.logoUrl),
+          image: absoluteUrl(station.logoUrl),
+        }),
+        ...(sameAs.length > 0 && { sameAs }),
+        ...(details?.slogan && { slogan: details.slogan }),
+        ...(details?.foundedYear && { foundingDate: String(details.foundedYear) }),
+        ...(parent && { parentOrganization: { '@type': 'Organization', name: parent } }),
+        ...(details?.contact?.phone && { telephone: details.contact.phone }),
+        ...(details?.contact?.email && { email: details.contact.email }),
+        ...(station.city && {
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: station.city,
+            ...(station.region && { addressRegion: station.region }),
+            addressCountry: station.country,
+          },
+        }),
+        ...(freqs.length > 0 && {
+          areaServed: [...new Set(freqs.map((f) => f.city))].map((name) => ({ '@type': 'City', name })),
+        }),
+        // The canonical page is the listen entry point; the raw stream URL stays private.
+        potentialAction: {
+          '@type': 'ListenAction',
+          target: {
+            '@type': 'EntryPoint',
+            urlTemplate: stationCanonical(station.slug),
+            actionPlatform: [
+              'https://schema.org/DesktopWebPlatform',
+              'https://schema.org/MobileWebPlatform',
+            ],
+          },
+          expectsAcceptanceOf: { '@type': 'Offer', price: '0', priceCurrency: 'RON' },
+        },
       },
-    }),
-    ...(station.frequency && {
-      broadcastFrequency: {
-        '@type': 'BroadcastFrequencySpecification',
-        broadcastFrequencyValue: station.frequency,
-      },
-    }),
-    broadcaster: {
-      '@type': 'Organization',
-      name: station.name,
-    },
-    // Signals the page lets users listen live, without exposing the raw
-    // (sanitised) stream URL — the canonical page is the listen entry point.
-    potentialAction: {
-      '@type': 'ListenAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: stationCanonical(station.slug),
-        actionPlatform: [
-          'https://schema.org/DesktopWebPlatform',
-          'https://schema.org/MobileWebPlatform',
-        ],
-      },
-      expectsAcceptanceOf: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'RON',
-      },
-    },
-    inLanguage: station.language === 'ro' ? 'ro-RO' : station.language,
+      // One broadcast service per FM/AM frequency (capped to keep the page light).
+      ...freqs.slice(0, 30).map((f) => {
+        const am = Number(f.mhz) < 30;
+        return {
+          '@type': 'RadioBroadcastService',
+          name: `${station.name} ${formatFrequency(f.mhz)} ${f.city}`,
+          broadcaster: { '@id': id },
+          area: { '@type': 'City', name: f.city },
+          broadcastFrequency: {
+            '@type': 'BroadcastFrequencySpecification',
+            broadcastFrequencyValue: am ? Math.round(Number(f.mhz) * 1000) : Number(f.mhz),
+            broadcastSignalModulation: am ? 'AM' : 'FM',
+          },
+          inLanguage: station.language === 'ro' ? 'ro-RO' : station.language,
+        };
+      }),
+    ],
   };
 }
 
@@ -294,83 +348,126 @@ export function generateHomeFAQs(stationCount: number): FAQItem[] {
   return [
     {
       question: `Ce este ${BRAND_NAME}?`,
-      answer: `${BRAND_NAME} este o platforma gratuita de radio online din Romania unde poti asculta ${stationCount} posturi de radio romanesti live, direct din browser. Oferim muzica, stiri, sport si divertisment non-stop.`,
+      answer: `${BRAND_NAME} este o platformă gratuită de radio online din România, unde poți asculta ${stationCount} de posturi de radio românești live, direct din browser. Găsești muzică, știri, sport și divertisment non-stop, plus posturi din Moldova și din alte țări.`,
     },
     {
-      question: 'Este gratuit sa ascult radio online?',
+      question: 'Este gratuit să ascult radio online?',
       answer:
-        'Da, toate posturile de radio sunt 100% gratuite. Nu este necesara crearea unui cont sau instalarea unei aplicatii. Trebuie doar sa apesi butonul de play.',
+        'Da, toate posturile de radio sunt 100% gratuite. Nu trebuie să îți faci cont și nici să instalezi o aplicație. Apeși butonul de play și gata.',
     },
     {
       question: 'Pot asculta radio online pe telefon?',
       answer:
-        'Da, platforma noastra functioneaza pe orice dispozitiv cu browser web — telefon, tableta sau calculator. Nu ai nevoie de o aplicatie separata.',
+        'Da, site-ul funcționează pe orice dispozitiv cu browser: telefon, tabletă sau calculator. Nu ai nevoie de o aplicație separată.',
+    },
+    {
+      question: 'Pot asculta radio online în mașină?',
+      answer:
+        'Da. Modul condus are butoane mari, pornește cu posturile tale favorite și răspunde la butoanele de pe volan prin Bluetooth: următorul și precedentul schimbă postul.',
     },
     {
       question: 'Ce genuri de radio sunt disponibile?',
       answer:
-        'Avem posturi de radio din toate genurile: pop, rock, manele, muzica populara, dance, jazz, muzica clasica, stiri, sport si multe altele.',
+        'Avem posturi din toate genurile: pop, rock, manele, muzică populară, dance, jazz, muzică clasică, știri, sport și multe altele.',
     },
     {
       question: 'Cum caut un post de radio anume?',
       answer:
-        'Foloseste bara de cautare din partea de sus a paginii. Poti cauta dupa numele postului, oras sau gen muzical.',
+        'Folosește bara de căutare din partea de sus a paginii. Poți căuta după numele postului, după oraș sau după genul muzical, cu sau fără diacritice.',
+    },
+    {
+      question: 'Cum aflu ce melodie se aude acum la radio?',
+      answer:
+        'Pe pagina fiecărui post, secțiunea „Acum se aude” arată melodia care rulează și ultimele piese difuzate, când postul transmite aceste informații. Playlistul complet din ultimele 24 de ore are pagina lui.',
     },
     {
       question: 'Pot salva posturile de radio favorite?',
       answer:
-        'Da, apasa iconita de inima de pe orice post de radio pentru a-l adauga la favorite. Lista ta de favorite este salvata local in browser.',
+        'Da, apasă iconița în formă de inimă de pe orice post ca să îl adaugi la favorite. Lista de favorite se păstrează local, în browserul tău.',
     },
     {
-      question: 'Platforma adauga reclame la streamurile radio?',
+      question: 'Site-ul adaugă reclame la streamurile radio?',
       answer:
-        'Nu, platforma noastra nu adauga reclame proprii. Streamurile audio sunt cele originale ale fiecarui post de radio, asa cum sunt transmise de catre acestea.',
+        'Nu, nu adăugăm reclame proprii. Streamurile audio sunt cele originale ale fiecărui post de radio, exact cum le transmit ele.',
     },
   ];
 }
 
 /**
- * Generate FAQ content for a station page, dynamically from station data.
+ * FAQ for a station page, built from the station's real data: each answer is
+ * specific to the station (frequencies, owner, launch year, shows), so the
+ * block is unique per page rather than a template repeated 60 times.
  */
-export function generateStationFAQs(station: Station): FAQItem[] {
+export function generateStationFAQs(station: Station, details?: StationDetails | null): FAQItem[] {
   const faqs: FAQItem[] = [];
+  const name = station.name;
+  const freqs = details?.frequencies ?? [];
 
   faqs.push({
-    question: `Cum pot asculta ${station.name} online?`,
-    answer: `Poti asculta ${station.name} live online direct pe aceasta pagina. Apasa butonul de play si streamul va incepe imediat. Nu este necesara instalarea niciunei aplicatii.`,
+    question: `Cum pot asculta ${name} online?`,
+    answer: `Apasă butonul de play de pe această pagină și ${name} pornește imediat, direct în browser, pe telefon sau pe calculator. Nu ai nevoie de aplicație, cont sau abonament.`,
   });
 
-  if (station.frequency) {
+  if (freqs.length > 1) {
+    const sample = freqs
+      .slice(0, 6)
+      .map((f) => `${f.city} ${formatFrequency(f.mhz)}`)
+      .join(', ');
     faqs.push({
-      question: `Pe ce frecventa emite ${station.name}?`,
-      answer: `${station.name} emite pe frecventa ${station.frequency}${station.city ? ` in zona ${station.city}` : ''}. Alternativ, poti asculta live online pe platforma noastra de oriunde ai conexiune la internet.`,
+      question: `Pe ce frecvență se aude ${name}?`,
+      answer: `${name} emite pe FM în ${freqs.length} orașe, de exemplu ${sample}. Lista completă este în secțiunea „Frecvențe ${name}” de pe această pagină.`,
+    });
+  } else if (freqs.length === 1 || station.frequency) {
+    const f = freqs[0];
+    const where = f ? ` în ${f.city}` : station.city ? ` în ${station.city}` : '';
+    faqs.push({
+      question: `Pe ce frecvență emite ${name}?`,
+      answer: `${name} emite pe ${f ? formatFrequency(f.mhz) : station.frequency}${where}. De oriunde altundeva îl poți asculta online, pe această pagină.`,
+    });
+  } else if (details?.type === 'online') {
+    faqs.push({
+      question: `${name} are frecvență FM?`,
+      answer: `Nu, ${name} este un post de radio online: se aude doar pe internet, nu pe FM. Îl poți asculta gratuit pe această pagină.`,
+    });
+  }
+
+  if (details?.owner || details?.network) {
+    faqs.push({
+      question: `Cui aparține ${name}?`,
+      answer: details.owner
+        ? `${name} este operat de ${details.owner}${details.network ? `, companie din grupul ${details.network}` : ''}.`
+        : `${name} face parte din grupul ${details.network}.`,
+    });
+  }
+
+  if (details?.foundedYear) {
+    faqs.push({
+      question: `De când emite ${name}?`,
+      answer: `${name} a intrat în emisie în ${details.foundedYear}. Istoria postului este descrisă pe scurt în secțiunea „Despre ${name}”.`,
+    });
+  }
+
+  const morning = details?.shows.find((s) => s.time && /^0[5-7]:/.test(s.time));
+  if (morning) {
+    const hosts = morning.hosts.length ? ` cu ${morning.hosts.join(', ')}` : '';
+    faqs.push({
+      question: `Ce emisiune are ${name} dimineața?`,
+      answer: `Matinalul ${name} este „${morning.name}”${hosts}${morning.days ? `, ${morning.days}` : ''}, între ${morning.time}.`,
     });
   }
 
   if (station.genres.length > 0) {
     const genreNames = station.genres.map((g) => GENRES[g]?.nameRo || g).join(', ');
     faqs.push({
-      question: `Ce gen de muzica are ${station.name}?`,
-      answer: `${station.name} transmite muzica din genurile: ${genreNames}. Poti descoperi si alte posturi similare in sectiunea de posturi similare de pe aceasta pagina.`,
+      question: `Ce gen de muzică are ${name}?`,
+      answer: `${name} difuzează în principal ${genreNames.toLowerCase()}. Posturi asemănătoare găsești mai jos, în secțiunea „Posturi similare”.`,
     });
   }
 
   faqs.push({
-    question: `Este gratuit sa ascult ${station.name}?`,
-    answer: `Da, poti asculta ${station.name} complet gratuit pe platforma noastra. Nu este nevoie de cont sau abonament.`,
+    question: `Ce melodie se aude acum la ${name}?`,
+    answer: `Melodia care rulează acum și ultimele piese difuzate apar în secțiunea „Acum se aude” de pe această pagină, actualizată la câteva minute.`,
   });
-
-  faqs.push({
-    question: `Pot asculta ${station.name} pe telefon?`,
-    answer: `Da, ${station.name} poate fi ascultat pe orice dispozitiv — telefon, tableta sau calculator. Deschide aceasta pagina in browserul tau si apasa play.`,
-  });
-
-  if (station.city) {
-    faqs.push({
-      question: `Din ce oras emite ${station.name}?`,
-      answer: `${station.name} emite din ${station.city}${station.region && station.region !== station.city ? `, ${station.region}` : ''}, Romania. Poti asculta streamul live de oriunde ai conexiune la internet.`,
-    });
-  }
 
   return faqs;
 }
@@ -383,23 +480,23 @@ export function generateGenreFAQs(genre: Genre): FAQItem[] {
   return [
     {
       question: `Ce posturi de radio ${genreLower} sunt disponibile?`,
-      answer: `Avem ${genre.stationCount} posturi de radio ${genreLower} online. ${genre.description} Alege oricare din lista si incepe sa asculti gratuit.`,
+      answer: `Avem ${postCount(genre.stationCount)} de radio ${genreLower} online. ${genre.description} Alege oricare din listă și începe să asculți gratuit.`,
     },
     {
       question: `Cum ascult radio ${genreLower} online?`,
-      answer: `Alege un post de radio din lista de mai sus si apasa butonul de play. Streamul va incepe imediat, direct in browser, fara sa fie necesara instalarea unei aplicatii.`,
+      answer: `Alege un post din lista de mai sus și apasă butonul de play. Streamul pornește imediat, direct în browser, fără să instalezi vreo aplicație.`,
     },
     {
-      question: `Este gratuit sa ascult radio ${genreLower}?`,
-      answer: `Da, toate posturile de radio ${genreLower} sunt gratuite. Poti asculta non-stop, 24/7, fara cont sau abonament.`,
+      question: `Este gratuit să ascult radio ${genreLower}?`,
+      answer: `Da, toate posturile de radio ${genreLower} sunt gratuite. Poți asculta non-stop, 24/7, fără cont și fără abonament.`,
     },
     {
       question: `Pot asculta radio ${genreLower} pe telefon?`,
-      answer: `Da, toate posturile functioneaza pe orice dispozitiv cu browser web — inclusiv telefon si tableta. Nu ai nevoie de aplicatie separata.`,
+      answer: `Da, toate posturile merg pe orice dispozitiv cu browser, inclusiv pe telefon și pe tabletă. Nu ai nevoie de o aplicație separată.`,
     },
     {
       question: `Care sunt cele mai populare posturi de radio ${genreLower}?`,
-      answer: `Posturile sunt ordonate dupa popularitate. Cele din partea de sus a listei sunt cele mai ascultate posturi de radio ${genreLower} din Romania.`,
+      answer: `Posturile sunt ordonate după popularitate: cele din partea de sus a listei sunt cele mai ascultate posturi de radio ${genreLower} din România.`,
     },
   ];
 }

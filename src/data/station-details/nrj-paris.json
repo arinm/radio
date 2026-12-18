@@ -1,0 +1,41 @@
+{
+  "slug": "nrj-paris",
+  "name": "NRJ",
+  "description": "Postul francez de hituri NRJ, lansat în 1981, cu muzică pop și top 40 și sloganul „Hit Music Only”. Face parte din grupul NRJ, cu sediul la Paris.",
+  "city": "Paris",
+  "region": "Île-de-France",
+  "country": "FR",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://streaming.nrjaudio.fm/ou5k6tirv93h",
+    "homepage": "https://www.nrj.fr/",
+    "genres": [
+      "pop",
+      "dance"
+    ],
+    "language": "fr",
+    "logoUrl": "/logos/nrj-paris.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "Hit Music Only",
+  "foundedYear": 1981,
+  "owner": "NRJ Group",
+  "network": "NRJ Group",
+  "history": [
+    "NRJ a fost fondat în 1981 de Jean-Paul Baudecroux și Max Guazzini, ca post francez de muzică pop. Grupul NRJ are sediul la Paris, iar sloganul mărcii este „Hit Music Only”, adică hituri non-stop.",
+    "Marca a crescut într-un brand internațional: grupul a fost cotat la bursa din Paris în 1989 și a ajuns pe prima piață în 2000. A început să emită în Liban la 6 iunie 2006, iar în 2009 a licențiat marca companiei Astral Media din Canada. Posturile internaționale sunt descrise ca fiind de tip contemporary hit radio."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/NRJ_Group"
+  ],
+  "checkedAt": "2026-12-18"
+}

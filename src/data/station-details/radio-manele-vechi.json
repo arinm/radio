@@ -1,0 +1,32 @@
+{
+  "slug": "radio-manele-vechi",
+  "name": "Radio Manele Vechi",
+  "description": "Radio online non-stop cu manele vechi din anii '90, 2000 și 2010 și o selecție de piese noi, fără pauze publicitare, cu pagină de cereri muzicale și chat.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://mars.streamerr.co/radiomanelevechi",
+    "homepage": "https://radiomanelevechi.com/",
+    "genres": ["manele"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-manele-vechi.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Manele vechi și noi online",
+  "foundedYear": 2021,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Manele Vechi este un post exclusiv online, înființat în 2021. Potrivit site-ului, a fost creat pentru a păstra și a readuce în atenție melodii tot mai greu de găsit în mediul online.",
+    "Postul emite non-stop manele vechi din anii '90, anii 2000 și anii 2010, împreună cu o selecție de piese mai noi, fără pauze publicitare. Pe site există o pagină de cereri, unde ascultătorii pot cere melodii, un chat și o pagină de Facebook."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": { "facebook": "https://www.facebook.com/radiomanele2" },
+  "sources": ["https://radiomanelevechi.com/"],
+  "checkedAt": "2026-12-18"
+}

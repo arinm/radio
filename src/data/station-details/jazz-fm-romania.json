@@ -1,0 +1,68 @@
+{
+  "slug": "jazz-fm-romania",
+  "name": "Jazz FM România",
+  "description": "Post dedicat jazzului, soulului și blues-ului, cu emisiuni precum Good Morning Jazz, Jazz Talk și Jazz by Night, difuzat online și cu sediul în București.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://s4.radio.co/s1e25bf273/listen",
+    "homepage": "https://jazzfm.ro/",
+    "genres": [
+      "jazz"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/jazz-fm-romania.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Jazz FM Romania este un post de radio dedicat jazzului, cu sediul în București, pe Calea Victoriei. Grila de pe site include emisiuni de jazz, soul și blues, de la Good Morning Jazz și Jazz Variations până la Jazz Talk, Live in Concert și Jazz by Night.",
+    "Un articol Romania Insider din 2017 îl prezenta ca radio de jazz care emite online și care solicitase licență FM pentru Sibiu și Brașov. Site-ul propriu enumeră mai multe orașe, dar fără frecvențe, iar un singur director public indică 98,3 FM în Sibiu; de aceea frecvențele nu sunt trecute aici."
+  ],
+  "frequencies": [],
+  "shows": [
+    {
+      "name": "Good Morning Jazz",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Jazz Talk",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Live in Concert",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Jazz by Night",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
+  ],
+  "contact": {
+    "phone": "+4 031 433 4711",
+    "email": null,
+    "address": "Calea Victoriei 120, Sector 1, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/jazzfm.ro"
+  },
+  "sources": [
+    "https://jazzfm.ro/",
+    "https://www.romania-insider.com/radio-list-romania-2017/"
+  ],
+  "checkedAt": "2026-12-18"
+}

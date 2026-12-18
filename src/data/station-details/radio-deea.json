@@ -1,0 +1,38 @@
+{
+  "slug": "radio-deea",
+  "name": "Radio Deea",
+  "description": "Post online de muzică dance, născut în 1997 la Onești ca rețea FM cu format CHR Party Radio, continuat acum pe internet sub sloganul „feel good! feel dance!”.",
+  "city": "Onești",
+  "region": "Bacău",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://radiocdn.nxthost.com/radio-deea",
+    "homepage": "https://radiodeea.ro/",
+    "genres": ["dance"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-deea.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "feel good! feel dance!",
+  "foundedYear": 1997,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Deea a apărut în 1997 la Onești și a devenit o rețea radio cu format CHR Party Radio, prezentat de Wikipedia drept prima aplicare a acestui format în România. În iulie 2007, rețeaua emitea în 21 de localități.",
+    "Licențele FM au fost preluate în 2007 de Lagardère, fără brand, iar unele au fost folosite în 2008 pentru lansarea Vibe FM. Brandul și site-ul au fost cumpărate în ianuarie 2008 de un fost angajat al postului. Astăzi Radio Deea funcționează online, cu secțiuni de interviuri și invitați în studio."
+  ],
+  "frequencies": [],
+  "shows": [
+    { "name": "DEEA Spotlight", "hosts": [], "days": null, "time": null }
+  ],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/radiodeea",
+    "instagram": "https://www.instagram.com/radiodeea",
+    "youtube": "https://www.youtube.com/user/radiodeearo"
+  },
+  "sources": ["https://ro.wikipedia.org/wiki/Radio_Deea", "https://radiodeea.ro/"],
+  "checkedAt": "2026-12-18"
+}

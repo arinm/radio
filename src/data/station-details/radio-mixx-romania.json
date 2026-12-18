@@ -1,0 +1,39 @@
+{
+  "slug": "radio-mixx-romania",
+  "name": "Radio Mixx România",
+  "description": "Post de radio cu emisie exclusiv online, 24/7, cu sloganul „Un Radio Pentru Prieteni!”, care propune muzică de calitate și clipuri muzicale.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.radiomixx.ro:8888/stream",
+    "homepage": "https://radiomixx.ro/",
+    "genres": [
+      "pop"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-mixx-romania.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Un Radio Pentru Prieteni!",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Mixx Romania se prezintă pe site drept un post de radio cu emisie exclusiv online, non-stop, din România. Proiectul spune că a pornit din pasiunea pentru muzica de calitate, iar pe site publică și clipuri muzicale. Din aceeași echipă fac parte și proiectele Radio Cartier Romania și GongMusicTV. Postul are o aplicație pentru Android și pagini pe rețelele sociale, iar anul înființării și proprietarul nu sunt menționați pe site."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "0721 031 875",
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://radiomixx.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

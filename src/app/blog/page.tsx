@@ -7,9 +7,9 @@ import { breadcrumbJsonLd, openGraphMeta } from '@/lib/seo';
 
 export const revalidate = 86400;
 
-const BLOG_TITLE = 'Blog Radio - Ghiduri, Topuri si Analize';
+const BLOG_TITLE = 'Blog Radio - Ghiduri, Topuri și Analize';
 const BLOG_DESCRIPTION =
-  'Blog despre radioul romanesc: topuri cu cele mai bune posturi, ghiduri pentru ascultatori, analize si istoria radioului in Romania. Continut actualizat 2026.';
+  'Blog despre radioul românesc: topuri cu cele mai bune posturi, ghiduri pentru ascultători, analize și istoria radioului în România. Conținut actualizat 2026.';
 
 export const metadata: Metadata = {
   title: BLOG_TITLE,
@@ -26,7 +26,7 @@ export default function BlogIndexPage() {
   const posts = getAllPosts();
 
   const breadcrumbs = [
-    { name: 'Acasa', url: SITE_URL },
+    { name: 'Acasă', url: SITE_URL },
     { name: 'Blog', url: `${SITE_URL}/blog` },
   ];
 
@@ -35,7 +35,7 @@ export default function BlogIndexPage() {
     '@type': 'Blog',
     name: `Blog ${SITE_NAME}`,
     url: `${SITE_URL}/blog`,
-    description: 'Articole despre radioul romanesc, ghiduri si analize.',
+    description: 'Articole despre radioul românesc, ghiduri și analize.',
     blogPost: posts.map((p) => ({
       '@type': 'BlogPosting',
       headline: p.title,
@@ -60,18 +60,18 @@ export default function BlogIndexPage() {
       <div className="mx-auto max-w-5xl px-4 py-12">
         <nav className="text-muted-foreground mb-6 text-sm" aria-label="Breadcrumb">
           <Link href="/" className="hover:text-foreground">
-            Acasa
+            Acasă
           </Link>
           <span className="mx-2">/</span>
           <span className="text-foreground">Blog</span>
         </nav>
 
         <h1 className="text-foreground text-3xl font-bold sm:text-4xl">
-          Blog Radio — Ghiduri, Topuri si Analize
+          Blog Radio — Ghiduri, Topuri și Analize
         </h1>
         <p className="text-muted-foreground mt-2 text-lg">
-          Articole despre radioul romanesc: cele mai bune posturi, ghiduri pentru ascultatori,
-          istoria radioului si analize de gen.
+          Articole despre radioul românesc: cele mai bune posturi, ghiduri pentru ascultători,
+          istoria radioului și analize de gen.
         </p>
 
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -116,7 +116,7 @@ export default function BlogIndexPage() {
                 href={`/blog/${post.slug}`}
                 className="text-primary mt-4 inline-flex items-center gap-1 text-sm font-medium hover:underline"
               >
-                Citeste articolul
+                Citește articolul
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </article>

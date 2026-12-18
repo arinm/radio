@@ -1,0 +1,212 @@
+{
+  "slug": "pro-fm",
+  "type": "national",
+  "slogan": "Ascultă-ți muzica",
+  "foundedYear": 1993,
+  "owner": "Digi Romania",
+  "network": "Digi",
+  "history": [
+    "Pro FM a început să emită la 15 aprilie 1993, la București, și a fost multă vreme radioul grupului Pro TV. Din 2009 a primit frecvențe în mai multe orașe, iar în septembrie 2010 a preluat frecvențele postului InfoPro, care și-a încetat emisia. În 2008 postul a lansat și o divizie de radiouri exclusiv online, cu zeci de canale tematice pe genuri sau artiști, desființate în mare parte până în 2017.",
+    "În decembrie 2014, în urma tranzacției cu grupul CME, Pro FM a trecut în portofoliul RCS & RDS (azi Digi), împreună cu InfoPro, Music FM (fostul Pro FM Campus, ulterior Digi 24 FM) și Dance FM. Frecvențele InfoPro au fost folosite apoi pentru postul de știri Digi FM. Până în august 2015, Pro FM a avut o versiune și în Republica Moldova, înlocuită ulterior de Cool Radio.",
+    "De-a lungul timpului postul și-a schimbat de mai multe ori sloganul: „Star Station PRO FM” între 1997 și 2007, „The Hit Factory” până în 2011, „Legalize Joy” până în 2017, „Ești bine cu PRO FM” până în 2020, „OPEN RADIO” după aceea, iar în 2026 „Ascultă-ți muzica”. Grila include emisiunea de dimineață WTFun și programul de seară Seara după 7, prezentat de Gabriel Fereșteanu (Fere)."
+  ],
+  "frequencies": [
+    {
+      "city": "Costinești",
+      "county": "Constanța",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "88.1"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "89.0"
+    },
+    {
+      "city": "Medgidia",
+      "county": "Constanța",
+      "mhz": "89.9"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "90.1"
+    },
+    {
+      "city": "Videle",
+      "county": "Teleorman",
+      "mhz": "90.4"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "91.0"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "91.7"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "92.1"
+    },
+    {
+      "city": "Hunedoara",
+      "county": "Hunedoara",
+      "mhz": "93.1"
+    },
+    {
+      "city": "Sinaia",
+      "county": "Prahova",
+      "mhz": "93.3"
+    },
+    {
+      "city": "Roman",
+      "county": "Neamț",
+      "mhz": "93.7"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "94.1"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "95.0"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "96.5"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "96.5"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "97.4"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "98.1"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "99.8"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "100.1"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "100.5"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Predeal",
+      "county": "Brașov",
+      "mhz": "103.0"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "106.2"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "107.1"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "102.8"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "89.9"
+    },
+    {
+      "city": "Păltiniș",
+      "county": "Sibiu",
+      "mhz": "94.9"
+    },
+    {
+      "city": "Mihoveni",
+      "county": "Suceava",
+      "mhz": "88.6"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "107.8"
+    }
+  ],
+  "shows": [
+    {
+      "name": "WTFun",
+      "hosts": [
+        "Ela Voineag",
+        "Ionuț Bodonea",
+        "Bogdan Ciudoiu"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Seara după 7",
+      "hosts": [
+        "Gabriel Fereșteanu"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–22:00"
+    }
+  ],
+  "contact": {
+    "phone": "021 252 26 42",
+    "email": "profm@profm.ro",
+    "address": "Șoseaua Panduri nr. 71, Sector 5, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/profm.ro",
+    "instagram": "https://www.instagram.com/profmromania",
+    "youtube": "https://www.youtube.com/user/ProFMVIDEO"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/PRO_FM",
+    "https://www.profm.ro",
+    "https://www.profm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Pro FM live, gratuit: radioul pornit pe 15 aprilie 1993, azi în portofoliul Digi, cu sloganul „Ascultă-ți muzica”. În București îl găsești pe 102.8 FM, iar oriunde, online."
+}

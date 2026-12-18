@@ -1,0 +1,40 @@
+{
+  "slug": "talksport",
+  "name": "talkSPORT",
+  "description": "Postul național britanic de sport și discuții: comentarii de fotbal live, dezbateri și știri sportive, operat de News UK.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://radio.talksport.com/stream",
+    "homepage": "https://talksport.com/",
+    "genres": [
+      "sport"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/talksport.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1995,
+  "owner": "News UK Broadcasting",
+  "network": "News UK",
+  "history": [
+    "talkSPORT a fost lansat la 14 februarie 1995 sub numele Talk Radio UK, de compania americană Emmis Communications, ca post de discuții. Stilul de tip „shock jock” a fost abandonat în primul an. În noiembrie 1998 postul a fost cumpărat de TalkCo Holdings, condusă de Kelvin MacKenzie, care l-a orientat spre sport.",
+    "La miezul nopții din 17 ianuarie 2000 s-a relansat ca Talksport, primul post comercial național britanic de sport. Este difuzat pe unde medii (1089 și 1053 kHz), DAB, platforme TV și online. În iunie 2016 News Corp a anunțat achiziția grupului Wireless, din care făcea parte, iar astăzi aparține News UK."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/TalkSPORT"
+  ],
+  "checkedAt": "2026-12-18"
+}

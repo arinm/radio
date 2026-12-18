@@ -1,0 +1,32 @@
+{
+  "slug": "radio-targoviste",
+  "name": "Târgoviște Radio",
+  "description": "Radio exclusiv online din Târgoviște, pornit în 2010, cu muzică din toate genurile și epocile, cu sloganul „Don't forget to smile!” și un canal separat de dance.",
+  "city": "Târgoviște",
+  "region": "Dâmbovița",
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://radio.sonicpanel.ro/8212/stream",
+    "homepage": "https://radiotargoviste.ro/",
+    "genres": ["pop", "dance"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-targoviste.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Don't forget to smile!",
+  "foundedYear": 2010,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Târgoviște Radio a pornit pe 2 iunie 2010, cu scopul de a oferi ascultătorilor din Târgoviște și din alte locuri o doză zilnică de muzică. Postul emite exclusiv online, fără frecvență FM listată pe site, iar playlistul acoperă toate genurile și toate epocile. Pe lângă canalul principal, există un flux separat, Radio Targoviste Dance.",
+    "Echipa susține că radioul este administrat de oameni, nu generat de computere. Site-ul menționează două rezultate în concursuri de votare: locul al doilea pe Pro FM.ro, cu 390 de voturi, și un loc întâi cu 140 de voturi. Sloganurile folosite sunt „Don't forget to smile!” și „Muzica bună la ea acasă!”."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://radiotargoviste.ro/"],
+  "checkedAt": "2026-12-18"
+}

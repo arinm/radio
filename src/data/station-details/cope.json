@@ -1,0 +1,40 @@
+{
+  "slug": "cope",
+  "name": "COPE",
+  "description": "Cadena COPE, rețea generalistă națională din Madrid, deținută de Conferința Episcopală Spaniolă prin Ábside Media, cu știri și dezbateri în spaniolă.",
+  "city": "Madrid",
+  "region": "Comunidad de Madrid",
+  "country": "ES",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
+    "homepage": "https://cope.es/",
+    "genres": [
+      "stiri"
+    ],
+    "language": "es",
+    "logoUrl": "/logos/cope.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": "COPE, estar informado",
+  "foundedYear": 1979,
+  "owner": "Conferencia Episcopal Española",
+  "network": "Ábside Media",
+  "history": [
+    "COPE este o cadenă generalistă de nivel național, cu prima emisie la 1 ianuarie 1979. Sediul este pe strada Alfonso XI din Madrid. Conform Wikipedia, rețeaua aparține în proporție de 75 % grupului Ábside Media, al cărui singur acționar este Conferința Episcopală Spaniolă; din același grup fac parte Cadena 100, Rock FM și MegaStar FM. Sloganul este „COPE, estar informado”. Programul este vorbit în spaniolă și se concentrează pe informare, util pentru românii din Spania care vor să urmărească actualitatea locală."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://es.wikipedia.org/wiki/Cadena_COPE",
+    "https://cope.es/"
+  ],
+  "checkedAt": "2026-12-18"
+}

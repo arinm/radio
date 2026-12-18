@@ -1,0 +1,40 @@
+{
+  "slug": "radio-maria-romania",
+  "name": "Radio Maria România",
+  "description": "Radio religios catolic cu sediul la Oradea, finanțat din donații, difuzat pe frecvențe FM în mai multe orașe din Transilvania și Moldova și online.",
+  "city": "Oradea",
+  "region": "Bihor",
+  "country": "RO",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmromania2?mp=/stream",
+    "homepage": "https://www.radiomaria.ro/",
+    "genres": ["religios"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-maria-romania.png",
+    "frequency": "102.2 FM",
+    "popularity": "medium"
+  },
+  "slogan": "O rază de lumină pentru sufletul tău!",
+  "foundedYear": null,
+  "owner": "Asociația Radio Maria România",
+  "network": "Radio Maria",
+  "history": [
+    "Radio Maria România este operat de Asociația Radio Maria România, cu sediul în Oradea, pe strada Spartacus. Potrivit site-ului, postul se finanțează exclusiv din donații.",
+    "Semnalul se aude pe FM în mai multe localități: Oradea (102,2), Bacău, Baia Mare, Blaj, Roman, Târnăveni și Zalău. Programul poate fi urmărit și prin internet, pe canale de televiziune prin cablu și satelit sau la telefon."
+  ],
+  "frequencies": [
+    { "city": "Oradea", "county": "Bihor", "mhz": "102.2" },
+    { "city": "Bacău", "county": "Bacău", "mhz": "89.6" },
+    { "city": "Baia Mare", "county": "Maramureș", "mhz": "95.4" },
+    { "city": "Blaj", "county": "Alba", "mhz": "94.4" },
+    { "city": "Roman", "county": "Neamț", "mhz": "87.9" },
+    { "city": "Târnăveni", "county": "Mureș", "mhz": "87.7" },
+    { "city": "Zalău", "county": "Sălaj", "mhz": "92.5" }
+  ],
+  "shows": [],
+  "contact": { "phone": "+40 359 191 291", "email": "contact@radiomaria.ro", "address": "Str. Spartacus nr. 33, 410466 Oradea" },
+  "social": {},
+  "sources": ["https://www.radiomaria.ro/"],
+  "checkedAt": "2026-12-18"
+}

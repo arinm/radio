@@ -55,17 +55,17 @@ export function StationPlayButton({ station }: StationPlayButtonProps) {
         {isThisLoading ? (
           <>
             <Loader2 className="h-5 w-5 animate-spin" />
-            Se incarca...
+            Se încarcă...
           </>
         ) : isThisPlaying ? (
           <>
             <Pause className="h-5 w-5" />
-            Pauza
+            Pauză
           </>
         ) : (
           <>
             <Play className="h-5 w-5" />
-            Asculta live
+            Ascultă live
           </>
         )}
       </button>
@@ -81,7 +81,7 @@ export function StationPlayButton({ station }: StationPlayButtonProps) {
           )}
         >
           <Heart className={cn('h-4 w-4', isFavorite(station.slug) && 'fill-current')} />
-          {isFavorite(station.slug) ? 'In favorite' : 'Adauga la favorite'}
+          {isFavorite(station.slug) ? 'În favorite' : 'Adaugă la favorite'}
         </button>
       )}
     </div>

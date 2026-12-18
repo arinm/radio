@@ -50,7 +50,7 @@ export function usePlayer(): UsePlayerReturn {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: station.name,
       artist: 'Radio Live',
-      album: station.city || 'Romania',
+      album: station.city || 'România',
       artwork: station.logoUrl
         ? [{ src: station.logoUrl, sizes: '512x512', type: 'image/png' }]
         : [
@@ -213,7 +213,7 @@ export function usePlayer(): UsePlayerReturn {
         setState((s) => ({
           ...s,
           isLoading: true,
-          error: `Se reincearca... (${retryCountRef.current}/${maxRetries})`,
+          error: `Se reîncearcă... (${retryCountRef.current}/${maxRetries})`,
         }));
       } else {
         setState((s) => ({
@@ -232,7 +232,7 @@ export function usePlayer(): UsePlayerReturn {
 
       switch (errorCode) {
         case MediaError.MEDIA_ERR_NETWORK:
-          errorMsg = 'Eroare de retea. Verificati conexiunea la internet.';
+          errorMsg = 'Eroare de rețea. Verificați conexiunea la internet.';
           break;
         case MediaError.MEDIA_ERR_DECODE:
           errorMsg = 'Format audio nesuportat.';
@@ -315,7 +315,7 @@ export function usePlayer(): UsePlayerReturn {
             setState((s) => ({
               ...s,
               isLoading: false,
-              error: 'Apasati din nou pentru a porni radioul (politica de autoplay a browserului).',
+              error: 'Apăsați din nou pentru a porni radioul (politica de autoplay a browserului).',
             }));
           }
         });

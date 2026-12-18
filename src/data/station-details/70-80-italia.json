@@ -1,0 +1,40 @@
+{
+  "slug": "70-80-italia",
+  "name": "70-80 Italia",
+  "description": "Post italian dedicat muzicii anilor ’70 și ’80, marcă a companiei Planet s.r.l., cu emisie FM în mai multe regiuni, DAB și un clasament Top 40 pe ani.",
+  "city": "Legnano",
+  "region": "Lombardia",
+  "country": "IT",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://onair18.xdevel.com/proxy/7080it?mp=/stream",
+    "homepage": "https://www.70-80.it/",
+    "genres": [
+      "retro",
+      "dance"
+    ],
+    "language": "it",
+    "logoUrl": "/logos/70-80-italia.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "ogni giorno un nuovo ricordo",
+  "foundedYear": null,
+  "owner": "Planet s.r.l.",
+  "network": null,
+  "history": [
+    "70-80 este un post dedicat muzicii anilor ’70 și ’80, marcă a companiei Planet s.r.l., al cărei sediu este la Legnano, lângă Milano. Site-ul indică emisie FM în Lombardia, Piemont, Liguria, Emilia, Toscana, Marche, Umbria, Campania și Calabria, plus DAB și canalul 351 din televiziunea digitală terestră. Printre rubrici se numără un Top 40 al fiecărui an dintre 1970 și 1989. Sloganul postului este „ogni giorno un nuovo ricordo”."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://www.70-80.it/"
+  ],
+  "checkedAt": "2026-12-18"
+}

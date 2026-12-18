@@ -1,0 +1,40 @@
+{
+  "slug": "smooth-chill",
+  "name": "Smooth Chill",
+  "description": "Canal digital al Smooth Radio cu muzică chill-out, ambient și trip hop, operat de Global, potrivit pentru relaxare și lucru.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://media-ssl.musicradio.com/ChillMP3",
+    "homepage": "https://www.smoothradio.com/chill/",
+    "genres": [
+      "relaxare"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/smooth-chill.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": 2005,
+  "owner": "Global",
+  "network": "Global",
+  "history": [
+    "Smooth Chill a fost lansat oficial la 21 februarie 2005 sub numele Chill și putea fi ascultat încă din decembrie 2004. Postul aparține grupului Global și difuzează muzică chill-out, ambient și trip hop.",
+    "La 3 septembrie 2019 canalul a trecut la marca Smooth Radio, devenind Smooth Chill. În aprilie 2020 a fost lansat la nivel național pe Digital One DAB+. În septembrie 2024, potrivit RAJAR, avea aproximativ 457.000 de ascultători pe săptămână."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Smooth_Chill"
+  ],
+  "checkedAt": "2026-12-18"
+}

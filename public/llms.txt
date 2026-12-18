@@ -21,8 +21,8 @@ Content license: Editorial content on this site may be cited with attribution an
 - [Radio Rock](https://radiovibe.ro/radio-genuri/rock)
 - [Radio Manele](https://radiovibe.ro/radio-genuri/manele)
 - [Radio Dance / Electronica](https://radiovibe.ro/radio-genuri/dance)
-- [Radio Stiri](https://radiovibe.ro/radio-genuri/stiri)
-- [Radio Muzica Populara](https://radiovibe.ro/radio-genuri/muzica-populara)
+- [Radio Știri](https://radiovibe.ro/radio-genuri/stiri)
+- [Radio Muzică Populară](https://radiovibe.ro/radio-genuri/muzica-populara)
 
 ## Orașe
 

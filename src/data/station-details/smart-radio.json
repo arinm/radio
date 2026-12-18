@@ -1,0 +1,31 @@
+{
+  "type": "online",
+  "slogan": "Ascultă ce gândești!",
+  "foundedYear": null,
+  "owner": "Radio Smart SRL",
+  "network": null,
+  "history": [
+    "Smart Radio a fost un post de radio din București, înființat de Valentin Nicolau, fost președinte al TVR și fondator al editurii Nemira. După moartea acestuia, în 2015, conducerea a fost preluată de Marius Tucă. Societatea Radio Smart SRL, care deținea licența, era controlată în proporție de 50% de Adrian Sârbu și Marius Tucă, iar emisia FM de la București, pe 107.3, era ultima frecvență rămasă postului.",
+    "Din cauza datoriilor și a falimentului firmei, licențele nu au mai putut fi reînnoite, iar emisia FM s-a încheiat la 3 martie 2025. Site-ul smartradio.ro rămâne activ și oferă mai multe fluxuri online tematice, de exemplu SMART In Lounge, SMART N’Roll, SMART on Soundtrack sau SMART Street. Compania Radio Smart apare pe site ca aflată în insolvență."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "+40 31 8256 410",
+    "email": "office@smartradio.ro",
+    "address": "Bd. Aviatorilor nr. 45, etajele 4 și 5, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/smartradioofficial/",
+    "instagram": "https://www.instagram.com/smartradioofficial/",
+    "youtube": "https://www.youtube.com/channel/UCeDuCTLBOjkJa9uKbrLGBmA"
+  },
+  "sources": [
+    "https://playtech.ro/2025/postul-de-radio-detinut-de-adrian-sarbu-si-marius-tuca-se-inchide-motivul-pentru-care-cna-i-a-retras-deja-licenta/",
+    "https://www.smartradio.ro/contact",
+    "https://www.smartradio.ro"
+  ],
+  "slug": "smart-radio",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Smart Radio live, gratuit: „Ascultă ce gândești!”, fost post din București, a cărui emisie FM s-a încheiat în martie 2025, dar care rămâne online, cu fluxuri tematice precum SMART In Lounge."
+}

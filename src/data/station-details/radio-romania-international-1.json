@@ -1,0 +1,52 @@
+{
+  "slug": "radio-romania-international-1",
+  "name": "Radio România Internațional 1",
+  "description": "Canalul RRI 1 al Radio România Internațional, serviciul extern al radioului public, cu emisiuni de știri și actualitate pentru românii din afara țării.",
+  "city": "București",
+  "region": "București",
+  "country": "RO",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://stream4.srr.ro:8443/romania-rri1",
+    "homepage": "https://www.rri.ro",
+    "genres": [
+      "stiri"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-romania-international-1.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1927,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio România Internațional este blocul de programe externe al Societății Române de Radiodifuziune. Emisiunile pentru străinătate își au originea în transmisiile experimentale din 1927, iar serviciul are sediul la București.",
+    "RRI 1 se adresează comunităților de români de peste hotare și are în grilă emisiunea de știri „În direct, România”, cu informații interne și externe. Alte canale RRI difuzează în limbi străine, de pildă engleză, franceză, germană, italiană sau spaniolă."
+  ],
+  "frequencies": [],
+  "shows": [
+    {
+      "name": "În direct, România",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. General Berthelot nr. 60-64, 010165 București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioRomaniaInternational",
+    "instagram": "https://www.instagram.com/radioromaniainternational/",
+    "youtube": "https://www.youtube.com/channel/UCDuAWJ6GDM9ltY2gCXDKCQg"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_România_Internațional",
+    "https://www.rri.ro"
+  ],
+  "checkedAt": "2026-12-18"
+}

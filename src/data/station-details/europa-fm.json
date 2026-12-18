@@ -1,0 +1,335 @@
+{
+  "slug": "europa-fm",
+  "type": "national",
+  "slogan": "Cea mai bună muzică de ieri și de azi",
+  "foundedYear": 2000,
+  "owner": "Czech Media Invest",
+  "network": "Czech Media Invest",
+  "history": [
+    "Europa FM a intrat în emisie la 26 mai 2000, la ora 16:00, cu piesa „Imagine” a lui John Lennon, urmată de „Ți-am dat un inel” a trupei Holograf. Proiectul a fost pregătit din 1999 de grupul francez Lagardère, iar marca a fost asociată cu fostul tenismen Ilie Năstase. Postul este prezentat ca primul radio privat cu acoperire națională în FM din România.",
+    "Timp de aproape două decenii postul a făcut parte din rețeaua Lagardère. În 2018 a fost preluat de Czech Media Invest. La 1 ianuarie 2018 Europa FM a trecut printr-un rebranding, cu siglă nouă și un slogan nou, centrat pe muzica de ieri și de azi, într-un format generalist care combină muzica cu știrile.",
+    "De-a lungul timpului sloganul postului s-a schimbat de mai multe ori, de la „Viața se schimbă” la „Muzică, Știri, Muzică”, apoi la „Un radio de milioane de români!”, devenit cunoscut în publicul larg. Redacția are și un site de știri, iar rubrici precum „La Drum cu Europa FM” și „Votează muzica” sunt promovate pe site-ul postului."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "106.7"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "97.1"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "93.4"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "89.3"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "104.2"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "90.5"
+    },
+    {
+      "city": "Bârlad",
+      "county": "Vaslui",
+      "mhz": "100.0"
+    },
+    {
+      "city": "Baraolt",
+      "county": "Covasna",
+      "mhz": "90.0"
+    },
+    {
+      "city": "Băneasa",
+      "county": "Constanța",
+      "mhz": "105.2"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "90.0"
+    },
+    {
+      "city": "Borsec",
+      "county": "Harghita",
+      "mhz": "91.1"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "88.2"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "89.2"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "94.4"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "100.3"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "99.5"
+    },
+    {
+      "city": "Câmpulung",
+      "county": "Argeș",
+      "mhz": "89.8"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "106.6"
+    },
+    {
+      "city": "Comănești",
+      "county": "Bacău",
+      "mhz": "106.3"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "106.1"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "104.5"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "107.7"
+    },
+    {
+      "city": "Drobeta-Turnu Severin",
+      "county": "Mehedinți",
+      "mhz": "100.0"
+    },
+    {
+      "city": "Drăgănești-Olt",
+      "county": "Olt",
+      "mhz": "106.6"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "105.8"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "103.4"
+    },
+    {
+      "city": "Gheorgheni",
+      "county": "Harghita",
+      "mhz": "100.2"
+    },
+    {
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "mhz": "89.4"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "106.5"
+    },
+    {
+      "city": "Mahmudia",
+      "county": "Tulcea",
+      "mhz": "90.9"
+    },
+    {
+      "city": "Miercurea Ciuc",
+      "county": "Harghita",
+      "mhz": "106.1"
+    },
+    {
+      "city": "Mangalia",
+      "county": "Constanța",
+      "mhz": "104.1"
+    },
+    {
+      "city": "Negrești-Oaș",
+      "county": "Satu Mare",
+      "mhz": "104.8"
+    },
+    {
+      "city": "Onești",
+      "county": "Bacău",
+      "mhz": "89.9"
+    },
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "93.2"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "92.1"
+    },
+    {
+      "city": "Piatra-Neamț",
+      "county": "Neamț",
+      "mhz": "105.1"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "95.0"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "107.5"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "county": "Vâlcea",
+      "mhz": "90.4"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "107.5"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "90.9"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "106.2"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "98.8"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "100.9"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "105.5"
+    },
+    {
+      "city": "Ștei",
+      "county": "Bihor",
+      "mhz": "102.0"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "107.5"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "107.1"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "90.7"
+    },
+    {
+      "city": "Târgu Ocna",
+      "county": "Bacău",
+      "mhz": "89.4"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "104.4"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "100.2"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "107.4"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "100.3"
+    },
+    {
+      "city": "Văratec",
+      "county": "Neamț",
+      "mhz": "107.1"
+    },
+    {
+      "city": "Voineasa",
+      "county": "Vâlcea",
+      "mhz": "97.9"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "102.7"
+    },
+    {
+      "city": "Zimnicea",
+      "county": "Teleorman",
+      "mhz": "107.3"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "102.7"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": "+40 372 069 599",
+    "email": "marketing@europafm.ro",
+    "address": "Șoseaua Pipera nr. 46D-46E-48, Clădirea B, Oregon Park, Sector 2, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/europafmromania",
+    "instagram": "https://www.instagram.com/radioeuropafm/",
+    "youtube": "https://www.youtube.com/user/clubvipeuropafm",
+    "tiktok": "https://www.tiktok.com/@europafmromania",
+    "twitter": "https://twitter.com/europafmromania"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Europa_FM",
+    "https://www.europafm.ro",
+    "https://www.europafm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Europa FM live, gratuit: primul radio privat cu acoperire națională, pornit pe 26 mai 2000, cu „cea mai bună muzică de ieri și de azi”. În București îl prinzi pe 106.7 FM, oriunde, online."
+}

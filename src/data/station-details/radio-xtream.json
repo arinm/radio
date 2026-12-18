@@ -1,0 +1,43 @@
+{
+  "slug": "radio-xtream",
+  "name": "Radio Xtream România",
+  "description": "Radio online românesc cu muzică de club, dance și manele, cu moderatori în emisie, secțiune de dedicații și aplicație pentru Android.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://asculta.radioxtream.com:8022/stream",
+    "homepage": "https://radioxtream.com/",
+    "genres": [
+      "manele",
+      "dance"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-xtream.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Xtream Romania este un post care emite exclusiv online, sub titlul „Xtream Sound Quality”. Programul combină muzică de club, dance și manele, iar site-ul menționează emisii cu moderatori radio, un panou DJ și o secțiune de dedicații pentru ascultători.",
+    "Postul are o aplicație pentru Android, un grup de Facebook și o cameră de chat pe platforma XAT. Site-ul nu oferă o istorie a postului și nu precizează anul înființării sau societatea care îl operează."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/113046331395070"
+  },
+  "sources": [
+    "https://radioxtream.com/"
+  ],
+  "checkedAt": "2026-12-18"
+}

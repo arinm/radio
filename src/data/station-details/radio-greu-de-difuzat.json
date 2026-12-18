@@ -1,0 +1,40 @@
+{
+  "slug": "radio-greu-de-difuzat",
+  "name": "Radio Greu de Difuzat",
+  "description": "Radio exclusiv online dedicat rapului și hip-hopului autentic românesc, cu flux audio la 128 kbps și un site cu secțiune de istoric.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://greudedifuzat.ro/stream/",
+    "homepage": "https://greudedifuzat.ro/",
+    "genres": [
+      "hip-hop"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-greu-de-difuzat.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Greu De Difuzat este un post online care difuzează rap și hip-hop românesc, descris pe site drept „rap și hip-hop autentic românesc”. Site-ul afișează în subsol intervalul 2008–2026, ceea ce sugerează o prezență online de mai mulți ani, însă nu indică un an oficial de lansare.",
+    "Proprietarul, echipa și datele de contact nu sunt menționate pe pagina principală."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://greudedifuzat.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

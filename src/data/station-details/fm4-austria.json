@@ -1,0 +1,41 @@
+{
+  "slug": "fm4-austria",
+  "name": "FM4",
+  "description": "Radioul public austriac pentru cultura tinerilor, în germană și engleză, cu mult cuvânt vorbit și muzică alternativă, în afara mainstreamului din topuri.",
+  "city": "Viena",
+  "region": "Viena",
+  "country": "AT",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://orf-live.ors-shoutcast.at/fm4-q2a",
+    "homepage": "https://fm4.orf.at/",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/fm4-austria.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 1995,
+  "owner": "ORF (Österreichischer Rundfunk)",
+  "network": null,
+  "history": [
+    "FM4 este un post al radioului public austriac ORF, dedicat culturii tinerilor, care emite în germană și engleză. Are o pondere mare a cuvântului vorbit, colaborează strâns cu scena muzicală austriacă și alege o muzică variată, dincolo de topurile comerciale. Publicul-țintă are între 14 și 29 de ani. Postul a fost creat în contextul apariției radiourilor private în Austria. A emis prima dată la 16 ianuarie 1995, la ora 19:00, iar prima piesă difuzată a fost „Sabotage” de la Beastie Boys. La început a emis doar seara și noaptea, pe frecvența împărțită cu Blue Danube Radio, iar din 1 februarie 2000 emite non-stop."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/FM4",
+    "https://fm4.orf.at/"
+  ],
+  "checkedAt": "2026-12-18"
+}

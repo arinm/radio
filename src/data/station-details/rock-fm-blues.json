@@ -1,0 +1,32 @@
+{
+  "slug": "rock-fm-blues",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "Canet Radio SRL",
+  "network": "AG Radio Holding",
+  "history": [
+    "Rock Blues este canalul de web radio al postului Rock FM pentru blues. Pe site figurează printre celelalte web radiouri ale rețelei, iar la verificare rula Otis Rush. Se aude doar online, fără frecvențe FM proprii, ca stream separat de programul principal.",
+    "Operatorul Rock FM este Canet Radio SRL, aflată în proprietatea integrală a AG Radio Holding. Site-ul nu indică data lansării canalului, de aceea anul înființării rămâne necunoscut."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "021 318 8000",
+    "email": "publicitate@rockfm.ro",
+    "address": "Splaiul Unirii nr. 165, clădirea TN Offices 1, et. 10, sector 3, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/rockfmro/",
+    "instagram": "https://www.instagram.com/rockfmromania/",
+    "youtube": "https://www.youtube.com/channel/UCMkw5MpZ4ApdRDOJMVAnrKA"
+  },
+  "sources": [
+    "https://www.rockfm.ro",
+    "https://www.rockfm.ro/rock-blues",
+    "https://www.rockfm.ro/retea",
+    "https://www.rockfm.ro/pagini/5/date-furnizor-de-servicii-de-programe"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Rock FM Blues live, gratuit: canalul de web radio al Rock FM dedicat blues-ului, ca stream separat de programul principal, doar online, fără frecvență FM, non-stop, de oriunde."
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "radio-transilvania",
+  "name": "Radio Transilvania",
+  "description": "Rețea regională de radio cu sediul la Oradea, cu frecvențe locale în nord-vestul Transilvaniei, muzică de top, știri și emisiuni precum „Made in Oradea”.",
+  "city": "Oradea",
+  "region": "Bihor",
+  "country": "RO",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://stream2.radiotransilvania.ro/Oradea",
+    "homepage": "https://radiotransilvania.ro/",
+    "genres": ["pop", "stiri"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-transilvania.png",
+    "frequency": "97.2 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "S.C. Radio Transilvania LBM S.R.L.",
+  "network": null,
+  "history": [
+    "Radio Transilvania este operat de S.C. Radio Transilvania LBM S.R.L., cu sediul central în Oradea, pe strada Borșului. Firma figurează în registrul comerțului sub numărul J05/911/1994. Administrator și asociat majoritar este Nagy Mihály, iar redactor-șef Sorbán Attila.",
+    "Postul are frecvențe locale în mai multe orașe din nord-vestul și centrul Transilvaniei, între care Oradea, Cluj-Napoca, Satu Mare, Baia Mare, Zalău și Bistrița. Grila include emisiuni precum „Made in Oradea”, „Transilvania HITS”, „În Trafic” și „Ghid de seară”."
+  ],
+  "frequencies": [
+    { "city": "Oradea", "county": "Bihor", "mhz": "97.2" },
+    { "city": "Cluj-Napoca", "county": "Cluj", "mhz": "94.5" },
+    { "city": "Satu Mare", "county": "Satu Mare", "mhz": "99.0" },
+    { "city": "Baia Mare", "county": "Maramureș", "mhz": "106.1" },
+    { "city": "Zalău", "county": "Sălaj", "mhz": "94.6" },
+    { "city": "Bistrița", "county": "Bistrița-Năsăud", "mhz": "94.1" },
+    { "city": "Luduș", "county": "Mureș", "mhz": "100.4" },
+    { "city": "Aleșd", "county": "Bihor", "mhz": "95.8" },
+    { "city": "Carei", "county": "Satu Mare", "mhz": "95.2" },
+    { "city": "Turda", "county": "Cluj", "mhz": "89.9" },
+    { "city": "Beclean", "county": "Bistrița-Năsăud", "mhz": "91.5" },
+    { "city": "Mediaș", "county": "Sibiu", "mhz": "97.2" },
+    { "city": "Beiuș", "county": "Bihor", "mhz": "88.0" }
+  ],
+  "shows": [
+    { "name": "Made in Oradea", "hosts": [], "days": null, "time": null },
+    { "name": "Transilvania HITS", "hosts": [], "days": null, "time": null },
+    { "name": "În Trafic", "hosts": [], "days": null, "time": null },
+    { "name": "Ghid de seară", "hosts": [], "days": null, "time": null }
+  ],
+  "contact": { "phone": "0359 170 000", "email": "office@radiotransilvania.ro", "address": "Str. Borșului nr. 45, 410608 Oradea" },
+  "social": { "facebook": "https://www.facebook.com/RadioTransilvania.Ro" },
+  "sources": ["https://radiotransilvania.ro/localitatea/9/alesd"],
+  "checkedAt": "2026-12-18"
+}

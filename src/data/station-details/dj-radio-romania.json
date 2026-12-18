@@ -1,0 +1,30 @@
+{
+  "slug": "dj-radio-romania",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "DJ Radio Romania este un radio online cu sediul în București, care își descrie oferta ca muzică și mixuri de DJ din România, cu fluxuri live pe genuri precum house, techno sau trance. Site-ul are pagini de cerere de melodii, program, topul lunii și evenimente.",
+    "Grila include, de exemplu, blocul Daily Dance Hits, difuzat în zilele lucrătoare. Pe site nu am găsit proprietarul sau anul lansării, așa că rămân necunoscute."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": "office@djradio.ro",
+    "address": "Str. Charles de Gaulle nr. 15, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/djradioro",
+    "instagram": "https://www.instagram.com/djradioro"
+  },
+  "sources": [
+    "https://djradio.ro",
+    "https://djradio.ro/contacts/"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă DJ Radio România live, gratuit: radio online din București cu mixuri de DJ din țară, fluxuri pe genuri precum house, techno sau trance și blocul Daily Dance Hits în zilele lucrătoare.",
+  "name": "DJ Radio România"
+}

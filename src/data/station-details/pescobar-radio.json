@@ -1,0 +1,32 @@
+{
+  "slug": "pescobar-radio",
+  "name": "Pescobar Radio",
+  "description": "Radio online în limba română cu muzică non-stop de tip house, deep house și chill, cu istoric al pieselor și formular prin care ascultătorii pot trimite mesaje.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://listen.radioking.com/radio/701141/stream/766385",
+    "homepage": "https://pescobar.radio/",
+    "genres": ["dance", "relaxare"],
+    "language": "ro",
+    "logoUrl": "/logos/pescobar-radio.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Muzică Non-Stop, Vibe Real",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Pescobar Radio este un post exclusiv online, găzduit pe platforma RadioKing, cu site în limba română. Titlul paginii, „Muzică Non-Stop, Vibe Real”, descrie formatul: un flux continuu de muzică electronică, în special house, deep house și chill.",
+    "Site-ul include un istoric al pieselor difuzate și un formular de contact sub mesajul „Vocea ta contează!”. Nu oferă informații despre istoria postului, anul lansării, proprietar sau locul din care emite."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://pescobar.radio/"],
+  "checkedAt": "2026-12-18"
+}

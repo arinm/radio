@@ -1,0 +1,47 @@
+{
+  "type": "online",
+  "slogan": null,
+  "foundedYear": null,
+  "owner": "On Air Studio SRL",
+  "network": null,
+  "history": [
+    "Itsy Bitsy este un radio pentru copii, părinți și profesori, operat de firma On Air Studio SRL din București (director general Nadia Paramanov, director de programe Mihai Dumitrescu). Postul se descrie ca un mediu sigur pentru copii, cu emisiuni de tip edutainment, adică educație prin joc, și cu sfaturi de parenting și programe relaxante pentru adulți.",
+    "Grila se adaptează anului școlar și vacanțelor: dimineața, copiii aud Itsy Bitsy Neață, urmat în timpul zilei de tronsoane pentru părinți, iar seara de Povestea de seară. Printre personajele-moderator se numără DJ Dodi, Spinner, Spark și SuperZapa. Potrivit site-ului, programul se aude în eter în 25 de orașe mari din România, dar și online, iar postul are și aplicație mobilă."
+  ],
+  "frequencies": [],
+  "shows": [
+    {
+      "name": "Itsy Bitsy Neață",
+      "hosts": [
+        "Itsy",
+        "Bitsy",
+        "Andrei"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–09:00"
+    },
+    {
+      "name": "Povestea de prânz",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "14:30"
+    }
+  ],
+  "contact": {
+    "phone": "021 311 98 10",
+    "email": "vanzari@itsybitsy.ro",
+    "address": "Str. Leonida nr. 19, Sector 2, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radioitsybitsy",
+    "instagram": "https://www.instagram.com/itsybitsyfm/",
+    "youtube": "https://www.youtube.com/@RadioItsyBitsy"
+  },
+  "sources": [
+    "https://itsybitsy.ro/despre-noi",
+    "https://itsybitsy.ro/contact"
+  ],
+  "slug": "itsy-bitsy-fm",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Itsy Bitsy FM live, gratuit: radioul pentru copii, părinți și profesori, cu emisiuni educative prin joc, Itsy Bitsy Neață dimineața, Povestea de seară și sfaturi de parenting, în mai multe orașe și online."
+}

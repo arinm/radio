@@ -1,0 +1,32 @@
+{
+  "slug": "radio-folclor-muntenia",
+  "name": "Radio Folclor Muntenia",
+  "description": "Radio online de muzică populară din Muntenia, cu hore, sârbe și melodii de pahar, difuzat pe internet și printr-o aplicație pentru Android.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://live.radiofolclormuntenia.ro:8008/stream",
+    "homepage": "https://www.radiofolclormuntenia.ro/",
+    "genres": ["muzica-populara"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-folclor-muntenia.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Folclor Muntenia este un post exclusiv online, dedicat muzicii populare românești. Pe site-ul propriu, postul se prezintă cu subtitlul „Muzica Populară” și spune că difuzează hore, sârbe și melodii de pahar, alături de alte genuri populare.",
+    "Emisia poate fi ascultată direct pe site, printr-un flux compatibil Winamp și printr-o aplicație pentru Android. Site-ul nu oferă informații despre anul înființării sau despre societatea care îl operează."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {},
+  "sources": ["https://www.radiofolclormuntenia.ro/"],
+  "checkedAt": "2026-12-18"
+}

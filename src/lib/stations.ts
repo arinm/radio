@@ -8,6 +8,7 @@ import { prisma } from './db';
 import { cached } from './cache';
 import { CACHE_TTL, DEFAULT_PAGE_SIZE, GENRES } from './constants';
 import { parseGenres, parseSocialLinks } from './utils';
+import { withDetails, NON_RO_SLUGS, slugsForCountry } from './station-details';
 import type { Station, Genre, StationFilters, SearchResult } from '@/types';
 
 /**
@@ -39,12 +40,22 @@ function transformStation(record: {
   createdAt: Date;
   updatedAt: Date;
 }): Station {
-  return {
+  return withDetails({
     ...record,
     genres: parseGenres(record.genres),
     socialLinks: parseSocialLinks(record.socialLinks),
     status: record.status as Station['status'],
-  };
+  });
+}
+
+/**
+ * Prisma filter that scopes a query to one country. Country lives in the
+ * curated station details (no DB column), so it is expressed through slugs:
+ * Romania = every station not listed as foreign; any other country = its slugs.
+ */
+export function countryWhere(country = 'RO'): Prisma.StationWhereInput {
+  if (country === 'RO') return NON_RO_SLUGS.length ? { slug: { notIn: NON_RO_SLUGS } } : {};
+  return { slug: { in: slugsForCountry(country) } };
 }
 
 /**
@@ -55,7 +66,7 @@ export async function getStations(
   page = 1,
   pageSize = DEFAULT_PAGE_SIZE,
 ): Promise<SearchResult> {
-  const where: Prisma.StationWhereInput = { isActive: true };
+  const where: Prisma.StationWhereInput = { isActive: true, ...countryWhere(filters?.country) };
 
   if (filters?.genre) {
     where.genres = { contains: `"${filters.genre}"` };
@@ -94,7 +105,7 @@ export async function getStations(
 export async function getFeaturedStations(): Promise<Station[]> {
   return cached('featured-stations', CACHE_TTL.STATION_LIST, async () => {
     const records = await prisma.station.findMany({
-      where: { isActive: true, isFeatured: true },
+      where: { isActive: true, isFeatured: true, ...countryWhere('RO') },
       orderBy: { listenScore: 'desc' },
       take: 12,
     });
@@ -115,6 +126,18 @@ export async function getStationBySlug(slug: string): Promise<Station | null> {
   });
 }
 
+const FOLD_FROM = 'ăâîșțşţ';
+const FOLD_TO = 'aaiastst';
+
+function foldDiacritics(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[ăâ]/g, 'a')
+    .replace(/î/g, 'i')
+    .replace(/[șş]/g, 's')
+    .replace(/[țţ]/g, 't');
+}
+
 /**
  * Search stations by name, genre, or city.
  * Uses raw SQL with PostgreSQL ILIKE for case-insensitive search.
@@ -124,7 +147,8 @@ export async function searchStations(
   page = 1,
   pageSize = DEFAULT_PAGE_SIZE,
 ): Promise<SearchResult> {
-  const searchTerm = `%${query}%`;
+  // Match with and without diacritics: "iasi" finds "Iași" and vice versa.
+  const searchTerm = `%${foldDiacritics(query)}%`;
   const offset = (page - 1) * pageSize;
 
   // Use raw query for PostgreSQL case-insensitive search with ILIKE
@@ -159,9 +183,9 @@ export async function searchStations(
     SELECT * FROM "Station"
     WHERE "isActive" = true
     AND (
-      name ILIKE ${searchTerm}
-      OR description ILIKE ${searchTerm}
-      OR city ILIKE ${searchTerm}
+      translate(lower(name), ${FOLD_FROM}, ${FOLD_TO}) LIKE ${searchTerm}
+      OR translate(lower(coalesce(description, '')), ${FOLD_FROM}, ${FOLD_TO}) LIKE ${searchTerm}
+      OR translate(lower(coalesce(city, '')), ${FOLD_FROM}, ${FOLD_TO}) LIKE ${searchTerm}
       OR genres ILIKE ${searchTerm}
     )
     ORDER BY "listenScore" DESC
@@ -172,9 +196,9 @@ export async function searchStations(
     SELECT COUNT(*) as count FROM "Station"
     WHERE "isActive" = true
     AND (
-      name ILIKE ${searchTerm}
-      OR description ILIKE ${searchTerm}
-      OR city ILIKE ${searchTerm}
+      translate(lower(name), ${FOLD_FROM}, ${FOLD_TO}) LIKE ${searchTerm}
+      OR translate(lower(coalesce(description, '')), ${FOLD_FROM}, ${FOLD_TO}) LIKE ${searchTerm}
+      OR translate(lower(coalesce(city, '')), ${FOLD_FROM}, ${FOLD_TO}) LIKE ${searchTerm}
       OR genres ILIKE ${searchTerm}
     )
   `;
@@ -196,7 +220,7 @@ export async function getSimilarStations(station: Station, limit = 6): Promise<S
   if (station.genres.length === 0) {
     // Fallback: return popular stations
     const records = await prisma.station.findMany({
-      where: { isActive: true, slug: { not: station.slug } },
+      where: { isActive: true, AND: [{ slug: { not: station.slug } }, countryWhere(station.country)] },
       orderBy: { listenScore: 'desc' },
       take: limit,
     });
@@ -211,7 +235,7 @@ export async function getSimilarStations(station: Station, limit = 6): Promise<S
   const records = await prisma.station.findMany({
     where: {
       isActive: true,
-      slug: { not: station.slug },
+      AND: [{ slug: { not: station.slug } }, countryWhere(station.country)],
       OR: genreConditions,
     },
     orderBy: { listenScore: 'desc' },
@@ -286,10 +310,22 @@ export async function getStationSitemapEntries(): Promise<{ slug: string; update
 /**
  * Get all active stations ordered by popularity.
  */
-export async function getAllActiveStations(): Promise<Station[]> {
-  return cached('all-active-stations', CACHE_TTL.STATION_LIST, async () => {
+export async function getAllActiveStations(country = 'RO'): Promise<Station[]> {
+  return cached(`all-active-stations:${country}`, CACHE_TTL.STATION_LIST, async () => {
     const records = await prisma.station.findMany({
-      where: { isActive: true },
+      where: { isActive: true, ...countryWhere(country) },
+      orderBy: { listenScore: 'desc' },
+    });
+    return records.map(transformStation);
+  });
+}
+
+/** Active stations outside Romania, by popularity: the home page's "Străine" tab. */
+export async function getForeignActiveStations(): Promise<Station[]> {
+  if (NON_RO_SLUGS.length === 0) return [];
+  return cached('all-active-stations:foreign', CACHE_TTL.STATION_LIST, async () => {
+    const records = await prisma.station.findMany({
+      where: { isActive: true, slug: { in: NON_RO_SLUGS } },
       orderBy: { listenScore: 'desc' },
     });
     return records.map(transformStation);
@@ -301,6 +337,20 @@ export async function getAllActiveStations(): Promise<Station[]> {
  */
 export async function getStationCount(): Promise<number> {
   return cached('station-count', CACHE_TTL.STATION_LIST, async () => {
-    return prisma.station.count({ where: { isActive: true } });
+    return prisma.station.count({ where: { isActive: true, ...countryWhere('RO') } });
   });
+}
+
+/**
+ * Active stations outside Romania in a genre, for the "din alte țări"
+ * section under each genre page's Romanian list.
+ */
+export async function getForeignStationsByGenre(genre: string, limit = 24): Promise<Station[]> {
+  if (NON_RO_SLUGS.length === 0) return [];
+  const records = await prisma.station.findMany({
+    where: { isActive: true, slug: { in: NON_RO_SLUGS }, genres: { contains: `"${genre}"` } },
+    orderBy: { listenScore: 'desc' },
+    take: limit,
+  });
+  return records.map(transformStation);
 }

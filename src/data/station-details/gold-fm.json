@@ -1,0 +1,73 @@
+{
+  "slug": "gold-fm",
+  "type": "local",
+  "slogan": "Solid Radio",
+  "foundedYear": 1993,
+  "owner": "Angus Resources SRL",
+  "network": null,
+  "history": [
+    "Emisia care a dus la Gold FM a început în 1993 sub numele Radio Total, pornit de Cornel Nistorescu, pe atunci acționar la Evenimentul Zilei, împreună cu jurnalistul Liviu Tofan, fost la Europa Liberă. La început grila era dominată de știri și talk-show-uri. În 1996 grupul francez Lagardère a cumpărat o parte importantă din post, care a devenit mai comercial, cu accent pe divertisment.",
+    "În 2003 Lagardère a ieșit din acționariat, iar în structura proprietății a intrat sindicatul din Petrom. Ulterior postul a ajuns în portofoliul trustului Realitatea-Cațavencu. Sub numele Radio Gold FM, el a difuzat în principal muzică din anii '60, '70 și '80, sub sloganul „Greatest Hits”, și emite în București pe frecvența de 96.9 MHz, confirmată de site-ul postului.",
+    "Din 2020, postul este operat de Angus Resources SRL, societate legată de Andrei-Cosmin Gușă, iar profilul s-a mutat spre „radio de opinie”, cu jurnale, dezbateri politice și emisiuni economice, păstrând și blocuri muzicale. În grilă apar Pastila lui Cristoiu, Ce-i în Gușă, și-n căpușă!, Raport despre economie, Golden Hour și Sport report."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "96.9"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Pastila lui Cristoiu",
+      "hosts": [
+        "Ion Cristoiu"
+      ],
+      "days": "luni",
+      "time": "de la 07:00"
+    },
+    {
+      "name": "Ce-i în Gușă, și-n căpușă!",
+      "hosts": [
+        "Cozmin Gușă"
+      ],
+      "days": "luni",
+      "time": "de la 13:00"
+    },
+    {
+      "name": "Raport despre economie",
+      "hosts": [],
+      "days": "luni",
+      "time": "de la 15:00"
+    },
+    {
+      "name": "Golden Hour",
+      "hosts": [],
+      "days": "luni",
+      "time": "de la 18:00"
+    },
+    {
+      "name": "Sport report",
+      "hosts": [],
+      "days": "luni",
+      "time": "de la 19:00"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": "gold@radiogoldfm.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiogoldfmromania",
+    "instagram": "https://www.instagram.com/radiogoldfm/",
+    "youtube": "https://www.youtube.com/@gold-romania"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Gold_FM",
+    "https://radiogoldfm.ro",
+    "https://radiogoldfm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Gold FM live, gratuit: „Solid Radio” de pe 96.9 FM în București, cu rădăcini în Radio Total din 1993. Azi îmbină jurnalele și dezbaterile politice și economice cu blocuri muzicale, și online."
+}

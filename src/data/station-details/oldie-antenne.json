@@ -1,0 +1,41 @@
+{
+  "slug": "oldie-antenne",
+  "name": "Oldie Antenne",
+  "description": "Post național german de oldies și evergreenuri din anii ’50–’90, difuzat pe DAB+ și online de Antenne Bayern, cu muzică, informații și divertisment.",
+  "city": "Ismaning",
+  "region": "Bavaria",
+  "country": "DE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer",
+    "homepage": "https://www.oldie-antenne.de/",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/oldie-antenne.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "Oldies but Goldies",
+  "foundedYear": 2022,
+  "owner": "Antenne Bayern GmbH & Co. KG",
+  "network": "Antenne Bayern",
+  "history": [
+    "Oldie Antenne emite cu program complet din 1 februarie 2022. Are la bază webradioul „Antenne Bayern – Oldies but Goldies”, care înregistra peste 1,2 milioane de ascultări pe lună în 2021. Postul este operat de Antenne Bayern, cu sediul în Ismaning.",
+    "Formatul este oldie-based adult contemporary, cu piese evergreen de la sfârșitul anilor 1950 până la sfârșitul anilor 1990, plus informații și servicii. După succesul webradioului, postul a primit licență națională; din 31 iulie 2023 este difuzat și pe al doilea multiplex național DAB+ al Antenne Deutschland."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/Oldie_Antenne"
+  ],
+  "checkedAt": "2026-12-18"
+}

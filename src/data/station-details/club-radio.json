@@ -1,0 +1,86 @@
+{
+  "slug": "club-radio",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": 2023,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Clubradio este un radio online independent, dedicat muzicii electronice, fără reclame și fără sponsorizări. Zilnic difuzează piese dance recente, emisiuni pe alte stiluri electronice și mixuri trimise de DJ aflați la început de drum. Postul a fost lansat pe 18 decembrie 2023.",
+    "Site-ul este disponibil în română, maghiară și engleză. Postul declară că este înregistrat la UPFR, CREDIDAM și UCMR-ADA. Grila include emisiuni precum Only Tech House cu DJ Gaccy sau Big Beats cu DJ Robyx, iar site-ul publică și un top anual al pieselor."
+  ],
+  "frequencies": [],
+  "shows": [
+    {
+      "name": "Fresh & Wild",
+      "hosts": [
+        "Andrea Godin"
+      ],
+      "days": "vineri",
+      "time": "17:00–18:00"
+    },
+    {
+      "name": "Only Tech House",
+      "hosts": [
+        "DJ Gaccy"
+      ],
+      "days": "vineri",
+      "time": "18:00–19:00"
+    },
+    {
+      "name": "Big Beats",
+      "hosts": [
+        "DJ Robyx"
+      ],
+      "days": "vineri",
+      "time": "19:00–20:00"
+    },
+    {
+      "name": "Disconnection",
+      "hosts": [
+        "Ramses Ramirez"
+      ],
+      "days": "vineri",
+      "time": "21:00–22:00"
+    },
+    {
+      "name": "Night Sessions",
+      "hosts": [
+        "Veloxx"
+      ],
+      "days": "vineri",
+      "time": "22:00–23:59"
+    },
+    {
+      "name": "Chocolate",
+      "hosts": [
+        "Irving MT"
+      ],
+      "days": "sâmbătă",
+      "time": "20:00–21:30"
+    },
+    {
+      "name": "Fuzzion Mix",
+      "hosts": [
+        "DJ Moonzim"
+      ],
+      "days": "sâmbătă",
+      "time": "22:30–23:30"
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": "contact@clubradio.ro",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://facebook.com/ro.clubradio",
+    "instagram": "https://instagram.com/clubradio.ro",
+    "tiktok": "https://www.tiktok.com/@clubradio.ro"
+  },
+  "sources": [
+    "https://clubradio.ro"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Club Radio live, gratuit: radio online independent, fără reclame, cu dance recent, emisiuni pe stiluri electronice și mixuri DJ, în română, maghiară și engleză. Pornit pe 18 decembrie 2023."
+}

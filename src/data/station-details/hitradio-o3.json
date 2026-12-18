@@ -1,0 +1,41 @@
+{
+  "slug": "hitradio-o3",
+  "name": "Hitradio Ö3",
+  "description": "Postul pop național al ORF din Austria, cel mai ascultat radio din țară, cu hituri pop și rock din anii 1980 până azi, emis din Viena.",
+  "city": "Viena",
+  "region": "Viena",
+  "country": "AT",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+    "homepage": "https://oe3.orf.at/",
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "language": "de",
+    "logoUrl": "/logos/hitradio-o3.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 1967,
+  "owner": "ORF (Österreichischer Rundfunk)",
+  "network": null,
+  "history": [
+    "Hitradio Ö3 este al treilea program al radioului public austriac ORF și postul său pop cu difuzare națională. Este radioul cu cea mai mare acoperire din Austria și poate fi clasat la formatul Hot AC: playlistul combină hituri pop și rock din anii 1980 până în prezent, sub deviza „Eure Musik, Euer Hitradio”. Înaintea lui a existat „Radio Österreich”, lansat experimental la 6 septembrie 1953 și închis în 1962. Ö3 a apărut în octombrie 1967, după noua lege a radiodifuziunii adoptată în urma referendumului popular din 1964, iar redacția și studioul se află astăzi la Viena."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://de.wikipedia.org/wiki/%C3%963",
+    "https://oe3.orf.at/"
+  ],
+  "checkedAt": "2026-12-18"
+}

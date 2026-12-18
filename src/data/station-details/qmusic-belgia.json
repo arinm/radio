@@ -1,0 +1,40 @@
+{
+  "slug": "qmusic-belgia",
+  "name": "Qmusic Belgia",
+  "description": "Cel mai mare post comercial din Flandra, deținut de DPG Media, cu muzică pop populară și un studio filmat și transmis în direct pe site și televiziune.",
+  "city": null,
+  "region": "Flandra",
+  "country": "BE",
+  "type": "national",
+  "seed": {
+    "streamUrl": "https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3",
+    "homepage": "https://qmusic.be/",
+    "genres": [
+      "pop"
+    ],
+    "language": "nl",
+    "logoUrl": "/logos/qmusic-belgia.png",
+    "frequency": null,
+    "popularity": "high"
+  },
+  "slogan": null,
+  "foundedYear": 2001,
+  "owner": "DPG Media",
+  "network": null,
+  "history": [
+    "Qmusic (scris inițial Q-music) este un post comercial flamand al companiei DPG Media și, potrivit datelor din 2023, cel mai mare radio comercial din Flandra, cu o cotă de piață zilnică de peste 12%. Difuzează în principal muzică pop populară și se aude și în Limburgul olandez. A emis național pentru prima dată la 12 noiembrie 2001, la ora 6:00, după ce cu două luni înainte primise, împreună cu 4FM (azi JOE), recunoașterea de radio comercial național. Din 20 februarie 2012 activitatea din studio este filmată și transmisă în direct pe site, în aplicație și pe canale de televiziune."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://nl.wikipedia.org/wiki/Qmusic_(Vlaanderen)",
+    "https://qmusic.be/"
+  ],
+  "checkedAt": "2026-12-18"
+}

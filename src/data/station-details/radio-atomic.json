@@ -1,0 +1,45 @@
+{
+  "slug": "radio-atomic",
+  "name": "Radio Atomic România",
+  "description": "Radio online gratuit, cu emisie 24/7 de manele noi și vechi, muzică etno și dance, cu dedicații pentru ascultători, disponibil în browser și pe TuneIn.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://radio.sonicpanel.ro:9958/stream",
+    "homepage": "https://radioatomic.ro/",
+    "genres": [
+      "manele",
+      "dance"
+    ],
+    "language": "ro",
+    "logoUrl": "/logos/radio-atomic.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": "Hituri care nu mor niciodată",
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Radio Atomic Romania este un radio exclusiv online, care emite non-stop. Conținutul este împărțit pe categorii: manele noi, manele vechi, etno și dance, iar ascultătorii pot trimite dedicații.",
+    "Postul este gratuit și se poate asculta direct în browser, fără cont sau aplicație, precum și pe TuneIn și printr-un flux direct de 128 kbps. Site-ul nu oferă o istorie a postului și nu indică anul înființării sau societatea care îl operează."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": "+40 787 308 808",
+    "email": "contact@radioatomic.ro",
+    "address": null
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/radio.atomic.roma",
+    "youtube": "https://www.youtube.com/@RadioAtomicRomania",
+    "tiktok": "https://www.tiktok.com/@radio.atomic.roma"
+  },
+  "sources": [
+    "https://radioatomic.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

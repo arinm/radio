@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Music, Headphones } from 'lucide-react';
 import type { Genre } from '@/types';
+import { postCount } from '@/lib/utils';
 
 interface GenreCardProps {
   genre: Genre;
@@ -24,7 +25,7 @@ export function GenreCard({ genre }: GenreCardProps) {
       </div>
       <div className="min-w-0">
         <h3 className="text-sm font-semibold text-card-foreground">{genre.nameRo}</h3>
-        <p className="text-xs text-muted-foreground">{genre.stationCount} posturi</p>
+        <p className="text-xs text-muted-foreground">{postCount(genre.stationCount)}</p>
       </div>
     </Link>
   );

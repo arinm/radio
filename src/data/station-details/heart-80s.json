@@ -1,0 +1,41 @@
+{
+  "slug": "heart-80s",
+  "name": "Heart 80s",
+  "description": "Canal digital al mărcii Heart, cu muzică feel-good din anii ’80, difuzat de Global pe DAB+ și online. Are un program de dimineață în direct.",
+  "city": "Londra",
+  "region": "Anglia",
+  "country": "GB",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://media-ssl.musicradio.com/Heart80sMP3",
+    "homepage": "https://www.heart.co.uk/80s",
+    "genres": [
+      "retro",
+      "pop"
+    ],
+    "language": "en",
+    "logoUrl": "/logos/heart-80s.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2017,
+  "owner": "Global",
+  "network": "Global",
+  "history": [
+    "Heart 80s a fost lansat la 14 martie 2017, ca spin-off digital al mărcii Heart, deținut de grupul Global. Curând după lansare, a înlocuit canalul Heart Extra pe platformele de televiziune.",
+    "Postul rulează muzică „feel-good” din anii 1980 într-un program în mare parte automatizat, cu o emisiune de dimineață în direct, prezentată din ianuarie 2024 de Simon Beale. La 28 august 2019 a trecut de la DAB mono la DAB+ stereo pe Digital One. Face parte din familia Heart, alături de Heart 70s, 90s, 00s și 10s."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Heart_80s"
+  ],
+  "checkedAt": "2026-12-18"
+}

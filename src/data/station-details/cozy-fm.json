@@ -1,0 +1,27 @@
+{
+  "slug": "cozy-fm",
+  "type": "online",
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": null,
+  "history": [
+    "Cozy FM este un post online cu muzică de relaxare, listat de directoarele de radiouri ca stație chillout din București, fără frecvență FM, cu limbile română și engleză. Site-ul cozyfm.ro conține doar un player cu playlist.",
+    "Nu am găsit pe site date despre proprietar, istoric sau contact, iar sursele externe nu indică anul lansării. Informațiile de aici provin dintr-un director terț și rămân neconfirmate de postul însuși."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://www.cozyfm.ro",
+    "https://streema.com/radios/Cozy_FM",
+    "https://radiohear.com/station/cozy-fm-ro"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Cozy FM live, gratuit: post online de muzică de relaxare, listat ca stație chillout din București, fără frecvență FM. Un player simplu, cu playlist, pentru ore liniștite acasă sau la birou."
+}

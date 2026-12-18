@@ -1,0 +1,40 @@
+{
+  "slug": "radio-resita",
+  "name": "Radio România Reșița",
+  "description": "Postul regional al radioului public pentru Banatul Montan, cu știri locale, emisiuni despre oameni și locuri din Caraș-Severin și podcasturi.",
+  "city": "Reșița",
+  "region": "Caraș-Severin",
+  "country": "RO",
+  "type": "regional",
+  "seed": {
+    "streamUrl": "https://stream4.srr.ro:8443/radio-resita",
+    "homepage": "https://www.radioresita.ro/",
+    "genres": ["stiri", "pop"],
+    "language": "ro",
+    "logoUrl": "/logos/radio-resita.png",
+    "frequency": null,
+    "popularity": "medium"
+  },
+  "slogan": "Este radioul căruia îi pasă de tine!",
+  "foundedYear": null,
+  "owner": "Societatea Română de Radiodifuziune",
+  "network": "Radio România",
+  "history": [
+    "Radio Reșița face parte din rețeaua regională a Radio România, adică a radioului public din Societatea Română de Radiodifuziune. Postul se adresează publicului din Banat și se prezintă ca sursă de știri și legătură cu viața comunității.",
+    "Pe site sunt promovate campania caritabilă „Muzică pentru viață”, cu Harta Binelui din Banat, emisiunile „Oameni și locuri” și „Ocolul lumii în 365 de gusturi” și podcasturile „Banatul în direct!”, „Academica” și „Psihologul de serviciu”."
+  ],
+  "frequencies": [],
+  "shows": [
+    { "name": "Oameni și locuri", "hosts": [], "days": null, "time": null },
+    { "name": "Ocolul lumii în 365 de gusturi", "hosts": [], "days": null, "time": null }
+  ],
+  "contact": { "phone": null, "email": null, "address": null },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioResita",
+    "instagram": "https://www.instagram.com/radioromaniaresita",
+    "youtube": "https://www.youtube.com/user/RadioRomaniaResita",
+    "tiktok": "https://www.tiktok.com/@radioromaniaresita"
+  },
+  "sources": ["https://www.radioresita.ro/"],
+  "checkedAt": "2026-12-18"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "base-fm-ungaria",
+  "name": "Base FM",
+  "description": "Prima stație maghiară dedicată rapului, hip-hopului și R'n'B-ului, lansată în 2022 pe 96,4 MHz în Budapesta și împrejurimi, cu artiști locali și internaționali.",
+  "city": "Budapesta",
+  "region": "Budapesta",
+  "country": "HU",
+  "type": "local",
+  "seed": {
+    "streamUrl": "https://icast.connectmedia.hu/5401/live.mp3",
+    "homepage": "https://basefm.hu/",
+    "genres": [
+      "hip-hop"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/base-fm-ungaria.png",
+    "frequency": "96.4 FM",
+    "popularity": "medium"
+  },
+  "slogan": null,
+  "foundedYear": 2022,
+  "owner": null,
+  "network": null,
+  "history": [
+    "96,4 Base FM se aude în Budapesta și în unele zone din județul Pest. Se prezintă ca primul și singurul post din Ungaria care difuzează exclusiv rap, hip-hop și R'n'B, cu reprezentanți maghiari și internaționali ai scenei clasice și ai noului val; uneori intră în emisie și piese mai explicite. Postul a pornit la 25 ianuarie 2022 pe frecvența de 96,4 MHz, folosită anterior de Roxy Rádió și de Rádió 1."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://hu.wikipedia.org/wiki/Base_FM",
+    "https://basefm.hu/"
+  ],
+  "checkedAt": "2026-12-18"
+}

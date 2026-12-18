@@ -1,0 +1,48 @@
+{
+  "slug": "dance-fm",
+  "type": "regional",
+  "slogan": "The Beat of Romania",
+  "foundedYear": 2011,
+  "owner": "Digi Romania",
+  "network": "Digi",
+  "history": [
+    "Dance FM a fost lansat oficial la 21 februarie 2011, la un eveniment organizat de The Mission, ca post dedicat muzicii dance. Înainte de lansare, conținutul exista ca stație online a Pro FM, sub numele Pro FM Dance, din 2007. Postul a aparținut inițial Pro TV, iar la 18 iunie 2011 a organizat un concert în care DJ-ul Tiësto a mixat în fața a peste 3.000 de oameni la Arenele Romane din București.",
+    "În decembrie 2014, în urma unei tranzacții cu grupul CME, Dance FM a trecut în portofoliul RCS & RDS, azi Digi, împreună cu Pro FM, InfoPro și Music FM. Postul este coordonat de Marius Onuc și difuzează muzică electronică, cu mixuri ale unor DJ internaționali precum Armin van Buuren, Tiësto sau Roger Sanchez, potrivit Wikipediei. Sloganul actual este „The Beat of Romania”, folosit din 2018."
+  ],
+  "frequencies": [
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "89.5"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "103.0"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "100.0"
+    }
+  ],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": "dance@dancefm.ro",
+    "address": "Bulevardul Libertății nr. 14, Sector 5, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/dancefm895",
+    "instagram": "https://www.instagram.com/dancefmromania",
+    "youtube": "https://www.youtube.com/channel/UCn3knBAaU2CKdxxI9IeL9zA",
+    "twitter": "https://twitter.com/dancefmromania"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Dance_FM",
+    "https://www.dancefm.ro",
+    "https://www.dancefm.ro/contact"
+  ],
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Dance FM live, gratuit: „The Beat of Romania”, postul de muzică dance lansat în 2011 de pe 89.5 FM în București și online, cu house, electro și beat-uri pentru petrecere sau antrenament."
+}

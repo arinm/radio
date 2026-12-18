@@ -1,0 +1,172 @@
+{
+  "type": "national",
+  "slogan": "Binili învinge!",
+  "foundedYear": 2004,
+  "owner": "SC Radio Guerrilla SRL",
+  "network": null,
+  "history": [
+    "Radio Guerrilla a început să emită la 29 noiembrie 2004, în București, pe 94.8 MHz, frecvență pe care funcționase înainte Fan Radio. Proiectul a apărut din colaborarea dintre grupul Academia Cațavencu și compania Regent House, iar numele a fost ales prin vot intern dintre mai multe propuneri. Formatul combină muzica alternativă cu actualitatea, umorul și comentariul social. În prima zi de emisie, cei doi candidați rămași în cursa prezidențială, Adrian Năstase și Traian Băsescu, au prezentat câte un buletin de știri.",
+    "La 19 septembrie 2013, CNA a retras licențele postului, iar emisia FM s-a oprit după aproape nouă ani. Foști membri ai echipei, inclusiv Mihai Dobrovolschi și Adrian Popescu, au înființat Radio Guerrilla SRL și, în noiembrie 2015, au câștigat șapte licențe, după o petiție „Vreau Guerrilla înapoi” cu peste 30.000 de semnături. Postul a revenit pe FM la 27 mai 2016, sub sloganul „Binili învinge!”.",
+    "Matinalul Guerrilla de Dimineață rămâne emisiunea cea mai cunoscută, iar grila mai cuprinde emisiuni de cultură, știință și muzică alternativă. Azi postul se aude pe FM în București și în alte localități, prin licențe proprii și retransmisii locale, iar seara programul include emisiuni precum Avanpost Radio Guerrilla și Electrocord."
+  ],
+  "frequencies": [
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "91.2"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "94.8"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "95.1"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "105.5"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "105.5"
+    },
+    {
+      "city": "Cugir",
+      "county": "Alba",
+      "mhz": "87.9"
+    },
+    {
+      "city": "Curtea de Argeș",
+      "county": "Argeș",
+      "mhz": "90.9"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "92.7"
+    },
+    {
+      "city": "Darabani",
+      "county": "Botoșani",
+      "mhz": "97.6"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "94.3"
+    },
+    {
+      "city": "Mila 23",
+      "county": "Tulcea",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Ocna Mureș",
+      "county": "Alba",
+      "mhz": "97.4"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "89.9"
+    },
+    {
+      "city": "Roman",
+      "county": "Neamț",
+      "mhz": "91.0"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "100.0"
+    },
+    {
+      "city": "Vaslui",
+      "county": "Vaslui",
+      "mhz": "95.2"
+    },
+    {
+      "city": "Vatra Dornei",
+      "county": "Suceava",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Câmpina",
+      "county": "Prahova",
+      "mhz": "103.2"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "88.7"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Guerrilla de Dimineață",
+      "hosts": [
+        "Matei Oprina",
+        "Gilda Comârzan",
+        "Nic"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Binili Învinge!",
+      "hosts": [
+        "Sidonia Doica"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "UPDATE",
+      "hosts": [
+        "Sorin Badea"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Sinele Învinge!",
+      "hosts": [
+        "Mihai Dobrovolschi"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Avanpost Radio Guerrilla",
+      "hosts": [
+        "Bogdan Șerban"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00–21:00"
+    }
+  ],
+  "contact": {
+    "phone": "0758 948 948",
+    "email": "statmajor@guerrillaradio.ro",
+    "address": "Str. General Dimitrie Salmen nr. 20, ap. 7, Sector 2, București"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radio.guerrilla/",
+    "instagram": "https://www.instagram.com/radio.guerrilla/",
+    "youtube": "https://www.youtube.com/user/guerrilive"
+  },
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Guerrilla",
+    "https://www.guerrillaradio.ro/reteaua-radio-guerrilla/",
+    "https://www.guerrillaradio.ro/emisiuni/",
+    "https://www.guerrillaradio.ro/contact/"
+  ],
+  "slug": "radio-guerrilla",
+  "checkedAt": "2026-12-18",
+  "description": "Ascultă Radio Guerrilla live, gratuit: radioul alternativ „Binili învinge!”, pornit pe 29 noiembrie 2004, cu muzică alternativă, umor și comentariu social. În București îl găsești pe 94.8 FM, sau online."
+}

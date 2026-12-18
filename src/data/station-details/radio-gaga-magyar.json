@@ -1,0 +1,40 @@
+{
+  "slug": "radio-gaga-magyar",
+  "name": "Rádió GaGa 100% Magyar",
+  "description": "Canal online în limba maghiară al Rádió GaGa, rețea de limbă maghiară din Țara Secuilor, cu muzică pop și hituri maghiare.",
+  "city": null,
+  "region": null,
+  "country": "RO",
+  "type": "online",
+  "seed": {
+    "streamUrl": "https://stream.igenbiza.com/hun",
+    "homepage": "https://www.radiogaga.ro/radio-player/?station=8",
+    "genres": [
+      "pop"
+    ],
+    "language": "hu",
+    "logoUrl": "/logos/radio-gaga-magyar.png",
+    "frequency": null,
+    "popularity": "low"
+  },
+  "slogan": null,
+  "foundedYear": null,
+  "owner": null,
+  "network": "Rádió GaGa",
+  "history": [
+    "Rádió GaGa 100% Magyar este unul dintre cele cinci canale online tematice ale Rádió GaGa, alături de Dance, Disco Classic, Gold și Rock. Site-ul rețelei este în limba maghiară, cu titlul paginii „Slágerek és új zenék” („Hituri și muzică nouă”).",
+    "Rețeaua are posturi regionale numite după zone ale Țării Secuilor: Csíkszék, Gyergyószék, Háromszék, Marosszék și Udvarhelyszék. Proprietarul și anul înființării nu sunt precizate pe site."
+  ],
+  "frequencies": [],
+  "shows": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {},
+  "sources": [
+    "https://www.radiogaga.ro/"
+  ],
+  "checkedAt": "2026-12-18"
+}

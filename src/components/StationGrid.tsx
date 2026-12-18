@@ -6,7 +6,7 @@ interface StationGridProps {
   emptyMessage?: string;
 }
 
-export function StationGrid({ stations, emptyMessage = 'Nu au fost gasite posturi de radio.' }: StationGridProps) {
+export function StationGrid({ stations, emptyMessage = 'Nu au fost găsite posturi de radio.' }: StationGridProps) {
   if (stations.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center py-16 text-center">
