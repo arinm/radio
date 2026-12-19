@@ -1,7 +1,7 @@
 {
   "slug": "radio-balkan-romania",
   "name": "Radio Balkan România",
-  "description": "Radio online de petrecere din București, cu muzică dance și mixuri, prezentat pe site sub titlul „Online party radio” și prezent pe Facebook.",
+  "description": "Radio online de petrecere din București, „Online party radio”, unde ascultătorii votează pe site genurile pe care vor să le audă: pop-folk, petrecere, manele, reggae sau afro-house.",
   "city": "București",
   "region": "București",
   "country": "RO",
@@ -22,14 +22,13 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Balkan Romania este un post exclusiv online, care se prezintă pe site drept „Online party radio” și indică București ca localitate. Catalogul îl încadrează la muzică dance și mixuri.",
-    "Pe pagină apare un cont de Facebook cu numele RadioBalkanRomania. Site-ul nu oferă o istorie a postului și nu precizează anul înființării, proprietarul sau o grilă de emisiuni."
+    "Radio Balkan Romania este un post exclusiv online, care se prezintă drept „Online party radio” și are sediul declarat la București. Pe site, ascultătorii pot vota ce gen ar vrea să audă mai des: pop-folk, petrecere, manele, reggae sau afro-house. Postul are și un cont de Facebook cu numele RadioBalkanRomania, iar pentru contact folosește adresa contact@radiobalkan.ro."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
     "phone": null,
-    "email": null,
+    "email": "contact@radiobalkan.ro",
     "address": "București"
   },
   "social": {},

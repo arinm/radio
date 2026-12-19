@@ -1,7 +1,7 @@
 {
   "slug": "catalunya-informacio",
-  "name": "Catalunya Informació",
-  "description": "Catalunya Informació, postul public de știri non-stop al CCMA din Barcelona, lansat în 1992 și redenumit 3Cat Info în 2025, emis în catalană.",
+  "name": "3CatInfo Ràdio",
+  "description": "3CatInfo Ràdio, fostul Catalunya Informació: postul public de știri non-stop al CCMA din Barcelona, lansat în 1992 și redenumit în septembrie 2025, emis în catalană.",
   "city": "Barcelona",
   "region": "Catalunya",
   "country": "ES",
@@ -17,24 +17,47 @@
     "frequency": "92.0 FM",
     "popularity": "medium"
   },
-  "slogan": "La ràdio de referència",
+  "slogan": "Informar. Explicar. Entendre.",
   "foundedYear": 1992,
   "owner": "Corporació Catalana de Mitjans Audiovisuals (CCMA)",
   "network": "CCMA",
   "history": [
-    "Catalunya Informació a început să emită regulat la 11 septembrie 1992 și este un post de știri difuzat în FM, în televiziunea digitală terestră și pe internet. Aparține Corporación Catalana de Medios Audiovisuales (CCMA), radiodifuzorul public catalan, alături de Catalunya Ràdio, Catalunya Música și iCat. Sediul este la Barcelona, iar în oraș se aude pe 92.0 FM. La 17 septembrie 2025 a fost redenumit 3CatInfo. Emisia este în catalană."
+    "Catalunya Informació a început emisia regulată la 11 septembrie 1992, la ora 9:00, iar prima voce auzită în direct a fost jurnalistul Martí Farrero. A fost primul post din Spania cu format de știri non-stop, 24 de ore din 24, după modelul unor posturi precum France Info sau Bloomberg Radio. Crainicii se ocupau la început și de partea tehnică a emisiei, iar muzica, reportajele și fragmentele de voce se rulau de pe casete magnetice, numite în catalană „cartutxos”.",
+    "În aprilie 1994 postul a trecut la un sistem audio digital, descris ca pionierat în Spania: tot sunetul difuzat era stocat într-o rețea de calculatoare, iar epoca analogică s-a încheiat. În noiembrie 2002 emisiunea a primit un premiu Ondas pentru cel mai bun program de radio local, jurizat pentru rapiditate, concizie și formatul de știri non-stop.",
+    "Postul aparține Corporației Catalane de Mijloace Audiovizuale (CCMA), în grupul de posturi al Catalunya Ràdio, alături de Catalunya Música și iCat, și emite în catalană. Programul este organizat în blocuri de știri: titlurile se dau la început de oră și la jumătate de oră, iar serviciul de trafic și meteo revine la fiecare jumătate de oră, mai des la orele de vârf. Transmisia în direct din Parlamentul Cataloniei sau din alte instituții poate întrerupe grila. În Barcelona postul se aude pe 92,0 MHz, iar rețeaua de repetoare, în jur de 60 de emițătoare, acoperă toată Catalonia.",
+    "La 17 septembrie 2025 postul a fost redenumit 3CatInfo Ràdio, odată cu lansarea mărcii de știri 3CatInfo a CCMA, din care face parte și canalul de televiziune 3/24. Sloganul „Informar. Explicar. Entendre” este folosit din 2025; înainte, printre sloganuri au fost „La ràdio de referència” și „Notícies les 24 hores”."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Catalunya al dia",
+      "hosts": [
+        "Marta Romagosa"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–14:00"
+    },
+    {
+      "name": "3 Rondes",
+      "hosts": [],
+      "days": "duminică (iunie–noiembrie)",
+      "time": "21:00–22:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/3catinfo",
+    "instagram": "https://www.instagram.com/3catinfo"
+  },
   "sources": [
     "https://es.wikipedia.org/wiki/Catalunya_Informaci%C3%B3",
-    "https://www.catradio.cat/catinfo"
+    "https://www.catradio.cat/catinfo",
+    "https://ca.wikipedia.org/wiki/Catalunya_Informaci%C3%B3",
+    "https://www.3cat.cat/3catinfo/"
   ],
   "checkedAt": "2026-12-18"
 }

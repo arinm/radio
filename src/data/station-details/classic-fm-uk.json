@@ -22,19 +22,29 @@
   "owner": "Global",
   "network": "Global",
   "history": [
-    "Classic FM a fost lansat la 7 septembrie 1992, la ora 6:00, după două luni de emisii de test. A fost primul post național de muzică clasică apărut în Marea Britanie după BBC Radio 3, deschis în 1967. Ideea a pornit de la o încercare de succes a grupului GWR, cu un program clasic în intervalul de trafic de dimineață.",
-    "Postul aparține astăzi grupului Global și emite din studiourile din Leicester Square, Londra, din martie 2006. Mixează muzica clasică cu muzică orchestrală modernă, precum coloane sonore de film și de televiziune. Pe FM se aude între aproximativ 100 și 102 MHz."
+    "Classic FM a pornit la 7 septembrie 1992, la ora 6:00, după două luni de emisie de probă în care s-a difuzat o înregistrare cu ciripit de păsări. Prima emisiune a fost prezentată de Nick Bailey, iar prima piesă a fost „Zadok the Priest” de Handel. Printre prezentatorii de la start s-au numărat Henry Kelly, Susannah Simons, Petroc Trelawny și Adrian Love. A fost primul post național de muzică clasică din Marea Britanie după BBC Radio 3, deschis în 1967.",
+    "Ideea a venit de la grupul GWR, care difuzase o emisiune clasică în orele de trafic pe frecvențele sale AM din Wiltshire și Bristol; planurile naționale au fost întocmite de directorul general Ralph Bernard și de directorul de programe Michael Bukht. Un consorțiu condus de Brian Brolly, fost director la Really Useful Group, s-a unit cu GWR după ce nu strânsese fonduri, iar proiectul a fost susținut de Time Warner. Lista de redare a fost alcătuită de Robin Ray, care a evaluat peste 50.000 de piese după popularitate, folosind un software de programare muzicală adaptat din radioul pop.",
+    "Postul este deținut de Global, iar din martie 2006 emite din 30 Leicester Square, în centrul Londrei. Pe FM se aude între 100 și 102 MHz, iar digital pe DAB+; din 2 ianuarie 2024 a trecut de la DAB stereo de 128 kbit/s la DAB+ de 64 kbit/s. Muzica clasică se îmbină cu muzică orchestrală modernă, de film și de televiziune. În 2017 a difuzat „High Score”, prima serie radio britanică dedicată muzicii de jocuri video, prezentată de compozitoarea Jessica Curry.",
+    "Cele mai cunoscute emisiuni sunt cele sezoniere: „Hall of Fame”, difuzat din 1996 în weekendul Paștelui, cu un clasament de 300 de piese votate de public, încheiat în Lunea Paștelui, și „Nation’s Favourite Christmas Carol”, din 2001. În Hall of Fame, Concertul pentru vioară nr. 1 de Bruch a condus până în 2001, apoi a preluat locul Concertul pentru pian nr. 2 de Rahmaninov, iar „The Lark Ascending” de Vaughan Williams a fost pe primul loc în numeroși ani, între 2007 și 2021. În mai 2025 postul avea 4,7 milioane de ascultători pe săptămână, potrivit RAJAR.",
+    "Marca a ieșit de mult în afara radioului: există revista lunară Classic FM Magazine, canalul Classic FM TV și Classic FM Foundation, înființată în 2006 pentru educație și terapie muzicală. În 2024 au apărut două canale-surori de emisie continuă, Classic FM Calm, cu muzică relaxantă, și Classic FM Movies, cu coloane sonore de film. În 1999 Classic FM a fost primul post de radio devenit furnizor de internet, oferind acces gratuit dial-up prin „Classic Freenet”."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "020 7766 6000",
+    "email": "Customer.Support@Global.com",
+    "address": "Classic FM, 30 Leicester Square, Londra WC2H 7LA"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/ClassicFM",
+    "instagram": "https://instagram.com/classicfm",
+    "youtube": "https://www.youtube.com/user/ClassicFMOfficial"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Classic_FM_(UK)"
+    "https://en.wikipedia.org/wiki/Classic_FM_(UK)",
+    "https://www.classicfm.com/",
+    "https://www.classicfm.com/contact/",
+    "https://www.classicfm.com/radio/schedule/"
   ],
   "checkedAt": "2026-12-18"
 }

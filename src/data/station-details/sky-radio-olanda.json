@@ -22,20 +22,28 @@
   "owner": "Talpa Network",
   "network": null,
   "history": [
-    "Sky Radio este un post comercial olandez, programat în format adult contemporary. Ascultătorii aud în principal muzică „feel good” din anii 1980 încoace, fără rap, hard rock sau dance prea dur, iar fără DJ: muzica este întreruptă doar de reclame, știri, meteo și informații de trafic. Publicul-țintă este format din persoane de 18 până la 54 de ani.",
-    "Postul a început să emită la 30 septembrie 1988, inițial doar pe cablu, deoarece radioul comercial nu era încă permis. În februarie 1992 a primit temporar o frecvență FM în vestul țării. Din 2016 Sky Radio Group s-a unit cu Grupul 538, iar de la 9 ianuarie 2017 activează sub numele Talpa Radio."
+    "Sky Radio a început să emită la 30 septembrie 1988. Radioul comercial nu era încă permis în Țările de Jos, așa că postul a funcționat printr-o construcție juridică ocolitoare și s-a putut recepta, la început, doar în stereo prin cablu. În februarie 1992, după o procedură în instanță, a primit temporar frecvența FM 102,7 MHz în vestul țării, cu emițătorul la Rotterdam-Waalhaven. Din iulie până în decembrie 1992 a avut și un al doilea post, doar pe cablu, numit Hitradio, înlocuit apoi de Radio 538, lansat la 11 decembrie 1992.",
+    "Pe FM, postul s-a mutat în 1994 pe 100,7 MHz, iar după realocarea din 2003 se aude pe frecvențe între 101,0 și 101,9 MHz; în Amsterdam, pe 101,5 MHz. Formatul este adult contemporary, pentru ascultători între 18 și 54 de ani, fără DJ: muzica este întreruptă doar de reclame, știri, meteo și trafic. Redacția proprie de știri a funcționat între 1992 și 10 martie 2013, de atunci buletinele sunt prezentate de ANP.",
+    "În aprilie 1997 Sky Radio a luat locul de lider al pieței de la postul public Radio 3FM, iar la 21 iunie 2004 a fost depășit de Radio 538. În martie 2005 a primit o nouă identitate vizuală și un nou logo; în 2011 i s-a schimbat jingle-ul sonor, folosit timp de 23 de ani. A câștigat premiul Marconi pentru cel mai bun post de radio în 1996 și în 2013.",
+    "La 1 octombrie 2016 Sky Radio Group s-a unit cu 538 Groep, iar din 9 ianuarie 2017 ambele au continuat sub numele Talpa Radio; postul aparține acum Talpa Network, alături de Radio 538, Radio 10 și Radio Noordzee. În fiecare an, în decembrie, devine „The Christmas Station”, cu muzică de Crăciun, iar din 2014 există și un canal tematic cu acest nume pe DAB+ și online. Din 2017 perioada de Crăciun pe FM începe în ultima zi de luni din noiembrie și ține până în a doua zi de Crăciun."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "035 750 59 05",
+    "email": "info@skyradio.nl",
+    "address": "Bergweg 70, 1217 SC Hilversum"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/SkyRadio/",
+    "instagram": "https://www.instagram.com/skyradio101fm/",
+    "youtube": "https://www.youtube.com/@skyradio101fm"
+  },
   "sources": [
     "https://nl.wikipedia.org/wiki/Sky_Radio",
-    "https://en.wikipedia.org/wiki/Sky_Radio"
+    "https://en.wikipedia.org/wiki/Sky_Radio",
+    "https://www.skyradio.nl/",
+    "https://www.skyradio.nl/contact"
   ],
   "checkedAt": "2026-12-18"
 }

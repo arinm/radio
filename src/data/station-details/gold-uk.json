@@ -1,7 +1,7 @@
 {
   "slug": "gold-uk",
-  "name": "Gold UK",
-  "description": "Rețeaua britanică de oldies a grupului Global, cu hituri clasice difuzate în toată țara pe DAB+ și online, sub sloganul „All Time Classics”.",
+  "name": "Gold Radio",
+  "description": "Gold Radio, cunoscut înainte ca Gold: rețeaua britanică de oldies a grupului Global, cu hituri clasice difuzate în toată țara pe DAB+ și online, sub sloganul „All Time Classics”.",
   "city": "Londra",
   "region": "Anglia",
   "country": "GB",
@@ -23,19 +23,60 @@
   "owner": "Global",
   "network": "Global",
   "history": [
-    "Rețeaua Gold a început la 3 august 2007, prin fuziunea posturilor Capital Gold și Classic Gold. Capital Gold a pornit la Londra în 1988, pe frecvența de unde medii a Capital Radio, iar Classic Gold s-a format din emisiile AM ale fostelor zone de licență GWR.",
-    "Postul aparține grupului Global. La 10 iunie 2019 a devenit național pe DAB+, prin multiplexul Digital One. A încheiat emisia AM la Londra pe 29 septembrie 2023 și la Manchester la sfârșitul lui aprilie 2024, iar la 12 septembrie 2024 s-a rebrandat ca Gold Radio. În septembrie 2024 raporta 1,8 milioane de ascultători pe săptămână."
+    "Rețeaua Gold are rădăcini în Capital Gold, pornit în 1988 la Londra pe frecvența de unde medii a Capital Radio. Autoritățile britanice îndemnaseră posturile să nu mai difuzeze același program pe AM și pe FM și amenințau să retragă o frecvență, așa că Capital a dedicat AM-ul hiturilor vechi. Printre primii prezentatori s-au numărat Tony Blackburn, Kenny Everett și David Hamilton.",
+    "Cealaltă jumătate a rețelei, Classic Gold, s-a format din emițătoarele AM ale fostelor zone de licență ale grupului GWR. După fuziunea dintre GWR și Capital Radio din 2005, care a creat GCap Media, planul din 2006 de a duce Capital Gold pe un multiplex digital național a fost abandonat, pentru că în aprilie 2007 GCap a cumpărat Classic Gold Digital Network. Cele două rețele au fost unite la 3 august 2007, de la ora 19:00, sub numele Gold, cu majoritatea emisiunilor și prezentatorilor veniți de la Capital Gold.",
+    "Ajunsă sub controlul grupului Global, rețeaua a fost redusă treptat. La 28 iunie 2010, după schimbarea regulilor Ofcom, posturile engleze Gold au renunțat la programele locale de după-amiază. La 28 februarie 2014 Global a anunțat că mare parte din emițătoarele AM și trei zone DAB trec la Smooth Radio din 24 martie 2014. Gold a păstrat AM la Londra, Nottingham, Derby și Manchester și a revenit ca serviciu parțial automatizat, într-un număr mai mic de zone.",
+    "Din 2015 accentul a trecut pe digital. La 7 septembrie 2015 Gold a preluat sloturile DAB locale lăsate de XFM, devenit Radio X. La 10 iunie 2019 a devenit național pe multiplexul DAB+ Digital One, cu un nou show de dimineață prezentat de James Bassam, venit de la Capital. Emisia AM s-a încheiat la Londra la 29 septembrie 2023, pe 1548 kHz, ultima piesă fiind „Bridge over Troubled Water”, melodia cu care pornise Capital Radio cu aproape 50 de ani în urmă, și la Manchester la sfârșitul lui aprilie 2024.",
+    "La 12 septembrie 2024 rețeaua a devenit Gold Radio, sub sloganul „All Time Classics”. Programul vine în mare parte din studiourile Global din Leicester Square, Londra. Dimineața îl are la microfon pe James Bassam, după-amiaza târziu pe Kirsty Gallacher (Gold Radio Drive), iar sâmbăta dimineața pe Simon Rimmer. În septembrie 2024, potrivit RAJAR, rețeaua avea în total aproximativ 1,8 milioane de ascultători pe săptămână."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Gold Radio Breakfast",
+      "hosts": [
+        "James Bassam"
+      ],
+      "days": "luni–joi",
+      "time": "07:00–11:00"
+    },
+    {
+      "name": "Gold Radio Drive",
+      "hosts": [
+        "Kirsty Gallacher"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Simon Rimmer",
+      "hosts": [
+        "Simon Rimmer"
+      ],
+      "days": "sâmbătă",
+      "time": "09:00–12:00"
+    },
+    {
+      "name": "James Bassam",
+      "hosts": [
+        "James Bassam"
+      ],
+      "days": "duminică",
+      "time": "08:00–12:00"
+    }
+  ],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "0333 200 2000",
+    "email": "Customer.Support@Global.com",
+    "address": "30 Leicester Square, Londra WC2H 7LA"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/goldradio"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Gold_(British_radio_network)"
+    "https://en.wikipedia.org/wiki/Gold_(British_radio_network)",
+    "https://www.goldradio.com/",
+    "https://www.goldradio.com/radio/schedule/",
+    "https://www.goldradio.com/contact/"
   ],
   "checkedAt": "2026-12-18"
 }

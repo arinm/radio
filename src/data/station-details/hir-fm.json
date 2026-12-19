@@ -17,24 +17,115 @@
     "frequency": "95.3 FM",
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Minden, ami friss, fontos aktuális.",
   "foundedYear": 2016,
-  "owner": "Közép-európai Sajtó- és Média Alapítvány",
-  "network": null,
+  "owner": "Karc FM Média Kft.",
+  "network": "KESMA",
   "history": [
-    "Hír FM este un post maghiar de actualitate, cu orientare de dreapta, a cărui ofertă se bazează pe știri, emisiuni de dezbatere și politică, dar include și muzică, sport și cultură. Este postul-soră al televiziunii Hír TV și pune accent pe contextul din spatele știrilor. A început emisia la 15 februarie 2016 sub numele Karc FM, pe 105,9 MHz în Budapesta. În 2016 a fost cumpărat de omul de afaceri Liszkay Gábor, iar din 2018 aparține Fundației Central-Europene pentru Presă și Media (KESMA). Din mai 2021 se aude în capitală pe 95,3 MHz, iar numele actual l-a primit la 1 iunie 2023."
+    "Hír FM este un post maghiar de știri și actualitate cu orientare de dreapta, care emite la Budapesta și este postul-soră al televiziunii Hír TV. A pornit la 15 februarie 2016 sub numele Karc FM, pe 105,9 MHz, cu sloganul „Ami nyomot hagy”. Formatul s-a bazat de la început pe știri, pe explicarea contextului din spatele lor și pe emisiuni de dezbatere, cu puțină muzică, sport și cultură.",
+    "La 11 septembrie 2016 antreprenorul Liszkay Gábor a cumpărat postul de la Hang-Adás Kft., deținută de Kriczki Andrea. Din 2018 postul aparține Fundației Central-Europene pentru Presă și Media (KESMA). La 19 mai 2021, la miezul nopții, emițătorul din Budapesta a trecut pe 95,3 MHz. Consiliul Media a aprobat apoi legarea la emițătorul din capitală a unor stații regionale care aparțineau Lánchíd Rádió, astfel că postul se aude în aproximativ 30 de orașe, între care Győr, Pécs, Szeged, Debrecen sau Miskolc.",
+    "Până în 2023 grila includea matinalul Hangoló, dezbaterea Paláver, emisiunile economice Regiszter și Nettó, duminica Kortalan, mesele rotunde Álláspont și Alaphang, seria istorică Farkasverem și emisiunile muzicale SztárKarcok și FolKarc. Știrile și dezbaterile locale au început la 20 februarie 2023.",
+    "Pe 1 iunie 2023 Karc FM a devenit Hír FM, după pregătiri începute în ianuarie. Multe emisiuni s-au încheiat, iar în mai 2023 s-au raportat concedieri. Mare parte din program preia de atunci, în format radio, conținut de la Hír TV, sub sloganul „Minden, ami friss, fontos aktuális”. Operatorul este Karc FM Média Kft., iar redactor-șef executiv este, potrivit Wikipedia în maghiară, Gajdics Ottó."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Zenemix",
+      "hosts": [],
+      "days": "joi–sâmbătă",
+      "time": "00:00–03:00"
+    },
+    {
+      "name": "Komment",
+      "hosts": [],
+      "days": "joi–sâmbătă",
+      "time": "07:00–08:00"
+    },
+    {
+      "name": "Vezércikk",
+      "hosts": [],
+      "days": "joi–vineri",
+      "time": "08:00–09:00"
+    },
+    {
+      "name": "Napindító",
+      "hosts": [],
+      "days": "joi–vineri",
+      "time": "10:00–11:30"
+    },
+    {
+      "name": "Jeszenszky Kaland",
+      "hosts": [
+        "Jeszenszky Zsolt"
+      ],
+      "days": "joi",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Láncreakció",
+      "hosts": [],
+      "days": "joi–vineri",
+      "time": "14:00–15:00"
+    },
+    {
+      "name": "Paláver",
+      "hosts": [
+        "Szamosi Tímea",
+        "Gajdics Ottó",
+        "Dezse Balázs",
+        "M. Kovács Róbert",
+        "Szabó Gergely",
+        "Czirják Imre"
+      ],
+      "days": "joi–sâmbătă",
+      "time": "15:30–18:00"
+    },
+    {
+      "name": "Morál",
+      "hosts": [
+        "Hal Melinda"
+      ],
+      "days": "vineri",
+      "time": "06:00–07:00"
+    },
+    {
+      "name": "Magyar Hangok",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "08:00–09:00"
+    },
+    {
+      "name": "Szabad Magyarok",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "09:00–10:00"
+    },
+    {
+      "name": "Szimpla",
+      "hosts": [
+        "Bálint Botond"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Hang-adó",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "14:00–15:00"
+    }
+  ],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "+36 1 999 47 60",
+    "email": "info@hirfm.hu",
+    "address": "1149 Budapest, Angol utca 65-69."
   },
   "social": {},
   "sources": [
     "https://hu.wikipedia.org/wiki/H%C3%ADr_FM",
-    "https://hirfm.hu/"
+    "https://hirfm.hu/",
+    "https://hirfm.hu/adasrend",
+    "https://hirfm.hu/impresszum"
   ],
   "checkedAt": "2026-12-18"
 }

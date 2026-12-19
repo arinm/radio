@@ -9,32 +9,72 @@
   "seed": {
     "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmromania2?mp=/stream",
     "homepage": "https://www.radiomaria.ro/",
-    "genres": ["religios"],
+    "genres": [
+      "religios"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-maria-romania.png",
     "frequency": "102.2 FM",
     "popularity": "medium"
   },
   "slogan": "O rază de lumină pentru sufletul tău!",
-  "foundedYear": null,
+  "foundedYear": 2001,
   "owner": "Asociația Radio Maria România",
   "network": "Radio Maria",
   "history": [
-    "Radio Maria România este operat de Asociația Radio Maria România, cu sediul în Oradea, pe strada Spartacus. Potrivit site-ului, postul se finanțează exclusiv din donații.",
-    "Semnalul se aude pe FM în mai multe localități: Oradea (102,2), Bacău, Baia Mare, Blaj, Roman, Târnăveni și Zalău. Programul poate fi urmărit și prin internet, pe canale de televiziune prin cablu și satelit sau la telefon."
+    "Radio Maria România face parte din rețeaua internațională Radio Maria, pornită în 1983 la Erba, în provincia italiană Como, și răspândită astăzi în peste 40 de țări. Potrivit Wikipedia, emisiunea din România a început la 25 martie 2001, iar sediul postului este la Oradea, pe strada Spartacus.",
+    "Asociația Radio Maria România, înființată ca asociație religioasă fără scop lucrativ, a fost înregistrată la instanțele din Oradea, județul Bihor, în 2005. Asociația deține licențele audiovizuale atât pentru Radio Maria, cât și pentru Maria TV, iar programele pot fi urmărite pe FM, la televiziunea prin cablu și online. Între studiourile teritoriale ale postului, cel de la Zalău a fost inaugurat pe 8 martie 2009, sub coordonarea lui Valer Părău.",
+    "Postul se descrie ca stație religioasă și culturală, care urmărește formarea spirituală a ascultătorilor. Timpul de emisie este împărțit în trei părți egale: rugăciune și transmisiuni liturgice în direct, emisiuni culturale și informative, respectiv emisiuni de spiritualitate conduse de preoți, călugări și măicuțe. Emisiunile sunt realizate de angajați și de voluntari din mai multe zone ale țării, care lucrează împreună cu studiourile regionale și cu cele mobile.",
+    "Semnalul în limba română se aude pe FM la Oradea (102,2 MHz), Bacău, Baia Mare, Blaj, Roman, Târnăveni și Zalău. În programul zilnic se regăsesc Sfântul Rozariu, Rozariul Îndurării Divine, adorația euharistică transmisă din Roman, liturghia greco-catolică din Oradea și Liturghia romano-catolică din Timișoara, alături de emisiuni ca „Repere Spirituale”, cu părintele Doru Popovici, și buletinul de știri de la Radio Vatican. Radio Maria se finanțează exclusiv din donațiile ascultătorilor."
   ],
   "frequencies": [
-    { "city": "Oradea", "county": "Bihor", "mhz": "102.2" },
-    { "city": "Bacău", "county": "Bacău", "mhz": "89.6" },
-    { "city": "Baia Mare", "county": "Maramureș", "mhz": "95.4" },
-    { "city": "Blaj", "county": "Alba", "mhz": "94.4" },
-    { "city": "Roman", "county": "Neamț", "mhz": "87.9" },
-    { "city": "Târnăveni", "county": "Mureș", "mhz": "87.7" },
-    { "city": "Zalău", "county": "Sălaj", "mhz": "92.5" }
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "102.2"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "89.6"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "95.4"
+    },
+    {
+      "city": "Blaj",
+      "county": "Alba",
+      "mhz": "94.4"
+    },
+    {
+      "city": "Roman",
+      "county": "Neamț",
+      "mhz": "87.9"
+    },
+    {
+      "city": "Târnăveni",
+      "county": "Mureș",
+      "mhz": "87.7"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "92.5"
+    }
   ],
   "shows": [],
-  "contact": { "phone": "+40 359 191 291", "email": "contact@radiomaria.ro", "address": "Str. Spartacus nr. 33, 410466 Oradea" },
+  "contact": {
+    "phone": "+40 359 191 291",
+    "email": "contact@radiomaria.ro",
+    "address": "Str. Spartacus nr. 33, 410466 Oradea"
+  },
   "social": {},
-  "sources": ["https://www.radiomaria.ro/"],
+  "sources": [
+    "https://www.radiomaria.ro/",
+    "https://www.radiomaria.ro/despre-noi",
+    "https://ro.wikipedia.org/wiki/Radio_Maria"
+  ],
   "checkedAt": "2026-12-18"
 }

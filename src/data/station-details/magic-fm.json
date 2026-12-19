@@ -3,12 +3,14 @@
   "type": "national",
   "slogan": "Always The Best Music",
   "foundedYear": 1990,
-  "owner": "Antenna Entertainment",
-  "network": "ANT1 Group",
+  "owner": "AG Radio Holding SRL",
+  "network": "Antenna Entertainment",
   "history": [
-    "Rădăcinile postului merg până în 1990, când o echipă de studenți a pornit în București Uni Fan, apoi Uniplus Radio. Prima stație locală a rețelei a apărut în toamna lui 1994, la Suceava. În anul 2000 rețeaua a fost cumpărată de omul de afaceri Cristian Burci, fondatorul Prima TV, iar postul a devenit Radio Star.",
-    "În 2005 Radio Star a ajuns la grupul SBS Broadcasting, iar în februarie 2006 a fost relansat ca Magic FM, ca post-frate al lui Kiss FM, dar adresat unui public mai matur, în jur de 35–49 de ani. Astăzi face parte din grupul Antenna Entertainment, alături de Kiss FM și Rock FM, iar din 2016 are și un canal de televiziune, Magic TV.",
-    "Sloganul postului a trecut de la „The Real Magic” (2006–2009) la „Soft Music”, „Muzica inimii tale” și „Always Great Music”, iar din 2024 este „Always The Best Music”. În fiecare an, în perioada sărbătorilor de iarnă, din 2008 încoace, postul devine „Radioul lui Moș Crăciun” și difuzează melodii de Crăciun. Dimineața este prezentată de Liana Stanciu, în emisiunea Magic Morning."
+    "Povestea postului începe pe 11 ianuarie 1990, când o echipă de studenți a pus în emisie la București Uni Fan, ulterior Uniplus Radio, cu o singură licență, pe 69,8 MHz. Prima stație locală a rețelei a apărut în toamna lui 1994, la Suceava.",
+    "În anul 2000 rețeaua a fost cumpărată de omul de afaceri Cristian Burci, fondatorul Prima TV, iar posturile au trecut sub numele Radio Star. În 2005 rețeaua a ajuns la grupul SBS Broadcasting, iar în 2006 a fost relansată sub numele Magic FM, ca post-frate al lui Kiss FM (fostul Radio Contact), dar adresat unui public diferit, cu vârste între 35 și 49 de ani.",
+    "Extinderea a continuat și după relansare: în ianuarie 2010 rețeaua avea 28 de stații, iar în aceeași perioadă Magic FM a preluat Terra Radio Iași. Astăzi emite pe 30 de frecvențe FM, de la București (90,8 MHz) până la Zalău și Mangalia. Postul este operat de AG Radio Holding SRL, societate care administrează și Kiss FM și One FM, iar grupul are în Rock FM un alt post-frate. Din 15 septembrie 2016 familia are și un canal de televiziune, Magic TV.",
+    "Formatul este muzical, completat de emisiuni cu prezentatori. Dimineața este prezentată de Liana Stanciu, în Magic Morning, în timpul zilei rulează emisiunile lui Dan Gabor, Dominique Iancu și Liviu Șoșea, iar în weekend Ioana De Hillerin. Sloganul a trecut de la „The Real Magic” (2006–2009) la „Soft Music” (2009–2015), „Muzica inimii tale” (2015–2017) și „Always Great Music” (2017–2024), iar din 2024 este „Always The Best Music”.",
+    "Din 2008, în fiecare an în perioada sărbătorilor de iarnă, postul devine „Radioul lui Moș Crăciun” și difuzează muzică de Crăciun. La audiență, Magic FM s-a clasat pe locul patru în București în valul din toamna lui 2021, după cum a relatat Pagina de Media. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, avea în București în jur de 173.100 de ascultători pe zi, adică locul trei, în scădere cu 900 față de toamna lui 2024."
   ],
   "frequencies": [
     {
@@ -170,12 +172,52 @@
       ],
       "days": "luni–vineri",
       "time": "06:00–10:00"
+    },
+    {
+      "name": "Dan Gabor",
+      "hosts": [
+        "Dan Gabor"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Dominique Iancu",
+      "hosts": [
+        "Dominique Iancu"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Liviu Șoșea",
+      "hosts": [
+        "Liviu Șoșea"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Magic Party Mix",
+      "hosts": [
+        "DJ Jonnessey"
+      ],
+      "days": "vineri–sâmbătă",
+      "time": "20:00–23:00"
+    },
+    {
+      "name": "Ioana De Hillerin",
+      "hosts": [
+        "Ioana De Hillerin"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–12:00"
     }
   ],
   "contact": {
     "phone": "021 318 8000",
     "email": "office@magicfm.ro",
-    "address": null
+    "address": "Splaiul Unirii nr. 165, clădirea TN Offices 1, et. 10, Sector 3, București"
   },
   "social": {
     "facebook": "https://www.facebook.com/radiomagicfm/",
@@ -185,7 +227,16 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Magic_FM",
     "https://www.magicfm.ro",
-    "https://www.magicfm.ro/contact"
+    "https://www.magicfm.ro/contact",
+    "https://www.magicfm.ro/retea",
+    "https://www.magicfm.ro/grila",
+    "https://www.magicfm.ro/emisiune/3/dominique-iancu",
+    "https://www.magicfm.ro/emisiune/5/magic-party-mix",
+    "https://www.magicfm.ro/emisiune/7/dan-gabor",
+    "https://www.magicfm.ro/emisiune/8/ioana-de-hillerin",
+    "https://www.magicfm.ro/emisiune/12/liviu-sosea",
+    "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Magic FM live, gratuit: „Always The Best Music”, radioul pentru un public matur, cu rădăcini din 1990 și relansat în 2006. În București ești pe 90.8 FM, cu Magic Morning dimineața, sau online."

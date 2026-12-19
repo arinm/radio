@@ -3,12 +3,15 @@
   "type": "national",
   "slogan": "Cea mai bună muzică de ieri și de azi",
   "foundedYear": 2000,
-  "owner": "Czech Media Invest",
+  "owner": "Europe Developpement International-R SA",
   "network": "Czech Media Invest",
   "history": [
-    "Europa FM a intrat în emisie la 26 mai 2000, la ora 16:00, cu piesa „Imagine” a lui John Lennon, urmată de „Ți-am dat un inel” a trupei Holograf. Proiectul a fost pregătit din 1999 de grupul francez Lagardère, iar marca a fost asociată cu fostul tenismen Ilie Năstase. Postul este prezentat ca primul radio privat cu acoperire națională în FM din România.",
-    "Timp de aproape două decenii postul a făcut parte din rețeaua Lagardère. În 2018 a fost preluat de Czech Media Invest. La 1 ianuarie 2018 Europa FM a trecut printr-un rebranding, cu siglă nouă și un slogan nou, centrat pe muzica de ieri și de azi, într-un format generalist care combină muzica cu știrile.",
-    "De-a lungul timpului sloganul postului s-a schimbat de mai multe ori, de la „Viața se schimbă” la „Muzică, Știri, Muzică”, apoi la „Un radio de milioane de români!”, devenit cunoscut în publicul larg. Redacția are și un site de știri, iar rubrici precum „La Drum cu Europa FM” și „Votează muzica” sunt promovate pe site-ul postului."
+    "Europa FM a intrat în emisie la 26 mai 2000, la ora 16:00. Primele piese difuzate au fost „Imagine” de John Lennon și „Ți-am dat un inel” de Holograf, iar anunțul de start a fost făcut de directorul muzical George Zafiu. Proiectul fusese pregătit din 1999 de grupul francez Lagardère, care câștigase licența primei rețele comerciale cu acoperire națională, iar primul director executiv a fost Petru Berteanu. Marca este asociată cu fostul tenismen Ilie Năstase, al cărui nume apare la președinția firmei care deține marca înregistrată.",
+    "La început postul a folosit sloganul „Viața se schimbă”, apoi „Muzică, Știri, Muzică”. După ce un Studiu de Audiență Radio l-a plasat pe primul loc printre radiourile private, s-a impus „Un radio de milioane de români!”. În campaniile de promovare au mai apărut „Cea mai bună muzică din ’80 până azi” și „Știrile care contează”. Formatul a rămas generalist: muzică de larg interes, completată de știri și de emisiuni de actualitate.",
+    "Lagardère intrase în România în 1996, prin Radio Total Timișoara, ulterior Radio 21, și a construit în jurul Europa FM un grup de posturi, din care mai făceau parte Radio 21 (azi Virgin Radio) și Vibe FM. La 17 aprilie 2018 grupul francez a anunțat vânzarea activelor de radio din România, Cehia, Polonia și Slovacia către Czech Media Invest, pentru 73 de milioane de euro. Czech Media Invest era controlată de Daniel Křetínský (50%), Patrik Tkáč și Roman Korbačka. Potrivit datelor din subsolul site-ului, acționarii societății Europe Développement International-R sunt acum Czech Radio Center (99,86%) și Czech Radio Services (0,14%).",
+    "La 1 ianuarie 2018 Europa FM a trecut printr-un rebranding, cu siglă nouă și sloganul „Pe aceeași frecvență cu tine”. Din 2018 postul folosește „Cea mai bună muzică de ieri și de azi”, iar pe site se prezintă simplu ca „Cea mai bună muzică”. Sediul este în Oregon Park, în zona Pipera din București.",
+    "Grila include dimineața „La Cafea”, cu Daniel Osmanovici, și „Deșteptarea”, cu Adi Luca și Luca Pastia, urmate de „Europa Express”, cu Sorin Niculescu, iar după-amiaza „Drum cu prioritate”, cu Denis Ciulinaru și Diana Enache. Seara vine „Starea de Bine”, cu Alexandra Gavrilă, iar în weekend rulează „Bună dimineața, Europa!”, cu Radu Tirim, „Tați în aer” și „Weekend cu Prietenii”, cu Alexandra Fodor.",
+    "La audiență, Europa FM a ocupat locul patru în București în valul al treilea din 2025 al Studiului de Audiență Radio (1 septembrie–14 decembrie), realizat de Mercury Research și IRES pentru Asociația pentru Radio Audiență: 162.500 de ascultători pe zi, pe eșantionul de 11 ani și peste, după cum a publicat Forbes România."
   ],
   "frequencies": [
     {
@@ -312,10 +315,152 @@
       "mhz": "102.7"
     }
   ],
-  "shows": [],
+  "shows": [
+    {
+      "name": "La Cafea",
+      "hosts": [
+        "Daniel Osmanovici"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–07:00"
+    },
+    {
+      "name": "Deșteptarea",
+      "hosts": [
+        "Adi Luca",
+        "Luca Pastia"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Europa Express",
+      "hosts": [
+        "Sorin Niculescu"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "România în Direct",
+      "hosts": [
+        "Cătălin Striblea"
+      ],
+      "days": "luni–vineri",
+      "time": "13:15–14:30"
+    },
+    {
+      "name": "Drum cu prioritate",
+      "hosts": [
+        "Denis Ciulinaru",
+        "Diana Enache"
+      ],
+      "days": "luni–vineri",
+      "time": "14:30–18:00"
+    },
+    {
+      "name": "Academia Europa FM",
+      "hosts": [
+        "Marcel Bartic"
+      ],
+      "days": "luni",
+      "time": "18:15–19:00"
+    },
+    {
+      "name": "Piața Victoriei",
+      "hosts": [
+        "Tudor Mușat",
+        "Mădălina Dobrovolschi",
+        "Sebastian Zachmann"
+      ],
+      "days": "marți–joi",
+      "time": "18:15–19:00"
+    },
+    {
+      "name": "Frecvența Gustului",
+      "hosts": [
+        "Mihaela Bilic"
+      ],
+      "days": "vineri",
+      "time": "18:15–19:00"
+    },
+    {
+      "name": "Starea de Bine",
+      "hosts": [
+        "Alexandra Gavrilă"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Bună dimineața, Europa!",
+      "hosts": [
+        "Radu Tirim"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Misiunea Verde",
+      "hosts": [
+        "Mona Nicolici"
+      ],
+      "days": "sâmbătă",
+      "time": "11:00–12:00"
+    },
+    {
+      "name": "Tați în aer",
+      "hosts": [
+        "Alex Grecu",
+        "Daniel Osmanovici"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–14:00"
+    },
+    {
+      "name": "Weekend cu Prietenii",
+      "hosts": [
+        "Alexandra Fodor"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "14:00–18:00"
+    },
+    {
+      "name": "Europa FM Party",
+      "hosts": [
+        "DJ Little"
+      ],
+      "days": "sâmbătă",
+      "time": "20:00–22:00"
+    },
+    {
+      "name": "Ai grijă de tine",
+      "hosts": [
+        "Dana Istrate"
+      ],
+      "days": "duminică",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Schimbă perspectiva",
+      "hosts": [
+        "Mirela Retegan"
+      ],
+      "days": "duminică",
+      "time": "11:00–12:00"
+    },
+    {
+      "name": "Europa Top Hit",
+      "hosts": [
+        "Sorin Niculescu"
+      ],
+      "days": "duminică",
+      "time": "13:00–14:00"
+    }
+  ],
   "contact": {
-    "phone": "+40 372 069 599",
-    "email": "marketing@europafm.ro",
+    "phone": "+40 372 069 500",
+    "email": "office@europafm.ro",
     "address": "Șoseaua Pipera nr. 46D-46E-48, Clădirea B, Oregon Park, Sector 2, București"
   },
   "social": {
@@ -328,7 +473,11 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Europa_FM",
     "https://www.europafm.ro",
-    "https://www.europafm.ro/contact"
+    "https://www.europafm.ro/contact",
+    "https://www.europafm.ro/programe/",
+    "https://www.europafm.ro/grila",
+    "https://www.economica.net/un-grup-ceh-a-cumparat-radio-europa-fm-si-virgin-radio-lagardere-ia-73-mil-euro-din-vanzarea-activelor-din-romania-cehia-polonia-si-slovacia_152607.html",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Europa FM live, gratuit: primul radio privat cu acoperire națională, pornit pe 26 mai 2000, cu „cea mai bună muzică de ieri și de azi”. În București îl prinzi pe 106.7 FM, oriunde, online."

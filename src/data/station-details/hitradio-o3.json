@@ -23,19 +23,85 @@
   "owner": "ORF (Österreichischer Rundfunk)",
   "network": null,
   "history": [
-    "Hitradio Ö3 este al treilea program al radioului public austriac ORF și postul său pop cu difuzare națională. Este radioul cu cea mai mare acoperire din Austria și poate fi clasat la formatul Hot AC: playlistul combină hituri pop și rock din anii 1980 până în prezent, sub deviza „Eure Musik, Euer Hitradio”. Înaintea lui a existat „Radio Österreich”, lansat experimental la 6 septembrie 1953 și închis în 1962. Ö3 a apărut în octombrie 1967, după noua lege a radiodifuziunii adoptată în urma referendumului popular din 1964, iar redacția și studioul se află astăzi la Viena."
+    "Hitradio Ö3 este al treilea program al radioului public austriac ORF și postul său pop cu difuzare națională. Înaintea lui a existat „Radio Österreich”, un program de probă lansat la 6 septembrie 1953 pe emițătoarele de unde ultrascurte de la Viena (Kahlenberg) și Klagenfurt, care a devenit în anii 1960 al treilea program, cu emisie proprie doar seara, și a fost închis în 1962. Ö3 a pornit la 1 octombrie 1967, după noua lege a radiodifuziunii adoptată în urma referendumului din 1964 împotriva împărțirii posturilor pe cote politice.",
+    "Postul de divertisment a fost construit de Ernst Grissemann, cu Frank Elstner drept consilier. În 1968 un ordin al directorului general Gerd Bacher, supranumit „Schnulzenerlass”, a redus ponderea muzicii în limba germană în favoarea celei anglo-americane. Din 1977 Ö3 emite 24 de ore din 24, iar în 1984 aproximativ 250.000 de piese muzicale au fost digitizate.",
+    "Formatul s-a schimbat de mai multe ori. Între 1982 și 1985 „Rot-Weiß-Rote Radio” a difuzat doar Austropop, apoi a urmat „Austroparade” (1985–1990), iar „Rot-Weiß-Rote Radio” a revenit în 1992. În 1996, pregătindu-se pentru liberalizarea pieței din 1998, Ö3 a devenit un post de format pur, iar programele culturale și alternative au trecut la Ö1 și FM4. În 1997 redacția s-a mutat la Viena-Heiligenstadt, iar la 13 noiembrie 2022 la noul campus media din ORF Zentrum, pe Küniglberg. Din 1 septembrie 2023 directorul postului este Michael Pauser.",
+    "Emisiunea de dimineață, Ö3-Wecker, între 5:00 și 9:00, are cea mai mare audiență a zilei, în jur de două milioane de ascultători. Philipp Hansa i-a preluat prezentarea de la Andi Knoll în februarie 2015. Noaptea, Ö3-Hitnacht a înlocuit la 3 iulie 2018 Ö3-Wunschnacht, iar topul Ö3 Austria Top 40 se difuzează din septembrie 2025 lunea, între 22:00 și 24:00. În Viena postul se aude pe 99,9 MHz.",
+    "Postul este cunoscut și prin acțiuni caritabile. Ö3-Wundertüte, lansată de Crăciunul din 2004, colectează telefoane mobile vechi, cu aproximativ 7,9 milioane de aparate adunate până acum, iar încasările merg la Caritas și Licht ins Dunkel. Din 2014, Ö3-Weihnachtswunder se desfășoară 120 de ore, între 19 și 24 decembrie, dintr-o piață publică, pentru Licht ins Dunkel; în 2025 s-au strâns 5.562.382 de euro. Conform studiului Radiotest pentru iulie 2025–iunie 2026, Ö3 atinge zilnic 29,7% din populația de peste 10 ani (în jur de 2,4 milioane de ascultători), cu o cotă de piață de 26%."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Ö3 Wecker",
+      "hosts": [
+        "Philipp Bergsmann",
+        "Robert Kratky"
+      ],
+      "days": null,
+      "time": "05:00–08:00"
+    },
+    {
+      "name": "Ö3 Wecker Freaky Friday",
+      "hosts": [
+        "Martin Edelmann"
+      ],
+      "days": null,
+      "time": "08:00–09:00"
+    },
+    {
+      "name": "Ö3 bei der Arbeit",
+      "hosts": [
+        "Susi Zuschmann"
+      ],
+      "days": null,
+      "time": "09:00–12:00"
+    },
+    {
+      "name": "Countdown ins Wochenende",
+      "hosts": [
+        "Vero Czerwinski"
+      ],
+      "days": null,
+      "time": "12:00–15:00"
+    },
+    {
+      "name": "Countdown ins Wochenende",
+      "hosts": [
+        "Fabian Kotschwar"
+      ],
+      "days": null,
+      "time": "15:00–19:00"
+    },
+    {
+      "name": "ö3x Feel the weekend",
+      "hosts": [
+        "Daniela Schmidt"
+      ],
+      "days": null,
+      "time": "19:00–01:00"
+    },
+    {
+      "name": "Ö3 Austria Top 40",
+      "hosts": [],
+      "days": "luni",
+      "time": "22:00–24:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/oe3",
+    "instagram": "https://www.instagram.com/oe3hitradio",
+    "youtube": "https://www.youtube.com/@oe3hitradio",
+    "tiktok": "https://www.tiktok.com/@oe3hitradio"
+  },
   "sources": [
     "https://de.wikipedia.org/wiki/%C3%963",
-    "https://oe3.orf.at/"
+    "https://oe3.orf.at/",
+    "https://oe3.orf.at/programm"
   ],
   "checkedAt": "2026-12-18"
 }

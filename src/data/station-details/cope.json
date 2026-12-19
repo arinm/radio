@@ -22,19 +22,89 @@
   "owner": "Conferencia Episcopal Española",
   "network": "Ábside Media",
   "history": [
-    "COPE este o cadenă generalistă de nivel național, cu prima emisie la 1 ianuarie 1979. Sediul este pe strada Alfonso XI din Madrid. Conform Wikipedia, rețeaua aparține în proporție de 75 % grupului Ábside Media, al cărui singur acționar este Conferința Episcopală Spaniolă; din același grup fac parte Cadena 100, Rock FM și MegaStar FM. Sloganul este „COPE, estar informado”. Programul este vorbit în spaniolă și se concentrează pe informare, util pentru românii din Spania care vor să urmărească actualitatea locală."
+    "Rădăcinile COPE sunt în anii 1960, când Biserica Catolică din Spania avea peste 200 de posturi de radio răspândite prin țară. Comisia episcopală pentru comunicare socială a însărcinat un secretariat, condus de dominicanul Javier Sacristán García, să le reorganizeze. Ministerul Informației, pe atunci condus de Manuel Fraga Iribarne, a atribuit Bisericii 50 de posturi pe unde medii, câte unul pe provincie, cu obligația de a le retransmite și pe FM. Radio Popular de Madrid, creat spre finalul mandatului lui Sacristán, a devenit postul-far al rețelei.",
+    "La 9 iunie 1971 a fost constituită societatea COPE (Cadena de Ondas Populares Españolas), condusă de José Luis Gago del Val, care a reunit în jur de 40 de posturi sub marca Radio Popular. În 1979, după Planul tehnic de radiodifuziune, toate posturile au fost grupate într-o singură societate. Sediul este pe strada Alfonso XI din Madrid, iar rețeaua este deținută în proporție de 75 % de Ábside Media, al cărei unic acționar este Conferința Episcopală Spaniolă; din grup fac parte și Cadena 100, Rock FM și MegaStar FM.",
+    "În anii 1980 postul și-a clădit audiența pe vedete ale radioului vorbit. Luis del Olmo a lansat la 1 februarie 1983 matinalul Protagonistas, emisiunea care a atras cel mai mult public în deceniu, până la plecarea lui la Onda Cero în 1991. Din 1984, timp de aproape un deceniu, Encarna Sánchez a prezentat după-amiaza Directamente Encarna; ea a murit în 1996. În 1992 au venit de la Antena 3 Radio Antonio Herrero, José María García, Luis Herrero și Federico Jiménez Losantos.",
+    "Jiménez Losantos a condus dimineața La Mañana între 2003 și 2009, când a plecat la esRadio. În 2010 Ernesto Sáenz de Buruaga a deschis o etapă nouă, cu matinalul rebotezat Así son las mañanas; a plecat în 2014. Carlos Herrera prezintă emisiunile grupate sub marca Herrera en COPE; în 2018 a lansat Radio Carlitos Deluxe, iar la începutul sezonului 2021/22 l-a intervievat pe papa Francisc de la Vatican.",
+    "Linia postului este catolică, potrivit ideario-ului din 1991. În 1998 guvernul catalan a refuzat să reînnoiască licențele din Barcelona, Manresa și Tarragona, invocând regulile privind limba catalană; Tribunalul Suprem a considerat ulterior refuzul nelegal, iar licențele au fost reînnoite în aprilie 2006, până în 2008. În 2006 COPE a fost exclusă din AIMC și din EGM, după o anchetă privind recenzori infiltrați, și a revenit în iulie, după ce a acceptat să plătească 125.000 de euro.",
+    "În ultimul val al Estudio General de Medios (EGM) din 2026, publicat la 10 decembrie, COPE a avut 3.799.000 de ascultători pe zi, cu 7,2 % mai mulți decât în decembrie 2025, și rămâne pe locul doi între rețelele generaliste, după SER (4.713.000). Matinalul Herrera en COPE a ajuns la 2.782.000 de ascultători zilnici, cu 242.000 mai mulți decât cu un an înainte, potrivit publicației Merca2."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Herrera en COPE",
+      "hosts": [
+        "Carlos Herrera",
+        "Jorge Bustos",
+        "Alberto Herrera"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–13:00"
+    },
+    {
+      "name": "Mediodía COPE",
+      "hosts": [
+        "Pilar García de la Granja"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–15:00"
+    },
+    {
+      "name": "La Tarde",
+      "hosts": [
+        "Pilar García Muñiz"
+      ],
+      "days": "luni–vineri",
+      "time": "15:00–19:00"
+    },
+    {
+      "name": "La Mañana Fin de Semana",
+      "hosts": [
+        "Fernando De Haro"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "06:00–08:30"
+    },
+    {
+      "name": "Agropopular",
+      "hosts": [
+        "César Lumbreras"
+      ],
+      "days": "sâmbătă",
+      "time": "08:30–10:00"
+    },
+    {
+      "name": "Fin de Semana",
+      "hosts": [
+        "Cristina López Schlichting"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "10:00–14:00"
+    },
+    {
+      "name": "A Grandes Trazos",
+      "hosts": [
+        "Mario Alcudia"
+      ],
+      "days": "duminică",
+      "time": "09:45–10:00"
+    }
+  ],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "91 595 12 00",
+    "email": "internet.usuarios@cope.es",
+    "address": "C/ Alfonso XI, 4, 28014 Madrid"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/COPE/",
+    "instagram": "https://www.instagram.com/cope_es/",
+    "youtube": "https://www.youtube.com/user/cadenacope"
+  },
   "sources": [
     "https://es.wikipedia.org/wiki/Cadena_COPE",
-    "https://cope.es/"
+    "https://cope.es/",
+    "https://www.cope.es/programacion",
+    "https://www.merca2.es/2026/12/10/ser-cope-onda-cero-2571095/"
   ],
   "checkedAt": "2026-12-18"
 }

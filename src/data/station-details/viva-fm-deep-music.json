@@ -20,25 +20,28 @@
   },
   "slogan": "Trăiește-ți muzica",
   "foundedYear": null,
-  "owner": null,
+  "owner": "S.C. Tip Radio S.R.L.",
   "network": "VIVA FM",
   "history": [
-    "Viva Deep Music este unul dintre canalele de muzică de pe site-ul VIVA FM, alături de postul principal. VIVA FM are secțiuni regionale pentru Iași, Suceava, Botoșani și Bacău/Neamț.",
-    "Pe site mai sunt podcasturi, evenimente și concursuri. Anul lansării canalului și societatea care îl deține nu sunt precizate pe pagina principală."
+    "Viva Deep Music este unul dintre canalele de muzică online de pe site-ul VIVA FM, alături de postul principal. Rețeaua VIVA FM are sediul social la Suceava și redacții și secțiuni de știri pentru Iași, Suceava, Botoșani și Bacău/Neamț.",
+    "Postul este operat de S.C. Tip Radio S.R.L., al cărei acționariat îl formează Monica Prisăcaru (95%) și Ciprian Crețu (5%). Pe vivafm.ro rulează emisiuni precum Morning Vibes, VIVA TALKS sau Doza de Educație, plus podcasturi și evenimente locale, iar sloganul rețelei este „Trăiește-ți muzica”."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
+    "phone": "0330 100 388",
     "email": null,
-    "address": null
+    "address": "Str. Mărăști nr. 18, bl. 3, tronson II, Suceava"
   },
   "social": {
     "instagram": "https://www.instagram.com/vivafm.ro",
-    "youtube": "https://www.youtube.com/@vivafmro"
+    "youtube": "https://www.youtube.com/@vivafmro",
+    "facebook": "https://www.facebook.com/vivafm.ro/"
   },
   "sources": [
-    "https://vivafm.ro/"
+    "https://vivafm.ro/",
+    "https://vivafm.ro/date-societate/",
+    "https://vivafm.ro/contact/"
   ],
   "checkedAt": "2026-12-18"
 }

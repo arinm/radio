@@ -10,7 +10,10 @@
   "seed": {
     "streamUrl": "https://urbanfm.ro:8777/live",
     "homepage": "https://urbanfm.ro/",
-    "genres": ["hip-hop", "pop"],
+    "genres": [
+      "hip-hop",
+      "pop"
+    ],
     "language": "ro",
     "logoUrl": "/logos/urban-fm.png",
     "frequency": "92.7 FM",
@@ -21,15 +24,28 @@
   "owner": null,
   "network": null,
   "history": [
-    "Urban FM este un post de radio axat pe muzică urbană, hip-hop și R&B, cu sediul în București și cu emisie online. Site-ul propriu îl descrie drept „The City's #1 Urban Music Station”. Mai multe cataloage de radio îl listează pe 92,7 FM în București, frecvență care apare și în anexa la Decizia CNA nr. 489 din 21 mai 2025 privind un concurs radio.",
-    "Datele despre proprietar, echipă și data exactă a lansării nu sunt publicate pe pagina principală, așa că nu pot fi confirmate dintr-o sursă oficială."
+    "Urban FM este un post de radio din București dedicat muzicii urbane, hip-hop-ului și R&B-ului, cu emisie online. Pe site se prezintă drept „The City's #1 Urban Music Station”, iar în descrierea paginii promite știri despre muzica urbană, cultura hip-hop și conținut exclusiv. Pe pagina principală nu sunt publicate date despre proprietar, echipă sau anul lansării, așa că acestea rămân necunoscute.",
+    "Frecvența de 92,7 MHz din București a fost atribuită postului în concursul organizat de Consiliul Național al Audiovizualului în 2025. Concursul, cu 56 de frecvențe scoase la licitație, a fost deschis la 30 iunie, iar rezultatele au fost votate la 3 iulie 2025. În București au câștigat trei posturi: Nostalgia Radio (90,2 MHz), Urban FM (92,7 MHz) și Euronews Radio (107,3 MHz). Frecvența figura deja în anexa la Decizia CNA nr. 489 din 21 mai 2025, privind organizarea concursului."
   ],
   "frequencies": [
-    { "city": "București", "county": "București", "mhz": "92.7" }
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "92.7"
+    }
   ],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {},
-  "sources": ["https://urbanfm.ro/", "https://cna.ro/IMG/pdf/Anexa_la_Decizia_489-21.05.2025_concurs_radio.pdf"],
+  "sources": [
+    "https://urbanfm.ro/",
+    "https://cna.ro/IMG/pdf/Anexa_la_Decizia_489-21.05.2025_concurs_radio.pdf",
+    "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325",
+    "https://agerpres.ro/cultura-media/2025/06/30/cna-a-inceput-concursul-pentru-atribuirea-a-56-de-frecvente-radio--1464073"
+  ],
   "checkedAt": "2026-12-18"
 }

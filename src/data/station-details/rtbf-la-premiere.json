@@ -17,12 +17,16 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "L'esprit clair",
   "foundedYear": 1923,
   "owner": "RTBF",
   "network": null,
   "history": [
-    "La Première (în prezent „La 1ère”, fostă „Radio Une”) este primul post al radioului public belgian francofon RTBF. Programul este generalist, centrat pe informație și cultură, și poate fi ascultat pe FM, DAB+, DVB-T și pe internet. Istoria postului începe la 24 noiembrie 1923, când Société Belge Radio-électrique a lansat Radio Belgique. După crearea INR în 1930 și reluarea emisiei după război, programul a purtat succesiv numele INR Bruxelles I, RTB Premier Programme (1960–1967) și RTB 1, înainte de denumirile actuale."
+    "La Première (din 8 decembrie 2025 sigla poartă numele „La 1ère”) este primul post al radioului public belgian francofon RTBF, cu sediul la Bruxelles. Programul este generalist, centrat pe informație și cultură. Începuturile merg până la 24 noiembrie 1923, când Société Belge Radio-électrique a lansat postul Radio Belgique; numele acesta a fost adoptat oficial la 1 ianuarie 1924. Primul buletin de știri vorbit a fost difuzat la 1 noiembrie 1926.",
+    "În 1930 a fost creat Institutul național de radiodifuziune (INR), iar la 1 februarie 1931, după falimentul postului Radio Bruxelles, a început emisia „INR, ondes françaises”, care a funcționat până la 14 iunie 1940. În timpul ocupației germane, între august 1940 și septembrie 1944, postul a emis sub numele Radio Bruxelles și a difuzat propagandă nazistă. După eliberare, pe 4 septembrie 1944, programul a reapărut ca INR Bruxelles I.",
+    "Numele a mai schimbat de mai multe ori: RTB Premier Programme (1960–1967), RTB 1 (1967–1977), RTBF 1 (1977–1986), Radio Une (1986–1994) și, din 1994, La Première. Sloganul a fost „Restons curieux” până în 2010, apoi „Soyez curieux” până în aprilie 2017, când a fost înlocuit cu „L'esprit clair”. La conducere, Corinne Boulangier a preluat în martie 2013 funcția de la Jean-Pierre Hautier.",
+    "Printre vocile asociate postului se numără Jérôme Colin, Véronique Thyberghien, Jacques Mercier, Stéphane Dupont și Marc Moulin; Claude Delacroix a prezentat emisiunea Formule J înainte de a conduce postul. În septembrie 2017 a apărut „Débat Première”, o dezbatere de vineri la prânz, cu Thomas Gadisseux la Bruxelles și Bertrand Henne la Namur. Din mai 2017, programul poate fi urmărit și în direct, cu imagine, pe canalul bruxellez BX1.",
+    "La Première emite pe FM în Bruxelles pe 92,5 MHz, în Brabantul valon pe 96,1 MHz și la Namur pe 102,7 MHz. Mai este disponibilă pe DAB+, prin patru multiplexuri, pe cablu și satelit, precum și pe internet, prin site-ul RTBF, aplicația Auvio și Radioplayer."
   ],
   "frequencies": [],
   "shows": [],
@@ -34,7 +38,8 @@
   "social": {},
   "sources": [
     "https://fr.wikipedia.org/wiki/La_Premi%C3%A8re_(radio_belge)",
-    "https://www.rtbf.be/lapremiere/"
+    "https://www.rtbf.be/lapremiere/",
+    "https://www.rtbf.be/grille-des-programmes/lapremiere"
   ],
   "checkedAt": "2026-12-18"
 }

@@ -18,24 +18,36 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "Proud to be different",
   "foundedYear": 1976,
-  "owner": "Mediaset",
+  "owner": "Radio Studio 105 S.p.A.",
   "network": "RadioMediaset",
   "history": [
-    "Radio 105 a început să emită în 1976, sub numele Radio Studio 105, și este azi unul dintre cele mai cunoscute posturi comerciale din Italia. Aparține grupului Mediaset, din care fac parte și Virgin Radio Italia și Radio Monte Carlo. Formatul este pop și urban contemporan, iar emisia este în limba italiană. Postul se aude pe unde FM în Italia și în Monaco, pe DAB și prin internet, așa că poate fi urmărit de oriunde, inclusiv de românii stabiliți în Italia."
+    "Radio 105 a început să emită pe 16 februarie 1976 la Milano, sub numele Radio Studio 105, într-un apartament cu o singură cameră din via Tito Vignoli, la inițiativa fraților Alberto și Edoardo Hazan. A pornit pe 105,560 MHz, de unde vine numele, apoi a trecut pe 99,750 MHz, frecvență folosită anterior de Superradio, iar ascultătorii au fost numiți „novantanoviani”. Printre primele voci s-au numărat Claudio Cecchetto, Loredana Rancati și Leopardo.",
+    "Numele s-a schimbat de mai multe ori: Radio Studio 105 (de la început), Rete 105 (până în 1988), 105 Network (1988–1995) și, din 1995, Radio 105. Primul studio a fost reconstituit și este expus din martie 2007 la Muzeul Național al Științei și Tehnologiei „Leonardo da Vinci” din Milano. Postul a lansat și canalul de televiziune Radio 105 TV, în 2011.",
+    "Radio 105 a făcut parte din grupul Finelco. În 2016 Mediaset a intrat în acționariat, cumpărând 19% din RB1 S.p.A., iar pe 1 iulie 2016 postul a trecut în ansamblul RadioMediaset, alături de Virgin Radio, Radio Monte Carlo, Radio Subasio, Radionorba și R101. Societatea care îl operează este Radio Studio 105 S.p.A., cu sediul la Milano, în Largo Donegani 1. Postul se aude pe FM în toată Italia, pe DAB, pe digitalul terestru și prin satelit.",
+    "Grila este dominată de emisiuni de divertisment. Lo Zoo di 105, cu Marco Mazzoli, e una dintre emisiunile de bază, iar dimineața e rezervată lui „Tutto Esaurito”, cu Marco Galli. Pe lângă ele, grila include emisiuni ca „Gli Squizzati di 105” cu Enrico Papi, „La Carovana di 105” cu Paolino și Martin, „Jake Hit Up!” cu Jake La Furia sau „105 Night Express”, cu Alessandro Sansone.",
+    "Audiența zilnică a crescut de la 1,235 milioane de ascultători în 1991 (Audiradio) la 4,607 milioane în 2010. Radio Monitor a măsurat 5,023 milioane în 2012, iar RadioTER 4,963 milioane în 2017. Cea mai recentă cifră listată în Wikipedia, pentru a doua jumătate a lui 2024, este de 4,431 milioane de ascultători pe zi, ceea ce plasează postul pe locul cinci între radiourile private naționale."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
     "phone": null,
     "email": null,
-    "address": null
+    "address": "Radio Studio 105 S.p.A., Largo Donegani 1, 20121 Milano"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/Radio105",
+    "instagram": "https://www.instagram.com/radio105/",
+    "youtube": "https://www.youtube.com/user/radio105network",
+    "tiktok": "https://www.tiktok.com/@radio105"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Radio_105_Network",
-    "https://105.net/"
+    "https://it.wikipedia.org/wiki/Radio_105_Network",
+    "https://it.wikipedia.org/wiki/Radio_105",
+    "https://105.net/",
+    "https://105.net/programmi",
+    "https://www.105.net/palinsesto/"
   ],
   "checkedAt": "2026-12-18"
 }

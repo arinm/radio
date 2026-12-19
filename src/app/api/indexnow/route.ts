@@ -5,6 +5,8 @@ import { SITE_URL } from '@/lib/constants';
 import { getAllStationSlugs, getGenresWithCounts } from '@/lib/stations';
 import { getCityPages } from '@/lib/city-pages';
 import { BLOG_POSTS } from '@/lib/blog';
+import { COUNTRIES } from '@/lib/countries';
+import { slugsForCountry } from '@/lib/station-details';
 
 export const dynamic = 'force-dynamic';
 
@@ -40,6 +42,11 @@ export async function POST(request: Request) {
     `${SITE_URL}/radio-orase`,
     `${SITE_URL}/blog`,
     `${SITE_URL}/instaleaza`,
+    `${SITE_URL}/mod-condus`,
+    `${SITE_URL}/radio-international`,
+    ...COUNTRIES.filter((c) => slugsForCountry(c.code).length > 0).map((c) =>
+      c.code === 'MD' ? `${SITE_URL}/radio-moldova` : `${SITE_URL}/radio-international/${c.slug}`,
+    ),
     ...stationSlugs.map((slug) => `${SITE_URL}/radio/${slug}-online`),
     ...genres.map((g) => `${SITE_URL}/radio-genuri/${g.slug}`),
     ...getCityPages().map((c) => `${SITE_URL}/radio-orase/${c.slug}`),

@@ -1,11 +1,11 @@
 {
   "slug": "radio-vocea-sperantei",
   "name": "Radio Vocea Speranței",
-  "description": "Radio religios adventist, parte din Speranța Media Group, cu emisie online și aplicații, operat de Asociația Centrul Media Adventist din Voluntari.",
+  "description": "Radioul Bisericii Adventiste din România, care emite din 1993 printr-o rețea de circa 50 de stații locale (în București pe 94.2 FM), prin satelit, în aplicații și online.",
   "city": "Voluntari",
   "region": "Ilfov",
   "country": "RO",
-  "type": "online",
+  "type": "national",
   "seed": {
     "streamUrl": "https://live.rvs.ro/play",
     "homepage": "https://rvs.ro/",
@@ -18,17 +18,300 @@
     "popularity": "low"
   },
   "slogan": null,
-  "foundedYear": null,
+  "foundedYear": 1993,
   "owner": "Asociația Centrul Media Adventist",
   "network": "Speranța Media Group",
   "history": [
-    "Radio Vocea Speranței (RVS) face parte din Speranța Media Group, alături de Speranța TV și Hope Discovery. Este operat de Asociația Centrul Media Adventist, ai cărei asociați sunt uniunile de conferințe adventiste din Banat, Moldova, Muntenia, Oltenia, Transilvania de Nord și de Sud, plus uniunea națională.",
-    "Sediul este în Voluntari, județul Ilfov. Programul se ascultă pe internet, în aplicații și pe TuneIn."
+    "Radio Vocea Speranței este radioul oficial al Bisericii Adventiste de Ziua a Șaptea din România și emite în țară din 1993. Face parte din rețeaua mondială Adventist World Radio, înființată în 1971, care transmite în peste 100 de limbi. Programele aduc mesajul Bibliei, cu teme sociale, medicale, educative, culturale și religioase.",
+    "Semnalul ajunge la ascultători printr-o rețea de aproximativ 50 de stații locale, dintre care 45 emit non-stop, precum și prin satelit (Thor), în aplicații pentru iOS și Android și pe internet, la rvs.ro. În București, frecvența este 94,2 MHz. Radioul este operat de Asociația Centrul Media Adventist și face parte din Speranța Media Group, alături de Speranța TV și Hope Discovery.",
+    "Grila include emisiuni precum „Prietenii Speranței” de dimineață, matinalul „Dimineți cu rost”, „Conexiuni” sau „În pas cu viața”, iar în zilele lucrătoare buletinele Radiojurnal din timpul zilei sunt preluate de la Radio România Actualități."
   ],
-  "frequencies": [],
-  "shows": [],
+  "frequencies": [
+    {
+      "city": "Abrud",
+      "county": "Alba",
+      "mhz": "88.3"
+    },
+    {
+      "city": "Adjud",
+      "county": "Vrancea",
+      "mhz": "91.5"
+    },
+    {
+      "city": "Aiud",
+      "county": "Alba",
+      "mhz": "103.2"
+    },
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "99.1"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "88.1"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "95.5"
+    },
+    {
+      "city": "Bocșa",
+      "county": "Caraș-Severin",
+      "mhz": "93.8"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "94.6"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "94.2"
+    },
+    {
+      "city": "Buzău",
+      "county": "Buzău",
+      "mhz": "89.7"
+    },
+    {
+      "city": "Călărași",
+      "county": "Călărași",
+      "mhz": "95.5"
+    },
+    {
+      "city": "Câmpulung",
+      "county": "Argeș",
+      "mhz": "100.6"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "100.7"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "88.3"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "103.5"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "104.4"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "87.6"
+    },
+    {
+      "city": "Dej",
+      "county": "Cluj",
+      "mhz": "97.9"
+    },
+    {
+      "city": "Deva",
+      "county": "Hunedoara",
+      "mhz": "96.3"
+    },
+    {
+      "city": "Drăgășani",
+      "county": "Vâlcea",
+      "mhz": "88.9"
+    },
+    {
+      "city": "Hațeg",
+      "county": "Hunedoara",
+      "mhz": "88.4"
+    },
+    {
+      "city": "Hârlău",
+      "county": "Iași",
+      "mhz": "94.0"
+    },
+    {
+      "city": "Hunedoara",
+      "county": "Hunedoara",
+      "mhz": "95.1"
+    },
+    {
+      "city": "Ineu",
+      "county": "Arad",
+      "mhz": "102.4"
+    },
+    {
+      "city": "Mediaș",
+      "county": "Sibiu",
+      "mhz": "95.9"
+    },
+    {
+      "city": "Năsăud",
+      "county": "Bistrița-Năsăud",
+      "mhz": "95.8"
+    },
+    {
+      "city": "Negrești-Oaș",
+      "county": "Satu Mare",
+      "mhz": "98.0"
+    },
+    {
+      "city": "Oltenița",
+      "county": "Călărași",
+      "mhz": "97.3"
+    },
+    {
+      "city": "Petroșani",
+      "county": "Hunedoara",
+      "mhz": "96.0"
+    },
+    {
+      "city": "Piatra Neamț",
+      "county": "Neamț",
+      "mhz": "107.2"
+    },
+    {
+      "city": "Pitești",
+      "county": "Argeș",
+      "mhz": "90.0"
+    },
+    {
+      "city": "Reghin",
+      "county": "Mureș",
+      "mhz": "87.8"
+    },
+    {
+      "city": "Roșiori de Vede",
+      "county": "Teleorman",
+      "mhz": "107.1"
+    },
+    {
+      "city": "Scornicești",
+      "county": "Olt",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "96.7"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "102.7"
+    },
+    {
+      "city": "Târgu Jiu",
+      "county": "Gorj",
+      "mhz": "102.7"
+    },
+    {
+      "city": "Târgu Mureș",
+      "county": "Mureș",
+      "mhz": "105.6"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
+      "mhz": "92.2"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "104.3"
+    },
+    {
+      "city": "Turnu Măgurele",
+      "county": "Teleorman",
+      "mhz": "100.6"
+    },
+    {
+      "city": "Zimnicea",
+      "county": "Teleorman",
+      "mhz": "104.5"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Armonii și cuvinte",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "03:00–05:30"
+    },
+    {
+      "name": "Biblia lectură zilnică",
+      "hosts": [
+        "Ioan Paicu"
+      ],
+      "days": "zilnic",
+      "time": "05:30–06:00"
+    },
+    {
+      "name": "Predică",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "06:00–06:30"
+    },
+    {
+      "name": "Prietenii Speranței",
+      "hosts": [
+        "Florentina Adamescu"
+      ],
+      "days": "luni–vineri",
+      "time": "06:30–08:00"
+    },
+    {
+      "name": "Zorii speranței",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "06:30–08:00"
+    },
+    {
+      "name": "Dimineți cu rost",
+      "hosts": [
+        "Edisa Bucur",
+        "Ninel Rusin"
+      ],
+      "days": "luni–vineri",
+      "time": "08:00–10:00"
+    },
+    {
+      "name": "Conexiuni",
+      "hosts": [
+        "Daiana Miclea"
+      ],
+      "days": "luni–vineri",
+      "time": "10:30–11:00"
+    },
+    {
+      "name": "În pas cu viața",
+      "hosts": [
+        "Andreea",
+        "Fabian",
+        "Sorin",
+        "Mircea"
+      ],
+      "days": "luni–joi",
+      "time": "19:00–20:30"
+    },
+    {
+      "name": "Lumea religioasă azi",
+      "hosts": [
+        "Ciprian Piciorang"
+      ],
+      "days": "marți–joi",
+      "time": "22:30–23:30"
+    }
+  ],
   "contact": {
-    "phone": null,
+    "phone": "021 269 03 41",
     "email": "rvs@rvs.ro",
     "address": "Str. Erou Iancu Nicolae nr. 38-38 A, Voluntari, Ilfov"
   },
@@ -36,7 +319,10 @@
     "facebook": "https://www.facebook.com/voceasperantei"
   },
   "sources": [
-    "https://rvs.ro/"
+    "https://rvs.ro/",
+    "https://rvs.ro/despre-noi",
+    "https://rvs.ro/program",
+    "https://rvs.ro/contact"
   ],
   "checkedAt": "2026-12-18"
 }

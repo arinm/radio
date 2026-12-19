@@ -18,24 +18,35 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "You're at home, baby!",
   "foundedYear": 1995,
   "owner": "ORF (Österreichischer Rundfunk)",
   "network": null,
   "history": [
-    "FM4 este un post al radioului public austriac ORF, dedicat culturii tinerilor, care emite în germană și engleză. Are o pondere mare a cuvântului vorbit, colaborează strâns cu scena muzicală austriacă și alege o muzică variată, dincolo de topurile comerciale. Publicul-țintă are între 14 și 29 de ani. Postul a fost creat în contextul apariției radiourilor private în Austria. A emis prima dată la 16 ianuarie 1995, la ora 19:00, iar prima piesă difuzată a fost „Sabotage” de la Beastie Boys. La început a emis doar seara și noaptea, pe frecvența împărțită cu Blue Danube Radio, iar din 1 februarie 2000 emite non-stop."
+    "FM4 este postul tineresc al radioului public austriac ORF, cu sediul la Viena. Numele continuă seria Ö1, Ö2, Ö3, iar „FM” vine de la modulația de frecvență. A apărut în 1995, când Austria a deschis piața radiodifuziunii private, iar ORF a căutat un program nou pentru ascultătorii tineri, după pierderile suferite de Ö3. Prima emisie a fost pe 16 ianuarie 1995, la ora 19:00, prezentată de Angelika Lang, iar prima piesă a fost „Sabotage” de la Beastie Boys.",
+    "FM4 a preluat frecvența lui Blue Danube Radio, un post în limba engleză lansat în 1979 pentru public internațional. Cele două au împărțit frecvența până în 2000: la început FM4 emitea doar între 19:00 și 01:00, din 1997 până la 06:00, iar din 1 februarie 2000 emite non-stop. Din acel moment limba programului este împărțită aproximativ egal între germană și engleză. Știrile în franceză au fost scoase din grilă la sfârșitul lui 2018.",
+    "Primii ani au fost fără reclame; publicitatea a apărut în program în ianuarie 2002. Pe 26 octombrie 2001 a fost lansat Soundpark, o platformă online unde muzicieni la început de drum își pot încărca piesele. Postul este partener al unor festivaluri precum Frequency, Nova Rock și Popfest, organizează concursul Protestsongcontest și, din 2001, are propriul premiu la gala Amadeus Austrian Music Awards. Un festival aniversar are loc în fiecare ianuarie la Viena, la Ottakringer Brauerei, din 2014.",
+    "Printre emisiunile cunoscute s-au numărat cabaretul științific Science Busters, cu Martin Puntigam, și satira Ombudsmann, cu Hosea Ratschiller, difuzată din 2006. Clasamentul FM4 Charts rulează din 2000. Programul a fost conturat mult timp de Martin Blumenau, la FM4 de la început până la moartea sa în 2021, iar Monika Eigensperger a condus postul între 1999 și 2021. În noiembrie 2019 redacția s-a mutat de la Funkhaus Wien la ORF-Zentrum de pe Küniglberg.",
+    "Publicul-țintă are între 14 și 29 de ani, iar FM4 este postul cu cea mai mică acoperire dintre radiourile ORF. Conform Radiotest 2024/4, postul ajungea la 3,9% din populație, respectiv 5,6% dintre cei cu vârste între 14 și 49 de ani, cu o cotă de piață de 2%, respectiv 3%. Se aude pe FM, prin cablu, satelit și internet, iar în Tirolul de Sud și pe DAB+."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
+    "phone": "+43 1 50101 16441",
+    "email": "fm4@orf.at",
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/radioFM4/",
+    "instagram": "https://www.instagram.com/radiofm4/",
+    "youtube": "https://www.youtube.com/radioFM4",
+    "tiktok": "https://www.tiktok.com/@radiofm4"
+  },
   "sources": [
     "https://de.wikipedia.org/wiki/FM4",
-    "https://fm4.orf.at/"
+    "https://fm4.orf.at/",
+    "https://fm4.orf.at/kontakt",
+    "https://fm4.orf.at/programm/"
   ],
   "checkedAt": "2026-12-18"
 }

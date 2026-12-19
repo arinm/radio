@@ -20,16 +20,16 @@
   "owner": null,
   "network": "FmRadioManele.ro",
   "history": [
-    "Radio Petrecere este un canal online prezentat pe site-ul FmRadioManele.ro, alături de Radio Manele. Postul difuzează manele, muzică de petrecere și populară, plus hituri noi și clasice, la 128 kbps. Site-ul spune că a fost creat din pasiune pentru românii de toate vârstele de pretutindeni și că nu percepe taxe pentru dedicații.",
-    "Pe pagină sunt menționați printre artiștii care au adus popularitate Nicolae Guță, Denisa, Florin Salam și Adrian Minune. Site-ul afișează anii 2008–2025 în subsol, dar nu precizează data exactă a lansării."
+    "Radio Petrecere este un canal online prezentat pe site-ul FmRadioManele.ro, alături de Radio Manele. Postul difuzează manele, muzică de petrecere și populară, plus hituri noi și clasice, la 128 kbps. A fost creat din pasiune pentru românii de toate vârstele de pretutindeni și nu percepe taxe pentru dedicații.",
+    "Printre artiștii care i-au adus popularitate sunt amintiți Nicolae Guță, Denisa, Florin Salam și Adrian Minune. Ascultătorii pot trimite dedicații live, pot intra în chatul online, pot instala aplicația pentru Android sau iOS și pot susține postul prin donații. Pe Facebook, rețeaua este prezentă sub numele FM Radio Manele."
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": { "phone": null, "email": "contact@fmradiomanele.ro", "address": null },
   "social": {
     "facebook": "https://www.facebook.com/FmRadioManele/",
     "tiktok": "https://www.tiktok.com/@fmradiomanele"
   },
-  "sources": ["https://fmradiomanele.ro/"],
+  "sources": ["https://fmradiomanele.ro/", "https://fmradiomanele.ro/contact-fmradiomanele/"],
   "checkedAt": "2026-12-18"
 }

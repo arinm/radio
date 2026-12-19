@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
     "homepage": "https://www.regenbogen.de/",
-    "genres": ["craciun", "pop"],
+    "genres": [
+      "craciun",
+      "pop"
+    ],
     "language": "de",
     "logoUrl": "/logos/radio-regenbogen-christmas-hits.png",
     "frequency": null,
@@ -20,8 +23,9 @@
   "owner": "Radio Regenbogen GmbH & Co. KG",
   "network": "Audiotainment Südwest",
   "history": [
-    "Radio Regenbogen Christmas Hits este canalul web de sărbători al postului Radio Regenbogen din Mannheim, care a început să emită la 25 martie 1988 și rulează pe FM în regiunea Baden-Württemberg. Din 2021, postul-mamă este operat împreună cu RPR1, RockFM și bigFM prin Audiotainment Südwest.",
-    "Potrivit unui director de radiouri online, canalul de Crăciun există doar pe internet și difuzează hituri laice de iarnă, care evocă romantismul sezonului și nostalgia, fără accent religios. Site-ul postului nu oferă un program al canalului, așa că perioada exactă de emisie nu a putut fi confirmată."
+    "Radio Regenbogen Christmas Hits este canalul web de sărbători al postului Radio Regenbogen din Mannheim. Postul-mamă a început să emită la 25 martie 1988, la ora 6:00, pe 102,8 MHz de la emițătorul din Heidelberg, cu 10 kW, pentru zona Rin–Neckar; lansarea fusese planificată pentru 1 martie, dar a fost amânată printr-o hotărâre judecătorească. Astăzi postul este operat de Radio Regenbogen GmbH & Co. KG și, din 1 ianuarie 2021, împreună cu RPR1, RockFM și bigFM prin Audiotainment Südwest.",
+    "Postul-mamă a avut, în studiul MA 2026 Audio II, circa 1,031 milioane de ascultători pe zi și 161.000 într-o oră medie de emisie. Pe lângă emisia FM, Radio Regenbogen oferă mai multe canale online tematice, de exemplu 80er și 90er, accesibile prin web radio și aplicații.",
+    "Canalul de Crăciun există doar pe internet și difuzează hituri laice de iarnă, cu accent pe nostalgie și atmosfera sezonului, fără caracter religios."
   ],
   "frequencies": [],
   "shows": [],
@@ -31,6 +35,9 @@
     "address": "Dudenstr. 12-26, 68167 Mannheim"
   },
   "social": {},
-  "sources": ["https://de.wikipedia.org/wiki/Radio_Regenbogen", "https://streema.com/radios/Radio_Regenbogen_Christmas"],
+  "sources": [
+    "https://de.wikipedia.org/wiki/Radio_Regenbogen",
+    "https://streema.com/radios/Radio_Regenbogen_Christmas"
+  ],
   "checkedAt": "2026-12-18"
 }

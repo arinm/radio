@@ -6,11 +6,84 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Oldies România este un post non-profit care emite exclusiv pe internet, non-stop, și a început transmisia la 7 august 2008, cu o echipă de patru tineri. Programul este dedicat muzicii dance din anii '80 și '90, fără intervenții vorbite lungi, și se adresează unui public activ, de peste 23 de ani.",
-    "Pe lângă muzică, site-ul publică știri românești și externe, noutăți din muzică și monden. Fondatorii spun că au pornit de la ideea că multe posturi FM au lăsat deoparte dance-ul acelor decenii și că vor să readucă în față artiștii care l-au format."
+    "Radio Oldies România este un post non-profit care emite exclusiv pe internet, non-stop, și a început transmisia la 7 august 2008, cu o echipă de patru tineri pasionați. Programul este dedicat muzicii dance din anii 1980–1999, fără intervenții vorbite lungi, și se adresează ascultătorilor de peste 23 de ani.",
+    "Pe lângă muzică, site-ul publică știri despre actori, cântăreți și evenimente locale. Fondatorii spun că vor să readucă în față artiștii cunoscuți și mai puțin cunoscuți ai epocii și amintirea discotecilor din anii ’80 și ’90. Grila de programe, orientativă, împarte ziua în blocuri de câteva ore, cu titluri precum Golden Hits, Disco Fever sau Oldies All Night, iar transmisiile live sunt anunțate separat."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Morning Oldies",
+      "hosts": [],
+      "days": "luni",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Hit Express",
+      "hosts": [],
+      "days": "marți și joi",
+      "time": "14:00–18:00"
+    },
+    {
+      "name": "Golden Hits",
+      "hosts": [],
+      "days": "miercuri și vineri",
+      "time": "10:00–14:00"
+    },
+    {
+      "name": "Retro Dance Club",
+      "hosts": [],
+      "days": "miercuri",
+      "time": "18:00–22:00"
+    },
+    {
+      "name": "Disco Fever",
+      "hosts": [],
+      "days": "joi",
+      "time": "18:00–22:00"
+    },
+    {
+      "name": "Friday Night Fever",
+      "hosts": [],
+      "days": "vineri",
+      "time": "18:00–22:00"
+    },
+    {
+      "name": "Weekend Coffee",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Retro Music Box",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "10:00–14:00"
+    },
+    {
+      "name": "Disco Legends",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "18:00–22:00"
+    },
+    {
+      "name": "Easy Sunday",
+      "hosts": [],
+      "days": "duminică",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Golden Sunday",
+      "hosts": [],
+      "days": "duminică",
+      "time": "10:00–14:00"
+    },
+    {
+      "name": "Oldies All Night",
+      "hosts": [],
+      "days": "luni, miercuri și duminică",
+      "time": "22:00–07:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": "office@radiooldies.ro",
@@ -21,7 +94,8 @@
   },
   "sources": [
     "https://www.radiooldies.ro/despre",
-    "https://www.radiooldies.ro/contact"
+    "https://www.radiooldies.ro/contact",
+    "https://www.radiooldies.ro/grila-programe"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Radio Oldies România live, gratuit: „Muzica anilor tăi”, post non-profit doar online din 7 august 2008, cu dance-ul anilor ’80 și ’90, fără intervenții vorbite lungi, pentru ascultători activi.",

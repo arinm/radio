@@ -19,19 +19,24 @@
   },
   "slogan": null,
   "foundedYear": 2022,
-  "owner": null,
+  "owner": "LBK Base Kft.",
   "network": null,
   "history": [
-    "96,4 Base FM se aude în Budapesta și în unele zone din județul Pest. Se prezintă ca primul și singurul post din Ungaria care difuzează exclusiv rap, hip-hop și R'n'B, cu reprezentanți maghiari și internaționali ai scenei clasice și ai noului val; uneori intră în emisie și piese mai explicite. Postul a pornit la 25 ianuarie 2022 pe frecvența de 96,4 MHz, folosită anterior de Roxy Rádió și de Rádió 1."
+    "96,4 Base FM se aude în Budapesta și în unele zone din județul Pest. Se prezintă ca primul și singurul post din Ungaria care difuzează exclusiv rap, hip-hop și R'n'B, cu reprezentanți maghiari și internaționali ai scenei clasice și ai noului val; uneori intră în emisie și piese mai explicite. Postul a pornit la 25 ianuarie 2022, la ora 14:00, pe frecvența de 96,4 MHz, folosită anterior de Roxy Rádió și de Rádió 1. Societatea a câștigat frecvența la 8 octombrie 2021, într-o ședință a Consiliului Media (Médiatanács), în care a fost singurul candidat.",
+    "Postul este operat de LBK Base Kft., cu sediul în Budapesta, pe strada Hegyalja út, iar programul este produs de RadioFactory Kft., firmă care lucrează și pentru 103,9 Rock FM, Rádió 1, Retro Rádió și Best FM. Buletinele de știri sunt cele ale postului-soră 103,9 Rock FM. Semnalul terestru este asigurat de Antenna Hungária, în Budapesta și într-o rază de 20–50 km în jurul orașului, iar postul se aude și online. Printre prezentatori se numără Revolution, Bréda Bia, Faragó Janka, Árpi (RP), Széles Iza, DJ Venom și DJ Nash; fostii DJ ai emisiunii World is Mine Radio Show de la Rádió 1 se aud și ei la Base FM."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "+36 20 964 9999",
+    "email": "info@basefm.hu",
+    "address": "RadioFactory Kft., Hegyalja út 7–13, 1016 Budapesta"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/basefmhungary",
+    "instagram": "https://www.instagram.com/basefmhungary",
+    "youtube": "https://www.youtube.com/@basefmhungary"
+  },
   "sources": [
     "https://hu.wikipedia.org/wiki/Base_FM",
     "https://basefm.hu/"

@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://live.kissfm.md/kissfm.chisinau",
     "homepage": "https://www.kissfm.md/",
-    "genres": ["pop", "dance"],
+    "genres": [
+      "pop",
+      "dance"
+    ],
     "language": "ro",
     "logoUrl": "/logos/kiss-fm-moldova.png",
     "frequency": "100.9 FM",
@@ -17,24 +20,70 @@
   },
   "slogan": "#1 HIT Radio",
   "foundedYear": 1998,
-  "owner": null,
-  "network": null,
+  "owner": "A.G. Broadcasting S.R.L.",
+  "network": "Rețeaua Kiss FM",
   "history": [
-    "Kiss FM Chișinău a început să emită în 1998 și poartă numele postului Kiss FM din București, de care îl leagă o parte din programe. Emite pe 100.9 MHz în capitala Republicii Moldova și are un format de muzică hit, cu piese pop, dance și electronice din topurile internaționale.",
-    "Grila combină emisiuni locale cu cele preluate din repertoriul Kiss FM: DesKiss Dimineața (07:00–10:00), Daily Kiss, Kiss @ Work și Drive Time în timpul zilei, iar sâmbăta și duminica rulează topurile Kiss Top 40 și Top 40 Kiss'N'Dance. Postul poate fi ascultat și online, pe site-ul propriu."
+    "Kiss FM Chișinău a început să emită în 1998 și poartă numele postului Kiss FM din București, de care îl leagă o parte din programe. Emite pe 100,9 MHz în capitala Republicii Moldova și are un format de muzică hit, cu piese pop, dance și electronice din topurile internaționale, sub sloganul „#1 Hit Radio”.",
+    "Postul este operat de A.G. Broadcasting S.R.L., societate înregistrată la 28 iulie 1997, cu sediul în Chișinău, pe strada Ismail, iar director este Andrei Marcu. Pe site, Chișinăul apare în rețeaua Kiss FM alături de orașe din România precum București, Cluj-Napoca, Iași sau Timișoara.",
+    "Grila combină emisiuni locale cu cele preluate din repertoriul Kiss FM: DesKiss Dimineața (07:00–10:00), Daily Kiss, Kiss @ Work și Drive Time în timpul zilei, iar în weekend rulează topurile Kiss Top 40, sâmbăta, și Top 40 Kiss'N'Dance, duminica. Postul poate fi ascultat și online, pe site-ul propriu."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "DesKiss Dimineața", "hosts": ["Oprișan", "Dinu", "Băcanu"], "days": "luni–vineri", "time": "07:00–10:00" },
-    { "name": "Daily Kiss", "hosts": ["Gabriela Știrbu"], "days": "luni–vineri", "time": "10:00–13:00" },
-    { "name": "Kiss @ Work", "hosts": ["Lucian Dumitrescu"], "days": "luni–vineri", "time": "13:00–16:00" },
-    { "name": "Drive Time", "hosts": ["Diana Deresh"], "days": "luni–vineri", "time": "16:00–19:00" },
-    { "name": "Kiss Top 40", "hosts": ["Andreea Berghea"], "days": "sâmbătă", "time": "13:00–16:00" }
+    {
+      "name": "DesKiss Dimineața",
+      "hosts": [
+        "Oprișan",
+        "Dinu",
+        "Băcanu"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Daily Kiss",
+      "hosts": [
+        "Gabriela Știrbu"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Kiss @ Work",
+      "hosts": [
+        "Lucian Dumitrescu"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Drive Time",
+      "hosts": [
+        "Diana Deresh"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Kiss Top 40",
+      "hosts": [
+        "Andreea Berghea"
+      ],
+      "days": "sâmbătă",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Top 40 Kiss'N'Dance",
+      "hosts": [
+        "Cristi Nitzu"
+      ],
+      "days": "duminică",
+      "time": "13:00–16:00"
+    }
   ],
   "contact": {
     "phone": "079259995",
     "email": "info@kissfm.md",
-    "address": null
+    "address": "str. Ismail 33, of. 601-603, Chișinău, MD-2001"
   },
   "social": {
     "facebook": "https://www.facebook.com/kissfmchisinau",
@@ -42,6 +91,12 @@
     "youtube": "https://www.youtube.com/channel/UCuZ3aE_wt_2fXjMDKFHWPTQ",
     "tiktok": "https://www.tiktok.com/@kissfmchisinau"
   },
-  "sources": ["https://www.kissfm.md/", "https://en.wikipedia.org/wiki/Kiss_FM_(Romania)"],
+  "sources": [
+    "https://www.kissfm.md/",
+    "https://en.wikipedia.org/wiki/Kiss_FM_(Romania)",
+    "https://www.kissfm.md/pagini/4/Date-furnizor-de-servicii-de-programe",
+    "https://www.kissfm.md/retea",
+    "https://www.kissfm.md/grila"
+  ],
   "checkedAt": "2026-12-18"
 }

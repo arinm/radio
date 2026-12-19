@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://stream4.srr.ro:8443/bucuresti-fm",
     "homepage": "https://www.bucurestifm.ro",
-    "genres": ["pop", "stiri"],
+    "genres": [
+      "pop",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-bucuresti-fm.png",
     "frequency": "98.3 FM",
@@ -20,24 +23,101 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "București FM a început emisia la 17 aprilie 1990 sub numele Antena Bucureștilor, în cadrul radioului public. La început a folosit frecvența de 70,4 MHz; ulterior a trecut pe 98,3 MHz, unde se aude și astăzi în capitală.",
-    "Postul face parte din Societatea Română de Radiodifuziune și are un format de tip Contemporary Hit Radio: muzică actuală din ultimul deceniu, alături de emisiuni de actualitate locală și de interviuri, precum „Bună dimineața, București!”, „În Comunitate” sau „Fabricat în București”."
+    "Postul a început emisia la 17 aprilie 1990, sub numele Antena Bucureștilor, din stația Herăstrău, pe 70,4 MHz, în banda OIRT folosită în țările din blocul comunist. Inițiativa le-a aparținut lui Eugen Preda, considerat refondatorul radioului public, și lui Răzvan Theodorescu, pe atunci președintele TVR. Primul mesaj în aer, „Ascultați Antena Bucureștilor!”, a fost difuzat la ora 13:00 din studioul 26 al Radiodifuziunii Române.",
+    "La început, postul emitea în mai multe limbi străine și vorbea doar despre viața de zi cu zi din București. Până în martie 1994 a avut doar cinci ore de emisie pe zi, de luni până sâmbătă. Din 21 aprilie 1994 a trecut la emisie zilnică, între 6:55 și 20:00, pe 70,4 MHz și pe 98,3 MHz, frecvența de azi. După ora 20:00 se auzea Radio România Actualități, iar programele în maghiară și germană au rămas pe 70,4 MHz. Un sondaj IRSOP din iunie 1992 dădea postului 12% audiență în București, locul nouă între posturile din țară.",
+    "Numele s-a schimbat de mai multe ori: la 2 decembrie 2002 postul a devenit Radio București, în 2007 a fost scurtat la București FM (BFM), iar în 2010 identitatea sa vizuală a fost aliniată la cea a celorlalte posturi Radio România, care primiseră propriul rebranding în 2008. Postul face parte din Radio România Regional, iar semnalul acoperă Bucureștiul, Ilfovul și Giurgiu, plus zone din județele învecinate.",
+    "Astăzi formatul este Contemporary Hit Radio: hituri actuale și recurente din ultimii zece ani, alături de emisiuni locale. Pe site sunt listate, între altele, „Bună dimineața, București!”, „În Comunitate”, „Generația Z”, „Fabricat în București”, „Întâlniri Capitale” și „Cum Să…?”. În vara lui 2025, postul a găzduit „Caravana Teatrului Radiofonic”, un maraton nocturn de teatru radiofonic difuzat în mai multe orașe."
   ],
   "frequencies": [
-    { "city": "București", "county": "București", "mhz": "98.3" }
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "98.3"
+    }
   ],
   "shows": [
-    { "name": "Bună dimineața, București!", "hosts": [], "days": null, "time": null },
-    { "name": "În Comunitate", "hosts": [], "days": null, "time": null },
-    { "name": "Fabricat în București", "hosts": [], "days": null, "time": null }
+    {
+      "name": "Bună dimineața, București!",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "În Comunitate",
+      "hosts": [
+        "Ioana Brușten"
+      ],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Generația Z",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Fabricat în București",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Întâlniri Capitale",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Spectacol@bucuresti.ro",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "De 10x România",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "EU aleg ROmânia",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Cum Să…?",
+      "hosts": [
+        "Flavia Voinea"
+      ],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Stai Sigur Pe Net",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": "Str. General Berthelot nr. 60-64, 010165 București" },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Str. General Berthelot nr. 60-64, 010165 București"
+  },
   "social": {
     "facebook": "https://www.facebook.com/bucurestifm",
     "instagram": "https://www.instagram.com/bucurestifm",
     "youtube": "https://www.youtube.com/user/BucurestiFmRadio",
     "tiktok": "https://www.tiktok.com/@bucuresti.fm"
   },
-  "sources": ["https://ro.wikipedia.org/wiki/Radio_București_FM", "https://www.bucurestifm.ro"],
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_București_FM",
+    "https://www.bucurestifm.ro",
+    "https://www.bucurestifm.ro/program/",
+    "https://www.puterea.ro/?p=50544",
+    "https://bucurestifm.substack.com/p/capitala-in-inbox-ul-tau-5"
+  ],
   "checkedAt": "2026-12-18"
 }

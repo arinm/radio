@@ -6,9 +6,11 @@
   "owner": "Antenna Entertainment",
   "network": "ANT1 Group",
   "history": [
-    "Postul a început să emită la 25 februarie 1990 sub numele Radio Contact, într-o colaborare cu o firmă belgiană din domeniul radioului. În noiembrie 1993, omul de afaceri Călin Popescu-Tăriceanu a devenit acționar majoritar, după ce a preluat acțiunile deținute de partenerul belgian. Rețeaua s-a extins ulterior prin stații locale în numeroase orașe din țară.",
-    "La 5 noiembrie 2003, Radio Contact și-a schimbat numele în Kiss FM, după ce rețeaua belgiană Radio Contact a renunțat la stațiile din România. În 2005 postul a ajuns în portofoliul grupului SBS Broadcasting, iar la 23 decembrie 2013 ANT1 Group a cumpărat rețeaua de radiouri deținută până atunci de ProSiebenSat.1 în România, din care Kiss FM face parte alături de Magic FM și Rock FM.",
-    "Formatul muzical este Contemporary Hit Radio, adică hiturile momentului. De-a lungul timpului sloganul a trecut de la „Hit Music Station” la „Asculți doar hituri”, apoi la „Feel your Music”, iar din 2017 este „#1 Hit Radio”. Dimineața este prezentată de Cătălin Oprișan, Corina Băcanu și Ciprian Dinu, iar postul difuzează săptămânal topul Kiss TOP 40. Din 2021 Kiss FM a adăugat și canale online tematice, cum sunt Kiss FM Latino și Kiss FM Energy."
+    "Postul a început să emită la 25 februarie 1990 sub numele Radio Contact, într-o colaborare cu o firmă belgiană din domeniul radioului. La 3 noiembrie 1993, omul de afaceri Călin Popescu-Tăriceanu a devenit acționar majoritar, după ce a preluat acțiunile partenerului belgian. Rețeaua s-a extins apoi prin stații locale în numeroase orașe, iar în 1998 a apărut și o stație la Chișinău, tot sub numele Radio Contact.",
+    "La 5 noiembrie 2003, Radio Contact a devenit Kiss FM, după ce rețeaua belgiană Radio Contact a renunțat la stațiile din România; formatul a rămas Contemporary Hit Radio, adică hiturile momentului. În 2005 Cristian Burci a vândut postul trustului SBS Broadcasting, iar la 23 decembrie 2013 ANT1 Group a cumpărat rețeaua de radiouri a ProSiebenSat.1 din România, din care fac parte Kiss FM, Magic FM și Rock FM. Operatorul actual este Antenna Entertainment.",
+    "Sloganul a trecut prin mai multe etape: „Hit Music Station” (2003–2009), „Cea mai bună muzică se ascultă la Kiss” (2009–2011), „Asculți doar hituri” (din noiembrie 2011), „Feel your Music” (2014–2017) și, din 2017, „#1 Hit Radio”. Postul se descrie drept cel mai ascultat radio din țară, iar rețeaua are peste 50 de stații locale, cu emisie de la București, plus stația din Chișinău, pe 100,9 MHz, cu ferestre locale de program.",
+    "Dimineața, grila este deschisă de „Fresh”, cu Andreea Berghea, urmată de „DesKiss Dimineața”, cu Cătălin Oprișan, Corina Băcanu și Ciprian Dinu. Pe parcursul zilei urmează Nicoleta de la Radio, Marian Soci și Ana Moga, iar seara „Kiss Kiss in the Mix” și „Hit Hit in the Mix”. Sâmbăta rulează „Kiss TOP 40”, prezentat de Andreea Berghea din 2014, iar duminica Cristi Nitzu difuzează Airplay100, clasamentul pentru care Kiss FM furnizează datele de radio, calculat de Media Forest.",
+    "În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Kiss FM a avut în București în jur de 160.100 de ascultători pe zi, pe locul cinci, după Radio ZU, Radio România Actualități, Magic FM și Europa FM. În 2021 grupul a lansat canale online tematice, între care Kiss FM Latino și Kiss FM Energy, iar în 2025, la concursul CNA, Kiss FM a câștigat licențe la Hunedoara (92,1 MHz) și Pașcani (102,7 MHz)."
   ],
   "frequencies": [
     {
@@ -349,6 +351,56 @@
       ],
       "days": "luni–vineri",
       "time": "16:00–19:00"
+    },
+    {
+      "name": "Kiss Kiss in the Mix",
+      "hosts": [
+        "DJ Yaang",
+        "OLiX"
+      ],
+      "days": "luni–joi",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Hit Hit in the Mix",
+      "hosts": [
+        "Marian Boba",
+        "DJ Jonnessey"
+      ],
+      "days": "vineri–sâmbătă",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Kiss TOP 40",
+      "hosts": [
+        "Andreea Berghea"
+      ],
+      "days": "sâmbătă",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Airplay100",
+      "hosts": [
+        "Cristi Nitzu"
+      ],
+      "days": "duminică",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "TOP 40 Kiss'N'Dance",
+      "hosts": [
+        "Cristi Nitzu"
+      ],
+      "days": "duminică",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Boba @ Kiss FM",
+      "hosts": [
+        "Marian Boba"
+      ],
+      "days": "duminică",
+      "time": "19:00–22:00"
     }
   ],
   "contact": {
@@ -366,7 +418,9 @@
     "https://ro.wikipedia.org/wiki/Kiss_FM",
     "https://www.kissfm.ro",
     "https://www.kissfm.ro/contact",
-    "https://www.kissfm.ro/grila"
+    "https://www.kissfm.ro/grila",
+    "https://www.kissfm.ro/retea",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Kiss FM live, gratuit: „#1 Hit Radio” din 1990, cu hiturile momentului, DesKiss Dimineața și topul Kiss TOP 40. În București îl găsești pe 96.1 FM, iar oriunde, online."

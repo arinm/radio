@@ -1,7 +1,7 @@
 {
   "slug": "oldie-antenne",
-  "name": "Oldie Antenne",
-  "description": "Post național german de oldies și evergreenuri din anii ’50–’90, difuzat pe DAB+ și online de Antenne Bayern, cu muzică, informații și divertisment.",
+  "name": "80er 90er Oldie Antenne",
+  "description": "Postul național german de oldies al Antenne Bayern, numit până în mai 2026 Oldie Antenne: hiturile anilor ’80 și ’90 și cele mai bune oldies, cu știri la fiecare oră, pe DAB+ și online.",
   "city": "Ismaning",
   "region": "Bavaria",
   "country": "DE",
@@ -23,8 +23,9 @@
   "owner": "Antenne Bayern GmbH & Co. KG",
   "network": "Antenne Bayern",
   "history": [
-    "Oldie Antenne emite cu program complet din 1 februarie 2022. Are la bază webradioul „Antenne Bayern – Oldies but Goldies”, care înregistra peste 1,2 milioane de ascultări pe lună în 2021. Postul este operat de Antenne Bayern, cu sediul în Ismaning.",
-    "Formatul este oldie-based adult contemporary, cu piese evergreen de la sfârșitul anilor 1950 până la sfârșitul anilor 1990, plus informații și servicii. După succesul webradioului, postul a primit licență națională; din 31 iulie 2023 este difuzat și pe al doilea multiplex național DAB+ al Antenne Deutschland."
+    "Oldie Antenne a pornit cu program complet pe 1 februarie 2022, la Ismaning, lângă München, ca o extensie a webradioului „Antenne Bayern – Oldies but Goldies”. Acel canal online, cu emisiune moderată, înregistrase în 2021 peste 1,2 milioane de ascultări pe lună, iar succesul i-a convins pe cei de la Antenne Bayern să-l continuie ca post de sine stătător. Licența de difuzare la nivel național a fost obținută în toamna lui 2021, iar vechiul nume a rămas ca slogan: „Oldies but Goldies”.",
+    "Formatul este oldie-based adult contemporary: piese evergreen de la sfârșitul anilor 1950 până la sfârșitul anilor 1990, cu știri și prognoza vremii la fiecare oră fixă, plus informații de serviciu și divertisment. Postul aparține societății Antenne Bayern GmbH & Co. KG, condusă de Valerie Weber și Guy Fränkel, și se finanțează din publicitate radio.",
+    "Distribuția a crescut prin DAB+, cu lansări regionale în Bremen, Hamburg, nordul Hessei, Saxonia Inferioară, Renania de Nord-Westfalia, Saarland, Saxonia și Schleswig-Holstein. Din 31 iulie 2023 programul este preluat și de al doilea multiplex național DAB+, operat de Antenne Deutschland. Din mai 2026 postul apare sub numele „80er 90er Oldie Antenne”, iar pe site se prezintă cu formula „Die Hits der 80er, 90er und die besten Oldies aller Zeiten”."
   ],
   "frequencies": [],
   "shows": [],
@@ -33,9 +34,16 @@
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/oldieantenne",
+    "instagram": "https://www.instagram.com/oldieantenne",
+    "youtube": "https://www.youtube.com/channel/UCvuw287HaXNfgjEuTNaz7bw",
+    "tiktok": "https://www.tiktok.com/@oldie.antenne"
+  },
   "sources": [
-    "https://de.wikipedia.org/wiki/Oldie_Antenne"
+    "https://de.wikipedia.org/wiki/Oldie_Antenne",
+    "https://www.oldie-antenne.de/",
+    "https://www.oldie-antenne.de/programm"
   ],
   "checkedAt": "2026-12-18"
 }

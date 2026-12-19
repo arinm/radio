@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://stream4.srr.ro:8443/radio-sighet",
     "homepage": null,
-    "genres": ["stiri", "pop"],
+    "genres": [
+      "stiri",
+      "pop"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-sighet.png",
     "frequency": null,
@@ -20,13 +23,21 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio Sighet a început emisia la 2 noiembrie 2004, ca post public al Societății Române de Radiodifuziune în Sighetu Marmației. Primele cuvinte în direct au fost „Aici Radio Sighet - România!”.",
-    "Societatea de radio a asigurat echipamentele, personalul și antena, iar administrația locală a pus la dispoziție spațiul. Scopul declarat a fost păstrarea limbii și culturii românilor din Maramureșul istoric. O relatare separată menționează și o emisiune zilnică de 20 de minute în maghiară."
+    "Sighetu Marmației își dorea de mult un post local de radio: orașul avusese vreme de peste 25 de ani un centru de radioficare și colaborase cu postul național. Ideea a fost stabilită la o masă rotundă organizată după aniversarea a 675 de ani de la prima atestare documentară a orașului, cu participarea directorului general al Societății Române de Radiodifuziune, Dragoș Șeuleanu, a directorului Radio Cluj, Florin Zaharescu, și a primarului Eugenia Godja.",
+    "Radio Sighet a început emisia pe 2 noiembrie 2004, la ora 18:00, cu cuvintele „Aici Radio Sighet - România!”, iar inaugurarea oficială a avut loc la 1 decembrie 2004. Societatea de radio a asigurat echipamentele, personalul și antena, iar administrația locală a pus la dispoziție o clădire fostă creșă săptămânală, cedată de Muzeul Maramureșului. Postul a fost condus de Radio Cluj, care a organizat concursul pentru primii redactori și tehnicieni: Ioan Dorel Todea, ca redactor coordonator, Carmen Sas, Iuliu Kovy și Vasile Codrea.",
+    "Programele sunt în română, cu segmente în maghiară și ucraineană încă de la început, iar scopurile declarate sunt emisiuni sociale, culturale și educative pentru o populație multiculturală, promovarea turismului și a folclorului maramureșean și păstrarea limbii și culturii românilor din Maramureșul istoric. În toamna lui 2011, agenția maghiară MTI a anunțat o emisiune zilnică de 20 de minute în maghiară, plus 20 de minute de muzică populară maghiară luni și joi, deschisă de jurnalista Brigitta Zahoránszki. La 15 ani de la lansare, în 2019, postul colabora cu peste 30 de voluntari."
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {},
-  "sources": ["https://www.emaramures.ro/aici-radio-sighet-romania-15-ani-de-la-prima-emisiune"],
+  "sources": [
+    "https://www.emaramures.ro/aici-radio-sighet-romania-15-ani-de-la-prima-emisiune",
+    "https://kultura.hu/romanian-town-launches/"
+  ],
   "checkedAt": "2026-12-18"
 }

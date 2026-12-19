@@ -18,21 +18,27 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "Minden idők legnagyobb slágerei",
   "foundedYear": 2017,
-  "owner": null,
-  "network": null,
+  "owner": "Hold Rádiós és Televíziós Reklám Kft.",
+  "network": "KESMA",
   "history": [
-    "Retro Rádió este un post comercial cu acoperire națională în Ungaria. Playlistul pornește din anii 1960 și ajunge până în anii 2010, dar cea mai mare parte a pieselor vin din deceniile opt, nouă și zero, adică exact genul de hituri la care ascultătorii se întorc cu nostalgie. Emisia a început la Budapesta la 18 decembrie 2017, în locul programului Rádió Q. Din 15 iunie 2018 se aude în toată țara, pe fostele frecvențe ale radiourilor Danubius și Class FM."
+    "Retro Rádió și-a început emisia la Budapesta la 18 decembrie 2017, la ora 14:00, pe 99,5 MHz, în locul programului Rádió Q, după ce proprietatea acestuia se schimbase în noiembrie 2017. Din echipa de lansare făceau parte, printre alții, Dénes Tamás, Leirer Tímea și Nyerges Izabella. La început playlistul a avut mai ales hituri din anii 1960–1980, cu clasice maghiare, iar piesele din anii 1990 și 2000 au revenit în programul postului în toamna lui 2020.",
+    "În paralel, un post regional cu același nume funcționa la Nyíregyháza, pe 103,9 MHz, din 2006. La 1 martie 2018 acesta a preluat marca și o parte din emisiunile stației din Budapesta. Marea schimbare a venit la 15 iunie 2018, când Retro Rádió a devenit post național, pe fostele frecvențe ale radiourilor Danubius și Class FM, după ce Consiliul pentru Media aprobase numele la 8 iunie. Astăzi are 18 emițătoare, acoperă circa 70% din țară, iar la Budapesta se aude pe 103,3 MHz.",
+    "Postul este operat de Hold Rádiós és Televíziós Reklám Kft., societate câștigătoare a licitației naționale, iar proprietarul indicat de Wikipedia este fundația KESMA (Közép-Európai Sajtó és Média Alapítvány). Sediul este pe Hegyalja út 7–13, la Budapesta. Sloganul „Minden idők legnagyobb slágerei” se traduce „cele mai mari hituri din toate timpurile”.",
+    "Dimineața, din 31 august 2020, rulează Bochkor, cu Bochkor Gábor; din 30 ianuarie 2026 alături de el este Risztov Éva, în locul lui Lovász László. Printre ceilalți prezentatori se numără Abaházi Csaba, care a pornit Abaházi Presszó la 3 august 2020, Vágó Piros, cu emisiunea de gătit Rádiókonyha, Dévényi Tibor, Jurásek Balázs și Várkonyi Attila. Buletinele de știri în limba engleză se difuzează zilnic la ora 4:00."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "06 20 22 22 122",
+    "email": "info@retroradio.hu",
+    "address": "Hegyalja út 7–13, 1016 Budapesta"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/retroradiomagyarorszag",
+    "instagram": "https://www.instagram.com/retroradiomagyarorszag"
+  },
   "sources": [
     "https://hu.wikipedia.org/wiki/Retro_R%C3%A1di%C3%B3",
     "https://retroradio.hu/"

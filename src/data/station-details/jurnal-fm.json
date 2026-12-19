@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://audio.jurnalfm.md/hq",
     "homepage": "https://jurnalfm.md/",
-    "genres": ["pop", "stiri"],
+    "genres": [
+      "pop",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/jurnal-fm.png",
     "frequency": "100.1 FM",
@@ -20,13 +23,37 @@
   "owner": "ONG Sănătatea",
   "network": null,
   "history": [
-    "Jurnal FM a pornit în 2009 ca radio exclusiv pe internet. La 25 decembrie 2010 a trecut pe unde FM, înlocuind postul Radio Sănătatea, și emite la Chișinău pe 100.1 MHz. Licența aparține organizației neguvernamentale Sănătatea.",
-    "Formatul este de muzică hit, cu un amestec aproximativ egal de piese din Moldova și din România, completat de știri, divertisment și emisiuni de discuții. Dimineața rulează Pop-Corn Show (07:00–10:00), iar după-amiaza Lampa Fermecată (13:00–17:00). Redacția se află pe strada Columna 170/3, în Chișinău."
+    "Jurnal FM a pornit în 2009 ca radio exclusiv pe internet. La 25 decembrie 2010 a trecut pe unde FM, înlocuind postul Radio Sănătatea, care funcționa din 1999 la Edineț, și emite la Chișinău pe 100,1 MHz. Licența aparține organizației neguvernamentale Sănătatea.",
+    "Postul se prezintă ca un radio cu format informativ-muzical, care urmărește să relateze evenimentele zilei din țară și din străinătate. Muzica este de tip hit, cu un amestec aproximativ egal de piese din Moldova și din România, completat de știri, divertisment și emisiuni de discuții.",
+    "Rețeaua FM acoperă și alte localități din Republica Moldova, între care Bălți (91,0 MHz), Orhei (101,6 MHz), Soroca (93,2 MHz), Cahul (91,5 MHz), Ungheni (105,3 MHz) și Comrat (87,7 MHz). Dimineața rulează Pop-Corn Show (07:00–10:00), iar după-amiaza Lampa Fermecată (13:00–17:00). Redacția se află pe strada Columna 170/3, în Chișinău."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "Pop-Corn Show", "hosts": ["Alex Marcoci", "Alice Bucur", "Alex Melnic"], "days": "luni–vineri", "time": "07:00–10:00" },
-    { "name": "Lampa Fermecată", "hosts": [], "days": "luni–vineri", "time": "13:00–17:00" }
+    {
+      "name": "Pop-Corn Show",
+      "hosts": [
+        "Alex Marcoci",
+        "Alice Bucur",
+        "Alex Melnic"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Lampa Fermecată",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "13:00–17:00"
+    },
+    {
+      "name": "Cu Iana și Sergiu",
+      "hosts": [
+        "Iana Robu",
+        "Sergiu Beznițchi"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–14:00"
+    }
   ],
   "contact": {
     "phone": "+373 22 929-211",
@@ -35,8 +62,14 @@
   },
   "social": {
     "facebook": "https://www.facebook.com/JurnalFM.md",
-    "instagram": "https://www.instagram.com/jurnalfm.official"
+    "instagram": "https://www.instagram.com/jurnalfm.official",
+    "youtube": "https://www.youtube.com/channel/UCYeW8V-ZorUMJ0Qhfw8QPaQ"
   },
-  "sources": ["https://jurnalfm.md/", "https://en.wikipedia.org/wiki/Jurnal_FM"],
+  "sources": [
+    "https://jurnalfm.md/",
+    "https://jurnalfm.md/frecvente/",
+    "https://en.wikipedia.org/wiki/Jurnal_FM",
+    "https://ro.wikipedia.org/wiki/Jurnal_FM"
+  ],
   "checkedAt": "2026-12-18"
 }

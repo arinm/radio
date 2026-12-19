@@ -22,34 +22,82 @@
   "owner": null,
   "network": null,
   "history": [
-    "Jazz FM Romania este un post de radio dedicat jazzului, cu sediul în București, pe Calea Victoriei. Grila de pe site include emisiuni de jazz, soul și blues, de la Good Morning Jazz și Jazz Variations până la Jazz Talk, Live in Concert și Jazz by Night.",
-    "Un articol Romania Insider din 2017 îl prezenta ca radio de jazz care emite online și care solicitase licență FM pentru Sibiu și Brașov. Site-ul propriu enumeră mai multe orașe, dar fără frecvențe, iar un singur director public indică 98,3 FM în Sibiu; de aceea frecvențele nu sunt trecute aici."
+    "Jazz FM România este un post de radio dedicat jazzului, soulului și blues-ului, cu sediul în București, pe Calea Victoriei. Grila de pe site începe zilnic la 06:00 cu Good Morning Jazz și se încheie la 23:00 cu Jazz by Night, iar seara, în slotul de la 21:00, fiecare zi are emisiunea ei, de la Taxi Blues, luni, la Love Story, duminică.",
+    "Un articol Romania Insider din 2017 îl prezenta ca radio de jazz care emite online și care solicitase licență FM pentru Sibiu și Brașov. Pe site, printre orașele de difuzare sunt enumerate Brașov, București, Cluj-Napoca, Constanța, Craiova, Iași, Oradea, Timișoara și Sibiu."
   ],
   "frequencies": [],
   "shows": [
     {
       "name": "Good Morning Jazz",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "zilnic",
+      "time": "06:00–09:00"
+    },
+    {
+      "name": "Offizz Time",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "09:00–13:00"
+    },
+    {
+      "name": "My Generation",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "13:00–17:00"
+    },
+    {
+      "name": "Jazz, Soul & Blues",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "17:00–21:00"
+    },
+    {
+      "name": "Taxi Blues",
+      "hosts": [],
+      "days": "luni",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Jazz Variations",
+      "hosts": [],
+      "days": "marți",
+      "time": "21:00–23:00"
     },
     {
       "name": "Jazz Talk",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "miercuri",
+      "time": "21:00–23:00"
     },
     {
       "name": "Live in Concert",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "joi",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Vibe Ride",
+      "hosts": [],
+      "days": "vineri",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Jazz Boulevard",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Love Story",
+      "hosts": [],
+      "days": "duminică",
+      "time": "21:00–23:00"
     },
     {
       "name": "Jazz by Night",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "zilnic",
+      "time": "23:00–24:00"
     }
   ],
   "contact": {

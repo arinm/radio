@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://radio.mediacp.eu/stream/radiosomes",
     "homepage": "https://radiosomes.ro/",
-    "genres": ["muzica-populara", "stiri"],
+    "genres": [
+      "muzica-populara",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-somes.png",
     "frequency": "96.6 FM",
@@ -17,23 +20,89 @@
   },
   "slogan": "Tradiție și folclor pentru Cluj, Sălaj, Bistrița-Năsăud și Maramureș.",
   "foundedYear": null,
-  "owner": null,
+  "owner": "Turism Someș Event SRL",
   "network": null,
   "history": [
-    "Radio Someș emite pe 96,6 FM în zona Bistrița-Năsăud și are acoperire anunțată și în Mureș. Site-ul îl prezintă ca post cu știri din Cluj, Sălaj, Bistrița-Năsăud și Maramureș, cu muzică populară, tradiții și folclor.",
-    "Postul are profiluri pe Facebook, YouTube, Instagram, TikTok și TuneIn. Anul înființării și deținătorul licenței nu sunt precizate pe pagina principală."
+    "Radio Someș este un post regional cu sediul în Bistrița, care emite non-stop muzică populară, știri locale, dedicații, emisiuni despre tradiții și sărbători și anunțuri ale autorităților locale. Pe site, postul spune că funcționează de peste un deceniu și că scopul lui inițial, promovarea culturii tradiționale, a folclorului și a știrilor din mediul rural, a fost atins. Anul exact al înființării nu este precizat.",
+    "Semnalul principal pentru Bistrița-Năsăud și Mureș vine de pe 96,6 MHz. Postul mai emite pe 96,9 MHz, pentru Maramureș, Satu Mare, Sălaj, Bihor, Cluj, Alba și Arad, pe 93,8 MHz în Cluj, pe 87,7 MHz la Dej, pe 105,2 MHz la Blaj și pe 90,3 MHz la Rupea. Ascultătorii îl pot urmări și online, prin site, TuneIn sau aplicația pentru mobil.",
+    "Licența audiovizuală aparține companiei Turism Someș Event SRL și acoperă o rețea regională cu patru stații, potrivit Forbes România. La concursul de frecvențe al CNA, votat în 3 iulie 2025, Radio Someș a primit patru frecvențe noi, la Blaj (105,2 MHz), Costești (94,8 MHz), Dorohoi (93,9 MHz) și Rupea (90,3 MHz). Compania a spus că programul tematic, centrat pe tradiții și folclor, va fi același în toate localitățile.",
+    "Grila are emisiuni de dedicații muzicale în zilele lucrătoare, între 9:00 și 10:00, Alesul la raport, o emisiune politică interactivă, lunea și joia la 15:00, Oameni și pasiuni, miercurea la 15:00, și Magazin de Duminică. Proiectul cultural Călător prin Ardeal, realizat de Alexandru Uiuiu și Sandy Deac, vorbește despre istoria și obiceiurile localităților transilvănene. Emisiunile pot fi reascultate ca podcast."
   ],
   "frequencies": [
-    { "city": "Bistrița", "county": "Bistrița-Năsăud", "mhz": "96.6" }
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "96.6"
+    },
+    {
+      "city": "Dej",
+      "county": "Cluj",
+      "mhz": "87.7"
+    },
+    {
+      "city": "Blaj",
+      "county": "Alba",
+      "mhz": "105.2"
+    },
+    {
+      "city": "Rupea",
+      "county": "Brașov",
+      "mhz": "90.3"
+    }
   ],
-  "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "shows": [
+    {
+      "name": "Dedicații muzicale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "09:00–10:00"
+    },
+    {
+      "name": "Alesul la raport",
+      "hosts": [],
+      "days": "luni, joi",
+      "time": "15:00"
+    },
+    {
+      "name": "Oameni și pasiuni",
+      "hosts": [],
+      "days": "miercuri",
+      "time": "15:00"
+    },
+    {
+      "name": "Magazin de Duminică",
+      "hosts": [],
+      "days": "duminică",
+      "time": null
+    },
+    {
+      "name": "Călător prin Ardeal",
+      "hosts": [
+        "Alexandru Uiuiu",
+        "Sandy Deac"
+      ],
+      "days": null,
+      "time": null
+    }
+  ],
+  "contact": {
+    "phone": "+40 263 212 500",
+    "email": "redactia@radiosomes.ro",
+    "address": "Piața Petru Rareș nr. 1 (Rapsodia), Bistrița, județul Bistrița-Năsăud"
+  },
   "social": {
     "facebook": "https://www.facebook.com/radioSOMES",
     "instagram": "https://www.instagram.com/radiosomes",
     "youtube": "https://www.youtube.com/@radiosomes",
     "tiktok": "https://www.tiktok.com/@radiosomes"
   },
-  "sources": ["https://radiosomes.ro/"],
+  "sources": [
+    "https://radiosomes.ro/",
+    "https://radiosomes.ro/despre",
+    "https://radiosomes.ro/contact",
+    "https://radiosomes.ro/emisiuni",
+    "https://www.forbes.ro/?p=454282",
+    "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325"
+  ],
   "checkedAt": "2026-12-18"
 }

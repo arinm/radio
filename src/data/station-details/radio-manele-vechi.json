@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://mars.streamerr.co/radiomanelevechi",
     "homepage": "https://radiomanelevechi.com/",
-    "genres": ["manele"],
+    "genres": [
+      "manele"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-manele-vechi.png",
     "frequency": null,
@@ -25,8 +27,17 @@
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
-  "social": { "facebook": "https://www.facebook.com/radiomanele2" },
-  "sources": ["https://radiomanelevechi.com/"],
+  "contact": {
+    "phone": null,
+    "email": "admin@radiomanelevechi.com",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/radiomanele2"
+  },
+  "sources": [
+    "https://radiomanelevechi.com/",
+    "https://radiomanelevechi.com/despre-noi/"
+  ],
   "checkedAt": "2026-12-18"
 }

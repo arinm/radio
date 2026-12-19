@@ -6,8 +6,8 @@
   "owner": "AG Radio Holding SRL",
   "network": "Nova New Music Media (acționar majoritar al AG Radio Holding)",
   "history": [
-    "Pe site-ul oficial, canalul apare cu grafia Kiss Millenium Hits, în lista de web radiouri a Kiss FM, alături de Kiss Festival Radio, Kiss 4 Love, Kiss & Chill sau Kiss Hits from the 10s. La verificare rula Nickelback. Se ascultă numai online, fără frecvență FM proprie.",
-    "Kiss FM este operat de AG Radio Holding SRL, cu sediul în București, la Splaiul Unirii. Site-ul nu spune când a fost lansat canalul și nu îl descrie în detaliu, deci anul înființării rămâne necunoscut."
+    "Kiss Millennium Hits (în grafia de pe site, Kiss Millenium Hits) este unul dintre cele 23 de web radiouri listate pe site-ul Kiss FM România, alături de Kiss Festival Radio, Kiss 4 Love, Kiss & Chill, Kiss Hits from the 10s, Rock FM sau canalele Magic. Se ascultă numai online, printr-un player propriu al site-ului, fără frecvență FM proprie.",
+    "Canalul aparține grupului Kiss FM, operat de AG Radio Holding SRL, cu sediul în București, pe Splaiul Unirii. Acționar majoritar al AG Radio Holding este Nova New Music Media."
   ],
   "frequencies": [],
   "shows": [],
@@ -25,7 +25,9 @@
   "sources": [
     "https://www.kissfm.ro",
     "https://www.kissfm.ro/retea",
-    "https://www.kissfm.ro/pagini/93/Date-furnizor-de-servicii-de-programe"
+    "https://www.kissfm.ro/pagini/93/Date-furnizor-de-servicii-de-programe",
+    "https://www.kissfm.ro/streams",
+    "https://www.kissfm.ro/milleniumhits"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Kiss Millennium Hits live, gratuit: unul dintre web radiourile tematice Kiss FM, alături de Kiss 4 Love sau Kiss & Chill. Se aude doar online, fără frecvență FM, non-stop, de oriunde."

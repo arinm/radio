@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://radiosemiton.com/radio",
     "homepage": "https://radiosemiton.com/",
-    "genres": ["retro", "muzica-populara"],
+    "genres": [
+      "retro",
+      "muzica-populara"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-semiton.png",
     "frequency": null,
@@ -20,19 +23,57 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Semiton este un proiect independent, născut din pasiunea pentru muzica românească de altădată, pentru șlagăre și melodiile care readuc amintiri. Potrivit site-ului, scopul este să păstreze vii atât muzica, cât și poveștile artiștilor care au interpretat-o.",
-    "Grila zilnică alternează muzica populară, muzica ușoară și muzica internațională, cu secțiuni precum Șlagăre de Colecție, Tonomatul Semiton, pentru cererile ascultătorilor, și Interviul Zilei. În fiecare zi, la 20:15, rulează rubrica „Filosofia cu Andrei”. Anul înființării nu este indicat."
+    "Radio Semiton este un proiect independent, născut din pasiunea pentru muzica românească de altădată, pentru șlagăre și melodiile care readuc amintiri. Scopul declarat este să păstreze vii atât muzica, cât și poveștile artiștilor care au interpretat-o. Proiectul a fost pornit de Dani, care coordonează grila, selecția muzicală și automatizarea. Andrei este vocea rubricilor, între care „Filosofia cu Andrei”, difuzată în fiecare seară la 20:15, iar Alex, partener în proiect, se ocupă de texte, structură editorială, site și soluții tehnice. Grila zilnică alternează muzica populară, muzica ușoară și muzica internațională, cu secțiuni precum Șlagăre de Colecție, Tonomatul Semiton, pentru cererile ascultătorilor, și Interviul Zilei."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "Dimineața tradițională", "hosts": [], "days": null, "time": "08:00–10:00" },
-    { "name": "Șlagăre de Colecție", "hosts": [], "days": null, "time": "10:00–11:00" },
-    { "name": "Tonomatul Semiton", "hosts": [], "days": null, "time": "13:00–15:00" },
-    { "name": "Interviul Zilei", "hosts": [], "days": null, "time": "15:00–16:00" },
-    { "name": "Filosofia cu Andrei", "hosts": ["Andrei"], "days": "zilnic", "time": "20:15" }
+    {
+      "name": "Dimineața tradițională",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "08:00–10:00"
+    },
+    {
+      "name": "Șlagăre de Colecție",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Tonomatul Semiton",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "13:00–15:00"
+    },
+    {
+      "name": "Interviul Zilei",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "15:00–16:00"
+    },
+    {
+      "name": "Tonomatul Popular",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "20:00–23:00"
+    },
+    {
+      "name": "Filosofia cu Andrei",
+      "hosts": [
+        "Andrei"
+      ],
+      "days": "zilnic",
+      "time": "20:15"
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {},
-  "sources": ["https://radiosemiton.com/"],
+  "sources": [
+    "https://radiosemiton.com/"
+  ],
   "checkedAt": "2026-12-18"
 }

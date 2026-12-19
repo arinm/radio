@@ -5,8 +5,11 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Rădăcinile postului sunt mai vechi decât numele lui: încă din 1930, la doi ani după apariția radiodifuziunii publice, la microfon se difuzau conferințe ale inginerilor agronomi, iar emisiunile „Săptămâna satului” și „Ora satului” au pregătit terenul pentru un canal dedicat lumii rurale. Postul de sine stătător a început să emită la 25 decembrie 1991, cu doar cinci ore pe zi, auzite în București și în județele Argeș și Dâmbovița.",
-    "La 1 martie 2006, Antena Satelor a devenit post național, iar în octombrie 2009 a lansat primul stream online de muzică populară din România. Grila de azi îmbină buletine agricole și rubrici utile pentru gospodării (Vrem să știi, Viața la țară, Fermier în România) cu muzică populară (Folcloria, Foaie verde radio, Aplauze pentru folclor), cu dedicații și cu teatru radiofonic. Semnalul se aude pe unde lungi și medii, completate de câteva emițătoare FM."
+    "Legătura dintre radio și lumea satului este mai veche decât postul în sine. În 1930, la doi ani după ce radiodifuziunea publică a început să emită, la microfon au fost difuzate conferințele Societății Inginerilor Agronomi, iar mai târziu au apărut emisiunile „Săptămâna satului” și „Ora satului”. Ele au pregătit terenul pentru un program dedicat exclusiv mediului rural.",
+    "Postul de sine stătător, numit inițial Radio Antena Satelor, a pornit la 25 decembrie 1991, cu doar cinci ore de emisie pe zi. La început semnalul acoperea București și județele Argeș și Dâmbovița. La 1 martie 2006 postul a devenit național, iar în octombrie 2009 a lansat primul stream online de muzică populară din România. Este al treilea post al Societății Române de Radiodifuziune, alături de Radio România Actualități, Cultural, Muzical și Regional.",
+    "Semnalul principal vine de pe unde lungi, de la stația Bod (153 kHz), care acoperă întreaga țară și Republica Moldova. Pe unde medii emit stațiile Urziceni (531 kHz), Herăstrău (603 kHz), Voinești (630 kHz), Valu lui Traian și Timișoara (1314 kHz), iar șapte emițătoare FM mici, între Drăgășani și Sulina, completează acoperirea. Emisia digitală DAB de la București, pe canalul 12A, a fost închisă la 31 iulie 2020.",
+    "Grila de zi îmbină știrile agricole și rubricile utile gospodăriilor, precum „Vrem să știi”, „Viața la țară” și „Fermier în România”, cu muzică populară (Folcloria, Foaie verde radio, Aplauze pentru folclor), dedicații muzicale și teatru radiofonic. Duminica dimineața este transmisă în direct slujba religioasă. Sloganul postului este „Noi între ai noștri”.",
+    "În valul al treilea din 2025 al Studiului de Audiență Radio (1 septembrie–14 decembrie), realizat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Antena Satelor a avut în medie 408.900 de ascultători zilnic la nivel național, potrivit tabelului publicat de Forbes România, care o plasează pe locul zece. În același val, în mediul urban a ajuns la 115.800 de ascultători zilnic, iar în București la 19.700."
   ],
   "frequencies": [
     {
@@ -20,6 +23,11 @@
       "mhz": "0.531"
     },
     {
+      "city": "București (Herăstrău)",
+      "county": "București",
+      "mhz": "0.603"
+    },
+    {
       "city": "Voinești",
       "county": "Dâmbovița",
       "mhz": "0.630"
@@ -27,6 +35,11 @@
     {
       "city": "Valu lui Traian",
       "county": "Constanța",
+      "mhz": "1.314"
+    },
+    {
+      "city": "Timișoara",
+      "county": "Timiș",
       "mhz": "1.314"
     },
     {
@@ -67,6 +80,12 @@
   ],
   "shows": [
     {
+      "name": "Folcloria",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:00–07:00"
+    },
+    {
       "name": "Bună dimineața, gospodari!",
       "hosts": [],
       "days": "luni–vineri",
@@ -94,6 +113,16 @@
       "time": "11:05–12:00"
     },
     {
+      "name": "Viața la țară",
+      "hosts": [
+        "Tatiana Mircea",
+        "Violeta Anghel",
+        "Alexandra Vuță"
+      ],
+      "days": "luni–vineri",
+      "time": "12:20–13:00"
+    },
+    {
       "name": "Foaie verde radio",
       "hosts": [],
       "days": "luni–vineri",
@@ -106,10 +135,30 @@
       "time": "15:00–16:00"
     },
     {
+      "name": "Fermier în România",
+      "hosts": [
+        "Ștefan Rancu"
+      ],
+      "days": "luni–vineri",
+      "time": "17:10–18:00"
+    },
+    {
       "name": "Muzica Românilor",
       "hosts": [],
       "days": "luni–vineri",
       "time": "19:00–20:00"
+    },
+    {
+      "name": "Dimineți cu vino-ncoa",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "07:10–10:00"
+    },
+    {
+      "name": "Slujba de duminică",
+      "hosts": [],
+      "days": "duminică",
+      "time": "10:00–12:00"
     }
   ],
   "contact": {
@@ -124,7 +173,11 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_România_Antena_Satelor",
     "https://www.antenasatelor.ro/program/",
-    "https://www.antenasatelor.ro"
+    "https://www.antenasatelor.ro",
+    "https://www.antenasatelor.ro/viata-la-tara/info-util/radio-romania-antena-satelor-mai-aproape-de-tine-la-radio-si-online-id1.html",
+    "https://www.forbes.ro/?p=484288",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-la-nivel-urban-1-septembrie-14-decembrie-2025-484434",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "slug": "radio-antena-satelor",
   "checkedAt": "2026-12-18",

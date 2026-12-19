@@ -18,13 +18,16 @@
     "frequency": "102.4 FM",
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "Eure 1 für den Sektor",
   "foundedYear": 1995,
   "owner": "Westdeutscher Rundfunk (WDR)",
   "network": "ARD",
   "history": [
-    "1LIVE a fost lansat la 1 aprilie 1995 de Westdeutscher Rundfunk, ca un serviciu mai tânăr care să înlocuiască WDR 1, al cărui public îmbătrânea. Formatul este contemporary hit radio, cu accent pe muzica populară de acum.",
-    "Postul vizează ascultători între 14 și 39 de ani, cu o vârstă medie de aproximativ 34 de ani. A fost reconfigurat în 2000 și din nou în 2007, când majoritatea emisiunilor de zi au primit numele prezentatorilor. În 2023 era ascultat zilnic de peste 2,5 milioane de oameni; la Köln emite pe 102,4 MHz."
+    "1LIVE a început să emită la 1 aprilie 1995, la ora 5 dimineața, ca succesor al lui WDR 1; „Eins Live” era până atunci numele emisiunii de dimineață a acelui program. Primul cântec difuzat a fost „Here we go” de Stakka Bo. Postul a apărut ca răspuns la concurența radiourilor private locale din Renania de Nord-Westfalia, care crescuseră puternic la începutul anilor ’90, și a posturilor SWF 3 și N-Joy (lansat în aprilie 1994). Odată cu startul au apărut și reclamele; până atunci WDR transmitea publicitate doar pe WDR 2 și WDR 4.",
+    "Programul de zi este în principal pop de masă, cu atenție pentru artiștii noi din Germania: aproximativ al treilea cântec este al unui interpret german. De la ora 20 accentul se mută pe muzică din afara curentului principal. Postul se adresează tinerilor între 14 și 39 de ani, cu o vârstă medie de aproximativ 34 de ani, și este finanțat parțial din publicitate radio.",
+    "Grila a fost refăcută de mai multe ori. La 1 septembrie 2000, emisiunile dintre orele 2 și 20 au primit nume formate din zi și oră, de exemplu „Eins Live – Donnerstag – Achtzehn”. La 5 ianuarie 2007 emisiunile de zi au început să poarte numele prezentatorilor, iar de la 18:00 a apărut emisiunea cu apeluri în direct „1 Live – Sektor”. O reorganizare mai mică din 8 aprilie 2013 a schimbat sunetul postului și a adus „Absolut Samstag”; la sfârșitul lui 2020 au venit jingle-uri noi, iar anunțarea prezentatorilor la începutul emisiunilor, eliminată atunci, a revenit în vara lui 2024.",
+    "Studiourile s-au aflat în MediaPark din Köln din aprilie 1997 până la 21 martie 2012, apoi în „1-Live-Haus”, în centrul orașului. Câțiva oameni sunt legați de post de la început: Klaus Fiehe prezintă „1 Live Fiehe” din 1995, iar Moguai, cu „DJ Session”, din anul 2000. Din 2013, „1LIVE Köln Comedy-Nacht XXL” are loc în Lanxess Arena, iar din 12 iunie 2018 postul difuzează în direct „Die junge Nacht der ARD”.",
+    "Din 16 august 2004 funcționează și 1 Live Diggi, un canal fără reclame cu muzică dance, pop și hip-hop. Conform paginii germane de Wikipedia, el va fi redenumit 1 Live Lounge la 1 aprilie 2027. În 2023 1LIVE era ascultat zilnic de peste 2,5 milioane de oameni, iar la Köln emite pe 102,4 MHz. Directoarea de programe este Schiwa Schlei, iar director general al WDR este Katrin Vernau."
   ],
   "frequencies": [],
   "shows": [],
@@ -35,7 +38,8 @@
   },
   "social": {},
   "sources": [
-    "https://en.wikipedia.org/wiki/1Live"
+    "https://en.wikipedia.org/wiki/1Live",
+    "https://de.wikipedia.org/wiki/1_Live"
   ],
   "checkedAt": "2026-12-18"
 }

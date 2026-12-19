@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://listen.moinestifm.ro/radio.mp3",
     "homepage": "https://moinestifm.ro/",
-    "genres": ["pop", "stiri"],
+    "genres": [
+      "pop",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/moinesti-fm.png",
     "frequency": "100.8 FM",
@@ -21,18 +24,29 @@
   "network": null,
   "history": [
     "Moinești FM este un post de radio local care acoperă orașul Moinești și zona înconjurătoare din județul Bacău. Pe site-ul propriu indică frecvența de 100,8 MHz și folosește sloganul „Cele mai bune hituri locale!”.",
-    "Emisia poate fi ascultată și online, prin fluxul de pe site. Postul are o pagină de contact și publicitate, un grup de Facebook, un cont de Instagram și unul de TikTok. Site-ul nu oferă o istorie a postului și nu precizează anul înființării sau societatea care îl deține."
+    "Emisia poate fi ascultată și online, prin fluxul de pe site, cu liste de redare M3U sau XSPF pentru playere precum VLC și Winamp, sau prin boxe inteligente de tip Alexa ori Google Home. Ascultătorii pot cere o piesă direct de pe site, iar pagina de contact îi invită să trimită sugestii, dedicații sau propuneri de colaborare. Postul are un grup de Facebook, un cont de Instagram și unul de TikTok, toate cu numele moinestifm."
   ],
   "frequencies": [
-    { "city": "Moinești", "county": "Bacău", "mhz": "100.8" }
+    {
+      "city": "Moinești",
+      "county": "Bacău",
+      "mhz": "100.8"
+    }
   ],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {
     "facebook": "https://www.facebook.com/groups/8701572396592413",
     "instagram": "https://www.instagram.com/moinestifm",
     "tiktok": "https://www.tiktok.com/@moinestifm"
   },
-  "sources": ["https://moinestifm.ro/"],
+  "sources": [
+    "https://moinestifm.ro/",
+    "https://moinestifm.ro/contact"
+  ],
   "checkedAt": "2026-12-18"
 }

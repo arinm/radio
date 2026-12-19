@@ -22,19 +22,26 @@
   "owner": "Multiradio S.r.l.",
   "network": null,
   "history": [
-    "Radio Cuore a început să emită în 1986, în Valdera (Toscana), și este azi editat de Multiradio S.r.l., cu sediul la Carpi, lângă Modena. Difuzează în principal muzică italiană, noutăți muzicale și rubrici tematice, plus dedicații pentru ascultători sub titlul „Canzoni a richiesta” și știri naționale și locale. Acoperirea FM este parțială, în Emilia-Romagna, Toscana și Sicilia. Sloganul este „La radio delle grandi emozioni italiane”, iar limba de emisie este italiana."
+    "Radio Cuore a început să emită în 1986, în Valdera (Toscana), și este azi editat de Multiradio S.r.l., cu sediul la Carpi, lângă Modena. S-a extins întâi în restul Toscanei, apoi în alte regiuni, iar în câțiva ani a ajuns să acopere practic toată Italia.",
+    "Criza economică și noile reguli de difuzare, începând cu legea Mammì, au redus veniturile din publicitate, iar postul a intrat într-un declin lent. Frecvențele din Lombardia și Piemont au trecut între 2014 și 2015 la Radio Novella 2000 și apoi la posturi din grupul Media Hit. În 2022 Radio Cuore a părăsit Piemontul (7 februarie, în favoarea lui One Dance), Lombardia (14 februarie, în favoarea lui Radio Sportiva) și Napoli și Campania (21 iulie, frecvența de 88,4 MHz pe Vesuvio, preluată de Lattemiele).",
+    "Pe 12 aprilie 2023 a avut loc un schimb de frecvențe la Florența: Radio Cuore a trecut pe 88,3 MHz, iar Lattemiele pe 90,4 MHz. Azi postul emite în FM cu acoperire parțială în Emilia-Romagna, Toscana și Sicilia și este disponibil pe DAB+ în Emilia-Romagna, Lombardia, Toscana și Sicilia.",
+    "Programul combină muzică italiană, noutăți discografice și rubrici tematice, cu jurnale TGcom24, horoscop, almanah și clasamente Italian Top Chart. Dedicațiile pentru ascultători apar sub titlul „Canzoni a richiesta”, respectiv „La voce del Cuore”. Printre vocile din trecut se numără Nunzia Palermo, cu emisiunile Dedicato a te (1992–1993) și Buongiorno Cuore (1996–1999), și Niki Giustini, cu satira L'altro TG, mort la 4 ianuarie 2017. Între 2011 și 2014 postul a organizat turneul de vară Radio Cuore Tour, cu artiști ca Al Bano, Loredana Bertè, Marco Masini și Simone Cristicchi."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "059 69 85 55",
+    "email": "info@radiocuore.it",
+    "address": "Via Nuova Ponente 28, 41012 Carpi (MO)"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/radiocuoreofficial",
+    "instagram": "https://www.instagram.com/radiocuore_official"
+  },
   "sources": [
     "https://it.wikipedia.org/wiki/Radio_Cuore",
-    "https://www.radiocuore.it/"
+    "https://www.radiocuore.it/",
+    "https://www.radiocuore.it/palinsesto"
   ],
   "checkedAt": "2026-12-18"
 }

@@ -23,11 +23,73 @@
   "owner": "Südwestrundfunk (SWR)",
   "network": "ARD",
   "history": [
-    "SWR3 a pornit pe 30 august 1998, odată cu fuziunea dintre Süddeutscher Rundfunk și Südwestfunk în Südwestrundfunk. Postul a luat locul fostelor unde SDR 3 și SWF3, iar emisiunea inaugurală a fost un festival în Baden-Airpark, cu Herbert Grönemeyer ca invitat principal.",
-    "Formatul este Hot AC, adică muzică pop și rock actuală, într-un program live non-stop, cu ținta principală între 14 și 49 de ani. Emite din Baden-Baden, din Haus des Hörfunks, o clădire nouă folosită din august 2006. Sloganul actual este „Einfach gute Musik. Einfach SWR3.”"
+    "SWR3 a pornit pe 30 august 1998, odată cu fuziunea dintre Süddeutscher Rundfunk și Südwestfunk în Südwestrundfunk. Postul a luat locul fostelor unde SDR 3 și SWF3, iar emisiunea inaugurală a fost un festival în Baden-Airpark, cu Herbert Grönemeyer ca invitat principal. Primul program regulat, SWR3 Luna, a fost prezentat de Michael Reufsteck, care este și azi printre vocile postului. După fuziune audiența a scăzut o vreme, apoi a crescut din jurul lui 2002.",
+    "Formatul este Hot AC, adică muzică pop și rock actuală, într-un program live non-stop, cu ținta principală între 14 și 49 de ani. Emite din Baden-Baden, din Haus des Hörfunks, o clădire nouă folosită din august 2006; până atunci programul a plecat din vechile studiouri. Studiourile regionale din Stuttgart și Mainz contribuie la program, iar cel din Mannheim a funcționat până la sfârșitul lui 2024. Sloganul actual este „Einfach gute Musik. Einfach SWR3.”",
+    "Semnalul FM acoperă landurile Baden-Württemberg și Renania-Palatinat, cu variante regionale; la Baden-Baden postul se aude pe 99,6 MHz, la Stuttgart pe 92,2 MHz, iar la Koblenz pe 91,6 MHz. Programul este disponibil și pe DAB+, prin satelit, în rețele de cablu și prin internet. Din 2014 funcționează și Visual Radio, cu transmisie video non-stop a studioului, iar din 2020 există o aplicație nouă pentru telefoane.",
+    "Brandul are o mascotă, elanul SWR3, născut din emisiunea fostului prezentator de la SWF3 Gerd Leienbach. Din 16 martie 2020, Morningshow-ul de dimineață (luni–vineri, 6:00–7:55) este difuzat în paralel la SWR Fernsehen. Postul este cunoscut și pentru comedia radiofonică, de la serii precum Feinkost Zipp până la Die Tierdocs, din 2023, și pentru evenimente ca SWR3 New Pop Festival, început în 1994 sub SWF3 la Baden-Baden. Din ianuarie 2011, SWR3 răspunde și de ARD-Popnacht.",
+    "Printre vocile de odinioară se numără Elmar Hörig, Thomas Schmidt (1957–2019) și Stefanie Tücking (1962–2018). Vocea postului a fost Jan Garcia între 2000 și 2022, apoi Jan Bracht. La audiență, studiul Media-Analyse din 2010 indica 3,82 milioane de ascultători, față de 3,22 milioane în 2005. Conform MA Audio II 2026, SWR3 are 934.000 de ascultători pe oră medie, luni–vineri între 6:00 și 18:00, și 3,31 milioane pe zi în toată zona de acoperire."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Morningshow",
+      "hosts": [
+        "Sabrina Kemmer",
+        "Florian Brückner",
+        "Anneta Politi",
+        "Kemal Goga"
+      ],
+      "days": "luni–vineri",
+      "time": "05:00–10:00"
+    },
+    {
+      "name": "NOW",
+      "hosts": [
+        "Nicola Müntefering",
+        "Dennis Tinat"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "PUSH",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "MOVE",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "16:00–20:00"
+    },
+    {
+      "name": "POP",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "20:00–00:00"
+    },
+    {
+      "name": "FIT",
+      "hosts": [],
+      "days": "sâmbătă și duminică",
+      "time": "06:00–09:00"
+    },
+    {
+      "name": "TALK",
+      "hosts": [
+        "Kristian Thees"
+      ],
+      "days": "duminică",
+      "time": "09:00–13:00"
+    },
+    {
+      "name": "EASY",
+      "hosts": [],
+      "days": "sâmbătă și duminică",
+      "time": "16:00–19:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,

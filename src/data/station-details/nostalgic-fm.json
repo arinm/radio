@@ -9,7 +9,11 @@
   "seed": {
     "streamUrl": "https://live.nostalgicfm.ro:8040/aac",
     "homepage": "https://nostalgicfm.ro/",
-    "genres": ["retro", "pop", "rock"],
+    "genres": [
+      "retro",
+      "pop",
+      "rock"
+    ],
     "language": "ro",
     "logoUrl": "/logos/nostalgic-fm.png",
     "frequency": null,
@@ -20,19 +24,92 @@
   "owner": null,
   "network": null,
   "history": [
-    "Nostalgic FM este un post care emite doar online, non-stop, și se prezintă ca fiind construit pe nostalgie și pe dragostea pentru radio și muzică bună. Fonoteca are peste 10.000 de titluri din anii '70–'90, de la pop și rock la dance și melodii lente.",
-    "Grila zilnică include Nostalgic Night (piese lente și de dragoste, 00:00–05:00), Work Time (luni–vineri, 08:00–16:00), Zona Dance în weekend și In the Mix, cu mixuri DJ, vineri și sâmbătă seara. Duminica, de la 22:00, emisiunea Cântă românește! este dedicată muzicii în limba română. Site-ul menționează ROSTCLUB la drepturile de autor, dar nu indică anul înființării."
+    "Nostalgic FM este un post care emite doar online, non-stop, construit pe nostalgie și pe dragostea pentru radio și muzică bună. Fonoteca are peste 10.000 de titluri din anii '70–'90, de la pop și rock la dance și melodii lente.",
+    "Grila zilnică începe cu Nostalgic Night, cu piese lente și de dragoste, între 00:00 și 05:00. În timpul săptămânii urmează Work Time, Drumul spre casă și Trei ceasuri de liniște, iar în weekend Weekend Time, Zona Dance și Ca și cum ai fi acolo. Vinerea și sâmbăta seara sunt mixurile DJ de la In the Mix, iar duminica, de la 22:00, emisiunea Cântă românește! este dedicată muzicii în limba română."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "Nostalgic Night", "hosts": [], "days": "zilnic", "time": "00:00–05:00" },
-    { "name": "Work Time", "hosts": [], "days": "luni–vineri", "time": "08:00–16:00" },
-    { "name": "Drumul spre casă", "hosts": [], "days": "luni–vineri", "time": "16:00–19:00" },
-    { "name": "In the Mix", "hosts": [], "days": "vineri–sâmbătă", "time": "22:00–24:00" },
-    { "name": "Cântă românește!", "hosts": [], "days": "duminică", "time": "22:00–24:00" }
+    {
+      "name": "Nostalgic Night",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "00:00–05:00"
+    },
+    {
+      "name": "Între noapte și zi",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "05:00–07:00"
+    },
+    {
+      "name": "Învioarea!",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "07:00–08:00"
+    },
+    {
+      "name": "Work Time",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "08:00–16:00"
+    },
+    {
+      "name": "Drumul spre casă",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Trei ceasuri de liniște",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Best of the Best",
+      "hosts": [],
+      "days": "luni–joi",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "In the Mix",
+      "hosts": [],
+      "days": "vineri–sâmbătă",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "Cântă românește!",
+      "hosts": [],
+      "days": "duminică",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "Weekend Time",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–16:00"
+    },
+    {
+      "name": "Zona Dance",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Ca și cum ai fi acolo",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "19:00–22:00"
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {},
-  "sources": ["https://nostalgicfm.ro/"],
+  "sources": [
+    "https://nostalgicfm.ro/"
+  ],
   "checkedAt": "2026-12-18"
 }

@@ -5,15 +5,17 @@
   "owner": "Patriarhia Română",
   "network": "Centrul de Presă „Basilica”",
   "history": [
-    "Radio Trinitas a pornit din inițiativa lui Daniel Ciobotea, pe atunci mitropolitul Moldovei și Bucovinei, în baza unei licențe obținute în iulie 1996. Prima emisie a avut loc la 17 aprilie 1998, la Iași, pe 92.7 MHz, iar postul este considerat primul radio creștin-ortodox din România. Obiectivul lui este promovarea activității cultural-misionare a Bisericii Ortodoxe Române.",
-    "Din 2001 colaborează cu alte radiouri creștine europene, în cadrul Conferinței Radiourilor Creștine din Europa. De la sfârșitul lui 2002 poate fi ascultat pe internet, iar în iunie 2004 a început emisia prin satelit. În același an s-a extins rețeaua terestră, la Vaslui, apoi în județul Bacău, la Moinești și Bacău, și la Onești, într-un moment legat de aniversarea a cinci secole de la moartea lui Ștefan cel Mare.",
-    "Din octombrie 2007, odată cu inaugurarea studioului din București, Trinitas face parte din Centrul de Presă „Basilica” al Patriarhiei Române, căreia îi aparține. Rețeaua FM a ajuns să numere zeci de emițătoare, cu acoperire în mare parte a țării, mai ales în Moldova, Transilvania și Capitală, unde se aude pe 95.3 MHz."
+    "Radio Trinitas a pornit din inițiativa lui Daniel Ciobotea, pe atunci mitropolitul Moldovei și Bucovinei, ulterior patriarhul României. Licența de emisie, cu numărul R216, a fost eliberată la 9 iulie 1996, iar prima emisie a avut loc la 17 aprilie 1998, la Iași, pe 92,7 MHz. Postul este considerat primul radio creștin-ortodox înființat în România, iar scopul său este susținerea activității cultural-misionare a Bisericii Ortodoxe Române.",
+    "În 2001 a început colaborarea cu alte radiouri europene, în cadrul Conferinței Radiourilor Creștine din Europa. Postul a devenit accesibil pe internet la 31 decembrie 2002, iar din 4 iulie 2003 funcționează în baza unei licențe audiovizuale eliberate de CNA. Anul 2004 a adus extinderea: Vaslui (9 aprilie, pe 106,7 MHz), Moinești și Bacău, apoi Onești (30 iunie, pe 88,4 MHz), lansare legată de împlinirea a cinci secole de la moartea lui Ștefan cel Mare. Emisia prin satelit a început la 24 iunie 2004.",
+    "La 27 octombrie 2007, odată cu inaugurarea studioului din București, Trinitas a intrat în Centrul de Presă „Basilica” al Patriarhiei Române, în același timp cu lansarea televiziunii Trinitas TV. Din 30 noiembrie 2008 emisiunea poate fi recepționată prin satelit și în Statele Unite, Canada și Mexic. Studiouri locale funcționează și la Iași, Sibiu și Craiova.",
+    "Rețeaua s-a extins treptat. La concursul CNA din noiembrie 2013, Trinitas a obținut patru frecvențe noi, dintre care Slobozia (102,6 MHz) și Petroșani (93,7 MHz), mai multe decât orice alt post participant, după cum a relatat Mediafax. Ulterior, CNA a aprobat transformarea celor 51 de licențe locale într-o singură licență națională. Directorul postului, Ciprian Olinici, a spus atunci că emițătoarele acoperă peste 85% din teritoriul țării și că echipa are aproximativ 60 de angajați.",
+    "În București, programul Patriarhiei poate fi ascultat pe 88,5 MHz, iar o antenă nouă, instalată pe Catedrala Națională, a fost prezentată de Basilica.ro drept o îmbunătățire a acoperirii în Capitală. Pe site, programul este organizat pe emisiuni precum „Evanghelia zilei”, „Sinaxar” și „Atlas biblic”, alături de predicile și cuvântările Patriarhului României. Aproximativ 30% din programe sunt religioase, restul fiind sociale, culturale și informative, potrivit directorului postului."
   ],
   "frequencies": [
     {
       "city": "București",
       "county": "București",
-      "mhz": "95.3"
+      "mhz": "88.5"
     },
     {
       "city": "Bacău",
@@ -164,17 +166,23 @@
   "shows": [],
   "contact": {
     "phone": null,
-    "email": null,
+    "email": "contact@radiotrinitas.ro",
     "address": "Strada Sfânta Ecaterina nr. 2-4, Sector 4, București"
   },
   "social": {
-    "facebook": "https://www.facebook.com/radiotrinitas/"
+    "facebook": "https://www.facebook.com/radiotrinitas/",
+    "youtube": "https://www.youtube.com/@RadioTrinitasOficial"
   },
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_Trinitas",
-    "https://www.radiotrinitas.ro/contact/"
+    "https://www.radiotrinitas.ro/",
+    "https://www.radiotrinitas.ro/contact/",
+    "https://asculta.radiotrinitas.ro/emisiuni",
+    "https://www.mediafax.ro/cultura-media/radio-trinitas-marele-castigator-iar-rcs-rds-marele-perdant-la-concursul-cna-de-frecvente-radio-11712536/",
+    "https://www.mediafax.ro/cultura-media/cna-radio-trinitas-se-va-transforma-in-retea-nationala-12034965/",
+    "https://www.basilica.ro/en/radio-trinitas-new-antenna-national-cathedral-bucharest/"
   ],
   "slug": "radio-trinitas",
   "checkedAt": "2026-12-18",
-  "description": "Ascultă Radio Trinitas live, gratuit: primul radio creștin-ortodox din România, pornit în 1998, al Patriarhiei Române. „Un radio pe frecvența sufletului tău”, în București pe 95.3 FM, și online."
+  "description": "Ascultă Radio Trinitas live, gratuit: primul radio creștin-ortodox din România, pornit în 1998, al Patriarhiei Române. „Un radio pe frecvența sufletului tău”, în București pe 88.5 FM, și online."
 }

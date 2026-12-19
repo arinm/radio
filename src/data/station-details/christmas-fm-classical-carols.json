@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://christmasfm.cdnstream1.com/2549_64.aac",
     "homepage": "https://www.christmasfm.com/",
-    "genres": ["craciun", "clasica"],
+    "genres": [
+      "craciun",
+      "clasica"
+    ],
     "language": "en",
     "logoUrl": "/logos/christmas-fm-classical-carols.png",
     "frequency": null,
@@ -20,8 +23,9 @@
   "owner": "Skylark Media Services",
   "network": "Christmas FM",
   "history": [
-    "Christmas FM Classical este unul dintre cele două canale online ale postului irlandez Christmas FM, alături de Christmas FM Classics. Pe site-ul oficial este descris ca „Classical and Carols”, adică muzică clasică și colinde.",
-    "Postul principal, înființat în 2008 la Dublin, emite pe FM între 28 noiembrie și 27 decembrie, cu aproximativ 100 de voluntari, și strânge fonduri pentru organizații caritabile irlandeze. Cele două canale sunt exclusiv online. Site-ul este administrat de Skylark Media Services."
+    "Christmas FM Classical & Carols este unul dintre cele două canale exclusiv online ale postului irlandez Christmas FM, alături de Christmas FM Classics. Pe site-ul oficial este descris ca „Classical and Carols”, adică muzică clasică și colinde, iar canalul poate fi ascultat și în aplicația pentru Android și iOS. Postul-mamă folosește sloganul „The Magic of Christmas”.",
+    "Christmas FM a apărut în noiembrie 2008, la Dublin, ca post temporar cu licență, din ideea lui Garvan Rigby, care a pus umărul alături de Paul Shepard, Walter Hegarty și Daragh O'Sullivan, toți cu experiență în radioul pirat și în posturile cu licență temporară. În anii următori acoperirea s-a extins la Cork (2009), Limerick, Galway și sud-est (2010), apoi la Kildare și la alte zone din nordul țării, până la o rețea cvasi-națională. Emisia pe FM și DAB+ în Republica Irlanda ține între 28 noiembrie și 27 decembrie, cu aproximativ 100 de voluntari.",
+    "Postul nu difuzează reclame comerciale, ci se susține din sponsorizări, iar activitatea lui are un puternic scop caritabil: potrivit site-ului oficial, a strâns peste 4,3 milioane de euro pentru organizații caritabile irlandeze, iar toate donațiile ascultătorilor merg către organizația aleasă. Printre partenerii din ani diferiți se numără ISPCC, Barnardos, Focus Ireland, Make-A-Wish și Barretstown. Site-ul este administrat de Skylark Media Services."
   ],
   "frequencies": [],
   "shows": [],
@@ -31,6 +35,9 @@
     "address": null
   },
   "social": {},
-  "sources": ["https://christmasfm.com/about-us/", "https://en.wikipedia.org/wiki/Christmas_FM"],
+  "sources": [
+    "https://christmasfm.com/about-us/",
+    "https://en.wikipedia.org/wiki/Christmas_FM"
+  ],
   "checkedAt": "2026-12-18"
 }

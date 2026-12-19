@@ -12,7 +12,8 @@ History is written in your own words: never copy sentences from Wikipedia, radio
   "foundedYear": 1990,               // year the station first went on air (under any name), or null
   "owner": "AG Radio Holding SRL",     // licence holder / operating company, or null
   "network": "Antenna Entertainment",  // parent group, or null
-  "history": [                       // 2–4 paragraphs, 50–110 words each (online channels: 1–2 paragraphs)
+  "history": [                       // 2–6 paragraphs, 50–120 words each: up to 6 only where sources support it
+                                     // (national/regional stations); online channels: 1–2 paragraphs
     "Paragraful 1 ...",
     "Paragraful 2 ..."
   ],

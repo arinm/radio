@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://live.muzfm.md/muzfm",
     "homepage": "https://muzfm.md/",
-    "genres": ["pop", "dance"],
+    "genres": [
+      "pop",
+      "dance"
+    ],
     "language": "ro",
     "logoUrl": "/logos/muz-fm-moldova.png",
     "frequency": "88.0 FM",
@@ -21,16 +24,91 @@
   "network": null,
   "history": [
     "Muz FM este un post muzical din Chișinău, care emite pe 88.0 MHz și online. Site-ul indică drept operator compania XPAND BROADCAST S.R.L., iar postul se prezintă cu sloganul „Hituri la maxim”.",
-    "Formatul este cel al hiturilor de top și al pieselor populare. Într-un articol din martie 2025, agenția Moldpres îl enumeră printre cele trei posturi noi care urmau să intre pe piața audiovizuală din Republica Moldova, cu emisie în capitală pe 88.0 MHz."
+    "Formatul este cel al hiturilor de top și al pieselor populare. Într-un articol din martie 2025, agenția Moldpres îl enumeră printre cele trei posturi noi care urmau să intre pe piața audiovizuală din Republica Moldova, cu emisie în capitală pe 88.0 MHz.",
+    "Grila de pe site e construită în jurul unor blocuri precum MUZ ON, dimineața, IZI BIZI, MUZ HIT, seara, MUZ POWER, cu seturi de DJ și muzică electronică, și MUZ SESSION, un mix non-stop pe timpul nopții. Printre emisiunile cu zile fixe se numără Am o Temă, în fiecare zi lucrătoare de la ora 9:00, și The Big One cu „Hituri Gold”, duminica la prânz. Publicitatea se gestionează printr-o adresă și un număr separate de cele pentru colaborări."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "MUZ ON",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:00–08:00"
+    },
+    {
+      "name": "IZI BIZI",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "08:00–09:00 și 10:00–11:00"
+    },
+    {
+      "name": "Am o Temă",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "09:00–10:00"
+    },
+    {
+      "name": "MUZ ROOM",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "16:00–17:00"
+    },
+    {
+      "name": "MUZ HIT",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "18:00–22:00"
+    },
+    {
+      "name": "MUZ POWER",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "22:00–23:00"
+    },
+    {
+      "name": "MUZ SESSION",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "23:00–06:00"
+    },
+    {
+      "name": "MUZ ON",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "06:00–10:00"
+    },
+    {
+      "name": "MUZ ROOM",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "10:00–12:00"
+    },
+    {
+      "name": "THE BIG ONE",
+      "hosts": [],
+      "days": "duminică",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "MUZ HIT",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "13:00–22:00"
+    }
+  ],
   "contact": {
     "phone": "+373 60 40 55 28",
     "email": "muz@muzfm.md",
     "address": null
   },
-  "social": {},
-  "sources": ["https://muzfm.md/", "https://www.moldpres.md/eng/society/three-new-radio-stations-present-on-moldova-s-market"],
+  "social": {
+    "facebook": "https://www.facebook.com/muzfm.md",
+    "instagram": "https://www.instagram.com/muzfm.md"
+  },
+  "sources": [
+    "https://muzfm.md/",
+    "https://muzfm.md/program",
+    "https://www.moldpres.md/eng/society/three-new-radio-stations-present-on-moldova-s-market"
+  ],
   "checkedAt": "2026-12-18"
 }

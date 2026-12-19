@@ -19,22 +19,24 @@
   },
   "slogan": null,
   "foundedYear": null,
-  "owner": null,
+  "owner": "Alamo Impex 97 SRL",
   "network": "Rádió GaGa",
   "history": [
-    "Rádió GaGa 100% Magyar este unul dintre cele cinci canale online tematice ale Rádió GaGa, alături de Dance, Disco Classic, Gold și Rock. Site-ul rețelei este în limba maghiară, cu titlul paginii „Slágerek és új zenék” („Hituri și muzică nouă”).",
-    "Rețeaua are posturi regionale numite după zone ale Țării Secuilor: Csíkszék, Gyergyószék, Háromszék, Marosszék și Udvarhelyszék. Proprietarul și anul înființării nu sunt precizate pe site."
+    "Rádió GaGa 100% Magyar este unul dintre cele cinci canale online tematice ale rețelei Rádió GaGa, alături de Dance, Disco Classic, Gold și Rock. Rețeaua emite în limba maghiară pentru Țara Secuilor, iar titlul paginii ei, „Slágerek és új zenék”, se traduce prin „Hituri și muzică nouă”.",
+    "Pe lângă canalele online, Rádió GaGa are posturi regionale numite după zone ale Țării Secuilor: Csíkszék, Gyergyószék, Háromszék, Marosszék și Udvarhelyszék, fiecare cu birou propriu în Miercurea Ciuc, Gheorgheni, Sfântu Gheorghe, Târgu Mureș și Odorheiu Secuiesc. Editorul rețelei este Alamo Impex 97, cu sediul în Târgu Mureș; director executiv este Hompot Szilárd István."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "+40 265 250 178",
+    "email": "office@radiogaga.ro",
+    "address": "Str. Kossuth (Călărașilor) nr. 1, Târgu Mureș"
   },
   "social": {},
   "sources": [
-    "https://www.radiogaga.ro/"
+    "https://www.radiogaga.ro/",
+    "https://www.radiogaga.ro/kapcsolat",
+    "https://www.radiogaga.ro/impresszum"
   ],
   "checkedAt": "2026-12-18"
 }

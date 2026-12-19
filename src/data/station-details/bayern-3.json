@@ -17,16 +17,38 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "Wir fayern Bayern!",
   "foundedYear": 1971,
   "owner": "Bayerischer Rundfunk (BR)",
   "network": "ARD",
   "history": [
-    "Bayern 3 a început să emită la 1 aprilie 1971, ca al treilea program de radio al Bayerischer Rundfunk, radiodifuzorul public al landului Bavaria.",
-    "Formatul este Hot AC (adult contemporary), cu accent pe muzica pop. Postul anunță peste două milioane de ascultători zilnic și poate fi recepționat prin zeci de frecvențe FM, precum și pe DAB+. În 2021, un prezentator al postului a stârnit o controversă publică după remarci despre trupa sud-coreeană BTS, iar conducerea postului a fost criticată pentru reacția inițială."
+    "Bayern 3 a început să emită la 1 aprilie 1971 sub denumirea „Die Servicewelle von Radio München”, o undă de serviciu a Bayerischer Rundfunk pe care sursele o prezintă drept prima de acest fel din Germania. Frecvențele pe care a apărut fuseseră folosite încă din 1964 seara pentru programul ARD destinat muncitorilor străini.",
+    "La început, grila era în mare parte preînregistrată și adesea fără prezentator: știri la oră, informații rutiere și buletine pentru public specializat, de pildă meteo pentru zborul cu planorul sau avertizări de avalanșă. Uneori programul prelua știri sau emisiuni de la Bayern 1, iar pauzele de câteva minute erau umplute doar cu semnalul postului și cu melodia „Solang der alte Peter”, care deschide și azi jingle-ul de trafic.",
+    "În anii 1980 postul a trecut la muzică moderată, combinată cu informație jurnalistică. La începutul anilor 1990 selecția muzicală a încetat să mai depindă de redactori și prezentatori și a căpătat un sunet unitar de tip adult contemporary, iar jurnalul de dimineață Morgentelegramm a fost scos din grilă. Noaptea, Bayern 3 a preluat programe de la alți radiodifuzori până la 6 ianuarie 2008, când și-a produs primul program propriu de noapte; din 6 mai 2025 emisia nocturnă este automatizată, iar știrile de trafic sunt citite de o voce generată de inteligență artificială.",
+    "În 2013, intervalul de vineri de la 22:00 până sâmbătă la 05:00 a fost preluat de la postul pentru tineret Puls, iar din 2015 au apărut emisiuni tematice de seară și Bayern 3 Spätschicht, încheiată în decembrie 2018. Pe antenă au trecut Thomas Gottschalk, Günther Jauch, Peter Illmann sau Fritz Egner. Episodul „Die Stefans” despre religie și umor a câștigat în 2015 Deutscher Radiopreis. Postul organizează din 2006 excursiile cu Partyschiff, iar între 2008 și 2018 a ținut festivalul Dorffest.",
+    "Formatul actual este Hot AC, cu un public-țintă de 14–49 de ani. Potrivit studiului ma Audio 2025 I, Bayern 3 este ascultat zilnic de aproximativ 2,23 milioane de oameni, iar în Bavaria are o acoperire zilnică de 17,7%. Emițătorul din Ismaning, lângă München, funcționează pe 97,3 MHz, iar la nivel național postul este pe DAB+, canalul 11D. Dimineața rulează Die Bayern 3 Frühaufdreher, iar în 2021 un prezentator al postului a stârnit o controversă după remarci despre trupa BTS."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Die Bayern 3 Frühaufdreher",
+      "hosts": [
+        "Steffi Fischer",
+        "Sebastian Winkler"
+      ],
+      "days": "luni–vineri",
+      "time": "05:00–09:00"
+    },
+    {
+      "name": "Die Bayern 3 Crasher",
+      "hosts": [
+        "Stefan Kreutzer",
+        "Sebastian Schaffstein"
+      ],
+      "days": "luni–joi",
+      "time": "16:00–18:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
@@ -34,7 +56,8 @@
   },
   "social": {},
   "sources": [
-    "https://en.wikipedia.org/wiki/Bayern_3"
+    "https://en.wikipedia.org/wiki/Bayern_3",
+    "https://de.wikipedia.org/wiki/Bayern_3"
   ],
   "checkedAt": "2026-12-18"
 }

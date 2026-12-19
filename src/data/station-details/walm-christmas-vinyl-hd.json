@@ -10,7 +10,10 @@
   "seed": {
     "streamUrl": "https://icecast.walmradio.com:8443/christmas",
     "homepage": "https://walmradio.com/",
-    "genres": ["craciun", "retro"],
+    "genres": [
+      "craciun",
+      "retro"
+    ],
     "language": "en",
     "logoUrl": "/logos/walm-christmas-vinyl-hd.png",
     "frequency": null,
@@ -21,8 +24,8 @@
   "owner": null,
   "network": "WALM Radio",
   "history": [
-    "Christmas Vinyl HD este canalul de Crăciun al WALM Radio, o rețea americană de radio pe internet care oferă șase canale active non-stop: muzică creștină contemporană, creștină tradițională și clasică, Christmas Vinyl, Classic Vinyl, jazz și programe radiofonice de epocă.",
-    "Site-ul prezintă canalul cu sintagma „The Golden Age of Christmas Music”, iar directoarele de radio îl asociază cu muzica de sărbători în stil vintage și cu discurile de vinil. Pagina nu spune cine operează rețeaua și nu publică un program al canalului."
+    "Christmas Vinyl HD este canalul de Crăciun al WALM Radio, o rețea americană de radio pe internet care emite non-stop pe șase canale active: muzică creștină contemporană, creștină tradițională și clasică, Christmas Vinyl, Classic Vinyl, jazz (Adroit Jazz Underground) și programe radiofonice de epocă, grupate sub eticheta OTR (Old Time Radio).",
+    "Site-ul prezintă canalul cu sintagma „The Golden Age of Christmas Music”, adică muzica de sărbători din epoca discurilor de vinil."
   ],
   "frequencies": [],
   "shows": [],
@@ -32,6 +35,8 @@
     "address": null
   },
   "social": {},
-  "sources": ["https://walmradio.com/"],
+  "sources": [
+    "https://walmradio.com/"
+  ],
   "checkedAt": "2026-12-18"
 }

@@ -6,8 +6,10 @@
   "owner": "Rado Prest S.R.L.",
   "network": null,
   "history": [
-    "Radio CFM (C FM) este un post local din Constanța care emite pe 92,9 MHz și se prezintă ca „Proud to be different”. Licența aparține firmei Rado Prest S.R.L., cu sediul pe bulevardul Alexandru Lăpușneanu din Constanța, al cărei asociat unic este Lavinia Grigorescu. Un registru public al posturilor din Constanța indică 2008 ca an de lansare, dar anul nu este afirmat pe site-ul postului.",
-    "Programul este orientat spre muzică dance, house și hituri de club, organizat în blocuri precum Feel Good Mix, Chill Out Day Time Playlist, C FM Drive Time, Friday Drop, In Session și Fresh Hits (clasament săptămânal). Echipa include numeroși DJ, iar în timpul zilei postul are trei tronsoane live cu informații și divertisment, plus știri locale și interviuri cu invitați, publicate zilnic pe site."
+    "Radio CFM (C FM) este un post local din Constanța care emite pe 92,9 MHz și se prezintă sub sloganul „Frecvența care face diferența”, cu varianta în engleză „Proud to be different”. Licența aparține firmei Rado Prest S.R.L., cu sediul pe bulevardul Alexandru Lăpușneanu din Constanța, al cărei asociat unic este Lavinia Grigorescu. Un registru public al posturilor din oraș indică 2008 ca an de lansare, dar anul nu apare pe site-ul postului.",
+    "Formatul este dance, house și hituri de club. Ziua, între emisiunile live, rulează blocul „Day Time Playlist” cu muzică chill out, iar între 23:00 și 06:00 postul difuzează „C FM by Night”, în fiecare noapte. Dimineața și la prânz au loc blocurile live „Espresso” (luni–joi) și „Happy Lunch Mix”, iar după-amiaza „C FM Drive Time”, între 15:00 și 18:00, în zilele lucrătoare.",
+    "Seara și în weekend grila se mută spre sesiuni de mix: „Afro Vida” luni, „Mixofrenia” marți, „Eclectik Grooves” și „Club Vibes” joi, „Mix Your Minds” vineri, „In Session” și „Studio 33” sâmbătă și „Chill cu Stil” duminică. Vinerea are propriile blocuri, „Fridance” dimineața, „Feel Good Mix” la prânz și „Friday Drop” seara, în locul celor de peste săptămână.",
+    "Luni între 18:00 și 20:00 este programat talk-show-ul „City Lights”, prezentat de Mircea Solcanu, cu invitați din domenii diferite, iar interviurile integrale sunt publicate și pe canalul de YouTube al postului. Arhiva are 39 de ediții, cele mai recente din decembrie 2026. Echipa de pe site este formată din DJ ca Avenue001, DJ Astro, DJ Osiris, DJ Professor, John Dice, G-Reep, Masse, MK33 și Novac, iar postul publică zilnic știri locale și interviuri pe radiocfm.ro."
   ],
   "frequencies": [
     {
@@ -16,7 +18,82 @@
       "mhz": "92.9"
     }
   ],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Espresso",
+      "hosts": [],
+      "days": "luni–joi",
+      "time": "08:00–11:00"
+    },
+    {
+      "name": "Happy Lunch Mix",
+      "hosts": [],
+      "days": "luni–joi",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "Fridance",
+      "hosts": [],
+      "days": "vineri",
+      "time": "08:00–11:00"
+    },
+    {
+      "name": "Feel Good Mix",
+      "hosts": [],
+      "days": "vineri",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "C FM Drive Time",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:00–18:00"
+    },
+    {
+      "name": "City Lights",
+      "hosts": [
+        "Mircea Solcanu"
+      ],
+      "days": "luni",
+      "time": "18:00–20:00"
+    },
+    {
+      "name": "Friday Drop",
+      "hosts": [],
+      "days": "vineri",
+      "time": "18:00–21:00"
+    },
+    {
+      "name": "Mix Your Minds",
+      "hosts": [],
+      "days": "vineri",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "In Session",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "21:00–22:00"
+    },
+    {
+      "name": "Studio 33",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "22:00–23:00"
+    },
+    {
+      "name": "Chill cu Stil",
+      "hosts": [],
+      "days": "duminică",
+      "time": "21:00–00:00"
+    },
+    {
+      "name": "C FM by Night",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "23:00–06:00"
+    }
+  ],
   "contact": {
     "phone": "0786 661 661",
     "email": "office@radiocfm.ro",
@@ -31,7 +108,10 @@
     "https://radiocfm.ro",
     "https://radiocfm.ro/contact/",
     "https://radiocfm.ro/echipa/",
-    "https://en.wikipedia.org/wiki/Media_in_Constan%C8%9Ba"
+    "https://en.wikipedia.org/wiki/Media_in_Constan%C8%9Ba",
+    "https://radiocfm.ro/emisiuni-cfm/",
+    "https://radiocfm.ro/talkshow-city-lights/",
+    "https://radiocfm.ro/echipa-cfm/"
   ],
   "checkedAt": "2026-12-18",
   "city": "Constanța",

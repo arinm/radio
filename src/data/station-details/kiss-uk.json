@@ -18,13 +18,16 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "The best vibes + energy",
   "foundedYear": 1985,
   "owner": "Bauer Media Audio UK",
   "network": "Bauer Media",
   "history": [
-    "Kiss a început ca post pirat la Londra, la 7 octombrie 1985, pe 94 FM. În 1988 și-a închis emisia ilegală pentru a cere o licență, pe care a primit-o de la IBA la 17 decembrie 1989, iar la 1 septembrie 1990 a început să emită legal ca Kiss 100.",
-    "Postul a fost deținut de EMAP, apoi a ajuns la Bauer, care îl operează acum prin Bauer Media Audio UK. Formatul este contemporary hit radio. Frecvența FM din Londra, 100.0 MHz, a fost preluată de Hits Radio, iar din 22 septembrie 2024 Kiss emite doar digital."
+    "Kiss a început la 7 octombrie 1985 ca post pirat, pe 94 FM, mai întâi în sudul Londrei și apoi în tot orașul. L-au pus pe picioare Gordon „Mac” McNamee, George Power și Tosca Jackson, cu inginerul Pyers Easton. Intervențiile autorităților l-au redus curând la o emisie de weekend, dar serile Kiss organizate de promoterul Guy Wingate la clubul Wag, printre care una dintre primele petreceri acid house din Marea Britanie, i-au crescut notorietatea. Ultima emisie pirat a fost în noaptea de Revelion 1988, de la Dingwalls.",
+    "Licența legală a venit după ce IBA a dat prima licență londoneză postului Jazz FM, la 12 iulie 1989. Kiss a reluat cererea cu investiția majoritară a grupului EMAP și a primit licența la 17 decembrie 1989. La 1 septembrie 1990 a început să emită legal ca Kiss 100, pe 100,0 FM în Londra, de la studiourile de pe Holloway Road, iar Norman Jay a prezentat prima emisiune completă. A fost primul post britanic legal specializat în muzică neagră și dance.",
+    "EMAP a preluat controlul deplin până în 1992, iar Mac a plecat în martie 1998. În iunie 2006 Ofcom a amendat Kiss 100 cu 175.000 de lire, un record pentru un post comercial britanic la acea vreme, după glume telefonice din emisiunea de dimineață Bam Bam și conținut difuzat când copiii puteau fi la ascultare. În septembrie 2006 EMAP a relansat sub numele Kiss posturile din Londra, Bristol (Kiss 101) și East Anglia (Kiss 105–108), iar în 2007 și-a vândut divizia de radio către Bauer, care deține astăzi postul prin Bauer Media Audio UK.",
+    "Din decembrie 2010 Ofcom a aprobat renunțarea la emisia locală în favoarea unui serviciu național, distribuit pe multiplexuri DAB. Kiss a intrat pe multiplexul național Digital One la 27 decembrie 2012, iar în mai 2013 a apărut postul-soră Kisstory. În august 2024 Bauer a anunțat că Hits Radio preia frecvențele FM ale Kiss din Londra, din zona estuarului Severn și din Norwich. Kiss a devenit exclusiv digital la 22 septembrie 2024, la ora 22:00, iar din 31 martie 2025 emite în stereo pe DAB+.",
+    "Printre vocile postului s-au numărat Norman Jay, Judge Jules, Trevor Nelson, Bam Bam, Melvin Odoom, Jordan Banjo și Perri Kiely, iar emisiunea de dimineață, KISS Breakfast, este prezentată de Tyler West și Chloe Burrows. Potrivit datelor RAJAR pentru al patrulea trimestru din 2025, publicate la 5 februarie 2026, Kiss avea o audiență săptămânală de 1,288 milioane de ascultători."
   ],
   "frequencies": [],
   "shows": [],
@@ -33,9 +36,17 @@
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/playkissuk/",
+    "instagram": "https://www.instagram.com/playkissuk/",
+    "youtube": "https://www.youtube.com/playkissuk/",
+    "tiktok": "https://www.tiktok.com/@playkissuk/"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Kiss_(UK_radio_station)"
+    "https://en.wikipedia.org/wiki/Kiss_(UK_radio_station)",
+    "https://www.hellorayo.co.uk/kiss",
+    "https://www.hellorayo.co.uk/kiss/schedule",
+    "https://www.hellorayo.co.uk/kiss/contact"
   ],
   "checkedAt": "2026-12-18"
 }

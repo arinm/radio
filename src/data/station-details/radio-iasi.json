@@ -5,8 +5,11 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România Regional",
   "history": [
-    "Radio Iași a intrat în eter la 2 noiembrie 1941, sub numele Radio Moldova, cu emițătorul de 5 kW adus din Italia; primele cuvinte, „Aici Radio Moldova”, au fost rostite de crainicul Petre P. Andrei. Postul s-a oprit în 1944, odată cu sosirea trupelor sovietice, și a reapărut la 1 mai 1956 ca studio teritorial al Radiodifuziunii, de data aceasta cu numele Radio Iași.",
-    "Pe unde medii a folosit un emițător puternic, cu frecvența 1053 kHz, înlocuit în aprilie 2004 cu unul american Harris, de 400 kW. Ca toate studiourile regionale, a fost închis în ianuarie 1985 și a revenit la 22 decembrie 1989. În prezent emite și pe FM, în Iași, Huși și Câmpulung Moldovenesc, cu un format de radio generalist: matinal, Pulsul zilei, Sens unic, muzică și emisiuni pentru comunitățile etnice, iar semnalul pe unde medii vizează și Republica Moldova."
+    "Radio Iași a intrat în eter la 2 noiembrie 1941, sub numele Radio Moldova, pe unda de 259 de metri. Ideea mutării unui emițător de 5 kW din Italia la Iași a venit de la inginerul Emil Petrașcu și de la ziaristul Alexandru Hodoș, iar Societatea Română de Radiodifuziune a aprobat-o la 31 iulie 1941; montajul a durat nouă luni. Primele cuvinte, „Aici Radio Moldova”, au fost rostite de crainicul Petre P. Andrei.",
+    "Postul s-a oprit în 1944, când trupele sovietice au intrat în Iași, și a reapărut la 1 mai 1956 ca studio teritorial al Radiodifuziunii, cu numele Radio Iași. În 1970 frecvența de 1053 kHz a trecut la un emițător Marconi de 1000 kW, de la Uricani. La 12 ianuarie 1985 toate studiourile teritoriale au fost închise, iar emisia a reluat-o la 22 decembrie 1989, la ora 15:00; peste 80% dintre foștii angajați s-au întors de bunăvoie.",
+    "La 2 noiembrie 1996, cu ocazia a 55 de ani de emisie, s-a spus că semnalul postului a fost recepționat în Suedia, Finlanda, Polonia, Germania, Grecia, Italia și nordul Africii. La 2 aprilie 2004 a început să emită oficial un nou emițător Harris de 400 kW, tot pe 1053 kHz. În 2007 postul difuza pe unde medii emisiuni săptămânale de zece minute în ucraineană, romani și idiș/ebraică, pentru minoritățile din zonă.",
+    "Astăzi Radio Iași face parte din Radio România Regional și acoperă județele Bacău, Botoșani, Galați, Iași, Neamț, Suceava, Vaslui și Vrancea, plus Republica Moldova și ascultătorii online. Pe FM se aude la Iași (96,3 MHz), Huși (94,5 MHz) și Câmpulung Moldovenesc (90,8 MHz). Sloganul „Suntem acasă în toată Moldova!” l-a înlocuit pe cel mai vechi, „Un radio al fiecăruia, un radio al tuturor”.",
+    "Grila are o structură fixă de luni până vineri: Bună dimineața, cu Adina Șuhan, De zece ori România, Pulsul zilei, Pro Musica, Sens unic și Un cântec pentru fiecare, iar seara emisiuni pentru comunitățile etnice (romi, evrei, ruși lipoveni, ucraineni) și rubrici culturale. Weekendul aduce Week-end cu prieteni, Univers muzical și topul Top 20 Radio Iași. În valul al treilea din 2025 al Studiului de Audiență Radio (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES, Radio România Iași a avut 334.000 de ascultători pe zi, potrivit tabelului publicat de Forbes România."
   ],
   "frequencies": [
     {
@@ -28,7 +31,9 @@
   "shows": [
     {
       "name": "Bună dimineața",
-      "hosts": [],
+      "hosts": [
+        "Adina Șuhan"
+      ],
       "days": "luni–vineri",
       "time": "06:03–10:00"
     },
@@ -52,8 +57,10 @@
     },
     {
       "name": "Sens unic",
-      "hosts": [],
-      "days": "luni–vineri",
+      "hosts": [
+        "Alexandra Anița-Baciu"
+      ],
+      "days": "luni–joi",
       "time": "15:03–18:00"
     },
     {
@@ -65,8 +72,46 @@
     {
       "name": "Invitațiile Thaliei",
       "hosts": [],
-      "days": "luni–vineri",
+      "days": "luni",
       "time": "21:03–22:00"
+    },
+    {
+      "name": "Tradiții și cultură populară",
+      "hosts": [
+        "Dumitru Șerban"
+      ],
+      "days": "joi",
+      "time": "21:03–22:00"
+    },
+    {
+      "name": "Dialog intercultural",
+      "hosts": [
+        "Dumitru Șerban"
+      ],
+      "days": "vineri",
+      "time": "20:30–21:00"
+    },
+    {
+      "name": "Week-end cu prieteni",
+      "hosts": [
+        "Mihaela Munteanu"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "11:00–13:00"
+    },
+    {
+      "name": "Univers muzical",
+      "hosts": [
+        "Daniela Vlad"
+      ],
+      "days": "sâmbătă",
+      "time": "18:10–20:00"
+    },
+    {
+      "name": "Top 20 Radio Iași",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "20:03–22:00"
     }
   ],
   "contact": {
@@ -83,7 +128,10 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_Iași",
     "https://www.radioiasi.ro/program/",
-    "https://www.radioiasi.ro/contact/"
+    "https://www.radioiasi.ro/contact/",
+    "https://www.radioiasi.ro/articole/emisiuni/",
+    "https://www.radioiasi.ro/echipa/",
+    "https://www.forbes.ro/?p=484288"
   ],
   "slug": "radio-iasi",
   "checkedAt": "2026-12-18",

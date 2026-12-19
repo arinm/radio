@@ -5,8 +5,11 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România Regional",
   "history": [
-    "Ideea unui radio la Timișoara apare în 1930, dar războiul și apoi comunismul au amânat-o. Din vara lui 1952 au mers la microfon programe de seară realizate de o subredacție a postului central, iar la 5 mai 1955 a ieșit în eter prima emisiune a Studioului Regional Radio Timișoara. Din noiembrie 1956 au apărut emisiuni în sârbă și în germană, iar după Revoluție s-a adăugat maghiara.",
-    "În ianuarie 1985 emisia a fost oprită, ca la toate studiourile regionale, și a revenit la 22 decembrie 1989. La 3 august 2006 a început primul program FM distinct, pe 105.9 MHz, ca alternativă la unde medii. Mai târziu au venit emițătoare la Făget, Arad (primul program dedicat arădenilor, în noiembrie 2011) și Petroșani, pe Parâng (ianuarie 2017). Radio Timișoara emite în zece limbi, fiind cel mai multietnic radio românesc, iar matinalul Bună dimineața, vest! rămâne emisiunea sa cea mai cunoscută."
+    "Ideea unui post de radio la Timișoara a fost pomenită încă din iulie 1930, la adunarea de reconstituire a Asociației Culturale Bănățene, dar a rămas fără urmări ani la rând. În vara lui 1952 a început să funcționeze o subredacție a radioului central, condusă de Mihai Glaja, cu programe de seară difuzate pe unda medie de 397 m a Radio București. La 5 mai 1955 a ieșit în eter prima emisiune a Studioului Regional Radio Timișoara, cu Andrei Dângă și Emilia Culea ca primi crainici.",
+    "Programul s-a lărgit repede: din 11 mai 1955 emisiunile au devenit zilnice, de 30 de minute (20:15–20:45), iar de la 1 ianuarie 1956 au ajuns la o oră. La 1 noiembrie 1956 a început emisiunea în limba sârbă, urmată după trei zile de cea în germană, fiecare de câte 20 de minute pe zi. La 12 ianuarie 1985 un ordin a suspendat emisia tuturor studiourilor regionale; Radio Timișoara a revenit la 22 decembrie 1989, iar în decembrie același an s-a adăugat programul în maghiară.",
+    "După 1990 au urmat transmisiuni de la Catedrala Mitropolitană și de la un concert simfonic, iar în 1992 emisiunea „Moara cu noroc” a fost primul program cu participarea ascultătorilor. Spre sfârșitul lui 1999 s-a transmis un spectacol întreg de operă de la Opera Română din Timișoara. La 3 august 2006, de Ziua Timișoarei, a început primul program FM separat, pe 105,9 MHz, primul din vestul țării transmis prin satelit. Din 1 noiembrie 2011 există un program dedicat Aradului, iar în ianuarie 2017 a intrat în funcțiune emițătorul de pe Parâng, pentru Valea Jiului.",
+    "Postul folosește cinci frecvențe: FM la Timișoara (105,9 MHz, de la Urseni), Arad (102,9 MHz), Făget (103,6 MHz, de la Coșevița) și Petroșani (101,5 MHz, de pe Parâng), plus unda medie de 630 kHz de la Orțișoara, cu 200 kW, ascultată în vestul țării și în zone din Ungaria și Serbia. Din mai 2025, din cauza restrângerilor bugetare, emisia pe unde medii se oprește între 22:00 și 6:00. Programele în germană, maghiară și sârbă merg zilnic între 19:00 și 22:00. Studioul funcționează fără personalitate juridică, sub numele Studioul Teritorial Radio Timișoara, iar manager este Aurelian Teculescu.",
+    "Grila are în centru matinalul „Bună dimineața, vest!”, de la 6:03, apoi „Dezbaterea zilei” cu Mihaela Ioncelescu, „Pulsul zilei” și „Sens unic”, în drumul spre casă. Seara, „Din suflet pentru tine” aduce muzică populară și dedicații, cu Maria Borțun-Popescu, Daniela Băcilă și Zoe Fuicu. Din rețeaua Radio România Regional, postul participă la „De zece ori România”, realizat împreună de cele 10 studiouri ale rețelei, la ora 10:00."
   ],
   "frequencies": [
     {
@@ -36,40 +39,118 @@
       "hosts": [
         "Lavinius Petreanu"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "06:03–10:00"
+    },
+    {
+      "name": "De zece ori România",
+      "hosts": [],
+      "days": null,
+      "time": "10:00–11:00"
     },
     {
       "name": "Dezbaterea zilei",
       "hosts": [
         "Mihaela Ioncelescu"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "11:03–12:00"
     },
     {
       "name": "Pulsul zilei",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Sergiu Simionese",
+        "Radu Micu",
+        "Sergiu Galiș",
+        "Liviu Dumitru",
+        "Lavinius Petreanu"
+      ],
+      "days": null,
       "time": "12:10–16:00"
     },
     {
       "name": "Sens unic",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Sergiu Galiș",
+        "Radu Micu",
+        "Liviu Dumitru"
+      ],
+      "days": null,
       "time": "16:03–17:00"
     },
     {
+      "name": "Emisiune în limba germană",
+      "hosts": [
+        "Adrian Ardelean",
+        "Hannelore Neurohr"
+      ],
+      "days": null,
+      "time": "19:00–20:00"
+    },
+    {
+      "name": "Emisiune în limba maghiară",
+      "hosts": [
+        "Rita Erdely"
+      ],
+      "days": null,
+      "time": "20:00–21:00"
+    },
+    {
+      "name": "Emisiune în limba sârbă",
+      "hosts": [
+        "Goran Pantin",
+        "Nikola Lakic"
+      ],
+      "days": null,
+      "time": "21:00–22:00"
+    },
+    {
       "name": "Din suflet pentru tine",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Maria Borțun-Popescu",
+        "Daniela Băcilă",
+        "Zoe Fuicu"
+      ],
+      "days": null,
       "time": "22:00–00:00"
+    },
+    {
+      "name": "Bună dimineața, vest! (ediția de weekend)",
+      "hosts": [
+        "Sergiu Galiș",
+        "Sergiu Simionese",
+        "Liviu Dumitru",
+        "Radu Micu",
+        "Larisa Lulușa"
+      ],
+      "days": "sâmbătă",
+      "time": "06:00–09:00"
+    },
+    {
+      "name": "Pop Matineu",
+      "hosts": [
+        "Bogdan Puriș"
+      ],
+      "days": "sâmbătă",
+      "time": "10:03–11:00"
+    },
+    {
+      "name": "Arena radio",
+      "hosts": [
+        "Adrian Schindarli",
+        "Viorel Jurcuț",
+        "Florin Cărăbaș",
+        "Gabriel Toth",
+        "Claudiu Sav"
+      ],
+      "days": "sâmbătă",
+      "time": "11:03–12:00"
     }
   ],
   "contact": {
-    "phone": null,
+    "phone": "0256 49 10 85",
     "email": "comunicare@radiotimisoara.ro",
-    "address": null
+    "address": "Str. J. H. Pestalozzi nr. 14A, Timișoara, jud. Timiș, 300115"
   },
   "social": {
     "facebook": "https://www.facebook.com/radiotimisoara",
@@ -79,7 +160,10 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_Timișoara",
     "https://www.radiotimisoara.ro/program-radio-timisoara-fm",
-    "http://radiotimisoara.ro/contact/"
+    "http://radiotimisoara.ro/contact/",
+    "https://www.radiotimisoara.ro/despre-radio-timisoara",
+    "https://www.radiotimisoara.ro/receptie-2/receptia-fm-am",
+    "https://www.radiotimisoara.ro/contact"
   ],
   "slug": "radio-timisoara",
   "checkedAt": "2026-12-18",

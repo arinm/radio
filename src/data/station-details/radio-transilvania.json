@@ -9,43 +9,160 @@
   "seed": {
     "streamUrl": "https://stream2.radiotransilvania.ro/Oradea",
     "homepage": "https://radiotransilvania.ro/",
-    "genres": ["pop", "stiri"],
+    "genres": [
+      "pop",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-transilvania.png",
     "frequency": "97.2 FM",
     "popularity": "medium"
   },
-  "slogan": null,
-  "foundedYear": null,
+  "slogan": "Simți muzica, simți diferența",
+  "foundedYear": 1995,
   "owner": "S.C. Radio Transilvania LBM S.R.L.",
   "network": null,
   "history": [
-    "Radio Transilvania este operat de S.C. Radio Transilvania LBM S.R.L., cu sediul central în Oradea, pe strada Borșului. Firma figurează în registrul comerțului sub numărul J05/911/1994. Administrator și asociat majoritar este Nagy Mihály, iar redactor-șef Sorbán Attila.",
-    "Postul are frecvențe locale în mai multe orașe din nord-vestul și centrul Transilvaniei, între care Oradea, Cluj-Napoca, Satu Mare, Baia Mare, Zalău și Bistrița. Grila include emisiuni precum „Made in Oradea”, „Transilvania HITS”, „În Trafic” și „Ghid de seară”."
+    "Prima emisie a Radio Transilvania a fost difuzată la 25 martie 1995 din Bistrița, iar apoi rețeaua s-a extins la Oradea și în alte orașe din Transilvania. Site-ul postului o prezintă drept prima rețea regională privată din România. Fondatorul și primul acționar majoritar a fost dramaturgul și omul politic Mircea Bradu.",
+    "Operatorul este S.C. Radio Transilvania LBM S.R.L., cu sediul central în Oradea, pe strada Borșului, înregistrată în registrul comerțului sub numărul J05/911/1994. După o schimbare a acționariatului în 2017, rețeaua a trecut printr-o retehnologizare și digitalizare și și-a modificat politica editorială. Administrator și acționar majoritar este acum Nagy Mihály, iar redactor-șef este Sorbán Attila.",
+    "Formatul este adult contemporary, cu muzică din anii ’90 până în prezent și hituri actuale, iar sloganul este „Simți muzica, simți diferența”. Postul funcționează regional, dar păstrează emisiuni locale: „Made in Oradea” și variantele pentru Cluj, Satu Mare, Baia Mare, Bistrița, Zalău, Luduș și Mediaș aduc știri locale și informații de interes general, alături de muzică. Rețeaua are 13 frecvențe, din Oradea și Cluj-Napoca până la Beiuș, Mediaș și Turda, și poate fi ascultată online, prin aplicații mobile și prin AudioNow.",
+    "Dimineața, „Dimineața cu Irina Gașpar” rulează luni–vineri între 06:00 și 09:00. „În Trafic”, cu Paul Bogorin, ocupă după-amiaza, iar „Ghid de seară”, cu Alex Ardelean, seara. Sâmbăta seara, între 21:00 și 23:00, urmează „Transilvania Weekend Party”, cu DJ William și DJ Discosa. Echipa mai include, ca realizatori, pe Alex Marius Podariu, Ciprian Aron, Dan Ludușan, Dan Mascaș și Norbert Szopkó, iar director de vânzări este Augusta Dordai."
   ],
   "frequencies": [
-    { "city": "Oradea", "county": "Bihor", "mhz": "97.2" },
-    { "city": "Cluj-Napoca", "county": "Cluj", "mhz": "94.5" },
-    { "city": "Satu Mare", "county": "Satu Mare", "mhz": "99.0" },
-    { "city": "Baia Mare", "county": "Maramureș", "mhz": "106.1" },
-    { "city": "Zalău", "county": "Sălaj", "mhz": "94.6" },
-    { "city": "Bistrița", "county": "Bistrița-Năsăud", "mhz": "94.1" },
-    { "city": "Luduș", "county": "Mureș", "mhz": "100.4" },
-    { "city": "Aleșd", "county": "Bihor", "mhz": "95.8" },
-    { "city": "Carei", "county": "Satu Mare", "mhz": "95.2" },
-    { "city": "Turda", "county": "Cluj", "mhz": "89.9" },
-    { "city": "Beclean", "county": "Bistrița-Năsăud", "mhz": "91.5" },
-    { "city": "Mediaș", "county": "Sibiu", "mhz": "97.2" },
-    { "city": "Beiuș", "county": "Bihor", "mhz": "88.0" }
+    {
+      "city": "Oradea",
+      "county": "Bihor",
+      "mhz": "97.2"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "94.5"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "99.0"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "106.1"
+    },
+    {
+      "city": "Zalău",
+      "county": "Sălaj",
+      "mhz": "94.6"
+    },
+    {
+      "city": "Bistrița",
+      "county": "Bistrița-Năsăud",
+      "mhz": "94.1"
+    },
+    {
+      "city": "Luduș",
+      "county": "Mureș",
+      "mhz": "100.4"
+    },
+    {
+      "city": "Aleșd",
+      "county": "Bihor",
+      "mhz": "95.8"
+    },
+    {
+      "city": "Carei",
+      "county": "Satu Mare",
+      "mhz": "95.2"
+    },
+    {
+      "city": "Turda",
+      "county": "Cluj",
+      "mhz": "89.9"
+    },
+    {
+      "city": "Beclean",
+      "county": "Bistrița-Năsăud",
+      "mhz": "91.5"
+    },
+    {
+      "city": "Mediaș",
+      "county": "Sibiu",
+      "mhz": "97.2"
+    },
+    {
+      "city": "Beiuș",
+      "county": "Bihor",
+      "mhz": "88.0"
+    }
   ],
   "shows": [
-    { "name": "Made in Oradea", "hosts": [], "days": null, "time": null },
-    { "name": "Transilvania HITS", "hosts": [], "days": null, "time": null },
-    { "name": "În Trafic", "hosts": [], "days": null, "time": null },
-    { "name": "Ghid de seară", "hosts": [], "days": null, "time": null }
+    {
+      "name": "Ceasuri Albe",
+      "hosts": [],
+      "days": null,
+      "time": "00:00–06:30"
+    },
+    {
+      "name": "Dimineața cu Irina Gașpar",
+      "hosts": [
+        "Irina Gașpar"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–09:00"
+    },
+    {
+      "name": "Made in Oradea",
+      "hosts": [],
+      "days": null,
+      "time": "09:00–13:00"
+    },
+    {
+      "name": "Transilvania HITS",
+      "hosts": [],
+      "days": null,
+      "time": "13:00–15:00"
+    },
+    {
+      "name": "În Trafic",
+      "hosts": [
+        "Paul Bogorin"
+      ],
+      "days": "luni–vineri",
+      "time": "15:00–19:00"
+    },
+    {
+      "name": "Ghid de seară",
+      "hosts": [
+        "Alex Ardelean"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Transilvania Weekend Party",
+      "hosts": [
+        "DJ William",
+        "DJ Discosa"
+      ],
+      "days": "sâmbătă",
+      "time": "21:00–23:00"
+    }
   ],
-  "contact": { "phone": "0359 170 000", "email": "office@radiotransilvania.ro", "address": "Str. Borșului nr. 45, 410608 Oradea" },
-  "social": { "facebook": "https://www.facebook.com/RadioTransilvania.Ro" },
-  "sources": ["https://radiotransilvania.ro/localitatea/9/alesd"],
+  "contact": {
+    "phone": "0359 170 000",
+    "email": "office@radiotransilvania.ro",
+    "address": "Str. Borșului nr. 45, 410608 Oradea"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/RadioTransilvania.Ro"
+  },
+  "sources": [
+    "https://radiotransilvania.ro/despre-noi",
+    "https://radiotransilvania.ro/echipa",
+    "https://radiotransilvania.ro/emisiuni",
+    "https://radiotransilvania.ro/program/2/oradea",
+    "https://radiotransilvania.ro/localitatea/9/alesd",
+    "https://radiotransilvania.ro/contact"
+  ],
   "checkedAt": "2026-12-18"
 }

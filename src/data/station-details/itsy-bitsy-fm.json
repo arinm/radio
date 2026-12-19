@@ -1,14 +1,136 @@
 {
-  "type": "online",
+  "type": "national",
   "slogan": null,
   "foundedYear": null,
   "owner": "On Air Studio SRL",
   "network": null,
   "history": [
-    "Itsy Bitsy este un radio pentru copii, părinți și profesori, operat de firma On Air Studio SRL din București (director general Nadia Paramanov, director de programe Mihai Dumitrescu). Postul se descrie ca un mediu sigur pentru copii, cu emisiuni de tip edutainment, adică educație prin joc, și cu sfaturi de parenting și programe relaxante pentru adulți.",
-    "Grila se adaptează anului școlar și vacanțelor: dimineața, copiii aud Itsy Bitsy Neață, urmat în timpul zilei de tronsoane pentru părinți, iar seara de Povestea de seară. Printre personajele-moderator se numără DJ Dodi, Spinner, Spark și SuperZapa. Potrivit site-ului, programul se aude în eter în 25 de orașe mari din România, dar și online, iar postul are și aplicație mobilă."
+    "Itsy Bitsy este un radio pentru copii, părinți și profesori, operat de On Air Studio SRL din București (director general Nadia Paramanov, director de programe Mihai Dumitrescu). Postul se descrie ca un mediu sigur pentru copii, cu emisiuni de tip edutainment, adică educație prin joc, plus sfaturi de parenting și programe relaxante pentru adulți.",
+    "Grila e împărțită între copii și părinți. Dimineața, copiii aud Itsy Bitsy Neață, după-amiaza urmează Școala de SuperEroi, cu personajele-moderator DJ Dodi, Spark, Spinner și Super ZAPA, iar seara vine Povestea de seară. Părinții au Happy Music, cu Marius Constantinescu, și sfaturi de sănătate și parenting în timpul zilei.",
+    "Potrivit site-ului, postul se aude în eter în 25 de orașe mari din România (de exemplu, în București pe 99,3 FM și în Cluj-Napoca pe 107,3 FM) și online, iar ascultătorii îl au și în aplicație mobilă. Deși îl tratăm ca online, postul emite așadar și pe FM."
   ],
-  "frequencies": [],
+  "frequencies": [
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "91.9"
+    },
+    {
+      "city": "Alexandria",
+      "county": "Teleorman",
+      "mhz": "106.9"
+    },
+    {
+      "city": "Bacău",
+      "county": "Bacău",
+      "mhz": "100.6"
+    },
+    {
+      "city": "Baia Mare",
+      "county": "Maramureș",
+      "mhz": "91.6"
+    },
+    {
+      "city": "Botoșani",
+      "county": "Botoșani",
+      "mhz": "95.0"
+    },
+    {
+      "city": "Brăila",
+      "county": "Brăila",
+      "mhz": "88.3"
+    },
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "88.3"
+    },
+    {
+      "city": "Slobozia",
+      "county": "Ialomița",
+      "mhz": "88.3"
+    },
+    {
+      "city": "București",
+      "county": "București",
+      "mhz": "99.3"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "county": "Cluj",
+      "mhz": "107.3"
+    },
+    {
+      "city": "Constanța",
+      "county": "Constanța",
+      "mhz": "97.8"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "94.8"
+    },
+    {
+      "city": "Focșani",
+      "county": "Vrancea",
+      "mhz": "97.7"
+    },
+    {
+      "city": "Giurgiu",
+      "county": "Giurgiu",
+      "mhz": "91.3"
+    },
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "100.4"
+    },
+    {
+      "city": "Năvodari",
+      "county": "Constanța",
+      "mhz": "98.2"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "93.3"
+    },
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "87.9"
+    },
+    {
+      "city": "Satu Mare",
+      "county": "Satu Mare",
+      "mhz": "88.7"
+    },
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "97.5"
+    },
+    {
+      "city": "Slatina",
+      "county": "Olt",
+      "mhz": "89.1"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "91.5"
+    },
+    {
+      "city": "Târgoviște",
+      "county": "Dâmbovița",
+      "mhz": "104.5"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "89.5"
+    }
+  ],
   "shows": [
     {
       "name": "Itsy Bitsy Neață",
@@ -21,10 +143,84 @@
       "time": "07:00–09:00"
     },
     {
+      "name": "Happy Music",
+      "hosts": [
+        "Marius Constantinescu"
+      ],
+      "days": "luni–vineri",
+      "time": "09:00–12:00"
+    },
+    {
+      "name": "Trăiește Sănătos cu Simona",
+      "hosts": [
+        "Simona"
+      ],
+      "days": "luni–vineri",
+      "time": "de la 13:40"
+    },
+    {
       "name": "Povestea de prânz",
       "hosts": [],
       "days": "zilnic",
       "time": "14:30"
+    },
+    {
+      "name": "Școala de SuperEroi cu DJ Dodi",
+      "hosts": [
+        "DJ Dodi"
+      ],
+      "days": "luni",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Școala de SuperEroi cu Spark",
+      "hosts": [
+        "Spark"
+      ],
+      "days": "marți",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Școala de SuperEroi cu Spinner",
+      "hosts": [
+        "Spinner"
+      ],
+      "days": "miercuri–vineri",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Școala de SuperEroi cu Super ZAPA",
+      "hosts": [
+        "Super ZAPA"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00–20:00"
+    },
+    {
+      "name": "Itsy Bitsy Party",
+      "hosts": [
+        "DJ Dodi"
+      ],
+      "days": "zilnic",
+      "time": "20:00–21:00"
+    },
+    {
+      "name": "Povestea de seară",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "21:00"
+    },
+    {
+      "name": "Misiunile lui Itsy și ale lui Bitsy",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "09:00–09:25"
+    },
+    {
+      "name": "Itsy Bitsy by Night",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "22:00–06:00"
     }
   ],
   "contact": {
@@ -39,7 +235,8 @@
   },
   "sources": [
     "https://itsybitsy.ro/despre-noi",
-    "https://itsybitsy.ro/contact"
+    "https://itsybitsy.ro/contact",
+    "https://itsybitsy.ro/frecvente-itsy-bitsy"
   ],
   "slug": "itsy-bitsy-fm",
   "checkedAt": "2026-12-18",

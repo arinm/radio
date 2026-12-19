@@ -18,25 +18,91 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "De grootste hits aller tijden",
   "foundedYear": 1988,
   "owner": "Talpa Network",
-  "network": null,
+  "network": "Talpa Radio",
   "history": [
     "Radio 10 (fost Radio 10 Gold și Radio 10 FM) este un post comercial olandez, deținut de Talpa Network. Difuzează în principal piese din anii 1970–2000, cu puține hituri de la mijlocul anilor 1960 și din anii 2010, și este unul dintre cele mai vechi radiouri comerciale încă active din Țările de Jos.",
-    "Inițiativa i-a aparținut fostului DJ Jeroen Soer, iar emisia a început la 4 aprilie 1988 la Amsterdam. Cum radioul comercial nu era încă permis în Olanda, programul a ajuns pe cablu printr-o rută ocolitoare, prin Italia și Belgia. În 1990 a fost preluat de grupul Arcade și a devenit Radio 10 Gold, iar din 1 ianuarie 1999 a primit frecvența FM de 103 MHz și, în același an, numele Radio 10 FM."
+    "Inițiativa i-a aparținut fostului DJ Jeroen Soer, iar emisia a început la 4 aprilie 1988 din Honthorststraat 6, Amsterdam. Cum radioul comercial nu era încă permis în Olanda, programul era trimis prin satelit în Italia și apoi readus în rețelele de cablu olandeze, de aici și jingle-urile italiene auzite la început. Printre primii DJ s-au numărat Ferry Maat, Adam Curry, Daniël Dekker și Roderick Veelo.",
+    "La 15 august 1990 postul a fost preluat de grupul Arcade și a devenit Radio 10 Gold, cu un format de muzică veche. La 1 ianuarie 1999 a primit frecvența FM de 103 MHz și, în același an, numele Radio 10 FM, cu sloganul „De grootste hits aller tijden!”. La 27 februarie 2003 a fost cumpărat de Talpa Radio International, compania lui John de Mol, dar în iunie 2003 a pierdut frecvența de 103 MHz în favoarea Sky Radio și a continuat ca Radio 10 Gold pe unde medii. În ianuarie 2010 a trecut la RTL Nederland.",
+    "În 2013 postul a revenit pe FM sub numele Radio 10, prin RadioCorp, compania din spatele lui 100% NL. În mai 2016 Talpa a preluat controlul deplin al RadioCorp și a adăugat Radio 10 în grupul 538, care din ianuarie 2017 a devenit Talpa Radio. În Amsterdam postul se aude pe 91,6 MHz și poate fi ascultat și pe DAB+, cablu și internet.",
+    "Din decembrie 2005 postul difuzează în fiecare an Top 4000, un clasament al pieselor preferate de ascultători. Radio 10 a câștigat Premiul Marconi pentru cel mai bun post în 2005 și 2017. Emisiunea de dimineață, Radio 10 Staat Op, este prezentată din 31 august 2026 de Jan-Willem Roodbeen și Jeroen Kijk in de Vegte, iar între 16:00 și 19:00 Gijs Staverman conduce Gijs op 10, din 8 iulie 2024."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Radio 10 Staat Op",
+      "hosts": [
+        "Jan-Willem Roodbeen",
+        "Jeroen Kijk in de Vegte"
+      ],
+      "days": "luni–vineri",
+      "time": "05:00–10:00"
+    },
+    {
+      "name": "Martijn Kolkman",
+      "hosts": [
+        "Martijn Kolkman"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–12:00"
+    },
+    {
+      "name": "Jeroen Nieuwenhuize",
+      "hosts": [
+        "Jeroen Nieuwenhuize"
+      ],
+      "days": "luni–vineri",
+      "time": "12:00–14:00"
+    },
+    {
+      "name": "Edwin Diergaarde",
+      "hosts": [
+        "Edwin Diergaarde"
+      ],
+      "days": "luni–vineri",
+      "time": "14:00–16:00"
+    },
+    {
+      "name": "Gijs op 10",
+      "hosts": [
+        "Gijs Staverman"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Happy Hours",
+      "hosts": [
+        "Dennis Verheugd"
+      ],
+      "days": "vineri",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Top 4000 Classics met Johnny",
+      "hosts": [
+        "Johnny de Mol"
+      ],
+      "days": "sâmbătă",
+      "time": "21:00–00:00"
+    }
+  ],
   "contact": {
     "phone": null,
-    "email": null,
+    "email": "info@radio10.nl",
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/radio10nl",
+    "instagram": "https://www.instagram.com/radio10nl",
+    "youtube": "https://www.youtube.com/@Radio10nl"
+  },
   "sources": [
     "https://nl.wikipedia.org/wiki/Radio_10_(Nederland)",
-    "https://en.wikipedia.org/wiki/Radio_10_(Netherlands)"
+    "https://en.wikipedia.org/wiki/Radio_10_(Netherlands)",
+    "https://www.radio10.nl/"
   ],
   "checkedAt": "2026-12-18"
 }

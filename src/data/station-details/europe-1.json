@@ -17,13 +17,16 @@
     "frequency": "104.7 FM",
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "La radio libre",
   "foundedYear": 1955,
   "owner": "Lagardère News",
   "network": "Lagardère",
   "history": [
-    "Europe 1 a fost creat în 1955 în Saarland, pentru a ocoli interdicția postbelică a Franței asupra radiodifuziunii comerciale. A emis ca stație pirat până în 1957, când transmisiunile sale au fost legalizate. În 1959, statul francez a cumpărat o parte din societatea de radiodifuziune.",
-    "În anii 1990 a devenit post de știri și dezbateri. Aparține Lagardère News, din grupul Lagardère, iar în ianuarie 2022 Vincent Bolloré a preluat controlul asupra postului. La Paris emite pe 104,7 MHz."
+    "Europe 1 și-a început emisia pe 1 ianuarie 1955, la ora 6:30, cu „Bonjour l'Europe !”, o intrare în direct prezentată de Micheline Francey. Postul fusese pregătit de omul de afaceri Charles Michelson, care obținuse în 1952 concesiunea radioului și televiziunii din Saarland, iar programele erau gândite de Louis Merlin. Ca post periferic, cu emițătorul la Felsberg, în Saarland, se adresa ascultătorilor din Franța. Pe 3 aprilie 1955 s-a stabilit pe unde lungi, pe 182 kHz.",
+    "Sylvain Floirat a fost chemat în 1955 să preia societatea, iar în anii următori au apărut emisiuni devenite populare, ca „Vous êtes formidables” și „Signé Furax” (1956). Statul a devenit proprietar în 1956, iar în 1959 și-a asigurat 35,76% din capital prin SOFIRAD. În mai 1968 postul a fost poreclit „Radio Barricades”. Din 1974 l-a condus Jean-Luc Lagardère, iar în 1976 Europe 1 a ajuns pe primul loc în audiențe. Numele oficial actual datează din 1983.",
+    "Apariția radiourilor FM i-a erodat audiența după 1981, iar în 1986 SOFIRAD și-a vândut participația către Lagardère, ceea ce a privatizat postul. În 1995 audiența a coborât sub 10%. Din 1996, Jérôme Bellay, creatorul lui France Info, a introdus un format de știri și talk. La sfârșitul lui 2000 postul avea 5,5 milioane de ascultători, iar în noiembrie 2008 depășea 5 milioane de ascultători zilnic. Pe 31 decembrie 2019 a oprit emițătorul de unde lungi, după 64 de ani.",
+    "După ce Vivendi, controlată de Vincent Bolloré, a devenit în 2020 primul acționar al Lagardère, grila a fost schimbată în 2021 cu nume venite de la grupul Canal+, între care Laurence Ferrari, Sonia Mabrouk și Dimitri Pavlenko. În iunie 2021 a avut loc o grevă, după suspendarea unui jurnalist. Pascal Praud prezintă după-amiaza din 2023, iar pe 27 iunie 2024 autoritatea Arcom a somat postul în timpul campaniei pentru alegerile legislative. Sloganul din 2024 este „La radio libre”.",
+    "Postul este singurul radio privat național cu o frecvență în toate prefecturile Franței, iar din 12 octombrie 2021 se difuzează și pe DAB+ pe axa Paris–Marseille. În Paris emite pe 104,7 MHz. Audiența a scăzut mult: în iulie 2023 Médiamétrie a măsurat 1,963 milioane de ascultători, minimul istoric, iar în valul septembrie–octombrie 2026 Europe 1 avea 2,3 milioane de ascultători zilnic, cu 450.000 mai puțini decât cu un an înainte, potrivit presei care a citat datele publicate pe 13 noiembrie 2026."
   ],
   "frequencies": [],
   "shows": [],
@@ -34,7 +37,9 @@
   },
   "social": {},
   "sources": [
-    "https://en.wikipedia.org/wiki/Europe_1"
+    "https://en.wikipedia.org/wiki/Europe_1",
+    "https://fr.wikipedia.org/wiki/Europe_1",
+    "https://www.24matins.fr/audiences-radio-france-inter-reste-devant-europe-1-recule-encore-1424159"
   ],
   "checkedAt": "2026-12-18"
 }

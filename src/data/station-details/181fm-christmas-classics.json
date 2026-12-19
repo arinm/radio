@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://listen.181fm.com/181-xtraditional_128k.mp3",
     "homepage": "https://www.181.fm/",
-    "genres": ["craciun"],
+    "genres": [
+      "craciun"
+    ],
     "language": "en",
     "logoUrl": "/logos/181fm-christmas-classics.png",
     "frequency": null,
@@ -21,7 +23,7 @@
   "network": "181.FM",
   "history": [
     "Christmas Classics este unul dintre canalele de Crăciun ale rețelei de radio pe internet 181.FM, cu sediul în Waynesboro, Virginia. Postul nu are emisie FM și rulează doar online, cu muzică tradițională de sărbători în limba engleză.",
-    "Fluxul se identifică drept „181.FM Christmas Classics”, la genul Christmas, și are 128 kbps. Aceeași rețea mai oferă și alte canale tematice de Crăciun, printre care Christmas Standards, Christmas Gospel și Christmas Highway, cu repertoriu de country. Site-ul nu publică un program separat pentru canal."
+    "Fluxul se identifică drept „181.FM Christmas Classics”, la genul Christmas, și are 128 kbps. Aceeași rețea mai oferă și alte canale tematice de Crăciun, printre care Christmas Standards, Christmas Gospel și Christmas Highway, cu repertoriu de country."
   ],
   "frequencies": [],
   "shows": [],
@@ -31,6 +33,9 @@
     "address": "436 S. Linden Ave, Suite B, Waynesboro, VA 22980"
   },
   "social": {},
-  "sources": ["https://www.181.fm/", "https://streema.com/radios/181.fm_Classic_Christmas"],
+  "sources": [
+    "https://www.181.fm/",
+    "https://streema.com/radios/181.fm_Classic_Christmas"
+  ],
   "checkedAt": "2026-12-18"
 }

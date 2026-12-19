@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://stream-galati.radiogalati.ro/",
     "homepage": "https://www.radiogalati.ro/",
-    "genres": ["pop", "stiri"],
+    "genres": [
+      "pop",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-galati.png",
     "frequency": "87.7 FM",
@@ -17,29 +20,83 @@
   },
   "slogan": "Aici ești acasă.",
   "foundedYear": null,
-  "owner": null,
+  "owner": "Radio Galati Media",
   "network": null,
   "history": [
-    "Radio Galați este un post local care emite pentru Galați, pe 87,7 FM, și pentru Tecuci, pe 106,1 FM, precum și online. Site-ul îl prezintă ca radio de comunitate, cu muzică, dedicații și informații locale, sub sloganul „Aici ești acasă”. Reclama este gestionată printr-un site separat, radiogalatimedia.ro.",
-    "Grila include Bună dimineața, Galați! la 6:30, Dedicații în direct, Actualitatea locală, Frecvența de după-amiază la 16:00 și Petrecerea de seară la 20:00, iar în weekend Ritm de weekend. Anul lansării, proprietarul și istoricul nu sunt publicate pe site."
+    "Radio Galați este un post local pentru Galați și Tecuci. Emite pe 87,7 MHz în Galați și pe 106,1 MHz în Tecuci și poate fi ascultat și online, pe site-ul propriu, unde ascultătorul alege fluxul orașului lui. Postul se prezintă ca radio de comunitate, cu muzică, dedicații și informații locale, sub sloganul „Aici ești acasă”.",
+    "Postul este operat de Radio Galati Media, cu sediul pe strada Domnească nr. 66A din Galați. Publicitatea se vinde printr-un site separat, radiogalatimedia.ro. Contactul public este un număr de telefon, +40 772 088 882, și adresa de e-mail office@radiogalati.ro.",
+    "Ziua începe la 6:30 cu Bună dimineața, Galați!, un amestec de muzică, meteo și știri locale. Actualitatea locală, de la 11:00, aduce știri scurte și inițiative din comunitate, Frecvența de după-amiază, de la 16:00, muzică, mesaje și dedicații, iar Petrecerea de seară, de la 20:00, muzică de petrecere. În grilă mai figurează Dedicații în direct, Din studioul nostru, cu invitați și momente din culise, și Ritm de weekend, cu muzică și planuri pentru sfârșitul săptămânii."
   ],
   "frequencies": [
-    { "city": "Galați", "county": "Galați", "mhz": "87.7" },
-    { "city": "Tecuci", "county": "Galați", "mhz": "106.1" }
+    {
+      "city": "Galați",
+      "county": "Galați",
+      "mhz": "87.7"
+    },
+    {
+      "city": "Tecuci",
+      "county": "Galați",
+      "mhz": "106.1"
+    }
   ],
   "shows": [
-    { "name": "Bună dimineața, Galați!", "hosts": [], "days": null, "time": "06:30" },
-    { "name": "Dedicații în direct", "hosts": [], "days": null, "time": null },
-    { "name": "Actualitatea locală", "hosts": [], "days": null, "time": null },
-    { "name": "Frecvența de după-amiază", "hosts": [], "days": null, "time": "16:00" },
-    { "name": "Petrecerea de seară", "hosts": [], "days": null, "time": "20:00" },
-    { "name": "Ritm de weekend", "hosts": [], "days": "weekend", "time": null }
+    {
+      "name": "Bună dimineața, Galați!",
+      "hosts": [],
+      "days": null,
+      "time": "06:30"
+    },
+    {
+      "name": "Dedicații în direct",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Actualitatea locală",
+      "hosts": [],
+      "days": null,
+      "time": "11:00"
+    },
+    {
+      "name": "Frecvența de după-amiază",
+      "hosts": [],
+      "days": null,
+      "time": "16:00"
+    },
+    {
+      "name": "Petrecerea de seară",
+      "hosts": [],
+      "days": null,
+      "time": "20:00"
+    },
+    {
+      "name": "Ritm de weekend",
+      "hosts": [],
+      "days": "weekend",
+      "time": null
+    },
+    {
+      "name": "Din studioul nostru",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
   ],
-  "contact": { "phone": "+40 772 088 882", "email": null, "address": null },
+  "contact": {
+    "phone": "+40 772 088 882",
+    "email": "office@radiogalati.ro",
+    "address": "Strada Domnească nr. 66A, Galați"
+  },
   "social": {
     "facebook": "https://www.facebook.com/RadioGalati",
     "tiktok": "https://www.tiktok.com/@radio.galati"
   },
-  "sources": ["https://www.radiogalati.ro/"],
+  "sources": [
+    "https://www.radiogalati.ro/",
+    "https://www.radiogalati.ro/informatii-legale/",
+    "https://www.radiogalati.ro/noutati/frecvente-radio-galati/",
+    "https://www.radiogalati.ro/emisiuni/din-studioul-nostru/"
+  ],
   "checkedAt": "2026-12-18"
 }

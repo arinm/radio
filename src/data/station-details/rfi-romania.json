@@ -5,8 +5,10 @@
   "owner": "France Médias Monde",
   "network": "Radio France Internationale",
   "history": [
-    "RFI România a pornit în noiembrie 1990, la București, ca proiect de radio bilingv în parteneriat cu Institutul Politehnic. În decembrie 1992, CNA a atribuit Universității Politehnica o licență pe 93.5 MHz pentru Radio Școala Delta. Acordul prevedea preluarea emisiunilor RFI și ale redacției române de la Paris, precum și formarea de specialiști; până în 1998 a existat și un parteneriat cu Facultatea de Jurnalism a Universității București.",
-    "Postul s-a numit Radio Delta, apoi Radio Delta RFI (1998), iar din 2006 RFI România, pentru a marca integrarea deplină în grupul francez. A devenit cea mai mare filială a RFI din afara Franței și, la un moment dat, avea parteneriate cu zeci de stații FM din țară. Programele în română se difuzează ziua, iar seara și noaptea postul preia actualitatea internațională în limba franceză de la redacția RFI. Se aude pe FM în București (93.5), Cluj-Napoca, Craiova, Iași, Sibiu și Timișoara."
+    "RFI România a pornit în noiembrie 1990, la București, ca prima și cea mai mare filială a Radio France Internationale din afara Franței. Ideea era un post bilingv, făcut în parteneriat cu Institutul Politehnic. În decembrie 1992, CNA a dat Universității Politehnica o licență pe 93,5 MHz pentru Radio Școala Delta, iar acordul prevedea preluarea emisiunilor RFI și ale redacției române de la Paris, plus formarea de specialiști în radio.",
+    "Până în 1998 a existat și un parteneriat cu Facultatea de Jurnalism a Universității din București, ai cărei studenți făceau stagii la Radio Delta. Postul a devenit Radio Delta RFI în 1998, iar din 2006 se numește RFI România, nume prin care a fost marcată integrarea deplină în grupul francez. Cele mai cunoscute emisiuni din primii ani au inclus matinalul „Matinal de zi cu zi”, magazinul cultural Zebra, Planeta Verde, Business On Air și retrospectiva zilei, făcută în duplex București–Paris.",
+    "În octombrie 2008, redactorul-șef Luca Niculescu declara că programele RFI sunt preluate de stații locale în 53 de orașe, între ele rețele regionale precum Radio Transilvania și Radio Galaxy, iar postul avea frecvențe proprii la București, Cluj, Craiova, Iași și Chișinău, potrivit HotNews. Sibiu și Timișoara au venit ulterior, iar astăzi postul are șase frecvențe FM în România.",
+    "Programele în limba română se difuzează între 7:00 și 20:00 de luni până vineri și între 8:00 și 20:00 în weekend; de la 20:00 până dimineața postul preia în limba franceză știrile internaționale ale redacției RFI. Bucureștiul face parte din hubul pentru Europa Centrală și de Est al France Médias Monde. În iulie 2025 postul și-a întărit acoperirea în Republica Moldova: se aude la Chișinău pe 107,3 MHz, iar emisiunea Moldova Zoom, de 30 de minute, prezentată de Lina Grâu, rulează de luni până vineri."
   ],
   "frequencies": [
     {
@@ -40,15 +42,29 @@
       "mhz": "96.9"
     }
   ],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Moldova Zoom",
+      "hosts": [
+        "Lina Grâu"
+      ],
+      "days": "luni–vineri",
+      "time": "10:15–10:45"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "tiktok": "https://www.tiktok.com/@rfi_romania"
+  },
   "sources": [
-    "https://ro.wikipedia.org/wiki/RFI_România"
+    "https://ro.wikipedia.org/wiki/RFI_România",
+    "https://www.francemediasmonde.com/en/press/rfi-romania-renforce-sa-couverture-de-la-moldavie-a-lantenne-et-sur-le-numerique/",
+    "https://hotnews.ro/luca-niculescu-rfi-romania-vrea-sa-se-extinda-si-mai-mult-dupa-preluarea-programelor-sale-in-53-de-orase-772194",
+    "https://eurotopics.net/en/254376/rfi-romania"
   ],
   "slug": "rfi-romania",
   "checkedAt": "2026-12-18",

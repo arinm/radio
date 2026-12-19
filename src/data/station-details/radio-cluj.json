@@ -5,8 +5,10 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România Regional",
   "history": [
-    "Radio Cluj a început să emită la 15 martie 1954 și face parte din Societatea Română de Radiodifuziune. În ianuarie 1985, odată cu decizia regimului Ceaușescu de a închide posturile regionale, emisia a fost întreruptă; programele au reapărut imediat după evenimentele din decembrie 1989. Ulterior, Radio Cluj a fost primul canal regional al Radio România care a transmis 24 de ore din 24.",
-    "Postul emite în română și în maghiară, cea din urmă sub numele Kolozsvári Rádió, pe frecvențe FM distincte pentru minorități. Pe 95.6 FM, grila de zi cuprinde matinalul Bună dimineața, Pulsul zilei, Sens unic și Serile Radio Cluj, plus emisiunea comună rețelei regionale De zece ori România, urmate seara de Alternative muzicale cu jazz, muzică electronică și rock clasic. Weekendul aduce emisiuni de familie, dedicații de muzică populară și teatru radiofonic."
+    "Radio Cluj a început să emită la 15 martie 1954 și este parte a Societății Române de Radiodifuziune. În 1985, în perioada centralismului impus de regimul Ceaușescu, emisia a fost întreruptă, iar programele au reapărut imediat după evenimentele din decembrie 1989. Ulterior, postul a devenit primul canal regional al Radio România care a transmis 24 de ore din 24.",
+    "Programul se difuzează în română și în maghiară, aceasta din urmă sub numele Kolozsvári Rádió. Pentru minorități există frecvențe FM distincte, la Cluj-Napoca (98,8 MHz), Huedin și Zalău, în timp ce programul în limba română se aude la Cluj-Napoca pe 95,6 MHz. Alte frecvențe FM sunt la Satu Mare, Negrești-Oaș, Sighetu Marmației și Sibiu, iar echipa include și redactori ai Radio Sighet, redacția din Maramureș.",
+    "În grila de zi, matinalul Bună dimineața (07:00–10:00) este urmat de emisiunea comună rețelei regionale De zece ori România, apoi de Pulsul zilei, Sens unic și Serile Radio Cluj. Seara, Alternative muzicale propune muzică clasică, jazz, muzică electronică și rock clasic, iar jurnalele regionale sunt la 08:00, 12:00, 18:00 și 20:00, de luni până vineri. Sâmbăta urmează Sesam deschide-te! pentru copii și Sâmbăta împreună.",
+    "Duminica, grila include La izvor de cânt și dor, cu dedicații de muzică populară în direct, apoi Duminica împreună, Teatru radiofonic și, spre miezul nopții, Area Lounge, cu muzică chill-out, electronică și ambientală. Postul este condus de managerul Bogdan Roșca, iar redactor-șef este Andrei Huțanu, potrivit paginii echipei de pe site-ul oficial."
   ],
   "frequencies": [
     {
@@ -98,6 +100,30 @@
       "hosts": [],
       "days": "duminică",
       "time": "08:00–11:00"
+    },
+    {
+      "name": "Sesam deschide-te!",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Duminica împreună",
+      "hosts": [],
+      "days": "duminică",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "Teatru radiofonic",
+      "hosts": [],
+      "days": "duminică",
+      "time": "20:00–22:00"
+    },
+    {
+      "name": "Area Lounge",
+      "hosts": [],
+      "days": "duminică",
+      "time": "22:00–00:00"
     }
   ],
   "contact": {
@@ -113,7 +139,9 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_Cluj",
     "https://www.radiocluj.ro/2020/02/12/programul-radio-cluj-956-fm/",
-    "https://www.radiocluj.ro/contact/"
+    "https://www.radiocluj.ro/contact/",
+    "https://www.radiocluj.ro/echipa/",
+    "https://www.radiocluj.ro/frecvente/"
   ],
   "slug": "radio-cluj",
   "checkedAt": "2026-12-18",

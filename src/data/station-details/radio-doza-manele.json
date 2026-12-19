@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://manele.radiodoza.eu:8100/stream",
     "homepage": "http://www.radiodoza.eu/",
-    "genres": ["manele"],
+    "genres": [
+      "manele"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-doza-manele.png",
     "frequency": null,
@@ -21,12 +23,20 @@
   "network": "Radio Doza",
   "history": [
     "Radio Doza Manele este canalul de manele al Radio Doza, un site românesc de muzică și o rețea de radiouri online. Rețeaua mai include canalele Radio Doza Petrecere, Urban, Colinde și Trap.",
-    "Pe radiodoza.eu, vizitatorii pot citi articole despre industria muzicală, pot căuta versuri și pot trimite dedicații, iar rețeaua are aplicație pe Google Play și o extensie pentru Chrome. Site-ul nu precizează anul lansării, proprietarul sau o istorie a postului."
+    "Pe radiodoza.eu, vizitatorii pot citi articole despre industria muzicală, pot căuta versuri și pot trimite dedicații, iar rețeaua are aplicație pe Google Play și o extensie pentru Chrome."
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {},
-  "sources": ["https://www.radiodoza.eu/"],
+  "sources": [
+    "https://www.radiodoza.eu/",
+    "https://www.radiodoza.eu/despre-noi/",
+    "https://www.radiodoza.eu/contact/"
+  ],
   "checkedAt": "2026-12-18"
 }

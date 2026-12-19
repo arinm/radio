@@ -19,12 +19,13 @@
     "popularity": "low"
   },
   "slogan": null,
-  "foundedYear": null,
+  "foundedYear": 1991,
   "owner": null,
   "network": null,
   "history": [
-    "Radio TOP Suceava emite pe 104 FM în Suceava și online. Site-ul se descrie ca „cool, fresh, funny și chilli”, cu știri scurte și muzică diferită față de media obișnuită. Portalul radiotop.ro publică articole de actualitate pe teme precum administrația, sănătatea, educația, socialul, sportul și timpul liber, și are o secțiune audio și un Top 10.",
-    "Site-ul are pagini despre noi, publicitate, cod de conduită și contact, dar nu indică anul înființării, proprietarul sau frecvențe în alte orașe."
+    "Radio TOP Suceava a avut prima zi de emisie la 6 decembrie 1991 și se prezintă drept al patrulea post de radio privat înființat în România. Emite pe 104 FM, din Suceava, iar pe site își descrie tonul ca „cool, fresh, funny și chilli”, cu știri scurte și la obiect.",
+    "Formatul muzical este adult contemporary, cu pop, rock și pop-rock; postul spune că nu difuzează muzică românească. Programul îmbină muzica cu știri sociale, economice, politice, sportive și culturale. Postul se declară singurul din Suceava cu adevărat local, fiindcă nu are contract de colaborare pentru programe cu vreun post din București.",
+    "Potrivit paginii „Despre noi”, semnalul FM ajunge pe o rază de 35 de kilometri în linie dreaptă, inclusiv la Rădăuți, Siret și Gura Humorului. Postul se aude și online, în rețeaua de cablu UPC și în alte rețele de cablu din județ. Echipa include jurnaliști de la presa locală, între care redactorul-șef al săptămânalului JUPÂNU' și editorialistul de la „Monitorul de Suceava”. Portalul radiotop.ro publică, pe lângă radio, știri de actualitate locală."
   ],
   "frequencies": [
     {
@@ -35,15 +36,18 @@
   ],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "0230 523 706",
+    "email": "productie@radiotop.ro",
+    "address": "Str. Grigore Ureche nr. 19, Suceava 720213"
   },
   "social": {
     "facebook": "https://www.facebook.com/RadioTopSuceava"
   },
   "sources": [
-    "https://www.radiotop.ro/"
+    "https://www.radiotop.ro/",
+    "https://www.radiotop.ro/despre-noi",
+    "https://www.radiotop.ro/contact",
+    "https://www.radiotop.ro/publicitate"
   ],
   "checkedAt": "2026-12-18"
 }

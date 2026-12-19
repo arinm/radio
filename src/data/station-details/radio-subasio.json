@@ -22,19 +22,31 @@
   "owner": "Radio Subasio S.r.l.",
   "network": "RadioMediaset",
   "history": [
-    "Radio Subasio a început să emită în 1976 din Viole di Assisi, de pe versanții muntelui Subasio, de la care și-a luat numele. În vara lui 2017 a fost cumpărată de RadioMediaset (grupul Mediaset) pentru 25 de milioane de euro. Programul îmbină muzica lejeră, în mare parte italiană, cu intervenții vorbite pe diverse teme, iar limba de emisie este italiana. Sloganul postului este „Suoni, emozioni e sogni”."
+    "Radio Subasio a luat ființă în 1976 la Viole di Assisi, întemeiat de comerciantul Mario Settimi împreună cu patru asociați, ca societate cu răspundere limitată. Numele vine de la Monte Subasio, pe ale cărui versanți emite. Primul studio a funcționat în garajul casei lui Settimi, izolat fonic cu cutii de ouă, iar antena era fixată într-un nuc, cu o rază de aproximativ 50 km.",
+    "Echipa de început era formată mai ales din studenți: Giampiero Menestò a fost directorul responsabil, iar Giuliano Tili a coordonat programele. Emisia mergea de la 7:00 la 1:00, cu transmisie non-stop vinerea și sâmbăta, iar duminica Palla al centro dădea legături live de pe stadioanele ligilor inferioare din regiune. Spre sfârșitul anilor 1970 și începutul anilor 1980 postul s-a mutat la Colle dei Bensi, tot în Viole, iar acoperirea a cuprins Umbria și regiunile vecine. Între 1981 și 1988 a organizat premiul Antenna d'argento, un vot al publicului pentru interpreții de la Sanremo, iar în 2007 a primit premiul Radiogrolle pentru cel mai bun radio local.",
+    "În vara lui 2017 postul a fost cumpărat de RadioMediaset (grupul Mediaset) pentru 25 de milioane de euro, iar Beppe Cuva a devenit director artistic. În septembrie 2017 emisia a ajuns la Milano și în părți din provinciile Como, Monza și Varese, pe 87,5 MHz, frecvență folosită înainte de Virgin Radio. Din 2019 există în DAB+, cu postul doar muzical Subasio XL, iar în 2021–2023 frecvențele s-au înmulțit în nordul Italiei, în Abruzzo, Sardinia și Sicilia. Online, site-ul oferă și canale tematice, precum Radio Subasio Disco Club, Radio Suby sau Subasio Xmas Radio.",
+    "Programul îmbină muzica ușoară, în mare parte italiană, cu intervenții ale prezentatorilor. Printre emisiunile cunoscute sunt Jukebox, în care ascultătorii cer și dedică melodii, și Per un'ora d'amore, cu cântece de dragoste seara. Din 2017 există Radio Subasio Music Club, cu interpreți italieni care cântă live, creat de Beppe Cuva. Între prezentatori se numără Roberta Reversi (20:00–23:59) și Katia Giuliani. Roberto Gentile, mulți ani gazda emisiunii de dimineață, a murit la 8 ianuarie 2023, iar în ziua funeraliilor postul a difuzat doar muzică aleasă de el.",
+    "La audiență, în primul semestru din 2025 Audiradio, sistemul care a înlocuit studiul TER, a măsurat pentru Radio Subasio aproximativ 2.590.000 de ascultători în ziua medie, conform clasamentului relatat de Lifestyleblog. În sfertul de oră mediu postul avea 232.000 de ascultători, locul zece."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
     "phone": null,
-    "email": null,
-    "address": null
+    "email": "subasio@radiosubasio.it",
+    "address": "Società Radio Subasio s.r.l., Loc. Colle dei Bensi, loc. Viole, 06080 Assisi"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/RadioSubasio",
+    "instagram": "https://www.instagram.com/radiosubasio",
+    "youtube": "https://www.youtube.com/@radiosubasio_ufficiale",
+    "tiktok": "https://www.tiktok.com/@radiosubasio_official"
+  },
   "sources": [
     "https://it.wikipedia.org/wiki/Radio_Subasio",
-    "https://www.radiosubasio.it/"
+    "https://www.radiosubasio.it/",
+    "https://www.radiosubasio.it/contatti",
+    "https://www.radiosubasio.it/palinsesto/",
+    "https://www.lifestyleblog.it/blog/2025/09/radio-piu-ascoltate-primo-semestre-2025-classifica-audiradio/"
   ],
   "checkedAt": "2026-12-18"
 }

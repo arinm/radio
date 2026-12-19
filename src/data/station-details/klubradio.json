@@ -17,24 +17,154 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Tények, vélemények",
   "foundedYear": 1999,
-  "owner": null,
+  "owner": "Monográf Zrt.",
   "network": null,
   "history": [
-    "Klubrádió a început emisia în 1999, pe frecvența de 95,3 MHz din Budapesta, ca radio al Automobil Clubului Maghiar. În 2001 a fost preluat de Monográf Rt., iar de atunci funcționează ca post de opinii și știri. În anii următori și-a extins rețeaua, ajungând în 2010 să acopere jumătate din țară. Între 2011 și 2014 a pierdut majoritatea frecvențelor din provincie. În februarie 2014 s-a mutat pe 92,9 MHz, dar și această frecvență a dispărut în 2021. Din 15 februarie 2021 postul poate fi ascultat doar pe platforme de internet."
+    "Klubrádió a început să emită la 12 aprilie 1999, la ora 6:00, pe 95,3 MHz în Budapesta, ca post al Automobil Clubului Maghiar (MAK). Frecvența îi fusese atribuită de regulatorul ORTT la 16 decembrie 1998, iar postul era prezentat drept primul radio de trafic din Ungaria. Studioul se afla în sediul MAK. În 2001 clubul a vândut acțiuni companiei Monográf Rt., în jurul omului de afaceri Arató András. Formatul de trafic a fost abandonat, iar din 10 decembrie 2001 postul a trecut pe știri și opinii.",
+    "După 2004 rețeaua s-a extins: Kecskemét (97,7 MHz), prin cumpărarea postului Partner Rádió, Gyöngyös (88,9 MHz), Esztergom, mai multe frecvențe din Transdanubia, apoi Debrecen (93,5 MHz) în 2007. Până în 2010 acoperea cam jumătate din țară. Din 2011 situația s-a întors: pe 14 octombrie 2011 a încetat emisia pe cinci frecvențe transdanubiene, iar frecvența din Budapesta a fost pierdută la licitație. Până în 2014 aproape toate frecvențele din provincie au dispărut, iar din 14 februarie 2014 postul a emis în Budapesta pe 92,9 MHz, ca furnizor comunitar.",
+    "Pe 11 septembrie 2020 Consiliul Media a anunțat că licența expiră la 14 februarie 2021. După o hotărâre judecătorească definitivă, semnalul de pe 92,9 MHz a fost oprit în acea zi, la 23:59, iar din 15 februarie 2021 Klubrádió se aude doar pe internet. În septembrie 2021 Curtea Supremă (Kúria) a confirmat că Consiliul Media a procedat legal. În decembrie 2023 postul a lansat canalul muzical Zebrádió. Sloganul este „Tények, vélemények”, iar din aprilie 2025 redactor-șef este Dési János. Conform Wikipedia engleză, la 26 februarie 2026 Curtea de Justiție a UE a decis că Ungaria a încălcat dreptul european prin scoaterea postului din eter."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Reggeli gyors",
+      "hosts": [
+        "Panxnotded Miklós",
+        "Selmeci János",
+        "Herskovits Eszter",
+        "Dési János",
+        "Szénási Sándor",
+        "Para-Kovács Imre"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00"
+    },
+    {
+      "name": "Nagy rablás",
+      "hosts": [
+        "Dési János",
+        "Rózsa Péter",
+        "Papp Dávid",
+        "Pacsmag Eszter Diána"
+      ],
+      "days": "luni–vineri",
+      "time": "08:05"
+    },
+    {
+      "name": "Megbeszéljük...",
+      "hosts": [
+        "Bolgár György",
+        "Dési János",
+        "Szénási Sándor"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00"
+    },
+    {
+      "name": "Esti gyors",
+      "hosts": [
+        "Selmeci János",
+        "Hardy Mihály",
+        "Józsa Márta",
+        "Herskovits Eszter",
+        "Dési János",
+        "Szénási Sándor",
+        "Rózsa Péter"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00"
+    },
+    {
+      "name": "Utópia",
+      "hosts": [
+        "Neuman Gábor"
+      ],
+      "days": "marți",
+      "time": "19:00"
+    },
+    {
+      "name": "Dobszerda",
+      "hosts": [
+        "Váradi Júlia"
+      ],
+      "days": "miercuri",
+      "time": "20:00"
+    },
+    {
+      "name": "Kilátó",
+      "hosts": [
+        "Csernyánszky Judit",
+        "Kárpáti János",
+        "Hardy Mihály",
+        "Szénási Sándor",
+        "Benda László"
+      ],
+      "days": "joi",
+      "time": "14:00"
+    },
+    {
+      "name": "Rendszerhiba",
+      "hosts": [
+        "Rózsa Péter"
+      ],
+      "days": "joi",
+      "time": "19:00"
+    },
+    {
+      "name": "Café Péntek",
+      "hosts": [
+        "Váradi Júlia"
+      ],
+      "days": "vineri",
+      "time": "20:00"
+    },
+    {
+      "name": "Klubdélelőtt",
+      "hosts": [
+        "Kun Zsuzsa"
+      ],
+      "days": "sâmbătă",
+      "time": "09:00"
+    },
+    {
+      "name": "Hetes Stúdió",
+      "hosts": [
+        "Kárpáti Iván",
+        "Hardy Mihály",
+        "Dési János",
+        "Szénási Sándor",
+        "Neuman Gábor",
+        "Rózsa Péter"
+      ],
+      "days": "sâmbătă",
+      "time": "15:00"
+    },
+    {
+      "name": "Jazztest",
+      "hosts": [
+        "Halper László"
+      ],
+      "days": "duminică",
+      "time": "20:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/klubradio/",
+    "instagram": "https://instagram.com/klubradio/",
+    "youtube": "https://www.youtube.com/channel/UC6jNYMLmsMRMjRQ5o12nMiw"
+  },
   "sources": [
     "https://hu.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
-    "https://en.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3"
+    "https://en.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
+    "https://www.klubradio.hu/",
+    "https://www.klubradio.hu/musorok"
   ],
   "checkedAt": "2026-12-18"
 }

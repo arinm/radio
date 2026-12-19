@@ -23,23 +23,116 @@
   "owner": "Noroc Media",
   "network": "Noroc Media",
   "history": [
-    "Radio Noroc a început să emită la 16 noiembrie 2005, în limba română, din Chișinău. Formatul este de muzică de succes, cu piese românești și moldovenești, topuri de muzică ușoară și populară, dar și emisiuni de știri, discuții și stil de viață.",
-    "Postul face parte din Noroc Media, grup care mai include televiziunea Noroc TV. În iulie 2022, omul de afaceri Ces Ciuhrii a preluat Noroc Media. Radio Noroc emite pe 99.7 MHz la Chișinău, iar rețeaua sa numără aproximativ 16 emițători FM, printre care Bălți (107.2), Comrat (99.5), Orhei (98.3), Hîncești (106.2) și Ungheni (106.0)."
+    "Radio Noroc a început să emită în direct la 16 noiembrie 2005, din Chișinău. Ideea îi aparține lui Nichifor Banzari, iar scopul a fost să aducă la public muzica populară autentică, adesea ocolită de alte posturi. Emblema postului este vocea lui Dumitru Chicu, iar logoul în formă de potcoavă simbolizează norocul.",
+    "Programul combină muzica populară veche și noutățile, romanțele și pop-folkul cu emisiuni de dimineață, rubrici culturale, sfaturi pentru părinți și buletine de știri din oră în oră. Postul organizează concerte live cu orchestre populare și acordă trofeul Potcoava de Aur, primul fiind primit de Zinaida Julea și Ion Suruceanu. Echipa include nume ca Andrei și Sanda Porubin, Diana Meaun sau Valeria Oțel.",
+    "Radio Noroc face parte din Noroc Media, grup care mai include televiziunea Noroc TV; în iulie 2022, omul de afaceri Ces Ciuhrii a preluat Noroc Media. Postul emite în Chișinău pe 99,7 MHz, iar rețeaua are 16 emițători FM, printre care Bălți (107,2), Comrat (99,5), Orhei (98,3), Hîncești (106,2) și Ungheni (106,0). Site-ul lui indică o audiență de aproximativ un milion de moldoveni din diaspora."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Muzica Norocului",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:00–07:00"
+    },
+    {
+      "name": "Dimineața cu Noroc",
+      "hosts": [
+        "Andrei Porubin",
+        "Sanda Porubin"
+      ],
+      "days": "luni–vineri",
+      "time": "07:05–10:00"
+    },
+    {
+      "name": "Expresul de la 10",
+      "hosts": [
+        "Diana Meaun"
+      ],
+      "days": "luni–vineri",
+      "time": "10:05–11:00"
+    },
+    {
+      "name": "Expresul de la 11",
+      "hosts": [
+        "Diana Meaun"
+      ],
+      "days": "luni–vineri",
+      "time": "11:05–12:00"
+    },
+    {
+      "name": "Expresul de la 12",
+      "hosts": [
+        "Diana Meaun"
+      ],
+      "days": "luni–vineri",
+      "time": "12:05–13:00"
+    },
+    {
+      "name": "Casa Mare",
+      "hosts": [
+        "Valeria Oțel"
+      ],
+      "days": "luni–vineri",
+      "time": "13:05–17:00"
+    },
+    {
+      "name": "Hai acasă!",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "17:05–21:00"
+    },
+    {
+      "name": "Șoapte în Noapte",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "22:00–00:00"
+    },
+    {
+      "name": "Zâmbet de Weekend",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–12:00"
+    },
+    {
+      "name": "Top 10 Potcoava de Aur",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Weekend cu Noroc",
+      "hosts": [
+        "Diana Meaun"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Toma Alimosh",
+      "hosts": [
+        "Toma Alimosh"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "21:00–23:00"
+    }
+  ],
   "contact": {
-    "phone": null,
+    "phone": "022 545 333",
     "email": null,
-    "address": null
+    "address": "str. Costiujeni nr. 1G, satul Codru, municipiul Chișinău"
   },
   "social": {
     "facebook": "https://www.facebook.com/radionorocoficial",
     "instagram": "https://www.instagram.com/radio.noroc",
-    "tiktok": "https://www.tiktok.com/@radio.noroc"
+    "tiktok": "https://www.tiktok.com/@radio.noroc",
+    "youtube": "https://www.youtube.com/@NorocMediaProductionMoldova"
   },
   "sources": [
     "https://www.radionoroc.md/",
+    "https://www.radionoroc.md/despre-noi",
+    "https://www.radionoroc.md/contact",
+    "https://ro.wikipedia.org/wiki/Radio_Noroc",
     "https://en.wikipedia.org/wiki/Radio_Noroc"
   ],
   "checkedAt": "2026-12-18"

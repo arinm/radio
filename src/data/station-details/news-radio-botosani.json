@@ -20,15 +20,18 @@
   "owner": null,
   "network": null,
   "history": [
-    "News Radio Botoșani este un post axat pe știri locale și muzică, cu sloganul „Cele mai noi știri, cea mai bună muzică”. Se poate asculta online, printr-o aplicație web și una Android, iar site-ul newsradio.ro afișează și un clasament Top Melodii. Mai multe cataloage îl listează ca post exclusiv web, fără frecvență FM confirmată.",
-    "Anul lansării, proprietarul și istoricul postului nu sunt publicate pe pagina principală."
+    "News Radio Botoșani este un post axat pe știri locale și muzică, cu sloganul „Cele mai noi știri, cea mai bună muzică”. Se poate asculta online, printr-o aplicație web și una Android, iar site-ul newsradio.ro afișează și un clasament Top Melodii, noutăți din muzică, evenimente și anunțuri.",
+    "Secțiunea de știri a site-ului publică subiecte din județul Botoșani: educație și sport, avertizări meteo, lucrări de infrastructură, accidente pe E58, întreruperi de utilități și evenimente comunitare. Arhiva depășește 2.400 de pagini. Postul are conturi pe Facebook, Instagram, X și YouTube și poate fi contactat și prin WhatsApp."
   ],
   "frequencies": [],
   "shows": [],
   "contact": { "phone": "+40 741 238 382", "email": null, "address": null },
   "social": {
+    "facebook": "https://www.facebook.com/StiriNewsRadioBotosani",
+    "instagram": "https://www.instagram.com/stiri_news_radio_botosani/",
+    "x": "https://x.com/NewsRadioBT",
     "youtube": "https://www.youtube.com/@newsradiobotosani"
   },
-  "sources": ["https://www.newsradio.ro/"],
+  "sources": ["https://www.newsradio.ro/", "https://www.newsradio.ro/news/", "https://www.newsradio.ro/contact/"],
   "checkedAt": "2026-12-18"
 }

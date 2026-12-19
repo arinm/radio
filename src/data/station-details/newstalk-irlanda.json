@@ -23,10 +23,64 @@
   "owner": "News 106 Limited",
   "network": "Bauer Media Audio Ireland",
   "history": [
-    "Newstalk (fost NewsTalk 106) este un post național independent din Irlanda, operat de News 106 Limited, filială a Bauer Media Audio Ireland. Este singurul radio comercial irlandez cu format exclusiv de talk: opinii, analize, divertisment și sport, cu buletine de știri în fiecare oră. Licența pentru un serviciu vorbit în Dublin a fost scoasă la concurs de autoritatea irlandeză a radiodifuziunii, iar firma News 106 a primit-o. Emisia a început la 9 aprilie 2002, sub numele NewsTalk 106, cu David McWilliams ca prim prezentator. În programul zilnic sunt emisiuni de dimineață, dezbateri la prânz și The Hard Shoulder, în intervalul de după-amiază."
+    "Newstalk, numit la început NewsTalk 106, este un post național independent din Irlanda, operat de News 106 Limited, filială a Bauer Media Audio Ireland, în baza unui contract de radiodifuziune cu Coimisiún na Meán. Contractul actual expiră la 31 decembrie 2026. Este singurul radio comercial irlandez cu format exclusiv vorbit: opinii, analize, divertisment și sport, cu buletine de știri în fiecare oră. Emite pe FM în intervalul 106–108 MHz, pe DAB+ prin FáilteDAB și pe canalul 932 Virgin Media Ireland.",
+    "În 1999, autoritatea irlandeză a radiodifuziunii a scos la concurs o licență pentru un serviciu vorbit în Dublin, iar compania News 106, creată de Independent Network News, a câștigat-o. Înainte de lansare, acționariatul a fost reorganizat, cu participarea unor posturi precum 98FM, FM104, Clare FM, East Coast Radio și Setanta. Emisia a început la 9 aprilie 2002, cu David McWilliams ca prim prezentator, iar buletinele „Twenty-Twenty News” rulau la fiecare douăzeci de minute; din septembrie 2004 au trecut la intervale de treizeci de minute.",
+    "În vara lui 2004, Eamon Dunphy l-a înlocuit pe McWilliams, decizie care a stârnit controverse. Tot în 2004, FM104 și-a vândut participația, după preluarea sa de către Scottish Radio Holdings, iar Communicorp a ajuns să controleze majoritatea acțiunilor, cu Setanta și Hyper Trust ca acționari minoritari. Elaine Geraghty a devenit director executiv în 2005, iar din 2009 funcția a fost preluată de Frank Cronin.",
+    "La 22 mai 2006 autoritatea de reglementare i-a acordat postului o licență „cvasinațională” pentru programe vorbite. Newstalk a păstrat frecvența de 106 MHz din Dublin și a renunțat la licența locală, iar emisia cvasinațională a început la 29 septembrie 2006. George Hook s-a retras în 2014 din emisiunea de la ora prânzului și s-a întors la „High Noon”, dar a fost suspendat în septembrie 2017 din cauza unor declarații despre viol.",
+    "Postul are și Newstalk News Network, descris în Wikipedia drept singurul serviciu de știri radio național cu știri scrise și audio din Irlanda, folosit mai ales de posturile locale. În februarie 2012, datele JNLR indicau în jur de 305.000 de ascultători zilnic. Grafica de emisie a fost reînnoită în 2021, cu vocea lui Mark Cagney, iar în februarie 2026 postul a fost rebrandat din nou, cu alți actori de voce. Din 2025, după lansarea FáilteDAB, emite pe DAB+ în Dublin și în restul provinciei Leinster."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Newstalk Breakfast",
+      "hosts": [
+        "Anton Savage"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–09:00"
+    },
+    {
+      "name": "The Claire Byrne Show",
+      "hosts": [
+        "Claire Byrne"
+      ],
+      "days": "luni–vineri",
+      "time": "09:00–12:00"
+    },
+    {
+      "name": "Lunchtime Live",
+      "hosts": [
+        "Andrea Gilligan"
+      ],
+      "days": "luni–vineri",
+      "time": "12:00–14:00"
+    },
+    {
+      "name": "The Moncrieff Show",
+      "hosts": [
+        "Seán Moncrieff"
+      ],
+      "days": "luni–vineri",
+      "time": "14:00–16:00"
+    },
+    {
+      "name": "The Hard Shoulder",
+      "hosts": [
+        "Ciara Kelly",
+        "Shane Coleman"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "The Tom Dunne Show",
+      "hosts": [
+        "Tom Dunne"
+      ],
+      "days": "luni–joi",
+      "time": "22:00–00:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
@@ -35,7 +89,8 @@
   "social": {},
   "sources": [
     "https://en.wikipedia.org/wiki/Newstalk",
-    "https://www.newstalk.com/"
+    "https://www.newstalk.com/",
+    "https://www.newstalk.com/schedule"
   ],
   "checkedAt": "2026-12-18"
 }

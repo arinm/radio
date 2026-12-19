@@ -2,12 +2,12 @@
   "slug": "magic-sunset",
   "type": "online",
   "slogan": null,
-  "foundedYear": null,
+  "foundedYear": 2020,
   "owner": "AG Radio Holding SRL",
   "network": "Nova New Music Media (acționar majoritar al AG Radio Holding)",
   "history": [
-    "Magic Sunset este un stream online asociat brandului Magic FM, descris în directoarele de radiouri ca un canal ambient și chillout, cu pagina de pornire magicfm.ro. TuneIn îl listează în București, lângă Magic Music și Magic Party Mix.",
-    "Pe lista curentă de web radiouri de pe magicfm.ro nu l-am găsit, deci este posibil să fi fost retras sau redenumit. Nu am găsit nicio sursă oficială despre data lansării sau despre operator, așa că datele de aici sunt incomplete. Societatea care deține Magic FM este AG Radio Holding SRL."
+    "Magic Sunset a apărut în august 2020, când Magic FM l-a lansat ca propunere pentru ultima lună de vară, alături de Magic Party Mix. Este o listă de melodii fără sfârșit, făcută pentru zilele călduroase și pentru relaxare, cu muzică chill, downtempo și reggae lent, cu voci puternice.",
+    "La lansare, Magic Sunset a avut și o emisiune pe unde, difuzată pe Magic FM de luni până joi seara, de la ora 19:00. Postul face parte din familia Magic FM, al cărei operator este AG Radio Holding SRL."
   ],
   "frequencies": [],
   "shows": [],
@@ -22,8 +22,8 @@
     "youtube": "https://www.youtube.com/user/magicfmromania"
   },
   "sources": [
+    "https://zilesinopti.ro/?p=124626",
     "https://www.magicfm.ro",
-    "https://radio.dubbeh.net/stations/magic-sunset-15390",
     "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe"
   ],
   "checkedAt": "2026-12-18",

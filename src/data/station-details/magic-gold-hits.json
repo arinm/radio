@@ -6,8 +6,8 @@
   "owner": "AG Radio Holding SRL",
   "network": "Nova New Music Media (acționar majoritar al AG Radio Holding)",
   "history": [
-    "Magic Gold este unul dintre canalele de web radio listate pe site-ul Magic FM, alături de Magic Relax, Magic Jazz, Magic 80s Hits sau Magic 90s Hits. Se aude exclusiv online, fără frecvență FM, și funcționează ca stream separat de postul principal, cu propria listă de melodii.",
-    "Când am verificat pagina, pe site canalul afișa piese de Dusty Springfield și, pe alt site al rețelei, Ella Fitzgerald cu Louis Armstrong, adică repertoriu clasic. Operatorul este AG Radio Holding SRL, societatea care deține și postul Magic FM. Anul lansării canalului nu apare pe site, așa că nu îl precizăm."
+    "Magic Gold este unul dintre canalele de web radio ale Magic FM, alături de Magic Relax, Magic Jazz, Magic 80s Hits sau Magic 90s Hits. Se aude exclusiv online, fără frecvență FM, ca stream separat de postul principal, cu propria listă de melodii. Repertoriul este unul clasic, cu piese precum „All You Need Is Love” (The Beatles), „Respect” (Aretha Franklin) sau „Islands in the Stream” (Kenny Rogers).",
+    "Postul-mamă, Magic FM, a pornit sub acest nume la 1 februarie 2006, în locul Radio Star, iar rădăcinile rețelei merg până la Uni Fan, înființat în 1990 de o echipă de studenți. Canalul este operat de AG Radio Holding SRL, societatea care deține și Magic FM."
   ],
   "frequencies": [],
   "shows": [],
@@ -25,7 +25,8 @@
     "https://www.magicfm.ro",
     "https://www.magicfm.ro/magic-gold",
     "https://www.magicfm.ro/retea",
-    "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe"
+    "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe",
+    "https://ro.wikipedia.org/wiki/Magic_FM"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Magic Gold Hits live, gratuit: canalul de web radio al Magic FM dedicat hiturilor clasice, un stream separat de postul principal, doar online, cu propria listă de melodii."

@@ -3,11 +3,12 @@
   "type": "online",
   "slogan": null,
   "foundedYear": null,
-  "owner": null,
-  "network": null,
+  "owner": "AG Radio Holding SRL",
+  "network": "Antenna Entertainment",
   "history": [
-    "One FM se prezintă astăzi pe site-ul propriu drept „Dance Station”, un post online de muzică dance. Potrivit Wikipedia (articol marcat ca având nevoie de surse), brandul vine dintr-un post de club apărut ca Radio Tinerama, redenumit Mix FM în 2001 și One FM în 2007; pe 23 octombrie 2010 frecvența FM a fost preluată de Rock FM, iar One FM a rămas pe internet.",
-    "Pe site apar un cod deontologic și pagini despre societate, dar nu am citit o sursă clară despre proprietar sau despre frecvențe FM actuale. Un director de radiouri listează 100,6 FM București, informație contradictorie față de restul surselor, pe care nu o preluăm."
+    "One FM se prezintă pe site-ul propriu drept „Dance Station”, un post online de muzică dance, fără reclame. A pornit la 4 august 2007, în locul postului Mix FM, cu un format dominat de muzică electronică, de la dance și minimal la techno, electro și progressive.",
+    "În octombrie 2010, frecvențele FM ale postului, printre care 100,6 MHz în București, 92,2 în Cluj-Napoca și 103,9 în Constanța, au fost preluate de Rock FM, iar One FM a continuat doar pe internet. Brandul face parte din grupul Antenna Entertainment, alături de Kiss FM, Magic FM și Rock FM; în 2013 grupul ANT1 le-a cumpărat de la ProSiebenSat.1 Media.",
+    "Societatea indicată pe site ca operator este AG Radio Holding SRL, cu sediul în București, pe Splaiul Unirii nr. 165. Site-ul publică codul deontologic al redacției și condițiile de utilizare."
   ],
   "frequencies": [],
   "shows": [],
@@ -22,6 +23,7 @@
   },
   "sources": [
     "https://www.onefm.ro",
+    "https://ro.wikipedia.org/wiki/One_FM",
     "https://en.wikipedia.org/wiki/OneFM"
   ],
   "checkedAt": "2026-12-18",

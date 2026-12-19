@@ -18,21 +18,37 @@
     "frequency": "101.7 FM",
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Die Nummer 1 aus der Hauptstadt",
   "foundedYear": 2010,
-  "owner": null,
+  "owner": "Ringier AG",
   "network": "NRJ",
   "history": [
-    "Energy Bern este un post privat elvețian, a doua stație din Elveția germană care folosește marca internațională NRJ. A început emisia la 9 aprilie 2010, pe frecvențele predecesorului Radio BE1. În a doua jumătate a anului 2024 avea în medie circa 144.000 de ascultători pe zi. Cu aceste cifre este cel mai ascultat radio privat din zona Berna, înaintea lui Radio Bern 1. În Berna și împrejurimi se aude pe 101,7 MHz din turnul Bantiger, iar semnalul mai ajunge pe 101,0 MHz în nordul orașului și pe 105,6 MHz în zona Mühleberg. Mai poate fi recepționat pe DAB+ și pe internet."
+    "Înaintea lui Energy Bern, pe aceleași frecvențe a existat Radio Förderband, căruia i-a urmat în 2001 Radio BE1, post aflat în proprietatea Ringier și Publigroupe. La 9 aprilie 2010 emisia a trecut sub marca Energy, iar Berna a devenit a doua stație NRJ din Elveția germană, după Energy Zürich (15 august 2003). Energy Basel a venit la 13 ianuarie 2012.",
+    "Postul se adresează în principal tinerilor adulți și difuzează hituri actuale, pop și dance. Dimineața, în emisiunea Energy Mein Morgen, de luni până vineri între 05:00 și 10:00, îi au la microfon pe Simon Moser și Michel Schelker, iar după-amiaza Roger Schürch prezintă Energy Downtown. Programul de zi și cel de weekend sunt realizate în comun cu stațiile din Zürich, Basel, Lucerna și St. Gallen. În Berna semnalul de pe 101,7 MHz pornește din turnul Bantiger, completat de 101,0 MHz în nordul orașului și 105,6 MHz în zona Mühleberg.",
+    "Grupul organizează evenimente cu bilete oferite prin tragere la sorți, nu vândute: Energy Star Night la Hallenstadion din Zürich (Berna s-a alăturat în 2010), Energy Air, concert de toamnă pentru circa 40.000 de spectatori, din 2014, și Energy Fashion Night, lansat în 2010. În a doua jumătate a anului 2024, conform Mediapulse, Energy Bern avea în medie în jur de 144.000 de ascultători pe zi, de luni până vineri, în rândul persoanelor de peste 15 ani. Cu aceste cifre este cel mai ascultat radio privat din zona Berna, înaintea lui Radio Bern 1."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Energy Mein Morgen",
+      "hosts": [
+        "Simon Moser",
+        "Michel Schelker"
+      ],
+      "days": "luni–vineri",
+      "time": "05:00–10:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "instagram": "https://www.instagram.com/energy_ch/",
+    "tiktok": "https://www.tiktok.com/@energy_ch",
+    "youtube": "https://www.youtube.com/user/energyschweiz"
+  },
   "sources": [
     "https://de.wikipedia.org/wiki/Energy_Bern",
     "https://energy.ch/stations/energy-bern"

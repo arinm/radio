@@ -18,15 +18,76 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": null,
-  "foundedYear": null,
+  "slogan": "Wir lieben Oberösterreich",
+  "foundedYear": 1967,
   "owner": "ORF (Österreichischer Rundfunk)",
-  "network": null,
+  "network": "Österreich 2 (rețeaua regională ORF)",
   "history": [
-    "ORF Radio Oberösterreich este radioul regional al ORF pentru landul Austria Superioară. Ziua are un program formatat, cu muzică, știri, sport, cultură, meteo și informații de trafic adaptate publicului local, în special oamenilor de peste 35 de ani. Muzica se bazează pe oldies pop, cu multe piese în germană (în special Schlager și Neue Deutsche Welle) și o pondere mare de Austropop. De la ora 19:00 și duminică dimineața, postul trece la muzică populară tradițională și la magazine de sport, cultură și dezbateri. Programul poate fi ascultat și online, în toată lumea."
+    "Radio Oberösterreich este programul regional al ORF pentru Austria Superioară și emite din 1 octombrie 1967, ca parte a rețelei regionale Österreich 2. Redacția face parte din Landesstudio Oberösterreich, cu sediul la Linz. Conducerea studioului este asigurată din ianuarie 2022 de Klaus Obereder, iar directoarea de programe, din 1 aprilie 2022, este Romana Nachbauer. Sloganul postului este „Wir lieben Oberösterreich”.",
+    "Frecvența principală este 95,2 MHz, de la emițătorul din Linz-Lichtenberg, cu 100 kW putere radiată, suficient cât să acopere aproape toată provincia. Alte frecvențe regionale sunt 101,2 MHz în regiunea Attergau, 93,1 MHz în districtul Kirchdorf și 99,5 MHz la Schardenberg, lângă Schärding. Semnalul ajunge și în părți din sudul Boemiei, Bavaria Inferioară și Superioară, Salzburg, Austria Inferioară și Stiria. Postul se aude și prin livestream și prin satelit, pe Astra Digital.",
+    "În timpul zilei, programul este formatat și se adresează ascultătorilor de peste 35 de ani. Baza muzicală este pop oldies, cu multe piese în germană, în special Schlager și Neue Deutsche Welle, și cu o pondere destul de mare de Austropop. Din când în când, un weekend întreg este dedicat unui artist, unui gen sau unei epoci, de exemplu Udo Jürgens, Elvis Presley sau Austropop. De la ora 19:00 și duminică dimineața, accentul trece pe muzică populară, sport, cultură și dezbateri.",
+    "Dimineața, emisiunea Guten Morgen Oberösterreich rulează în zilele lucrătoare între 5:00 și 9:00. Printre prezentatori se numără Joe Daxbacher, Kathi Hellmayr, Dennis Bankowsky și Conny Deutsch, iar Eberhard Forcher conduce sâmbăta Forchers Zeitmaschine. Un episod cunoscut din istoria studioului din Linz este Friedenslicht: ideea luminii păcii de la Betleem a pornit de la studioul regional din Austria Superioară, iar postul îl însoțește în fiecare an pe copilul ales să o ducă.",
+    "La audiență, în sondajul Radiotest din a doua jumătate a lui 2007, postul avea o proiecție preliminară de 420.000 de ascultători de peste 10 ani pe zi lucrătoare în aria sa de emisie, ceea ce îl făcea lider al pieței regionale la această grupă. În 1998 au apărut concurenți privați regionali, printre care Life Radio, Krone Hit și Radio Arabella."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Guten Morgen Oberösterreich",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "05:00–09:00"
+    },
+    {
+      "name": "Radio Oberösterreich bei der Arbeit",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "09:00–14:00"
+    },
+    {
+      "name": "Radio Oberösterreich von 2 bis frei",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "14:00–19:00"
+    },
+    {
+      "name": "Der Radio Oberösterreich Schlager-Cocktail",
+      "hosts": [],
+      "days": "vineri",
+      "time": "21:00–22:00"
+    },
+    {
+      "name": "Arcimboldo – Treffpunkt Markt",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "10:00–12:00"
+    },
+    {
+      "name": "Forchers Zeitmaschine",
+      "hosts": [
+        "Eberhard Forcher"
+      ],
+      "days": "sâmbătă",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Linzer Torte",
+      "hosts": [],
+      "days": "duminică",
+      "time": "08:00–10:00"
+    },
+    {
+      "name": "Frühschoppen",
+      "hosts": [],
+      "days": "duminică",
+      "time": "11:00–12:00"
+    },
+    {
+      "name": "Radio Oberösterreich Kulturzeit",
+      "hosts": [],
+      "days": "duminică",
+      "time": "19:00–20:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,

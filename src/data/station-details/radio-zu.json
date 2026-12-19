@@ -1,14 +1,16 @@
 {
   "slug": "radio-zu",
   "type": "national",
-  "slogan": null,
+  "slogan": "Hiturile se ascultă la ZU",
   "foundedYear": 2008,
   "owner": "Intact Media Group",
   "network": "Intact Media Group",
   "history": [
-    "Radio ZU a început să emită la 29 septembrie 2008, ca proiect radio al trustului Intact Media Group. Lansarea a necesitat o investiție inițială de aproximativ jumătate de milion de euro. Postul a mizat de la început pe un program generalist, în care aproximativ 60% din conținut este producție proprie, iar sediul se află în București.",
-    "Formatul muzical este Contemporary Hit Radio, cu public țintă între 15 și 30 de ani. Fața postului este emisiunea de dimineață Morning ZU, prezentată de Mihai Morar și Daniel Buzdugan, cu Emma, în care muzica se amestecă cu glume, rubrici și concursuri. Printre rubricile cunoscute se numără „Bancul Zilei”, susținută de Daniel Buzdugan, iar emisiunea este considerată una dintre cele mai ascultate de pe intervalul ei orar.",
-    "Pe parcursul zilei urmează Adi Mihăilă „The Hitman”, Cristian Păun, duoul Popescu și Cuza, Raluca Benavides, iar noaptea Adrian Lup. Radio ZU, a fost în primăvara lui 2025 cel mai ascultat post din București după cum arată un top al audiențelor publicat de Paginademedia, cu aproximativ 194.000 de ascultători zilnici în medie. Programul de după-amiază și de seară rămâne bazat pe hiturile momentului și pe dialogul cu ascultătorii."
+    "Radio ZU a început să emită la 29 septembrie 2008, ca proiect radio al grupului Intact Media Group, în locul postului News FM. Lansarea a cerut o investiție de aproximativ jumătate de milion de euro. Sediul este în București, iar peste jumătate din conținut, circa 60%, este producție proprie. Șase luni mai târziu, în iunie 2009, o relatare din presa economică îl descria deja drept cel mai ascultat post din capitală.",
+    "Formatul este Contemporary Hit Radio, cu public țintă între 15 și 30 de ani, iar sloganul postului este „Hiturile se ascultă la ZU”. Emisiunea-fanion este Morning ZU, de luni până vineri între 07:00 și 10:00, cu Mihai Morar, Daniel Buzdugan și Emma. Muzica se împletește cu glume, rubrici și concursuri, iar Daniel Buzdugan prezintă rubrica „Bancul Zilei”.",
+    "După dimineață urmează Adi Mihăilă „The Hitman” (10:00–13:00), care sâmbăta propune topul „Most Wanted”, apoi Cristian Păun (13:00–16:00) și duoul Popescu și Cuza (16:00–19:00), cu umor și multe telefoane din partea ascultătorilor. Seara vine Raluca Benavides (19:00–22:00), iar noaptea Adrian Lup (22:00–01:00). În weekend, dimineața de la 08:00 la 12:00 aparține Ralucăi Leahu.",
+    "Semnalul ajunge pe 47 de frecvențe FM, de la București (89.0 MHz) și marile orașe până la Delta Dunării, unde emite stația de la Mahmudia. Rețeaua mai include patru posturi afiliate care preiau programul în anumite intervale: Sighet FM la Sighetu Marmației, Radio Star la Făgăraș, precum și Viva FM la Fălticeni și la Pașcani.",
+    "În primăvara lui 2020, un studiu realizat de IMAS și Mercury Research (6 ianuarie–26 aprilie) i-a atribuit postului aproximativ 200.100 de ascultători zilnic în București și 11,2% cotă de piață, cel mai bun rezultat dintre radiourile comerciale din capitală. În valul al treilea din 2025 al Studiului de Audiență Radio (1 septembrie–14 decembrie), realizat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Radio ZU a condus clasamentul din București cu 196.100 de ascultători pe zi, în scădere cu 27.800 față de anul precedent, iar la nivel național a ocupat locul doi, cu 2.077.100 de ascultători zilnic, în urma Kiss FM."
   ],
   "frequencies": [
     {
@@ -288,7 +290,7 @@
       "hosts": [
         "Raluca Benavides"
       ],
-      "days": "luni–vineri",
+      "days": "zilnic",
       "time": "19:00–22:00"
     },
     {
@@ -298,6 +300,22 @@
       ],
       "days": "luni–vineri",
       "time": "22:00–01:00"
+    },
+    {
+      "name": "Raluca Leahu",
+      "hosts": [
+        "Raluca Leahu"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–12:00"
+    },
+    {
+      "name": "Most Wanted",
+      "hosts": [
+        "Adi Mihăilă"
+      ],
+      "days": "sâmbătă",
+      "time": null
     }
   ],
   "contact": {
@@ -314,7 +332,12 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_ZU",
     "https://radiozu.ro",
-    "https://radiozu.ro/contact"
+    "https://radiozu.ro/contact",
+    "https://radiozu.ro/emisiuni",
+    "https://radiozu.ro/reteauazu",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630",
+    "https://www.forbes.ro/?p=484288",
+    "https://www.gandul.ro/?p=19441122"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Radio ZU live, gratuit: postul pornit pe 29 septembrie 2008, cu hituri contemporane și Morning ZU cu Mihai Morar și Daniel Buzdugan. În București îl găsești pe 89.0 FM, sau online."

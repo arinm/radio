@@ -7,7 +7,7 @@
   "network": null,
   "history": [
     "Clubradio este un radio online independent, dedicat muzicii electronice, fără reclame și fără sponsorizări. Zilnic difuzează piese dance recente, emisiuni pe alte stiluri electronice și mixuri trimise de DJ aflați la început de drum. Postul a fost lansat pe 18 decembrie 2023.",
-    "Site-ul este disponibil în română, maghiară și engleză. Postul declară că este înregistrat la UPFR, CREDIDAM și UCMR-ADA. Grila include emisiuni precum Only Tech House cu DJ Gaccy sau Big Beats cu DJ Robyx, iar site-ul publică și un top anual al pieselor."
+    "Site-ul este disponibil în română, maghiară și engleză. Postul declară că este înregistrat la UPFR, CREDIDAM și UCMR-ADA. De luni până joi rulează non-stop playlistul CLUB Music, iar emisiunile cu DJ invitați se concentrează vineri seara și sâmbătă seara, cu blocuri de muzică clasică de club și relaxare duminica. Grila include emisiuni precum Only Tech House cu DJ Gaccy sau Big Beats cu DJ Robyx, iar site-ul publică și un top 20 al pieselor."
   ],
   "frequencies": [],
   "shows": [
@@ -66,6 +66,24 @@
       ],
       "days": "sâmbătă",
       "time": "22:30–23:30"
+    },
+    {
+      "name": "Folaoide",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "21:30–22:30"
+    },
+    {
+      "name": "CLUB Classics",
+      "hosts": [],
+      "days": "duminică",
+      "time": "18:00–21:00"
+    },
+    {
+      "name": "Inner Peace",
+      "hosts": [],
+      "days": "duminică",
+      "time": "21:00–22:00"
     }
   ],
   "contact": {

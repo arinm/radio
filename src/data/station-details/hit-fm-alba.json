@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://radio.sonicpanel.ro/8082/stream",
     "homepage": "https://www.hitfm.ro/",
-    "genres": ["pop"],
+    "genres": [
+      "pop"
+    ],
     "language": "ro",
     "logoUrl": "/logos/hit-fm-alba.png",
     "frequency": "88.6 FM",
@@ -20,26 +22,94 @@
   "owner": "SC HITFM GROUP SRL",
   "network": "HIT FM",
   "history": [
-    "HIT FM este o rețea regională de radio care îmbină muzica cu știri locale și naționale și cu informații despre trafic și evenimente. Postul își propune să devină o voce locală de încredere, printr-un conținut echilibrat și accesibil.",
-    "Pe site sunt listate frecvențe în Alba (88,6 la Alba Iulia), Brașov (94,2), Harghita (89,5 la Toplița și Borsec), Abrud, Horezu, Nehoiu și, din 2026, Craiova. Licența audiovizuală este deținută de SC HITFM GROUP SRL."
+    "HIT FM este o rețea regională de radio care îmbină muzica cu știri locale și naționale, cu informații despre trafic și cu anunțuri de evenimente. Pe site, postul spune că își dorește să devină vocea de încredere a localității și a regiunii, iar sloganul lui este „Vocea care te ține mereu conectat!”. Anul lansării nu este prezentat pe site și nici în alte surse oficiale găsite.",
+    "Rețeaua are frecvențe în Alba (88,6 MHz la Alba Iulia și 94,3 MHz la Abrud), Brașov (94,2 MHz), Harghita (89,5 MHz la Toplița), Horezu (95,1 MHz), Nehoiu (88,2 MHz) și Craiova (96,8 MHz). Site-ul are rubrici de știri separate pentru Alba, Brașov, Harghita, Vâlcea și Dolj, ceea ce arată zonele pe care postul le acoperă editorial.",
+    "Operatorul este SC HITFM GROUP SRL, titulara licenței audiovizuale naționale R-CI 998, emisă la 19 august 2025. Societatea a fost, potrivit Forbes România, printre câștigătoarele concursului CNA de frecvențe radio din vara lui 2025, cu trei licențe, într-o rundă în care s-au atribuit 52 de frecvențe noi în 47 de localități.",
+    "Grila începe dimineața cu Dimineața la Cafea (luni–vineri, 7:00–10:00), cu știri, buletine și informații de trafic, și continuă cu Zona Ta, dedicată știrilor și interviurilor locale. După-amiaza, TraficFM.ro oferă informații live despre drumuri, iar seara urmează Hit cu Hit. Joi, vineri și sâmbătă, între 20:00 și 23:00, ascultătorii pot cere dedicații pe teme muzicale diferite."
   ],
   "frequencies": [
-    { "city": "Alba Iulia", "county": "Alba", "mhz": "88.6" },
-    { "city": "Brașov", "county": "Brașov", "mhz": "94.2" },
-    { "city": "Toplița", "county": "Harghita", "mhz": "89.5" },
-    { "city": "Abrud", "county": "Alba", "mhz": "94.3" },
-    { "city": "Horezu", "county": "Vâlcea", "mhz": "95.1" },
-    { "city": "Nehoiu", "county": "Buzău", "mhz": "88.2" },
-    { "city": "Craiova", "county": "Dolj", "mhz": "96.8" }
+    {
+      "city": "Alba Iulia",
+      "county": "Alba",
+      "mhz": "88.6"
+    },
+    {
+      "city": "Brașov",
+      "county": "Brașov",
+      "mhz": "94.2"
+    },
+    {
+      "city": "Toplița",
+      "county": "Harghita",
+      "mhz": "89.5"
+    },
+    {
+      "city": "Abrud",
+      "county": "Alba",
+      "mhz": "94.3"
+    },
+    {
+      "city": "Horezu",
+      "county": "Vâlcea",
+      "mhz": "95.1"
+    },
+    {
+      "city": "Nehoiu",
+      "county": "Buzău",
+      "mhz": "88.2"
+    },
+    {
+      "city": "Craiova",
+      "county": "Dolj",
+      "mhz": "96.8"
+    }
   ],
-  "shows": [],
-  "contact": { "phone": "0766 886 886", "email": "info@hitfm.ro", "address": null },
+  "shows": [
+    {
+      "name": "Dimineața la Cafea",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Podcastul Zilei",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "13:00–14:00"
+    },
+    {
+      "name": "Hituri Învechite (dedicații)",
+      "hosts": [],
+      "days": "joi",
+      "time": "20:00–23:00"
+    },
+    {
+      "name": "Hituri Etno (dedicații)",
+      "hosts": [],
+      "days": "vineri",
+      "time": "20:00–23:00"
+    },
+    {
+      "name": "Hituri cu Formația (dedicații)",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "20:00–23:00"
+    }
+  ],
+  "contact": {
+    "phone": "0766 886 886",
+    "email": "info@hitfm.ro",
+    "address": null
+  },
   "social": {
     "facebook": "https://www.facebook.com/hitfm.ro",
     "instagram": "https://www.instagram.com/hitfm.ro",
     "youtube": "https://www.youtube.com/@hitfmro",
     "tiktok": "https://www.tiktok.com/@hitfmromania"
   },
-  "sources": ["https://www.hitfm.ro/"],
+  "sources": [
+    "https://www.hitfm.ro/",
+    "https://www.forbes.ro/?p=454282"
+  ],
   "checkedAt": "2026-12-18"
 }

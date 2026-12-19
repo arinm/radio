@@ -18,16 +18,71 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
-  "foundedYear": null,
-  "owner": "RMC BFM (NextRadioTV)",
+  "slogan": "Bien plus qu'une radio",
+  "foundedYear": 1943,
+  "owner": "RMC BFM (CMA Média, grupul CMA CGM)",
   "network": "NextRadioTV",
   "history": [
-    "RMC Info Talk Sport este postul național francez de știri, discuții și sport al grupului RMC BFM, legat de NextRadioTV. Numele RMC provine de la Radio Monte Carlo, iar emisiunile alternează actualitatea, dezbaterile de radio și sportul.",
-    "Marca RMC s-a extins și spre televiziune: în 2016 a apărut canalul RMC Sport, născut ca SFR Sport și redenumit RMC Sport la 3 iulie 2018. Alături de el există canalele digitale RMC Découverte, RMC Life și RMC Story. Postul este difuzat în FM în Franța și online."
+    "Sigla RMC vine de la Radio Monte-Carlo, care a început să emită la 1 iulie 1943 din Principatul Monaco, deși a vizat mereu publicul francez. Compania monegască fusese creată în martie 1942, cu acționari germani și francezi, iar la început programul era mai ales jazz. Din martie 1944 au apărut știri controlate de germani, folosite ca propagandă. Emisia s-a oprit în august 1944 și a reluat oficial la 1 iulie 1945, după ce guvernele francez și monegasc au preluat părțile germană și italiană. Statul francez, prin Sofirad, deținea 83,33%, iar Monaco 16,67%.",
+    "Postul a folosit unde medii din 1945, iar un emițător pe unde lungi, instalat la Roumoules în 1974, i-a triplat acoperirea. Între octombrie 1974 și iunie 1975 audiența a crescut de la circa 1,2 milioane la 2,75 milioane de ascultători, iar la sfârșitul anilor 1970 postul ajungea la aproape 14% dintre ascultătorii francezi. Din anii 1980 a decăzut, încercările de privatizare din 1986, 1992, 1994 și 1996 au eșuat, iar în 1998 a fost preluat de Sud Communication. În Paris are frecvență FM, 103,1 MHz, din 1987. Înainte de relansare, în 2000, avea doar 1,9% din audiență, după Médiamétrie.",
+    "Alain Weill, împreună cu foști oameni din NRJ, a relansat postul la 22 ianuarie 2001 cu un format de știri și dezbateri inspirat de radioul american, rezumat prin „Info, talk, sport”. În iunie 2001 a primit numele RMC Info, iar din 2002, când studiourile s-au mutat la Paris, s-a numit din nou simplu RMC. Jean-Jacques Bourdin a venit în 2001 pentru emisiunea de dimineață. În 2003, după aproape douăzeci de ani de pierderi, postul a revenit pe profit. Emisia pe unde lungi s-a încheiat la 28 martie 2020.",
+    "Din 2000 postul a aparținut NextRadioTV, grupul lui Weill, care l-a condus până în 2021. În 2015 Altice a cumpărat 49% din NextRadioTV, iar în 2018 grupul era deținut integral de Altice France. În 2024 CMA CGM a cumpărat divizia media a Altice, inclusiv RMC și BFM, tranzacția fiind încheiată la 2 iulie 2024 după aprobarea Arcom. Din 1 iulie 2025 președinte este Régis Ravanas. Sloganul „Bien plus qu’une radio” este folosit din 2022, iar logoul actual din 17 decembrie 2025.",
+    "Grila din sezonul 2024–2025 cuprinde dimineața Apolline Matin, cu Apolline de Malherbe, dezbaterea Les Grandes Gueules, cu Alain Marschall și Olivier Truchot, și, după-amiaza, emisiunile sportive Super Moscato Show, cu Vincent Moscato, și Rothen s’enflamme, cu Jérôme Rothen. Seara, între 20:00 și miezul nopții, rulează în fiecare zi dezbaterea de fotbal After Foot. Câteva emisiuni sunt difuzate simultan pe canalul de televiziune RMC Story."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Apolline Matin",
+      "hosts": [
+        "Apolline de Malherbe"
+      ],
+      "days": "luni–vineri",
+      "time": "06:30–08:30"
+    },
+    {
+      "name": "After Foot",
+      "hosts": [
+        "Gilbert Brisbois",
+        "Nicolas Vilas"
+      ],
+      "days": "zilnic",
+      "time": "20:00–00:00"
+    },
+    {
+      "name": "Les Grandes Gueules du Sport",
+      "hosts": [
+        "Jean-Christophe Drouet",
+        "Christophe Cessieux"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "09:00–12:00"
+    },
+    {
+      "name": "Les Paris RMC",
+      "hosts": [
+        "Jean-Christophe Drouet"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Stephen Brunch",
+      "hosts": [
+        "Stephen Brun"
+      ],
+      "days": "duminică",
+      "time": "13:00–15:00"
+    },
+    {
+      "name": "Bartoli Time",
+      "hosts": [
+        "Marion Bartoli",
+        "Benoît Boutron"
+      ],
+      "days": "duminică",
+      "time": "19:30–20:30"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
@@ -36,7 +91,8 @@
   "social": {},
   "sources": [
     "https://en.wikipedia.org/wiki/Radio_Monte_Carlo",
-    "https://rmc.bfmtv.com/"
+    "https://rmc.bfmtv.com/",
+    "https://fr.wikipedia.org/wiki/RMC_info"
   ],
   "checkedAt": "2026-12-18"
 }

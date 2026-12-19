@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://stream4.srr.ro:8443/radio-resita",
     "homepage": "https://www.radioresita.ro/",
-    "genres": ["stiri", "pop"],
+    "genres": [
+      "stiri",
+      "pop"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-resita.png",
     "frequency": null,
@@ -20,21 +23,47 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio Reșița face parte din rețeaua regională a Radio România, adică a radioului public din Societatea Română de Radiodifuziune. Postul se adresează publicului din Banat și se prezintă ca sursă de știri și legătură cu viața comunității.",
-    "Pe site sunt promovate campania caritabilă „Muzică pentru viață”, cu Harta Binelui din Banat, emisiunile „Oameni și locuri” și „Ocolul lumii în 365 de gusturi” și podcasturile „Banatul în direct!”, „Academica” și „Psihologul de serviciu”."
+    "Radio România Reșița este postul regional al radioului public din Banatul Montan și face parte din Societatea Română de Radiodifuziune, alături de celelalte studiouri regionale ale Radio România. Redacția se află în Reșița, în Centrul Comercial Nera din Piața 1 Decembrie 1918. Site-ul postului spune că nu este „doar un radio”, ci o legătură între ascultători și realitățile din zonă.",
+    "Semnalul se aude pe FM în Reșița, pe 105,6 MHz, și în zona Clisurii Dunării, pe 91,9 și 92,8 MHz. Postul poate fi ascultat și online. În grila publicată pe site apar emisiuni ca „La prima oră” cu Adrian Jurchescu, „Bună dimineața, Banat!” cu Alin Datcu, „Pulsul zilei” cu Dorian Lupu, „Cântec mândru popular” cu Andreea Miroșu și „De week-end cu Radio Reșița”, iar seara rulează muzică în „Club 105,6”.",
+    "Redacția are și proiecte dedicate comunității. Campania caritabilă „Muzică pentru viață” e legată de Harta Binelui din Banat, o hartă a faptelor bune din regiune, iar rubricile „Oameni și locuri” și „Ocolul lumii în 365 de gusturi” se ocupă de oameni, locuri și gastronomie. Postul are și podcasturi: „Banatul în direct!”, „Academica” și „Psihologul de serviciu”."
   ],
-  "frequencies": [],
+  "frequencies": [
+    {
+      "city": "Reșița",
+      "county": "Caraș-Severin",
+      "mhz": "105.6"
+    }
+  ],
   "shows": [
-    { "name": "Oameni și locuri", "hosts": [], "days": null, "time": null },
-    { "name": "Ocolul lumii în 365 de gusturi", "hosts": [], "days": null, "time": null }
+    {
+      "name": "Oameni și locuri",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Ocolul lumii în 365 de gusturi",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": "0255 227 227",
+    "email": "contact@radioresita.ro",
+    "address": "Piața 1 Decembrie 1918 nr. 1, et. 3, Centrul Comercial Nera, Reșița"
+  },
   "social": {
     "facebook": "https://www.facebook.com/RadioResita",
     "instagram": "https://www.instagram.com/radioromaniaresita",
     "youtube": "https://www.youtube.com/user/RadioRomaniaResita",
     "tiktok": "https://www.tiktok.com/@radioromaniaresita"
   },
-  "sources": ["https://www.radioresita.ro/"],
+  "sources": [
+    "https://www.radioresita.ro/",
+    "https://www.radioresita.ro/despre-noi",
+    "https://www.radioresita.ro/program",
+    "https://www.radioresita.ro/contact"
+  ],
   "checkedAt": "2026-12-18"
 }

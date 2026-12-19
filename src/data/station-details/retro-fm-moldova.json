@@ -9,32 +9,48 @@
   "seed": {
     "streamUrl": "https://efir.retrofm.md:8000/retro",
     "homepage": "https://retrofm.md/",
-    "genres": ["retro", "pop"],
+    "genres": [
+      "retro",
+      "pop"
+    ],
     "language": "ro",
     "logoUrl": "/logos/retro-fm-moldova.png",
     "frequency": "89.1 FM",
     "popularity": "low"
   },
   "slogan": "cea mai bună muzică din anii '70, '80 și '90",
-  "foundedYear": null,
-  "owner": null,
+  "foundedYear": 2002,
+  "owner": "Radio Maximum SRL",
   "network": null,
   "history": [
-    "Retro FM Chișinău emite pe 89.1 MHz în capitala Republicii Moldova și online, printr-un flux propriu de emisie directă. Site-ul postului este disponibil în română și rusă, iar sediul se află pe strada Frumușica nr. 1 din Chișinău.",
-    "Formatul este cel al hiturilor din anii '70, '80 și '90, un amestec de piese occidentale și locale pe care postul le descrie drept „testate în timp”. În grilă intră și Felicita, emisiune de felicitări și mesaje trimise de ascultători, difuzată zilnic de la 13:00 și de la 19:00, câte o oră."
+    "Retro FM a fost lansat în Republica Moldova pe 25 decembrie 2002, cu ideea unui radio construit în jurul hiturilor din trecut. Postul emite în Chișinău pe 89,1 MHz și online, iar furnizorul de servicii media este Radio Maximum SRL, cu sediul pe strada Frumușica nr. 1.",
+    "Formatul combină disco, soul, etno și muzică de petrecere, cu hituri occidentale și autohtone din anii '70, '80 și '90. Postul se descrie drept unul dintre cele mai ascultate din țară, în top 3 al radiourilor muzicale, cu un public urban de 25–50+ ani. Conform datelor publicate de post, în fiecare zi îl ascultă aproximativ 44.600 de persoane, iar în fiecare săptămână peste 113.000.",
+    "Dimineața îl are la microfon pe Eugen Baracci, cu peste 30 de ani de experiență în radio, iar după-amiaza, între 17:00 și 20:00, Daria Oscolkova. Felicita, emisiunea de felicitări și salutări trimise de ascultători, merge zilnic între 13:00–14:00 și 19:00–20:00."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "Felicita", "hosts": [], "days": "zilnic", "time": "13:00–14:00, 19:00–20:00" }
+    {
+      "name": "Felicita",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "13:00–14:00, 19:00–20:00"
+    }
   ],
   "contact": {
     "phone": "022 538-800",
-    "email": null,
+    "email": "radio@retrofm.md",
     "address": "str. Frumușica nr. 1, Chișinău"
   },
   "social": {
     "facebook": "https://www.facebook.com/retrofmmd"
   },
-  "sources": ["https://retrofm.md/"],
+  "sources": [
+    "https://retrofm.md/",
+    "https://retrofm.md/ro/about",
+    "https://retrofm.md/ro/programs",
+    "https://retrofm.md/ro/djs",
+    "https://retrofm.md/ro/property",
+    "https://retrofm.md/ro/contact"
+  ],
   "checkedAt": "2026-12-18"
 }

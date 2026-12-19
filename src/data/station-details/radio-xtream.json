@@ -19,12 +19,12 @@
     "popularity": "low"
   },
   "slogan": null,
-  "foundedYear": null,
+  "foundedYear": 2019,
   "owner": null,
   "network": null,
   "history": [
-    "Radio Xtream Romania este un post care emite exclusiv online, sub titlul „Xtream Sound Quality”. Programul combină muzică de club, dance și manele, iar site-ul menționează emisii cu moderatori radio, un panou DJ și o secțiune de dedicații pentru ascultători.",
-    "Postul are o aplicație pentru Android, un grup de Facebook și o cameră de chat pe platforma XAT. Site-ul nu oferă o istorie a postului și nu precizează anul înființării sau societatea care îl operează."
+    "Radio Xtream România emite exclusiv online, sub titlul „Xtream Sound Quality”. Postul a fost creat în 2019 de Myky, care a construit și site-ul. Programul combină muzică de club, dance și manele, iar lista de melodii se reînnoiește săptămânal cu piese noi.",
+    "Ascultătorii au la dispoziție dedicații, concursuri online cu premii, un panou pentru DJ și un chat gratuit în timp real, iar un indicator arată când un moderator este în direct. Postul are aplicație pentru Android, care anunță prin notificare intrarea unui moderator în emisie, un grup de Facebook și o cameră de chat pe platforma XAT."
   ],
   "frequencies": [],
   "shows": [],
@@ -37,7 +37,8 @@
     "facebook": "https://www.facebook.com/113046331395070"
   },
   "sources": [
-    "https://radioxtream.com/"
+    "https://radioxtream.com/",
+    "https://radioxtream.com/despre-noi"
   ],
   "checkedAt": "2026-12-18"
 }

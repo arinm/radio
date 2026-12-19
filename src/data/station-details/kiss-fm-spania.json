@@ -23,19 +23,79 @@
   "owner": "Grupo KISS Media",
   "network": "Grupo KISS Media",
   "history": [
-    "Kiss FM a început să emită la 13 aprilie 2002 din Madrid și aparține grupului Kiss Media, care rulează și Hit FM. Este o radiofórmula adult contemporary, destinată ascultătorilor între 40 și 65 de ani. Din aprilie 2017, playlistul se bazează pe hituri clasice din anii ’80 și ’90. Emisia este în spaniolă, iar sloganul este „Lo mejor de los 80 y los 90 hasta hoy”. Este postul spaniol cu acest nume, nu cel din România."
+    "Kiss FM a început să emită la 13 aprilie 2002, de Ziua Internațională a Sărutului, de la Madrid, iar în capitala Spaniei se aude pe 102,7 MHz. La început repertoriul era o selecție de piese pop din ultimele trei decenii, cu accent pe balade și melodii lente, inclusiv ale artiștilor spanioli. Postul a crescut repede, în parte prin preluarea unor emițătoare regionale cu audiență bună în anumite intervale orare: la 11 iulie 2007, de pildă, a cumpărat Radio Club 25 FM de la Terrasense, post ce emitea în provincia Barcelona, pe 95,6 MHz.",
+    "Postul aparține grupului Kiss Media, care mai are în rețea Hit FM, Hit TV și canalul DKISS, difuzate în televiziunea digitală terestră. În 2014 Blas Herrero, președintele Grupo Radio Blanca, a schimbat direcția postului după rezultate slabe, iar din octombrie 2015 Jaume Baró este directorul grupului. Sloganul s-a schimbat de mai multe ori: în 2013 a fost „Alégrate el día”, iar din 2016 este „Lo mejor de los 80 y los 90 hasta hoy”.",
+    "Formatul este adult contemporary, pentru ascultători între 40 și 65 de ani, cu prezentator în direct 24 de ore din 24. Kiss FM se prezintă ca unicul post muzical spaniol cu redacție proprie de știri, cu buletine de circa 90 de secunde în fiecare oră. În aprilie 2017, după un studiu în rândul ascultătorilor, playlistul s-a mutat spre hiturile anilor ’80 și ’90, cu puține piese din anii ’70 și 2000 și foarte puțină muzică actuală.",
+    "Dimineața este dominată de „Las Mañanas KISS”, în care din 2016 prezintă Xavi Rodríguez și María Lama. Seara, Toni Peret conduce „PlayKISS”, iar în miez de noapte merge „Noche, Trasnoche”, cu Enrique Marrón. Postul are grile separate pentru Catalonia, Andorra și Insulele Canare, iar în 2018 a primit premiul Antena de Oro la categoria radio."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Las Mañanas KISS",
+      "hosts": [
+        "Xavi Rodríguez",
+        "María Lama"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–11:00"
+    },
+    {
+      "name": "Mar Montoro",
+      "hosts": [
+        "Mar Montoro"
+      ],
+      "days": "luni–vineri",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "Miguel Ángel Castilla",
+      "hosts": [
+        "Miguel Ángel Castilla"
+      ],
+      "days": "luni–vineri",
+      "time": "14:00–17:00"
+    },
+    {
+      "name": "PlayKISS",
+      "hosts": [
+        "Toni Peret"
+      ],
+      "days": "luni–vineri",
+      "time": "17:00–20:00"
+    },
+    {
+      "name": "Ana Canora",
+      "hosts": [
+        "Ana Canora"
+      ],
+      "days": "luni–vineri",
+      "time": "20:00–00:00"
+    },
+    {
+      "name": "Noche, Trasnoche",
+      "hosts": [
+        "Enrique Marrón"
+      ],
+      "days": "luni–vineri",
+      "time": "00:00–03:00"
+    }
+  ],
   "contact": {
-    "phone": null,
+    "phone": "91 444 04 90",
     "email": null,
-    "address": null
+    "address": "Calle José Isbert, 8, 28223 Pozuelo de Alarcón (Madrid)"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/kissfm.es",
+    "instagram": "https://www.instagram.com/kissfm_oficial/",
+    "youtube": "https://www.youtube.com/@KISSFMmusica"
+  },
   "sources": [
     "https://es.wikipedia.org/wiki/Kiss_FM_(Espa%C3%B1a)",
-    "https://www.kissfm.es/"
+    "https://www.kissfm.es/",
+    "https://www.kissfm.es/emisoras/",
+    "https://www.kissfm.es/programacion-2/",
+    "https://www.kissfm.es/wp-content/uploads/2026/08/Parrilla_Sepr26.png"
   ],
   "checkedAt": "2026-12-18"
 }

@@ -3,11 +3,12 @@
   "type": "national",
   "slogan": "Cea mai bună frecvență de știri",
   "foundedYear": 2007,
-  "owner": null,
+  "owner": "PHG Media Invest SRL",
   "network": null,
   "history": [
-    "Postul a fost înființat la 1 noiembrie 2007 de trustul Realitatea-Cațavencu, cu emisia asigurată de la Snagov, lângă București. A fost relansat la 20 octombrie 2008 ca primul radio de tip News & Talk din România, cu sloganul „Știe ce spune”. După desființarea serviciului BBC România, o parte din fosta echipă a BBC a trecut la Realitatea FM și a realizat emisiuni proprii, ediții speciale și comentarii în studio.",
-    "Din 18 mai 2023 postul funcționează sub numele RFM, iar site-ul oficial este radiorfm.ro, unde postul se prezintă drept „cea mai bună frecvență de știri”. Potrivit Wikipediei, din iunie 2023 nu mai emite la Alexandria. Frecvența confirmată în sursele consultate este 103.1 MHz, cu emisie din zona Snagov, iar programul poate fi ascultat și online pe site."
+    "Realitatea FM a pornit la 1 noiembrie 2007, ca proiect al trustului Realitatea-Cațavencu, cu emisia asigurată de la Snagov, lângă București. La 20 octombrie 2008, postul a fost relansat ca primul radio de tip News & Talk din România, sub sloganul „Știe ce spune”, cu accent pe știri, interviuri și dezbateri.",
+    "După închiderea serviciului în limba română al BBC, o parte din fosta echipă a acestuia a trecut la Realitatea FM și a realizat emisiuni proprii, ediții speciale și comentarii în studio. La 18 mai 2023, postul a trecut la numele RFM, iar din iunie 2023 nu a mai emis la Alexandria. Frecvența 103,1 MHz, cu emisie din zona Snagov, este singura confirmată în sursele consultate.",
+    "Pe site-ul oficial, radiorfm.ro, postul se prezintă drept „cea mai bună frecvență de știri”, iar pagina de contact îl asociază cu societatea PHG Media Invest SRL și o conduce pe un director executiv, Mihăiță Avram. În grilă apare, seara, între 21:00 și 23:59, emisiunea „100%”, realizată de Laurențiu Botin."
   ],
   "frequencies": [
     {
@@ -26,7 +27,8 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Realitatea_FM",
     "https://www.radiorfm.ro/",
-    "https://www.radiorfm.ro/contact"
+    "https://www.radiorfm.ro/contact",
+    "https://www.radiorfm.ro/contact/"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Realitatea FM live, gratuit: „cea mai bună frecvență de știri”, post de știri și talk din 2007, cu emisie pe 103.1 FM din zona Snagov, azi cu numele RFM, și online, pe site."

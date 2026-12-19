@@ -6,9 +6,11 @@
   "owner": "Dogan Media International SA",
   "network": "Dogan Media International",
   "history": [
-    "Radio Impuls a început să emită în 2003, ca post de muzică pop și dance, cu emisie în mai multe orașe ale țării. În 2019 a trecut în portofoliul Dogan Media International, compania care deține și televiziunea Kanal D România. Din 2025 sloganul postului este „Mainscream radio - Nu te poți abține!”, iar sediul indicat pe site se află în București, pe Bulevardul Mărăști.",
-    "Postul și-a extins rețeaua prin licențe noi: în noiembrie 2022 CNA a aprobat frecvențe la Ploiești, Câmpina, Sinaia, Alba Iulia și Câmpeni, iar în ianuarie 2024 a fost aprobat transferul licenței regionale de la Radio Boom, ceea ce a adus acoperire la Buzău, Bârlad, Focșani și Piatra Neamț. În fața publicului din București a ajuns pe 88.0 MHz.",
-    "În grilă, dimineața este rezervată emisiunii Brigada devreme, cu Ramona Dumitrescu și Andrei Tudorache, urmată de Trei ceasuri bune cu Andreea Remețan, Hit Siesta cu Greeg, Bară la Bară cu Mihai Hînda și Party Zone cu DJ Even Steven. Postul are și o secțiune de podcast, unde pot fi reascultate emisiunile pierdute, iar listele de frecvențe pe orașe sunt publicate pe site."
+    "Radio Impuls a intrat în emisie la 31 ianuarie 2003, ca post de muzică pop și dance. De-a lungul anilor a crescut ca rețea cu emisie în mai multe orașe, iar astăzi are 23 de frecvențe FM, de la București (88,0 MHz) până la Cluj-Napoca, Timișoara, Brașov sau Constanța. Listele de frecvențe pe orașe sunt publicate pe site-ul postului.",
+    "Din 2019 postul face parte din portofoliul Dogan Media International, compania care deține și televiziunile Kanal D România și Kanal D2. Pe 26 octombrie 2026 s-a semnat contractul prin care grupul Clever Media preia întreaga companie, deci și Radio Impuls; tranzacția era încă în așteptarea aprobărilor autorităților, iar până la finalizare Dogan Media International își continuă activitatea în structura actuală, relatează Revista Biz.",
+    "Rețeaua s-a extins prin licențe noi. Pe 10 noiembrie 2022 CNA a aprobat licențe la Ploiești, Câmpina, Sinaia, Alba Iulia și Câmpeni, iar pe 9 ianuarie 2024 a aprobat preluarea licenței regionale a Radio Boom, ceea ce a adus postul la Buzău, Bârlad, Focșani și Piatra Neamț. Sloganul actual, din 2025, este „Mainscream radio - Nu te poți abține!”.",
+    "Grila de zi cu zi are emisiuni cu prezentatori cunoscuți: Brigada devreme, de la 07:00, cu Ramona Dumitrescu și Andrei Tudorache, Trei ceasuri bune cu Andreea Remețan, Hit Siesta cu Greeg, Bară la Bară cu Mihai Hînda și Party Zone cu DJ Even Steven. În weekend, sâmbăta la prânz rulează topul HOT 40, votat de ascultători pe site, iar duminica la 12:00 vine Invitatul de 12, cu Cosmin Cernat. Emisiunile pierdute se pot reasculta în secțiunea de podcast.",
+    "La audiență, Radio Impuls a anunțat în mai 2025 o creștere de 37% a audienței zilnice în primul val al anului, față de aceeași perioadă din 2024: 236.000 de ascultători pe zi în publicul comercial național de 18–54 de ani, între 13 ianuarie și 27 aprilie 2025, potrivit Studiului de Audiență Radio citat de Revista Biz. În București, în valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, avea 31.700 de ascultători pe zi, locul 15 din 23 de posturi, potrivit Forbes România."
   ],
   "frequencies": [
     {
@@ -168,6 +170,22 @@
       ],
       "days": "luni–vineri",
       "time": "19:00–22:00"
+    },
+    {
+      "name": "HOT 40",
+      "hosts": [
+        "Alin Scrob"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–14:00"
+    },
+    {
+      "name": "Invitatul de 12",
+      "hosts": [
+        "Cosmin Cernat"
+      ],
+      "days": "duminică",
+      "time": "12:00–13:00"
     }
   ],
   "contact": {
@@ -186,7 +204,10 @@
     "https://www.radioimpuls.ro",
     "https://www.radioimpuls.ro/program.html",
     "https://www.radioimpuls.ro/frecvente-radio-impuls-20109533",
-    "https://www.radioimpuls.ro/contact.html"
+    "https://www.radioimpuls.ro/contact.html",
+    "https://www.revistabiz.ro/tranzactia-anului-pe-piata-media-dogan-media-international-care-detine-kanal-d-kanal-d2-si-radio-impuls-a-fost-cumparat-de-grupul-clever-media/",
+    "https://www.revistabiz.ro/radio-impuls-a-inregistrat-o-crestere-semnificativa-de-37-a-audientei-zilnice-potrivit-sar/",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Radio Impuls live, gratuit: „Mainscream radio – Nu te poți abține!”, post de pop și dance din 2003, azi în portofoliul Dogan Media. În București îl găsești pe 88.0 FM, sau online."

@@ -6,14 +6,14 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Flo Manele este un post cu emisie exclusiv online, 24 de ore din 24, din România, care difuzează manele și promovează fără pauze publicitare videoclipuri și piese noi ale artiștilor din genul acesta. Pe site, postul se prezintă ca un proiect la început de drum, cu primele articole publicate în martie 2023.",
-    "Ascultătorii pot urmări în pagină lista ultimelor melodii difuzate, pot trimite dedicații și pot descărca o aplicație de ascultare. Site-ul face trimitere către alte posturi partenere, printre care Radio Manele, Radio Mega-HiT România și Deejey Vibe. Nu sunt publicate date despre proprietar sau despre echipa de prezentatori."
+    "Radio Flo Manele emite exclusiv online, 24 de ore din 24, din România. Prima zi de emisie a fost 18 martie 2023, iar postul se prezintă ca un proiect la început de drum, făcut din pasiune pentru muzică. Mesajul lui principal este „Radio online fără publicitate”, iar în pagină apare și îndemnul „Manele la Maxim!”.",
+    "La antenă se aud manele noi și mai vechi, hituri alese și piese noi ale artiștilor din gen, fără pauze publicitare. Ascultătorii pot vedea lista ultimelor melodii difuzate, pot trimite dedicații în direct și pot asculta din browser, din aplicația pentru Android sau din Huawei AppGallery. Postul menționează ca parteneri Radio Mega-HiT România și Deejey Vibe."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
     "phone": null,
-    "email": null,
+    "email": "contact@radioflomanele.ro",
     "address": null
   },
   "social": {
@@ -21,6 +21,7 @@
   },
   "sources": [
     "https://radioflomanele.ro",
+    "https://radioflomanele.ro/despre-noi",
     "https://radioflomanele.ro/contact"
   ],
   "checkedAt": "2026-12-18",

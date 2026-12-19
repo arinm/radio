@@ -22,8 +22,10 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio România Internațional este blocul de programe externe al Societății Române de Radiodifuziune. Emisiunile pentru străinătate își au originea în transmisiile experimentale din 1927, iar serviciul are sediul la București.",
-    "RRI 1 se adresează comunităților de români de peste hotare și are în grilă emisiunea de știri „În direct, România”, cu informații interne și externe. Alte canale RRI difuzează în limbi străine, de pildă engleză, franceză, germană, italiană sau spaniolă."
+    "Emisiunile pentru străinătate au pornit în 1927, când s-au difuzat din Institutul Electrotehnic din București programe experimentale destinate ascultătorilor din afara țării, pe unde de aproximativ 280 de metri. Primul program oficial în limba română a ieșit în eter la 1 noiembrie 1928, de la sediul Societății de Difuziune Radiotelefonică din strada General Berthelot, adresă la care se află și astăzi redacția. Din 1932 au existat scurte programe în franceză și engleză pentru corpul diplomatic, iar din martie 1933 emisiunea „Pentru informarea străinătății” a ajuns la ascultători de două ori pe săptămână.",
+    "După 23 august 1944 a fost înființat postul „Dacia romană”, cu emisiuni în cinci limbi, iar studiourile din General Berthelot, distruse de bombardamentele germane, au fost înlocuite temporar de o școală din apropiere. Prima emisiune în limba română pentru străinătate, pe unde scurte, a fost difuzată la 10 iulie 1950. În deceniile următoare au apărut secții în italiană, spaniolă, portugheză, sârbă, persană și arabă, iar în 1982 serviciul difuza aproximativ 10.800 de ore pe an în limbi străine.",
+    "După Revoluția din decembrie 1989, Radio București a devenit Radio România Internațional. În anii ’90 au apărut programe în aromână (1991), maghiară (1993), ucraineană (1994), bulgară (1995) și chineză (1999). Din martie 2001 emisiunea „În direct, România” funcționează non-stop pentru comunitățile de români din străinătate. Conform site-ului RRI, în 2004 serviciul a fost reorganizat în două canale: RRI 1, cu programe în limba română și în aromână, și RRI 2, cu emisiuni în limbi străine. Unele secții, între care cele în bulgară, greacă, maghiară, portugheză și turcă, au fost închise în martie 2004.",
+    "RRI este transmis pe unde scurte, inclusiv în format digital DRM, precum și online, în direct și la cerere, prin aplicații pentru Android și iOS și prin platforme precum TuneIn. Pe site, în serviciul în limba română apar emisiuni ca „Pauza Mare”, „Club Cultura”, „Jurnalist de România” și „Românii de lângă noi”. Redacția este parte a Societății Române de Radiodifuziune."
   ],
   "frequencies": [],
   "shows": [
@@ -32,21 +34,50 @@
       "hosts": [],
       "days": null,
       "time": null
+    },
+    {
+      "name": "Pauza Mare",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Club Cultura",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Jurnalist de România",
+      "hosts": [],
+      "days": null,
+      "time": null
+    },
+    {
+      "name": "Românii de lângă noi",
+      "hosts": [],
+      "days": null,
+      "time": null
     }
   ],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": "Str. General Berthelot nr. 60-64, 010165 București"
+    "phone": "021 319 05 16",
+    "email": "secretariat@rri.ro",
+    "address": "Str. General Berthelot nr. 60-64, sector 1, 010165 București"
   },
   "social": {
     "facebook": "https://www.facebook.com/RadioRomaniaInternational",
     "instagram": "https://www.instagram.com/radioromaniainternational/",
-    "youtube": "https://www.youtube.com/channel/UCDuAWJ6GDM9ltY2gCXDKCQg"
+    "youtube": "https://www.youtube.com/channel/UCDuAWJ6GDM9ltY2gCXDKCQg",
+    "twitter": "https://twitter.com/RRInternational",
+    "linkedin": "https://www.linkedin.com/company/radio-rom%C3%A2nia-interna%C5%A3ional"
   },
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_România_Internațional",
-    "https://www.rri.ro"
+    "https://www.rri.ro",
+    "https://www.rri.ro/istoria-radio-romania-international",
+    "https://www.rri.ro/contact",
+    "https://www.rri.ro/emisiuni-on-demand"
   ],
   "checkedAt": "2026-12-18"
 }

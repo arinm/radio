@@ -23,8 +23,11 @@
   "owner": "NRJ Group",
   "network": "NRJ Group",
   "history": [
-    "Chérie FM a fost lansat în 1987 la Paris, de omul de afaceri Jean-Paul Baudecroux, pe frecvența fostului post Gilda la Radiopolitaine. În 1989 a început să emită la nivel național, după ce NRJ Group a achiziționat frecvențele Pacific FM, iar cele mai multe dintre frecvențele regionale ale acestora au fost realocate lui Chérie FM.",
-    "În 1992 a lansat Chérie FM Belgique pentru publicul francofon din Valonia și Bruxelles, închis în mai 2008. În 2012, grupul a lansat canalul de televiziune Chérie 25. Formatul este adult contemporary, iar sloganul actual, din februarie 2026, este „La Playlist 2000”. La Paris emite pe 91,3 MHz."
+    "Chérie FM a pornit la 28 martie 1987 la Paris, sub numele 103.5fm, pe frecvența de 103,5 MHz, ca alternativă la Nostalgie, cu piese-standard mai vechi. În 1992, după obținerea unor frecvențe noi, postul a devenit Chérie FM. Pe 14 noiembrie 1989 NRJ cumpărase rețeaua Pacific FM, ceea ce a dat postului acoperire națională, iar o versiune belgiană, Chérie FM Belgique, a emis pe FM până în 2008.",
+    "Audiența a crescut repede: sub conducerea lui Christophe Sabot, audiența cumulată (măsurată de Médiamétrie) a urcat în 1993–1994 de la 2,3% la 3,6%. În 1995 echipa s-a mutat în sediul NRJ din rue Boileau, în arondismentul 16 al Parisului, iar în primul trimestru din 2004 postul a atins un maxim de aproximativ 6,5%. Între 2000 și 2006 a avut o matinală „100% locală”, lucru neobișnuit printre posturile muzicale din afara rețelei France Bleu.",
+    "În 2006, sub directorul Marc Scalia, matinalele locale au fost desființate și a fost lansată emisiunea „Debout les chéries !”, cu Alexandre Debanne și Valérie Bénaïm. Numele postului a avut o scurtă escală: din 31 iulie 2017 s-a numit Chérie, iar din 22 aprilie 2019 a revenit la Chérie FM. Grupul NRJ a lansat și un canal de televiziune, Chérie 25, la 12 decembrie 2012.",
+    "Sloganurile au urmat evoluția formatului: „Écoutez, vous allez chanter !” (1987–1999), „Vos plus belles émotions” (2000–2012), „Pop love music” (2012–2019), „La Plus Belle Musique” (2019–2023) și „Feel Good Music” (2023–februarie 2026). Din februarie 2026 sloganul este „La Playlist 2000”, iar muzica se concentrează în principal pe anii 2000, după o repoziționare începută în septembrie 2022.",
+    "Astăzi postul, adresat mai ales publicului feminin adult, emite la Paris pe 91,3 MHz. Matinala „Le Réveil Chérie” este prezentată de Alexandre Devoise și Tiffany Bonvoisin. În valul ianuarie–martie 2026 al studiului EAR (Médiamétrie), emisiunea a avut în jur de 150.000 de ascultători în sfertul de oră mediu între 6:00 și 9:00, cu 3.000 mai mulți decât în perioada de comparație."
   ],
   "frequencies": [],
   "shows": [],
@@ -35,7 +38,9 @@
   },
   "social": {},
   "sources": [
-    "https://en.wikipedia.org/wiki/Ch%C3%A9rie_FM"
+    "https://en.wikipedia.org/wiki/Ch%C3%A9rie_FM",
+    "https://fr.wikipedia.org/wiki/Ch%C3%A9rie_FM",
+    "https://www.ozap.com/actu/audiences-radios-musicales-manu-levy-conserve-le-leadership-mais-perd-du-terrain-sur-nrj-le-morning-de-difool-rattrape-nostalgie-cauet-sur-europe-2-et-la-matinale-de-radio-nova-senvolent/654674"
   ],
   "checkedAt": "2026-12-18"
 }

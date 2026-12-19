@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://radio.sonicpanel.ro/8212/stream",
     "homepage": "https://radiotargoviste.ro/",
-    "genres": ["pop", "dance"],
+    "genres": [
+      "pop",
+      "dance"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-targoviste.png",
     "frequency": null,
@@ -20,13 +23,22 @@
   "owner": null,
   "network": null,
   "history": [
-    "Târgoviște Radio a pornit pe 2 iunie 2010, cu scopul de a oferi ascultătorilor din Târgoviște și din alte locuri o doză zilnică de muzică. Postul emite exclusiv online, fără frecvență FM listată pe site, iar playlistul acoperă toate genurile și toate epocile. Pe lângă canalul principal, există un flux separat, Radio Targoviste Dance.",
-    "Echipa susține că radioul este administrat de oameni, nu generat de computere. Site-ul menționează două rezultate în concursuri de votare: locul al doilea pe Pro FM.ro, cu 390 de voturi, și un loc întâi cu 140 de voturi. Sloganurile folosite sunt „Don't forget to smile!” și „Muzica bună la ea acasă!”."
+    "Târgoviște Radio a pornit pe 2 iunie 2010, cu scopul de a oferi ascultătorilor din Târgoviște și de aiurea o doză zilnică de muzică și de bună dispoziție. Postul emite exclusiv online, iar playlistul acoperă toate genurile și toate epocile. Pe lângă canalul principal, există un flux separat, Radio Targoviste Dance.",
+    "Echipa susține că radioul este administrat de oameni, nu generat de computere, iar ascultătorii pot scrie prin formularul de contact pentru parteneriate sau pentru a trimite un demo de DJ. Sloganurile postului sunt „Don't forget to smile!” și „Muzica bună la ea acasă!”."
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
-  "social": {},
-  "sources": ["https://radiotargoviste.ro/"],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/radiotargoviste.ro/",
+    "youtube": "https://www.youtube.com/user/RadioTargoviste"
+  },
+  "sources": [
+    "https://radiotargoviste.ro/"
+  ],
   "checkedAt": "2026-12-18"
 }

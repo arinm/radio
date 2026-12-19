@@ -2,12 +2,12 @@
   "slug": "magic-party-mix",
   "type": "online",
   "slogan": null,
-  "foundedYear": null,
+  "foundedYear": 2020,
   "owner": "AG Radio Holding SRL",
   "network": "Nova New Music Media (acționar majoritar al AG Radio Holding)",
   "history": [
-    "Magic Party Mix are două înfățișări pe site-ul Magic FM: un canal de web radio de sine stătător, cu muzică de petrecere, și o emisiune pe postul principal, programată seara, între 20:00 și 23:00, când am consultat grila. Canalul se ascultă doar online și nu are frecvențe FM proprii.",
-    "Brandul aparține AG Radio Holding SRL, societatea care operează Magic FM. Pagina oficială nu indică data lansării canalului, motiv pentru care anul înființării rămâne necunoscut. Site-ul nu publică o descriere detaliată a formatului muzical al canalului și nici numele unor prezentatori."
+    "Magic Party Mix a apărut în august 2020, ca unul dintre cele două programe speciale pregătite de Magic FM pentru ultima lună de vară, alături de Magic Sunset Radio. A fost gândit ca un program de muzică de dans pentru iubitorii de hituri clasice, cu piese mixate de profesioniști, difuzat atunci vinerea și sâmbăta seara, de la ora 20:00, în două ore de muzică de dans.",
+    "Astăzi Magic Party Mix are două înfățișări pe site-ul Magic FM: un canal de web radio de sine stătător, cu muzică de petrecere, fără frecvențe FM proprii, și o emisiune pe postul principal, programată seara, între 20:00 și 23:00. Brandul aparține AG Radio Holding SRL, societatea care operează Magic FM."
   ],
   "frequencies": [],
   "shows": [],
@@ -25,7 +25,8 @@
     "https://www.magicfm.ro",
     "https://www.magicfm.ro/magic-party-mix",
     "https://www.magicfm.ro/retea",
-    "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe"
+    "https://www.magicfm.ro/pagini/12/date-furnizor-de-servicii-de-programe",
+    "https://zilesinopti.ro/?p=124626"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Magic Party Mix live, gratuit: canalul online al Magic FM cu muzică de petrecere, fără frecvență FM. Seara îl găsești și ca emisiune pe postul principal, între 20:00 și 23:00."

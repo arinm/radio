@@ -18,13 +18,16 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "Alles von Relevanz",
   "foundedYear": 1962,
   "owner": "Deutschlandradio",
   "network": "Deutschlandradio",
   "history": [
-    "Deutschlandfunk a fost înființat de guvernul federal german la 29 noiembrie 1960 și a început să emită la 1 ianuarie 1962. Inițial, postul avea rolul de a transmite imaginea Germaniei în exterior, iar departamentul său european producea emisiuni în limbi străine pentru țările vecine.",
-    "După reunificare, postul și-a pierdut independența, iar departamentul european a trecut la Deutsche Welle în 1993. Restul a fost integrat în Deutschlandradio la 1 ianuarie 1994, cu redacția și studiourile din Köln. Astăzi este unul dintre cele patru canale naționale ale Deutschlandradio, axat pe știri și actualitate; noaptea și în weekend rulează și muzică."
+    "Deutschlandfunk își are originea într-o lege votată de Bundestag la 26 octombrie 1960, intrată în vigoare la 16 decembrie 1960. Emisia a început la 1 ianuarie 1962. Guvernul federal hotărâse în 1959 ca postul să aibă sediul la Berlinul de Vest, dar a fost aleasă în cele din urmă Köln. Până în februarie 1979 redacția a funcționat într-o vilă din cartierul Marienburg, iar apoi s-a mutat într-o clădire din apropiere, unde se află și azi studiourile principale.",
+    "Misiunea inițială a postului era să ajungă la ascultătorii din RDG și din Europa de Est, ca replică la postul est-german Stimme der DDR. Serviciile în limbi străine au trecut în 1993 la Deutsche Welle. Încă din 25 martie 1964, Deutschlandfunk a fost primul post german cu informări rutiere regulate, serviciu rămas în grilă până la sfârșitul lui ianuarie 2020.",
+    "La 1 ianuarie 1994, printr-un tratat între landurile germane, postul a intrat în instituția de drept public Deutschlandradio, împreună cu fostul post vest-berlinez RIAS și cu Deutschlandsender Kultur din fosta RDG. Din acel moment Deutschlandfunk nu mai are un intendent propriu, iar Deutschlandradio este condus din 2017 de Stefan Raue. La Berlin funcționează un studio pentru politica federală, iar în toate cele 16 landuri există studiouri regionale.",
+    "Postul este necomercial, cu profil de informație și cultură. Ziua predomină actualitatea, iar seara și la sfârșit de săptămână cresc ponderea muzicii, a teatrului radiofonic și a programelor culturale. Emisiunea-vedetă este Informationen am Morgen, cu rubrica „Interview am Morgen”. În fiecare seară, la 23:57, se difuzează imnul național, urmat din 2007 de imnul european. Din 2015 sloganul este „Alles von Relevanz”.",
+    "Undele scurte au fost oprite în 2012, cele lungi în 2014, iar cele medii în 2015. În februarie 2025 postul folosea circa 137 de frecvențe FM și aproximativ 170 de situri DAB+, la care se adaugă satelitul Astra și internetul. De la 30 noiembrie 2026 grila a fost refăcută: Informationen am Morgen rulează între 6:00 și 10:00, Informationen am Abend începe la 17:00, iar în program a intrat formatul Im Dialog, în care redacțiile de specialitate discută zilnic un subiect cu ascultătorii. Reforma a atras critici."
   ],
   "frequencies": [],
   "shows": [],
@@ -35,7 +38,9 @@
   },
   "social": {},
   "sources": [
-    "https://en.wikipedia.org/wiki/Deutschlandfunk"
+    "https://en.wikipedia.org/wiki/Deutschlandfunk",
+    "https://de.wikipedia.org/wiki/Deutschlandfunk",
+    "https://www.t-online.de/unterhaltung/tv/id_101326236/deutschlandfunk-das-aendert-sich-ab-november.html"
   ],
   "checkedAt": "2026-12-18"
 }

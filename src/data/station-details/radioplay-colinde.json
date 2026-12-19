@@ -20,8 +20,8 @@
   "owner": null,
   "network": "RadioPlay",
   "history": [
-    "RadioPlay Colinde este un canal tematic de pe radioplay.ro, un radio online românesc cu emisie live, podcasturi, topuri și aplicații mobile. Canalul difuzează exclusiv colinde, iar fluxul se identifică drept „RadioPlay Colinde”, cu genul „Colinde” și o calitate de 128 kbps.",
-    "La 18 decembrie 2026 fluxul rula un colaj cu cele mai frumoase colinde, în interpretarea lui Vlăduț Lupău. Site-ul nu publică un program al canalului și nu spune cine îl operează, dar, fiind dedicat colindelor, este de așteptat să aibă audiență mai ales în perioada Crăciunului."
+    "RadioPlay Colinde este un canal tematic de pe radioplay.ro, un radio online românesc cu emisie live, știri, podcasturi, topuri și aplicații mobile. Canalul difuzează exclusiv colinde, iar fluxul se identifică drept „RadioPlay Colinde”, cu genul „Colinde” și o calitate de 128 kbps.",
+    "Pe site-ul RadioPlay, ascultătorii găsesc și o grilă de programe, un playlist, Top 40, versuri și un formular pentru cereri de melodii, plus aplicații pentru Android și iOS."
   ],
   "frequencies": [],
   "shows": [],
@@ -31,6 +31,6 @@
     "address": null
   },
   "social": {},
-  "sources": ["https://radioplay.ro/", "https://colinde.radioplay.ro/mp3"],
+  "sources": ["https://radioplay.ro/", "https://radioplay.ro/contact/", "https://colinde.radioplay.ro/mp3"],
   "checkedAt": "2026-12-18"
 }

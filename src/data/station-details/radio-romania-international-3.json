@@ -22,8 +22,10 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio România Internațional este blocul de programe externe al Societății Române de Radiodifuziune, cu rădăcini în emisiunile experimentale din 1927. Sediul serviciului este la București.",
-    "RRI 3 este unul dintre canalele online ale serviciului, alături de RRI 1 și RRI 2. În grila de pe site apar emisiuni în limbi străine, de exemplu „Italiano 3”, iar RRI propune în general programe în mai multe limbi pentru publicul de peste hotare."
+    "Radio România Internațional, serviciul extern al Societății Române de Radiodifuziune, își trage rădăcinile din 1927, când au fost difuzate emisiuni muzicale experimentale pentru ascultători din afara țării, cu un an înainte de înființarea Societății Române de Radio. Emițătorul fusese construit la Institutul Electrotehnic Universitar din București, iar anunțurile se făceau în română, franceză, germană și italiană, cu o rază de aproximativ 1.000 km.",
+    "Serviciul s-a dezvoltat treptat: din martie 1933 a apărut o emisiune bisăptămânală în franceză și germană, iar după 23 august 1944 postul a funcționat sub numele „Dacia romană”, cu emisiuni în engleză, rusă, franceză, maghiară și germană. La 1 decembrie 1946 s-a desprins România Liberă, un serviciu în limba română pentru străinătate. În 1975 a fost creată o secție în limba rusă, iar la 23 martie 1991 au început emisiunile în dialectul aromân; cele în maghiară au rulat între 14 august 1993 și 27 martie 2004.",
+    "În martie 2001 serviciul a fost împărțit în două canale. RRI 1 s-a adresat comunităților de români din străinătate, cu emisiunea „În direct, România”, iar RRI 2 a transmis în limbi străine, sub titlul „Punți radiofonice”. Redacțiile actuale ale RRI 2 sunt cele de arabă, chineză, engleză, franceză, germană, italiană, sârbă, spaniolă, rusă și ucraineană. Transmisia clasică se face pe unde scurte, la 07:20, 18:20 și 22:20, ora locală.",
+    "RRI 3 este al treilea canal audio al serviciului, ascultat online. Pe site-ul rri.ro, la 18 decembrie 2026, în fereastra „Ascultă live” a acestui canal apărea emisiunea redacției sârbe, a treia ediție a zilei, la 22:30–22:56, un indiciu că grila canalului cuprinde emisiuni ale redacțiilor în limbi străine. Sediul serviciului este pe strada General Berthelot 60–64, la București."
   ],
   "frequencies": [],
   "shows": [
@@ -32,11 +34,17 @@
       "hosts": [],
       "days": null,
       "time": null
+    },
+    {
+      "name": "Srpska redakcija, treća emisija",
+      "hosts": [],
+      "days": null,
+      "time": "22:30–22:56"
     }
   ],
   "contact": {
-    "phone": null,
-    "email": null,
+    "phone": "021 319 05 16",
+    "email": "secretariat@rri.ro",
     "address": "Str. General Berthelot nr. 60-64, 010165 București"
   },
   "social": {
@@ -46,7 +54,9 @@
   },
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_România_Internațional",
-    "https://www.rri.ro"
+    "https://www.rri.ro",
+    "https://www.rri.ro/contact",
+    "https://www.rri.ro/live-radio-rri3-ro"
   ],
   "checkedAt": "2026-12-18"
 }

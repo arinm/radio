@@ -2,12 +2,13 @@
   "slug": "radio-doina",
   "type": "local",
   "slogan": "Viața e frumoasă!",
-  "foundedYear": null,
+  "foundedYear": 1995,
   "owner": "Sud-Est Press S.R.L.",
   "network": null,
   "history": [
-    "Radio Doina FM este un post local din Constanța, care emite pe 94,7 MHz și este operat de Sud-Est Press S.R.L., societate înmatriculată în anul 2000, cu sediul în Constanța. Responsabilitatea editorială îi aparține lui Mihai Laza, iar acționarii sunt Eugenia Elena Munteanu și firma Meganutriție S.R.L., al cărei asociat unic este tot ea.",
-    "Formatul general combină știri, informații, talk-show și divertisment, cu muzică ușoară și populară românească și muzică de petrecere a etniilor din zonă. Publicul-țintă are între 25 și 65 de ani. Postul spune că ocupă primul loc la categoria „Entertainment Radio” pe acest segment și invocă o cotă de piață de 17%, conform unui sondaj INSOMAR, dar sondajul nu este datat pe site."
+    "Radio Doina FM este un post comercial local din Constanța, care emite pe 94,7 MHz. Lista posturilor din Constanța de pe Wikipedia îi dă ca an de început 1995. Postul este operat de Sud-Est Press S.R.L., societate înmatriculată în anul 2000, cu sediul în Constanța. Responsabilitatea editorială îi aparține lui Mihai Laza, iar acționarii sunt Eugenia Elena Munteanu și firma Meganutriție S.R.L., al cărei asociat unic este tot ea.",
+    "Formatul general combină știri, informații, talk-show și divertisment, cu muzică ușoară și populară românească și muzică de petrecere a etniilor din zonă. Publicul-țintă are între 25 și 65 de ani. Postul spune că ocupă primul loc la categoria „Entertainment Radio” pe acest segment și invocă o cotă de piață de 17%, conform unui sondaj INSOMAR, dar sondajul nu este datat pe site.",
+    "Grila de luni până vineri se întinde între 8:00 și 21:00 și alternează emisiunile de dimineață și de după-amiază („Dimineața la putere!”, „Schimbul 2”) cu ore dedicate muzicii și dedicațiilor. Pe site apar patru membri ai echipei: Ionuț Dulgheriu, Rodica Șerban, Diana Matei și Sebastian Ghinea, fără să fie precizat ce emisiune prezintă fiecare. Postul are aplicații pentru Android și iOS, iar sloganul lui este „Viața e frumoasă!”."
   ],
   "frequencies": [
     {
@@ -76,7 +77,8 @@
   },
   "sources": [
     "http://www.radiodoina.ro",
-    "https://www.radiodoina.ro/contact/"
+    "https://www.radiodoina.ro/contact/",
+    "https://en.wikipedia.org/wiki/Media_in_Constan%C8%9Ba"
   ],
   "checkedAt": "2026-12-18",
   "city": "Constanța",

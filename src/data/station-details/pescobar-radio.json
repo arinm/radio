@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://listen.radioking.com/radio/701141/stream/766385",
     "homepage": "https://pescobar.radio/",
-    "genres": ["dance", "relaxare"],
+    "genres": [
+      "dance",
+      "relaxare"
+    ],
     "language": "ro",
     "logoUrl": "/logos/pescobar-radio.png",
     "frequency": null,
@@ -17,16 +20,23 @@
   },
   "slogan": "Muzică Non-Stop, Vibe Real",
   "foundedYear": null,
-  "owner": null,
+  "owner": "NEDSEA S.R.L.",
   "network": null,
   "history": [
-    "Pescobar Radio este un post exclusiv online, găzduit pe platforma RadioKing, cu site în limba română. Titlul paginii, „Muzică Non-Stop, Vibe Real”, descrie formatul: un flux continuu de muzică electronică, în special house, deep house și chill.",
-    "Site-ul include un istoric al pieselor difuzate și un formular de contact sub mesajul „Vocea ta contează!”. Nu oferă informații despre istoria postului, anul lansării, proprietar sau locul din care emite."
+    "Pescobar Radio este un post exclusiv online, cu site în limba română, operat de firma NEDSEA S.R.L. din București. Sloganul „Muzică Non-Stop, Vibe Real” descrie formatul: un flux continuu de muzică electronică, în special house, deep house și chill.",
+    "Pe site, ascultătorii găsesc istoricul pieselor difuzate și un formular de contact, sub mesajul „Vocea ta contează!”. Fluxul audio poate fi deschis și în playere externe, precum Winamp sau VLC, pe baza unor fișiere de tip playlist."
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": "+40 743 328 172",
+    "email": "office@pescobar.radio",
+    "address": "str. Oteteleșanu nr. 3, subsol, camera 31, Sector 1, București"
+  },
   "social": {},
-  "sources": ["https://pescobar.radio/"],
+  "sources": [
+    "https://pescobar.radio/",
+    "https://pescobar.radio/termeni-si-conditii/"
+  ],
   "checkedAt": "2026-12-18"
 }

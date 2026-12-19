@@ -22,18 +22,40 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Mixx Romania se prezintă pe site drept un post de radio cu emisie exclusiv online, non-stop, din România. Proiectul spune că a pornit din pasiunea pentru muzica de calitate, iar pe site publică și clipuri muzicale. Din aceeași echipă fac parte și proiectele Radio Cartier Romania și GongMusicTV. Postul are o aplicație pentru Android și pagini pe rețelele sociale, iar anul înființării și proprietarul nu sunt menționați pe site."
+    "Radio Mixx România este un post cu emisie exclusiv online, non-stop, din România, care spune că a pornit din pasiunea pentru muzica de calitate. Pe site publică și clipuri muzicale, iar ascultătorii îl pot urmări și prin aplicația pentru Android.",
+    "Din aceeași echipă fac parte proiectele Radio Cartier România și GongMusicTV, iar Radio Megahit apare pe site ca partener. Grila include matinalul Radio Mixx România, cu DJ Dany, și emisiunea de duminică seara „Din Suflet Pentru Suflet”, cu Leo."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Matinal Radio Mixx România",
+      "hosts": [
+        "DJ Dany"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Din Suflet Pentru Suflet",
+      "hosts": [
+        "Leo"
+      ],
+      "days": "duminică",
+      "time": "21:00–23:00"
+    }
+  ],
   "contact": {
     "phone": "0721 031 875",
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/106963420986624",
+    "youtube": "https://www.youtube.com/channel/UCTlm4CYy4Rz9_B07r4AzxIw"
+  },
   "sources": [
-    "https://radiomixx.ro/"
+    "https://radiomixx.ro/",
+    "https://radiomixx.ro/program/"
   ],
   "checkedAt": "2026-12-18"
 }

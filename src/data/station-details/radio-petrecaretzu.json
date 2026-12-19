@@ -6,8 +6,8 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Petrecaretzu este un post online de muzică de petrecere, cu emisie live și dedicații în direct. Site-ul îl prezintă cu sloganul „Petrece românește!” și afișează mesajul „16 ani petrecărețzi”, fără să indice anul exact de început.",
-    "Echipa este condusă de DjFloryn, administrator și deejay, alături de deejay Cata și de DjBysy, care se ocupă de site. Postul are chat live, aplicație pentru Android, o pagină pentru donații și invită voci noi să se alăture echipei și să-și facă propriul program. Contactul indică București."
+    "Radio Petrecaretzu este un post online de muzică de petrecere, care se prezintă ca „cea mai adevărată muzică de petrecere 100% live”, sub sloganul „Petrece românește!”. Emite live, cu dedicații în direct, iar pe pagina principală se laudă cu „16 ani petrecărețzi”.",
+    "Echipa este condusă de DjFloryn, administrator și deejay, alături de deejay Cata și de DjBysy, care se ocupă de site. Ascultătorii au la dispoziție chat live, aplicație pentru Android și o pagină de donații. Postul invită voci noi să își facă propria emisie de muzică populară, adresată în special românilor din străinătate, cu sprijin profesional și posibilitatea de a emite de acasă. Contactul indică București."
   ],
   "frequencies": [],
   "shows": [],
@@ -20,7 +20,8 @@
     "facebook": "https://www.facebook.com/radiopetrecaretzu.ro"
   },
   "sources": [
-    "https://www.radiopetrecaretzu.ro"
+    "https://www.radiopetrecaretzu.ro",
+    "https://www.radiopetrecaretzu.ro/echipa/"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Radio Petrecaretzu live, gratuit: „Petrece românește!”, post online de muzică de petrecere, cu emisie live, dedicații în direct, chat și aplicație pentru Android, făcut de DjFloryn și echipa lui."

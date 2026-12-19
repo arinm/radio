@@ -9,7 +9,11 @@
   "seed": {
     "streamUrl": "https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a",
     "homepage": "https://blackrhinoradio.com/",
-    "genres": ["dance", "jazz", "hip-hop"],
+    "genres": [
+      "dance",
+      "jazz",
+      "hip-hop"
+    ],
     "language": "en",
     "logoUrl": "/logos/black-rhino-radio.png",
     "frequency": null,
@@ -21,14 +25,31 @@
   "network": null,
   "history": [
     "Black Rhino Radio este un proiect de radio independent cu sediul în București, care promovează artiști, muzică și cultura din jurul sunetului. Provine din platforma de evenimente și editorială Black Rhino Music, ulterior transformată în radio. Emite online, la 192 kbps, o paletă largă de stiluri: ambient, electronic, experimental, hip-hop, house, indie, jazz, reggae, soul și techno.",
-    "Grila include emisiuni tematice și invitați, precum Coffee & Flowers, o emisiune matinală săptămânală, iar emisiunile pot fi ascultate și pe Mixcloud și în podcasturi. Site-ul are și un proiect de artist în rezidență."
+    "Grila include emisiuni tematice cu invitați, precum Coffee & Flowers, o emisiune matinală săptămânală. Echipa din spatele proiectului are peste 15 ani de experiență în muzică și arte vizuale și își descrie comunitatea ca pe un grup de muzicieni, DJ, artiști vizuali, proprietari de labeluri și de magazine de discuri și promoteri. Emisiunile pot fi ascultate și la cerere, pe Mixcloud și în podcast, unde arhiva depășește 500 de episoade, cu titluri precum Deep Field sau Ears Wide Open. Site-ul are și un proiect de artist în rezidență."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "Coffee & Flowers", "hosts": [], "days": "săptămânal", "time": null }
+    {
+      "name": "Coffee & Flowers",
+      "hosts": [],
+      "days": "săptămânal",
+      "time": null
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": null },
-  "social": {},
-  "sources": ["https://blackrhinoradio.com/", "https://www.mixcloud.com/BlackRhinoRadio"],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/blackrhinoradio",
+    "instagram": "https://www.instagram.com/blackrhino_radio",
+    "youtube": "https://www.youtube.com/@BlackRhinoRadio"
+  },
+  "sources": [
+    "https://blackrhinoradio.com/",
+    "https://www.mixcloud.com/BlackRhinoRadio",
+    "https://podcasts.apple.com/podcast/id1435473013"
+  ],
   "checkedAt": "2026-12-18"
 }

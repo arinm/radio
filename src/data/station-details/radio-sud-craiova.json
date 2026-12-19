@@ -23,8 +23,10 @@
   "owner": "Media Sud Europa SA",
   "network": null,
   "history": [
-    "Radio Sud este un post local din Craiova, care emite pe 97,4 FM și poate fi recepționat în oraș și pe o rază de aproximativ 30 km. Pe pagina „Despre Radio Sud” se menționează o istorie de 18 ani în radioul local, fără un an exact al lansării. Postul aparține societății Media Sud Europa SA, cu sediul la București, aflată în insolvență, în care Praxis Investments One SRL deține aproximativ jumătate din acțiuni.",
-    "Formatul combină divertismentul cu buletine de știri la fiecare oră, între 09:00 și 19:00, dezbateri despre probleme sociale, sănătate, educație, cultură și sport, și interviuri cu personalități locale și muzicieni. Muzica este adult contemporary, din anii ’80 până în prezent, pentru ascultători între 18 și 45 de ani."
+    "Radio Sud este un post local din Craiova, pe 97,4 MHz, care poate fi recepționat în oraș și pe o rază de aproximativ 30 km. Pagina „Despre Radio Sud” vorbește despre 18 ani de experiență în radioul local, fără un an exact al lansării. Pe aceeași pagină este menționată licența audiovizuală R210.3/04, datată iulie 1996 și aprobată la 2 aprilie 2015. Directorul postului este Avram Gabriel Mihăiță, care semnează și ca redactor-șef.",
+    "Postul face parte din grupul Media Sud Europa SA, cu sediul social la București și punct de lucru la Craiova. Din același grup fac parte cotidianul Gazeta de Sud și tipografia Tipografia de Sud. Potrivit site-ului postului, firma se află în insolvență, iar acționarii sunt Praxis Investments One SRL (circa 50%), Gheorghe Constantin Păunescu (circa 35%), Spet Shipping SA (circa 8,4%) și Polyana-Daniela-Luminița Cristescu (circa 6,7%). Administrator special este Marius Oprișor Seinea, indicat pe pagina de contact drept director general.",
+    "Formatul combină divertismentul cu umorul, cultura, showbiz-ul și noutățile din industria muzicală, IT-ul și informațiile locale. Muzica este adult contemporary, din anii ’80 până azi, pentru ascultători între 18 și 45 de ani. Buletinele de știri rulează din oră în oră între 09:00 și 19:00, iar grila include dezbateri pe teme sociale, de sănătate, educație, cultură și sport, interviuri cu personalități locale și muzicieni, concursuri cu premii și campanii pentru comunitate.",
+    "Dimineața, între 07:00 și 11:00, „News & Coffee” este prezentat de Gabriel Avram, iar „Happy Hours”, între 11:00 și 15:00, de Daniela Diaconu. După-amiaza urmează „Siesta Radio Sud”, iar seara „Mituri din sănătate” (19:10), „Povestea Serii” (20:00–21:00) și „Personalități din Știință și Tehnică” (21:00–22:00)."
   ],
   "frequencies": [
     {
@@ -36,15 +38,19 @@
   "shows": [
     {
       "name": "Matinal (News & Coffee)",
-      "hosts": [],
+      "hosts": [
+        "Gabriel Avram"
+      ],
       "days": "luni–vineri",
-      "time": "07:00"
+      "time": "07:00–11:00"
     },
     {
       "name": "Happy Hours",
-      "hosts": [],
+      "hosts": [
+        "Daniela Diaconu"
+      ],
       "days": "luni–vineri",
-      "time": "11:00"
+      "time": "11:00–15:00"
     },
     {
       "name": "Siesta Radio Sud",
@@ -53,10 +59,22 @@
       "time": "15:00"
     },
     {
+      "name": "Mituri din sănătate",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "19:10"
+    },
+    {
       "name": "Povestea Serii",
       "hosts": [],
       "days": "luni–vineri",
-      "time": "20:00"
+      "time": "20:00–21:00"
+    },
+    {
+      "name": "Personalități din Știință și Tehnică",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "21:00–22:00"
     }
   ],
   "contact": {
@@ -70,7 +88,9 @@
   },
   "sources": [
     "https://www.radiosud.ro/",
-    "https://www.radiosud.ro/despre-radio-sud/"
+    "https://www.radiosud.ro/despre-radio-sud/",
+    "https://www.radiosud.ro/echipa-radiosud/",
+    "https://www.radiosud.ro/contact/"
   ],
   "checkedAt": "2026-12-18"
 }

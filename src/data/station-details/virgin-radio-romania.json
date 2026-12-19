@@ -1,14 +1,16 @@
 {
   "slug": "virgin-radio-romania",
   "type": "national",
-  "slogan": null,
-  "foundedYear": 2017,
+  "slogan": "Home Of The Biggest Hits",
+  "foundedYear": 1993,
   "owner": "Radio XXI SRL",
   "network": "Czech Media Invest",
   "history": [
-    "Virgin Radio Romania a fost lansat la 9 ianuarie 2017 ca post de radio pentru public tânăr, cu muzică nouă și accent pe interacțiunea cu ascultătorii. Emite sub licență a mărcii Virgin Radio, deținută de Virgin Enterprises Limited, iar operatorul este societatea Radio XXI SRL. Postul face parte din grupul care mai deține Europa FM și Vibe FM, controlat de Czech Media Invest.",
-    "În grila actuală, postul are emisiunea de dimineață Virgin Radio Breakfast, cu Oana Paraschiv și Andreas Petrescu, apoi Tic Talk cu Oana Tache, Fix Ce Trebuie cu Valeriu Șerban și Drive Time cu Silviu Andrei. Postul promovează clasamente proprii, precum HOT 30 și DanceFloor Chart, și a fost partener al festivalului Tomorrowland.",
-    "Pe 10 decembrie 2026 grupul a anunțat că marca Radio 21 revine în FM la 1 ianuarie 2027, cu identitate nouă și muzică actuală, sub conducerea programatică a lui Cristi Stanciu. Potrivit Wikipediei în engleză, numele Virgin Radio Romania este folosit până la 31 decembrie 2026, ceea ce sugerează că postul de pe aceste frecvențe își schimbă numele la începutul lui 2027."
+    "Frecvențele de azi au o istorie mai veche decât brandul Virgin: potrivit Wikipediei, postul a pornit în 1993 sub numele Radio XXI, iar din 1997 s-a numit Radio 21. Printre vocile asociate de presă cu vechiul Radio 21 se numără Șerban Huidu, Mihai Găinușă, Mihai Morar și Daniel Buzdugan. Sloganul „Stație de distracție” a însoțit postul în 2003–2010 și din nou în 2011–2017.",
+    "La 9 ianuarie 2017, Radio 21 a devenit Virgin Radio România, în parteneriat cu Lagardère Active Radio International, pe aceleași frecvențe, cu public-țintă tânăr. Matinalul nou se numea „Virgin Tonic” și era prezentat de Andrei Lăcătuș (Shurubel), Bogdan Ciudoiu și Ionuț Bodonea. Directorul Lagardère, Daniel Galinski, a spus la lansare că decizia a venit după experiența bună a mărcii în Franța. Ulterior, operațiunile de radio ale Lagardère din România au trecut la grupul ceh Czech Media Invest.",
+    "Postul a mizat pe interactivitate și pe festivaluri: Wikipedia în engleză îl descrie drept singurul post românesc partener oficial Tomorrowland, primul recunoscut oficial pe TikTok (martie 2020) și primul care a lăsat ascultătorii să controleze muzica prin PlayDJ. Sloganul a trecut de la „Pop & Electro Hits” (2017–2018) la „The World Famous” (2018–2019), „Hip Hop, Trap & New Music” (2020–2025) și „Home Of The Biggest Hits” (2025–2026).",
+    "Grila de azi are „Virgin Radio Breakfast” cu Oana Paraschiv și Andreas Petrescu, „Tic Talk” cu Oana Tache, „Fix Ce Trebuie” cu Valeriu Șerban și „Drive Time” cu Silviu Andrei, plus clasamentele „Virgin Radio Hot 30”, cu Cristi Stanciu, și „DanceFloor Chart”, cu Oana Tache, în weekend. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația Radio Audiență, postul avea în București 52.600 de ascultători pe zi, pe locul 11, potrivit tabelului publicat de Forbes România.",
+    "Acordul de utilizare a mărcii Virgin expiră la 31 decembrie 2026, iar operatorul Radio XXI a anunțat că echipa și emisiunile rămân. Pe site-ul radio21.ro, comunicatul din 10 decembrie 2026 spune că Radio 21 revine în FM și online la 1 ianuarie 2027, la ora 00:00, cu identitate vizuală nouă și muzică actuală, sub conducerea programatică a lui Cristi Stanciu. Presa notează că o schimbare de nume are nevoie de aprobarea CNA."
   ],
   "frequencies": [
     {
@@ -185,6 +187,76 @@
       ],
       "days": "luni–vineri",
       "time": "16:00–19:00"
+    },
+    {
+      "name": "Virgin Radio Music",
+      "hosts": [
+        "Alina Chinie"
+      ],
+      "days": "luni–vineri",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Virgin Radio Throwbacks",
+      "hosts": [
+        "Christian Thompson"
+      ],
+      "days": "joi",
+      "time": "22:00–23:00"
+    },
+    {
+      "name": "Prismatic",
+      "hosts": [],
+      "days": "vineri",
+      "time": "21:00–22:00"
+    },
+    {
+      "name": "Teddybear Showcase",
+      "hosts": [],
+      "days": "vineri",
+      "time": "22:00–23:00"
+    },
+    {
+      "name": "Musical Freedom",
+      "hosts": [],
+      "days": "vineri",
+      "time": "23:00–23:55"
+    },
+    {
+      "name": "Spinnin Sessions",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "00:05–01:00"
+    },
+    {
+      "name": "Virgin Radio Hot 30",
+      "hosts": [
+        "Cristi Stanciu"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–14:00"
+    },
+    {
+      "name": "A State of Trance",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "22:00–23:55"
+    },
+    {
+      "name": "DanceFloor Chart",
+      "hosts": [
+        "Oana Tache"
+      ],
+      "days": "duminică",
+      "time": "12:00–13:30"
+    },
+    {
+      "name": "Virgin Radio Hot 30",
+      "hosts": [
+        "Cristi Stanciu"
+      ],
+      "days": "duminică",
+      "time": "18:00–20:00"
     }
   ],
   "contact": {
@@ -205,7 +277,13 @@
     "https://virginradio.ro/program/",
     "https://virginradio.ro/contact",
     "https://www.radio21.ro",
-    "https://en.wikipedia.org/wiki/Virgin_Radio_Romania"
+    "https://en.wikipedia.org/wiki/Virgin_Radio_Romania",
+    "https://ro.wikipedia.org/wiki/Radio_21",
+    "https://business-review.eu/?p=127955",
+    "https://www.romania-insider.com/czech-media-group-buys-lagardere-radio-romania",
+    "https://www.bugetul.ro/dispare-un-brand-celebru-de-radio-din-romania-virgin-radio-fostul-radio-21-isi-schimba-numele-la-1-ianuarie-2027/",
+    "https://virginradio.ro/echipa/",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Virgin Radio România live, gratuit: post pentru public tânăr lansat pe 9 ianuarie 2017, cu muzică nouă și Virgin Radio Breakfast dimineața. În București îl găsești pe 100.2 FM, sau online.",

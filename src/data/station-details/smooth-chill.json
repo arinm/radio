@@ -22,19 +22,39 @@
   "owner": "Global",
   "network": "Global",
   "history": [
-    "Smooth Chill a fost lansat oficial la 21 februarie 2005 sub numele Chill și putea fi ascultat încă din decembrie 2004. Postul aparține grupului Global și difuzează muzică chill-out, ambient și trip hop.",
-    "La 3 septembrie 2019 canalul a trecut la marca Smooth Radio, devenind Smooth Chill. În aprilie 2020 a fost lansat la nivel național pe Digital One DAB+. În septembrie 2024, potrivit RAJAR, avea aproximativ 457.000 de ascultători pe săptămână."
+    "Smooth Chill a pornit oficial la 21 februarie 2005 sub numele Chill, dar se auzea încă din decembrie 2004, pe locurile libere din multiplexurile DAB ale GWR (GCap Media). Formatul, gândit pentru tineri între 18 și 35 de ani, a fost conceput de Gregory Watson și Bern Leckie. La început nu existau prezentatori în direct, doar scurte intervenții înregistrate, cu vocea lui Davinia Palmer. Din august 2006 au apărut emisiuni regulate de seară, iar fluxul de internet a crescut la 128 kbit/s.",
+    "După preluarea GCapMedia de către Global Radio, în 2009, canalul a dispărut din mai multe zone locale, printre ele Leicester, Nottingham și vestul comitatului Wiltshire. Distribuția s-a restrâns și pe alte platforme: Virgin Media l-a scos în iulie 2010, Sky în august 2012, iar multiplexul din Birmingham s-a închis în iunie 2012, Londra rămânând singura zonă DAB. În septembrie 2015 canalul a revenit pe DAB în Nottingham și Leicester.",
+    "La începutul lui septembrie 2019 Global a mutat canalul sub marca Smooth Radio, cu numele Smooth Chill, iar în aprilie 2020 a intrat pe Digital One, cu acoperire națională în DAB+. Muzica este chill-out, ambient și trip hop. Grila de pe site include emisiunile Smooth Chill Evenings (17:00–22:00) și Late Night Chill (22:00–04:00). În sondajul RAJAR încheiat la 20 septembrie 2026 (al treilea trimestru), Smooth Chill avea 382.000 de ascultători pe săptămână, în rândul adulților de peste 15 ani."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Smooth Chill Evenings",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "17:00–22:00"
+    },
+    {
+      "name": "Late Night Chill",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "22:00–04:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/smoothchill",
+    "instagram": "https://instagram.com/smoothchill"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Smooth_Chill"
+    "https://en.wikipedia.org/wiki/Smooth_Chill",
+    "https://www.smoothradio.com/chill/",
+    "https://www.smoothradio.com/chill/radio/schedule/",
+    "https://www.rajar.co.uk/docs/2026_09/2026_Q3_Quarterly_Summary_Figures.pdf"
   ],
   "checkedAt": "2026-12-18"
 }

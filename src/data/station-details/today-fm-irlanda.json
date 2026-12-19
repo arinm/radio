@@ -24,19 +24,30 @@
   "owner": "Bauer Media Audio Ireland",
   "network": null,
   "history": [
-    "Today FM este un post comercial irlandez de FM, deținut și operat de Bauer Media Audio Ireland. Difuzează în principal muzică, la care se adaugă o emisiune zilnică de știri și actualitate. Studiourile sunt în Marconi House, pe Digges Lane, în Dublin. Postul a început emisia la 17 martie 1997 (de Ziua Sfântului Patrick) sub numele Radio Ireland, cu o grilă mixtă. Fiindcă audiența era de doar 1%, a fost reconceput, iar la 1 ianuarie 1998 a devenit 100-102 Today FM, cu o politică muzicală complet schimbată. În iunie 2021 a trecut sub controlul Bauer Media Audio, odată cu preluarea grupului Communicorp din Irlanda."
+    "Postul a început emisia la 17 martie 1997, de Ziua Sfântului Patrick, sub numele Radio Ireland, cu o grilă mixtă: emisiuni vorbite, o emisiune pentru fermieri și muzică ce mergea de la folclor irlandez la clasică și operetă. După jumătate de an, audiența era de doar 1%, iar la 1 ianuarie 1998 postul a fost reconstruit ca 100-102 Today FM, cu cea mai mare parte a programelor scoasă și o politică muzicală complet schimbată. În trei luni numărul ascultătorilor aproape se dublase.",
+    "Primii proprietari, între 1997 și 2002, au fost John McColgan și Moya Doherty. Din 2002 postul a aparținut grupului Scottish Radio Holdings, iar din 2007 grupului Communicorp al lui Denis O'Brien. La 1 iunie 2021 Bauer Media Audio a anunțat finalizarea preluării Communicorp, deci și a lui Today FM. Licența postului, acordată de Coimisiún na Meán, este valabilă până în 2027. În 2008 redacția s-a mutat în studiourile din Marconi House, pe Digges Lane, iar ultima emisiune din sediul vechi, la 29 februarie 2008, a fost The Last Word a lui Matt Cooper.",
+    "Încă din 1998 postul a recrutat de la RTÉ doi prezentatori care aveau să-i dea identitatea, Ian Dempsey și Ray D'Arcy. D'Arcy a plecat în decembrie 2014, după 15 ani, înapoi la RTÉ, iar din ianuarie 2015 emisiunea de dimineață târzie a fost preluată de Anton Savage. Din decembrie 2016 locul a fost luat de Dermot Whelan și Dave Moore. În octombrie 2024 Ed Smith și-a anunțat plecarea după 25 de ani la post. Astăzi The Ian Dempsey Breakfast Show și The Last Word with Matt Cooper rămân cele două emisiuni de referință.",
+    "Formatul este adult contemporary, în principal muzică, cu un program zilnic de știri și actualitate. Emițătoarele FM acoperă gama 97,3–101,8 și 105,5 MHz, iar după lansarea FáilteDAB din 2025 postul se aude pe DAB+ în Dublin și în restul regiunii Leinster. Potrivit valului 2026-2 al studiului JNLR/Ipsos (iulie 2025–iunie 2026), raportat de Bauer Media Audio Ireland, Today FM are 524.000 de ascultători zilnic și 974.000 săptămânal, cu o cotă de piață de 10%, prima oară la acest nivel în peste un deceniu."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "1800 715100",
+    "email": "info@todayfm.com",
+    "address": "Marconi House, Digges Lane, Dublin 2"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/todayfm",
+    "instagram": "https://www.instagram.com/todayfm",
+    "youtube": "https://www.youtube.com/channel/UC5ECgn-R-rJFHBVHuzkpp6w",
+    "tiktok": "https://www.tiktok.com/@todayfm"
+  },
   "sources": [
     "https://en.wikipedia.org/wiki/Today_FM",
-    "https://www.todayfm.com/"
+    "https://www.todayfm.com/",
+    "https://www.todayfm.com/schedule",
+    "https://www.todayfm.com/contact",
+    "https://www.adworld.ie/2026/08/14/jnlr-figures-reaffirm-audios-strength-as-bauer-overtakes-rte-in-market-share/"
   ],
   "checkedAt": "2026-12-18"
 }

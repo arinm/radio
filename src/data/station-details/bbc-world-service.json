@@ -22,8 +22,11 @@
   "owner": "BBC",
   "network": "BBC",
   "history": [
-    "BBC World Service a fost lansat la 19 decembrie 1932 sub numele Empire Short Wave Service, pentru vorbitorii de engleză din Imperiul Britanic. Primul serviciu într-o limbă străină, în arabă, a apărut în 1938; în 1939 serviciul a devenit BBC Overseas Service, iar numele actual l-a primit în 1965.",
-    "Este operat de BBC și are sediul la Broadcasting House, în Londra, unde personalul s-a mutat din Bush House în 2012. Oferă știri, reportaje și dezbateri non-stop. În 2024, serviciile BBC World Service au ajuns la o medie de 450 de milioane de oameni pe săptămână, pe radio, televiziune și online."
+    "BBC World Service a început să emită la 19 decembrie 1932, de la stația Daventry, sub numele Empire Short Wave Service, în special pentru vorbitorii de engleză din Imperiul Britanic. În mesajul de Crăciun din acel an, regele George al V-lea le-a vorbit celor „atât de izolați de zăpadă, deșert sau mare, încât numai glasuri venite din eter pot ajunge la ei”, iar directorul general John Reith i-a avertizat pe ascultători să nu aștepte prea mult la început.",
+    "Primul serviciu într-o limbă străină, cel în arabă, a apărut la 3 ianuarie 1938, iar la 27 septembrie 1938 au început emisiunile în germană, italiană și franceză, pe fondul crizei de la München. În noiembrie 1939 serviciul a devenit BBC Overseas Service, iar în 1941 s-a adăugat BBC European Service. În timpul războiului emisiunile în franceză de la Radio Londres transmiteau mesaje codificate către Rezistență, iar George Orwell a făcut buletine pentru serviciul estic.",
+    "Numele actual, BBC World Service, datează de la 1 mai 1965. În 1966 a fost deschis releul de pe insula Ascension, care a îmbunătățit recepția în Africa, iar în iulie același an a debutat Outlook, o emisiune de interes uman prezentată peste treizeci de ani de John Tidmarsh. Alistair Cooke a difuzat Letter from America mai bine de cincizeci de ani. În august 1985 serviciul a ieșit pentru prima oară din emisie, după o grevă de protest împotriva interzicerii unui documentar cu Martin McGuinness.",
+    "Serviciul a funcționat din 1941 la Bush House, din Londra; ultima emisiune de acolo, un buletin de știri, a fost difuzată la 12 iulie 2012, după care redacția s-a mutat la Broadcasting House. Din 1 aprilie 2014 finanțarea directă din partea Ministerului de Externe britanic a încetat, iar serviciul este susținut printr-un amestec de taxă de licență, publicitate limitată, profituri BBC Studios și fonduri ale ministerului. În 2016 au fost angajate circa 1.100 de persoane, cu un buget de 254 de milioane de lire pe an timp de cinci ani.",
+    "Serviciul în arabă la radio s-a închis la 27 ianuarie 2023, în timp ce televiziunea și site-ul au continuat. Pentru publicul din România și Republica Moldova, BBC a lansat la 23 iunie 2026 BBC News România, a 45-a ofertă lingvistică a World Service, cu articole și materiale video pe bbc.com/romania, pe Facebook și pe Instagram. Un serviciu anterior în limba română a existat între 1939 și 2008. În Marea Britanie, potrivit RAJAR (martie 2024), World Service avea o audiență săptămânală de 1,2 milioane de ascultători."
   ],
   "frequencies": [],
   "shows": [],
@@ -34,7 +37,8 @@
   },
   "social": {},
   "sources": [
-    "https://en.wikipedia.org/wiki/BBC_World_Service"
+    "https://en.wikipedia.org/wiki/BBC_World_Service",
+    "https://agerpres.ro/cultura-media/2026/06/23/s-a-lansat-bbc-news-romania--1569584"
   ],
   "checkedAt": "2026-12-18"
 }

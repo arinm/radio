@@ -22,16 +22,108 @@
   "owner": "Conferencia Episcopal Española",
   "network": "Ábside Media",
   "history": [
-    "Rock FM a început să emită la 4 octombrie 2004, cu sediul la Madrid. Face parte din Ábside Media, grupul controlat de Conferința Episcopală Spaniolă, din care fac parte și COPE, Cadena 100 și MegaStar FM. Este o radiofórmula de muzică rock, cu sloganul „La casa del rock”, iar limba de emisie este spaniola. Este postul spaniol cu acest nume, nu cel din România."
+    "Rock FM își are rădăcinile într-o emisiune a postului Popular FM din 1989, difuzată duminica după-amiaza, cu muzică rock prezentată de Juan Pablo Ordúñez, cunoscut ca „El Pirata”, și cu rezultatele din campionatul de fotbal. Ca rețea de sine stătătoare, postul a început să emită la 4 octombrie 2004 sub numele Rock & Gol, cu 14 frecvențe în 10 orașe, aparținând COPE și Grupo Zeta, pe frecvențele pe care înainte se auzea Flaix FM în spaniolă.",
+    "Extinderea a fost rapidă: în ianuarie 2006 rețeaua avea 32 de frecvențe în 28 de orașe, iar formatul de tip radiofórmula a fost premiat cu un Micrófono de Oro. În octombrie 2009 postul a pierdut repetitoarele grupului Zeta, preluate de Hit FM, dar în 2013 integrarea frecvențelor fostelor Punto Radio și La Cope i-a adus noi frecvențe legale și a extins acoperirea.",
+    "La 1 decembrie 2011 a devenit Rock FM, renunțând la trimiterea către sport, și a adoptat un logo nou și sloganul „La Casa del Rock”. Postul este operat de Ábside Media, societatea Conferinței Episcopale Spaniole, împreună cu COPE, Cadena 100 și MegaStar FM. Din 17 ianuarie 2019 emite la nivel național și prin televiziunea digitală terestră, pe lângă FM, internet și aplicația pentru mobil.",
+    "Programarea este rock, în blocuri de o oră fără publicitate, între pauze publicitare de câte șase minute. În anii de început au existat experimente neobișnuite: din 2006 până în 2009 emisiunea „El Robotijo” era condusă de un supercomputer care comenta actualitatea și alegea muzica. În prezent dimineața este a emisiunii „El Pirata y su banda”, în care îl auzi în continuare pe El Pirata, iar în timpul zilei rulează emisiuni conduse de Marta Vázquez, Nano Jaquotot și Carlos Medina."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "El Pirata y su banda",
+      "hosts": [
+        "El Pirata",
+        "Sayago",
+        "Álex Clavero",
+        "Raquel Piqueras"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–10:00"
+    },
+    {
+      "name": "Marta Vázquez",
+      "hosts": [
+        "Marta Vázquez"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–14:30"
+    },
+    {
+      "name": "Nano Jaquotot",
+      "hosts": [
+        "Nano Jaquotot"
+      ],
+      "days": "luni–vineri",
+      "time": "14:30–18:00"
+    },
+    {
+      "name": "Carlos Medina",
+      "hosts": [
+        "Carlos Medina"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00–21:00"
+    },
+    {
+      "name": "RockFM Motel",
+      "hosts": [
+        "Rodrigo Contreras"
+      ],
+      "days": "luni–vineri",
+      "time": "21:00–24:00"
+    },
+    {
+      "name": "El Garito de Álex Clavero",
+      "hosts": [
+        "Álex Clavero"
+      ],
+      "days": "sâmbătă",
+      "time": "09:00–10:00"
+    },
+    {
+      "name": "Javier Hualde",
+      "hosts": [
+        "Javier Hualde"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "18:00–22:00"
+    },
+    {
+      "name": "Little Steven's Underground Garage",
+      "hosts": [
+        "Little Steven"
+      ],
+      "days": "duminică",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "El decálogo de Mariskal",
+      "hosts": [
+        "Mariskal Romero"
+      ],
+      "days": "joi",
+      "time": "00:00–01:00"
+    },
+    {
+      "name": "Música para animales",
+      "hosts": [
+        "Alejo Stivel"
+      ],
+      "days": "vineri",
+      "time": "00:00–01:00"
+    }
+  ],
   "contact": {
     "phone": null,
-    "email": null,
-    "address": null
+    "email": "rockfm@rockfm.fm",
+    "address": "C/ Alfonso XI, 4, 28014 Madrid"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://facebook.com/RockFM",
+    "instagram": "https://instagram.com/rockfm/",
+    "youtube": "https://youtube.com/user/ROCKFMTV",
+    "tiktok": "https://tiktok.com/@rockfm_es"
+  },
   "sources": [
     "https://es.wikipedia.org/wiki/Rock_FM",
     "https://www.rockfm.fm/"

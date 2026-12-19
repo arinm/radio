@@ -5,8 +5,10 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio România Cultural este al doilea canal național al Societății Române de Radiodifuziune și funcționează din 1952. Postul este dedicat vieții culturale: știri din domeniu, transmisiuni și corespondențe de la festivaluri și gale, emisiuni pentru copii și pentru elevi, precum și teatru radiofonic, de la piese celebre până la biografii scenarizate.",
-    "Grila de azi urmărește aceeași linie. Teatrul Național Radiofonic are ferestre în fiecare zi, dimineața începe cu Crossover, urmat de Orașul vorbește, iar după-amiaza sunt dezbateri și rubrici despre știință, film și teatru. Seara se difuzează Stagiunea Muzicală Radio și concerte live, iar noaptea se aud Ambient și Lounge Music. Programul se transmite non-stop, exclusiv pe unde ultrascurte, printr-o rețea FM națională."
+    "Radio România Cultural este al doilea canal național al Societății Române de Radiodifuziune și funcționează din 1952, an indicat de Wikipedia fără o dată precisă în text. Este singurul post național al radioului public dedicat culturii: transmite non-stop, exclusiv pe unde ultrascurte, printr-o rețea FM cu zeci de emițătoare, de la Băneasa, în Dobrogea de Sud, până la Vatra Dornei și Botoșani.",
+    "Conținutul s-a construit în jurul culturii și al muzicii: jurnale culturale, transmisiuni și corespondențe de la festivaluri și gale, emisiuni pentru copii și elevi, precum și teatru radiofonic, de la piese celebre la biografii scenarizate. Teatrul Național Radiofonic are ferestre în fiecare zi, noaptea și seara, iar printre piesele reluate în decembrie 2026 s-a aflat „Henric al V-lea” de Shakespeare, spectacol premiat cu UNITER în 2015 pentru teatru radiofonic.",
+    "Grila de zi se bazează pe emisiuni de autor. Dimineața, „Dimineața Crossover” cu George Gîlea și Maria Balabaș este urmată de „Orașul vorbește” cu Daria Ghiu, apoi de „Soundcheck”. După-amiaza intră „Știința 360” cu Corina Negrea și „GPS Cultural” cu Anca Mateescu și Georgiana Petrache, iar seara „Stagiunea Muzicală Radio” și „Idei în nocturnă”. Noaptea, postul trece pe liste muzicale lente: „Lounge Music”, descrisă de post ca un „night playlist” pentru meditație sau o noapte liniștită, și „Ambient”.",
+    "Postul organizează în fiecare an Gala Premiilor Radio România Cultural: ediția a XXIV-a a avut loc la 16 aprilie 2025, pentru prima dată la Sala Radio din București, cu transmisie în direct la post. Au fost premiate categorii precum arte vizuale, teatru, știință, educație, proză și poezie, iar Ion Grigorescu a primit premiul de excelență. Emisia pe DAB din București (canalul 12A) a fost închisă la 31 iulie 2020, iar postul se ascultă azi pe FM și online."
   ],
   "frequencies": [
     {
@@ -75,6 +77,11 @@
       "mhz": "100.7"
     },
     {
+      "city": "Văratec (Maramureș)",
+      "county": "Maramureș",
+      "mhz": "100.8"
+    },
+    {
       "city": "Focșani",
       "county": "Vrancea",
       "mhz": "101.0"
@@ -112,6 +119,11 @@
     {
       "city": "Suceava",
       "county": "Suceava",
+      "mhz": "101.6"
+    },
+    {
+      "city": "Văcăreni (Galați–Brăila)",
+      "county": "Tulcea",
       "mhz": "101.6"
     },
     {
@@ -170,6 +182,11 @@
       "mhz": "103.7"
     },
     {
+      "city": "Vârful Coștila (Munții Bucegi)",
+      "county": "Prahova",
+      "mhz": "104.1"
+    },
+    {
       "city": "Slobozia",
       "county": "Ialomița",
       "mhz": "104.5"
@@ -205,6 +222,11 @@
       "mhz": "105.8"
     },
     {
+      "city": "Vârful Curcubăta Mare (Bihor)",
+      "county": "Bihor",
+      "mhz": "105.8"
+    },
+    {
       "city": "Botoșani",
       "county": "Botoșani",
       "mhz": "106.0"
@@ -222,40 +244,101 @@
   ],
   "shows": [
     {
-      "name": "Dimineața Crossover",
+      "name": "Ambient",
+      "hosts": [
+        "Ioana Mărculescu"
+      ],
+      "days": null,
+      "time": "00:00–00:30"
+    },
+    {
+      "name": "Teatrul Național Radiofonic",
       "hosts": [],
-      "days": "vineri",
+      "days": null,
+      "time": "01:30–03:30"
+    },
+    {
+      "name": "Album de colecție",
+      "hosts": [
+        "Ștefan Naftanailă"
+      ],
+      "days": null,
+      "time": "06:00–07:00"
+    },
+    {
+      "name": "Dimineața Crossover",
+      "hosts": [
+        "George Gîlea",
+        "Maria Balabaș"
+      ],
+      "days": null,
       "time": "07:00–09:00"
     },
     {
       "name": "Orașul vorbește",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Daria Ghiu"
+      ],
+      "days": null,
       "time": "09:00–11:00"
     },
     {
       "name": "Soundcheck",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Arabella Ionescu",
+        "Vlad Ciocoiu"
+      ],
+      "days": null,
       "time": "11:00–12:00"
     },
     {
+      "name": "Vorba de cultură",
+      "hosts": [
+        "Ema Stere"
+      ],
+      "days": null,
+      "time": "12:00–12:30"
+    },
+    {
+      "name": "Discuri de cinci stele",
+      "hosts": [
+        "Cristian Marica Rădoi"
+      ],
+      "days": null,
+      "time": "12:30–13:00"
+    },
+    {
+      "name": "RRC Chill",
+      "hosts": [
+        "Cristian Marica Rădoi"
+      ],
+      "days": null,
+      "time": "13:00–14:00"
+    },
+    {
       "name": "Știința 360",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Corina Negrea"
+      ],
+      "days": null,
       "time": "14:00–15:00"
     },
     {
-      "name": "GPS Cultural",
-      "hosts": [],
-      "days": "vineri",
-      "time": "17:00–18:00"
+      "name": "Bazar FM",
+      "hosts": [
+        "Cristian Marica Rădoi"
+      ],
+      "days": null,
+      "time": "15:00–15:30"
     },
     {
-      "name": "Stagiunea Muzicală Radio",
-      "hosts": [],
-      "days": "vineri",
-      "time": "19:00–21:00"
+      "name": "Scena și ecranul",
+      "hosts": [
+        "Raluca Rădulescu",
+        "Elena Vlădăreanu"
+      ],
+      "days": null,
+      "time": "15:30–16:00"
     }
   ],
   "contact": {
@@ -271,7 +354,8 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_România_Cultural",
     "https://www.radioromaniacultural.ro/program/",
-    "https://www.radioromaniacultural.ro"
+    "https://www.radioromaniacultural.ro",
+    "https://www.radioromaniacultural.ro/podcast/gala-premiilor-rrc-2025/"
   ],
   "slug": "radio-romania-cultural",
   "checkedAt": "2026-12-18",

@@ -5,9 +5,11 @@
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio România Muzical „George Enescu” a intrat în eter la 24 martie 1997 și este singurul post românesc dedicat exclusiv muzicii clasice și de jazz. A fost și primul radio din țară cu acest profil care a transmis și pe internet. Programul rulează non-stop și cuprinde muzică simfonică și de cameră, operă, operetă, muzică corală, tradițională și de film.",
-    "Noaptea, între 01:00 și 07:00, canalul preia programul EuroClassic Notturno al Uniunii Europene de Radio-Televiziune. Ziua, grila include emisiuni proprii precum Musica viva, Arpeggio, Polifonii sau Concerte de 5 stele, iar seara transmite adesea concerte în direct de la Sala Radio, cu Orchestra Națională Radio, în cadrul Stagiunii muzicale Radio. Programul e difuzat și online, pe site-ul postului.",
-    "Radio România Muzical organizează sau susține și evenimente: festivalurile Chopin și Dinu Lipatti, „București – oraș al muzicii” și, alături de alte instituții, Festivalul Internațional „George Enescu”. Semnalul se recepționează pe FM la București (104.8), Iași (95.4) și, pe 97.6, dinspre Vârful Coștila din Bucegi, în mai multe județe din sudul și centrul țării."
+    "Radio România Muzical „George Enescu” a emis pentru prima oară la 24 martie 1997, pe 72,08 MHz, și face parte din Societatea Română de Radiodifuziune. Se prezintă ca singurul post românesc dedicat exclusiv muzicii clasice și jazzului și ca primul de acest tip din țară care a emis și pe internet. Programul rulează non-stop și acoperă muzică simfonică, de cameră, operă, operetă, corală, tradițională și de film.",
+    "Primii ani au fost marcați de transmisiuni directe de peste hotare: în februarie 1998 a fost difuzat în direct un spectacol de la Metropolitan Opera din New York, iar la 7 decembrie 1998 deschiderea stagiunii de la La Scala din Milano. În 1999 a avut loc primul Festival Chopin, iar în 2000 postul a transmis pentru prima dată în direct de la Festivalul Wagner de la Bayreuth. Din 1 decembrie 2000 emite 24 de ore din 24, preluând noaptea programul EuroClassic Notturno al Uniunii Europene de Radio-Televiziune.",
+    "Acoperirea a crescut treptat. De la 1 septembrie 2003 postul se aude pe 97,6 MHz, frecvență care servește mai multe județe, iar pe 2 octombrie 2004 a intrat în funcțiune 104,8 MHz pentru București. În februarie 2007 emisia a ajuns și pe satelit, cu recepție în 36 de țări europene, iar de la 1 iulie 2007 postul emite online. Din 2009 are și un site în română și engleză, cu emisiuni la cerere, între care Opera Mia, Barocmania și Relax Music.",
+    "Postul organizează sau transmite evenimente muzicale de amploare: Festivalul Chopin, Zilele Lipatti, „București – oraș al muzicii” și Festivalul Internațional „George Enescu”, din care a difuzat, de pildă, 59 de concerte în 2009 și circa 70 în 2019 și 2021. Proiectul „Ascultă 5 minute de muzică clasică”, adresat elevilor, a ajuns la 230.000 de participanți în anul școlar 2020–2021. În 2012 a avut loc prima ediție a RADIRO, Festivalul Internațional al Orchestrelor Radio. Manager este Cristina Comandașu, aleasă în grupul de muzică clasică al EBU pentru mandatele 2024–2026 și 2026–2028.",
+    "Ascultătorii sunt puțini la număr, dar fideli. Postul afirmă că, potrivit unui studiu ARA din martie 2021, cota sa de piață în București s-a dublat între 2017 și 2020, ajungând la 1,5%, și că până în 2025 a crescut cu 300% față de 2017. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, avea în București 30.500 de ascultători pe zi, potrivit Forbes România."
   ],
   "frequencies": [
     {
@@ -19,6 +21,11 @@
       "city": "Iași",
       "county": "Iași",
       "mhz": "95.4"
+    },
+    {
+      "city": "Vârful Coștila (Bucegi)",
+      "county": "Prahova",
+      "mhz": "97.6"
     }
   ],
   "shows": [
@@ -27,7 +34,7 @@
       "hosts": [
         "Gabriel Marica"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "07:00–10:00"
     },
     {
@@ -35,7 +42,7 @@
       "hosts": [
         "Ștefan Costache"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "10:00–13:00"
     },
     {
@@ -43,7 +50,7 @@
       "hosts": [
         "Sorina Bobeico"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "13:05–15:25"
     },
     {
@@ -51,20 +58,36 @@
       "hosts": [
         "Ana Voinescu"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "15:30–17:00"
     },
     {
+      "name": "Perpetuum mobile",
+      "hosts": [
+        "Petre Fugaciu"
+      ],
+      "days": null,
+      "time": "17:00–19:00"
+    },
+    {
       "name": "Stagiunea muzicală Radio",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Monica Gurău Mihalche"
+      ],
+      "days": null,
       "time": "19:00–21:00"
+    },
+    {
+      "name": "Scena europeană",
+      "hosts": [],
+      "days": null,
+      "time": "21:00–23:30"
     }
   ],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": "Str. General Berthelot nr. 60-64, București"
+    "phone": "021 303 1516",
+    "email": "muzical@radioromania.ro",
+    "address": "Str. General Berthelot nr. 60-64, București, 010165"
   },
   "social": {
     "facebook": "http://www.facebook.com/pages/Radio-Rom%C3%A2nia-Muzical/227784404990"
@@ -72,7 +95,12 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_România_Muzical",
     "https://www.romania-muzical.ro/program",
-    "https://www.romania-muzical.ro"
+    "https://www.romania-muzical.ro",
+    "https://www.romania-muzical.ro/info/despre-noi/1871",
+    "https://www.romania-muzical.ro/info/contact/2761",
+    "https://www.romania-muzical.ro/program/2026-12-19",
+    "https://www.romania-muzical.ro/program/2026-12-21",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "slug": "radio-romania-muzical",
   "checkedAt": "2026-12-18",

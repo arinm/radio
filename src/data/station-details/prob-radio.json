@@ -6,8 +6,8 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Pro-B a început emisia în 1997 în cartierul Berceni din București, pe frecvența 103,5 FM. În 2007 a trecut în mediul online, ceea ce l-a făcut accesibil în toată țara și pentru românii din diaspora; în prezent emite doar pe internet, iar frecvența FM nu mai este menționată ca activă pe site.",
-    "Formatul actual se bazează pe house, afro house, melodic techno și deep vibes, cu influențe mai vechi. Din 2023 postul este prezent și pe TikTok, unde are o comunitate numeroasă și a obținut locuri 1 și 2 la competiții precum Community Fest și Live Fest, potrivit site-ului. DJ Zet moderează emisiunea BPM Sensation, difuzată joia de la 19:00, cu piese popcorn și house mai vechi."
+    "Radio Pro-B a început emisia în 1997 în cartierul Berceni din București, pe frecvența 103,5 FM, ca un proiect de pasiune al lui DJ Zet pentru prietenii care voiau să asculte muzică. În 2007 a trecut pe internet, ceea ce l-a făcut accesibil în toată țara și pentru românii din diaspora; în prezent emite doar online.",
+    "Formatul actual se bazează pe house, afro house, melodic techno și deep vibes, cu influențe mai vechi, iar ascultătorii pot trimite mesaje și cereri de melodii. Din 2023 postul este prezent și pe TikTok, unde spune că și-a format cea mai mare comunitate de până acum și că a obținut locuri 1 și 2 la competiții precum Community Fest și Live Fest. Postul mai este activ pe Facebook, Spotify și YouTube și are comunități pe WhatsApp și Telegram."
   ],
   "frequencies": [],
   "shows": [
@@ -17,6 +17,30 @@
         "DJ Zet"
       ],
       "days": "joi",
+      "time": "de la 19:00"
+    },
+    {
+      "name": "Friday Vibes",
+      "hosts": [
+        "Joanna"
+      ],
+      "days": "vineri",
+      "time": "de la 19:00"
+    },
+    {
+      "name": "We Love 90s",
+      "hosts": [
+        "DJ Zet"
+      ],
+      "days": "sâmbătă",
+      "time": "de la 19:00"
+    },
+    {
+      "name": "Sunday Vibes",
+      "hosts": [
+        "Joanna"
+      ],
+      "days": "duminică",
       "time": "de la 19:00"
     }
   ],

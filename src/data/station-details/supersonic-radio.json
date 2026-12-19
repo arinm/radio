@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://s5.radio.co/s08e5c5875/listen",
     "homepage": "https://supersonicradio.ro/",
-    "genres": ["rock", "pop"],
+    "genres": [
+      "rock",
+      "pop"
+    ],
     "language": "ro",
     "logoUrl": "/logos/supersonic-radio.png",
     "frequency": null,
@@ -20,22 +23,106 @@
   "owner": null,
   "network": null,
   "history": [
-    "Supersonic Radio este un post online care se descrie ca un spațiu virtual cu atmosferă caldă și nostalgică. Pe site, echipa spune că promovează valorile, susține muzica românească de calitate, inclusiv artiștii debutanți, și se opune „rotației intense” practicate de marile posturi FM.",
-    "Grila include emisiuni precum Rise and Shine (în zilele lucrătoare, 08:00–12:00, cu Paul Oprea), Supersonic Rock, Supersonic Folk Jazz Blues, Super Șlagăre și Supersonic Warmup (vineri și sâmbătă, 21:00–24:00). Postul poate fi ascultat online și prin aplicațiile My Radio Online și RO Radio; anul lansării nu este indicat."
+    "Supersonic Radio se prezintă drept cel mai ambițios proiect de radio exclusiv online din România și spune că nu emite pe FM. Formatul este un mix adult contemporary, cu rock, pop, rhythm and blues, soul, country și folk, plus două emisiuni dedicate folclorului românesc și internațional. Echipa susține muzica românească de calitate, inclusiv artiștii la început de drum, și se opune rotației intense practicate de posturile FM mari.",
+    "Pe lângă muzică, site-ul găzduiește podcasturi (Hituri și mituri, Raiduri în istorie, Equilibrium, Super Tech Fan, Interviurile SuperSonic, Planeta România), știri și un top al cererilor. Echipajul cuprinde realizatori ca Paul Oprea, care prezintă Rise and Shine, și Eduard Antochi, gazda emisiunii Supersonic Club, alături de podcasteri, grafician și specialiști în sunet și streaming. Postul poate fi ascultat și prin aplicațiile My Radio Online și RO Radio."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "Rise and Shine", "hosts": ["Paul Oprea"], "days": "luni–vineri", "time": "08:00–12:00" },
-    { "name": "Supersonic Warmup", "hosts": [], "days": "vineri–sâmbătă", "time": "21:00–24:00" },
-    { "name": "Supersonic Rock", "hosts": [], "days": null, "time": null },
-    { "name": "Super Șlagăre", "hosts": [], "days": null, "time": null }
+    {
+      "name": "Rise and Shine",
+      "hosts": [
+        "Paul Oprea"
+      ],
+      "days": "luni–vineri",
+      "time": "08:00–12:00"
+    },
+    {
+      "name": "În dublă comandă",
+      "hosts": [
+        "Paul Oprea",
+        "Eduard Antochi"
+      ],
+      "days": "luni–vineri",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Supersonic Club",
+      "hosts": [
+        "Eduard Antochi"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Supersonic No. 1",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "17:00–19:00"
+    },
+    {
+      "name": "Supersonic Rock",
+      "hosts": [],
+      "days": "vineri",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Super Chill",
+      "hosts": [],
+      "days": "luni–joi și duminică",
+      "time": "21:00–24:00"
+    },
+    {
+      "name": "Supersonic Warmup",
+      "hosts": [],
+      "days": "vineri–sâmbătă",
+      "time": "21:00–24:00"
+    },
+    {
+      "name": "Supersonic Party",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "00:00–04:00"
+    },
+    {
+      "name": "Super povești",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "09:00–10:30"
+    },
+    {
+      "name": "Pici cu lipici",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "10:30–11:00"
+    },
+    {
+      "name": "Super Weekend",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "11:00–18:00"
+    },
+    {
+      "name": "Super reluări",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "18:00–21:00"
+    }
   ],
-  "contact": { "phone": "+40 770 777 222", "email": null, "address": null },
+  "contact": {
+    "phone": "+40 770 777 222",
+    "email": null,
+    "address": null
+  },
   "social": {
     "facebook": "https://www.facebook.com/radiosupersonic",
     "instagram": "https://www.instagram.com/radiosupersonic",
     "youtube": "https://www.youtube.com/channel/UC0zXS3M3jrFYYdt34kqEQdQ"
   },
-  "sources": ["https://supersonicradio.ro/"],
+  "sources": [
+    "https://supersonicradio.ro/",
+    "https://supersonicradio.ro/program/",
+    "https://supersonicradio.ro/echipaj/",
+    "https://supersonicradio.ro/a-fi-supersonic/"
+  ],
   "checkedAt": "2026-12-18"
 }

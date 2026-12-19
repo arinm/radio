@@ -6,9 +6,11 @@
   "owner": "Angus Resources SRL",
   "network": null,
   "history": [
-    "Emisia care a dus la Gold FM a început în 1993 sub numele Radio Total, pornit de Cornel Nistorescu, pe atunci acționar la Evenimentul Zilei, împreună cu jurnalistul Liviu Tofan, fost la Europa Liberă. La început grila era dominată de știri și talk-show-uri. În 1996 grupul francez Lagardère a cumpărat o parte importantă din post, care a devenit mai comercial, cu accent pe divertisment.",
-    "În 2003 Lagardère a ieșit din acționariat, iar în structura proprietății a intrat sindicatul din Petrom. Ulterior postul a ajuns în portofoliul trustului Realitatea-Cațavencu. Sub numele Radio Gold FM, el a difuzat în principal muzică din anii '60, '70 și '80, sub sloganul „Greatest Hits”, și emite în București pe frecvența de 96.9 MHz, confirmată de site-ul postului.",
-    "Din 2020, postul este operat de Angus Resources SRL, societate legată de Andrei-Cosmin Gușă, iar profilul s-a mutat spre „radio de opinie”, cu jurnale, dezbateri politice și emisiuni economice, păstrând și blocuri muzicale. În grilă apar Pastila lui Cristoiu, Ce-i în Gușă, și-n căpușă!, Raport despre economie, Golden Hour și Sport report."
+    "Rădăcinile postului merg până în 1993, când a pornit Radio Total, la inițiativa lui Cornel Nistorescu, pe atunci acționar la „Evenimentul Zilei”, și a jurnalistului Liviu Tofan, fost la Europa Liberă. La început grila era dominată de știri și talk-show-uri. În 1996 grupul francez Lagardère a cumpărat o parte importantă din post, care a devenit mai comercial și mai orientat spre divertisment.",
+    "În 2003 Lagardère a ieșit din acționariat, iar în locul lui a intrat Federația Sindicatelor Libere și Independente din Petrom, reprezentată de Liviu Luca. Mai târziu postul a ajuns în portofoliul trustului Realitatea-Cațavencu. În octombrie 2008 a devenit Gold FM, cu un format muzical: în principal hituri din anii '60, '70 și '80, sub sloganul „Greatest Hits”. Frecvența din București este 96.9 MHz, confirmată de site-ul postului.",
+    "În 2020 postul a fost preluat de familia Gușă, iar din documentele publice reiese că este operat de Angus Resources SRL. Profilul s-a mutat de la muzică spre „radio de opinie”, cu jurnale, dezbateri politice și analize economice, dar cu blocuri muzicale păstrate în grilă. Director de programe este Raluca Moianu, potrivit site-ului postului.",
+    "Grila de zi cuprinde „Pastila lui Cristoiu”, cu comentariile lui Ion Cristoiu, „Ce-i în Gușă, și-n căpușă!”, moderată de Cozmin Gușă, „Raport despre economie”, „Geopolitica la zi”, cu Daria Gușă, „Golden Hour” și „Sport report”. Vinerea apare și „63 by Adina & Oana Timofte”, iar în weekend rulează „Muzică Gold”. Sloganul actual este „Solid Radio”.",
+    "Consiliul Național al Audiovizualului a sancționat postul în martie 2022 cu o amendă de 50.000 de lei pentru încălcarea regulilor privind informarea corectă în timpul războiului din Ucraina. La 7 aprilie 2026 CNA a decis retragerea licenței, motivând că nu a primit dovada plății unor amenzi date între ianuarie 2024 și septembrie 2025. Pe 8 aprilie 2026 Curtea de Apel București a suspendat executarea deciziei, astfel că postul a putut continua să emită până la soluționarea procesului pe fond."
   ],
   "frequencies": [
     {
@@ -23,7 +25,7 @@
       "hosts": [
         "Ion Cristoiu"
       ],
-      "days": "luni",
+      "days": "luni–vineri",
       "time": "de la 07:00"
     },
     {
@@ -31,32 +33,57 @@
       "hosts": [
         "Cozmin Gușă"
       ],
-      "days": "luni",
+      "days": "luni–joi",
       "time": "de la 13:00"
     },
     {
       "name": "Raport despre economie",
       "hosts": [],
-      "days": "luni",
+      "days": "luni–joi",
       "time": "de la 15:00"
     },
     {
+      "name": "Geopolitica la zi",
+      "hosts": [
+        "Daria Gușă"
+      ],
+      "days": "joi și vineri",
+      "time": "joi de la 17:00, vineri de la 13:00"
+    },
+    {
       "name": "Golden Hour",
-      "hosts": [],
-      "days": "luni",
+      "hosts": [
+        "Jessie"
+      ],
+      "days": "luni–joi",
       "time": "de la 18:00"
     },
     {
       "name": "Sport report",
       "hosts": [],
-      "days": "luni",
+      "days": "luni–vineri",
       "time": "de la 19:00"
+    },
+    {
+      "name": "63 by Adina & Oana Timofte",
+      "hosts": [
+        "Adina Timofte",
+        "Oana Timofte"
+      ],
+      "days": "vineri",
+      "time": "de la 15:00"
+    },
+    {
+      "name": "Muzică Gold",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "de la 00:00"
     }
   ],
   "contact": {
-    "phone": null,
+    "phone": "0735 102 210",
     "email": "gold@radiogoldfm.ro",
-    "address": null
+    "address": "Str. Aviator Mircea Zorileanu nr. 70, București"
   },
   "social": {
     "facebook": "https://www.facebook.com/radiogoldfmromania",
@@ -66,7 +93,8 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_Gold_FM",
     "https://radiogoldfm.ro",
-    "https://radiogoldfm.ro/contact"
+    "https://radiogoldfm.ro/contact/",
+    "https://www.economica.net/curtea-de-apel-bucuresti-suspenda-deciziile-cna-de-retrage-a-licentelor-realitatea-plus-si-gold-fm-posturile-vor-putea-emite-in-continuare_930568.html/amp"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Gold FM live, gratuit: „Solid Radio” de pe 96.9 FM în București, cu rădăcini în Radio Total din 1993. Azi îmbină jurnalele și dezbaterile politice și economice cu blocuri muzicale, și online."

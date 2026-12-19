@@ -3,12 +3,14 @@
   "type": "national",
   "slogan": "Newsic Radio",
   "foundedYear": 2015,
-  "owner": "Digi Romania",
+  "owner": "Digi Romania S.A.",
   "network": "Digi",
   "history": [
-    "Digi FM a fost lansat la 11 noiembrie 2015 de grupul RCS & RDS, azi Digi. Compania a cerut încă din 2013, la un concurs al CNA, peste 20 de frecvențe pentru a construi două rețele radio, una generalistă, Digi FM, și una sportivă, Digi Sport FM. În 2015 a preluat de la CME și rețeaua de frecvențe a postului InfoPro, închis în 2010, pe care a început să emită Digi FM.",
-    "Formatul este Hot AC, cu muzică din ultimele două decenii, și o redacție proprie: știrile apar din jumătate în jumătate de oră în timpul săptămânii și din oră în oră în weekend. Sloganul a fost „Puterea Radioului” în 2015–2016 și „Ca să știi” între 2017 și 2024, iar din 2024 postul se prezintă drept „Newsic Radio”, adică știri și muzică.",
-    "În grila actuală, dimineața este rezervată emisiunii Matinal Digi FM, prezentată de Oana Zamfir și Vlad Craioveanu, de luni până vineri de la ora 7:00. Pe site apar și alte producții, între care podcastul Lucian Mîndruță și discuția de vineri a lui Negruțiu și Naum, de la 13:00. Postul este în aceeași familie cu Pro FM, Dance FM și Digi 24 FM."
+    "Digi FM a început să emită la 11 noiembrie 2015, pe frecvențele fostului post Info Pro. Rețeaua ajunsese la RCS & RDS, azi Digi, în februarie 2015, când compania a cumpărat de la trustul CME atât Pro FM, cât și Info Pro. Info Pro se închisese pe 12 septembrie 2010, iar timp de cinci ani frecvențele lui fuseseră folosite de Pro FM.",
+    "Planul era mai vechi. În toamna lui 2013, RCS & RDS anunța că vrea două posturi, unul generalist, Digi FM, și unul sportiv, Digi Sport FM, iar la concursul de frecvențe organizat de CNA, în noiembrie 2013, a cerut peste 20 de frecvențe, între care 106,2 MHz în București, unde emitea atunci Click FM.",
+    "Formatul este Hot AC, cu muzică din ultimele două decenii, și o redacție proprie: știrile apar din jumătate în jumătate de oră în timpul săptămânii și din oră în oră în weekend. Sloganul a fost „Puterea Radioului” în 2015–2016 și „Ca să știi” între 2017 și 2024, iar din 2024 postul se prezintă drept „Newsic Radio”, adică știri și muzică. Din aceeași familie fac parte Pro FM, Dance FM și Digi 24 FM.",
+    "Grila de peste săptămână se sprijină pe Matinal Digi FM, cu Oana Zamfir și Vlad Craioveanu, între 7:00 și 10:00, pe Lucian Mîndruță, de la 17:00 la 19:00, și pe Marius Dobre seara. Vineri, la ora 13:00, vine discuția dintre Florin Negruțiu și Radu Naum. Prânzul și după-amiaza sunt ale lui Alice Tudor, Gabriel Cindea, Alex Vidia și ale duo-ului Alex și Antonia, în funcție de zi. În weekend sună Nono Semen dimineața, Gabriel Cindea după-amiaza și Alice Tudor seara, plus Top 20 Digi FM, prezentat de Cetin.",
+    "La audiență, în valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația Radio Audiență, Digi FM avea în București 106.900 de ascultători pe zi, locul șapte, potrivit Forbes România. În valul I din 2026 (12 ianuarie–26 aprilie), cercetat tot de Mercury Research și IRES, grupul Campus Media TV a anunțat aproape 1,4 milioane de ascultători zilnic pe frecvențele postului. Directorul de programe Cetin Rașit îl numea, în valul din vara lui 2025, „radioul cu cea mai mare creștere din România”."
   ],
   "frequencies": [
     {
@@ -210,6 +212,16 @@
       "city": "Drobeta-Turnu Severin",
       "county": "Mehedinți",
       "mhz": "107.9"
+    },
+    {
+      "city": "Ploiești",
+      "county": "Prahova",
+      "mhz": "99.6"
+    },
+    {
+      "city": "Gheorgheni",
+      "county": "Harghita",
+      "mhz": "91.4"
     }
   ],
   "shows": [
@@ -220,7 +232,105 @@
         "Vlad Craioveanu"
       ],
       "days": "luni–vineri",
-      "time": "de la 07:00"
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Alice Tudor",
+      "hosts": [
+        "Alice Tudor"
+      ],
+      "days": "luni–marți",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Gabriel Cindea",
+      "hosts": [
+        "Gabriel Cindea"
+      ],
+      "days": "miercuri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Alex Vidia",
+      "hosts": [
+        "Alex Vidia"
+      ],
+      "days": "vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Negruțiu și Naum",
+      "hosts": [
+        "Florin Negruțiu",
+        "Radu Naum"
+      ],
+      "days": "vineri",
+      "time": "13:00–14:00"
+    },
+    {
+      "name": "Alex și Antonia",
+      "hosts": [
+        "Alex Mocanu",
+        "Antonia Stancu"
+      ],
+      "days": "luni–miercuri",
+      "time": "13:00–17:00"
+    },
+    {
+      "name": "Lucian Mîndruță",
+      "hosts": [
+        "Lucian Mîndruță"
+      ],
+      "days": "luni–vineri",
+      "time": "17:00–19:00"
+    },
+    {
+      "name": "Marius Dobre",
+      "hosts": [
+        "Marius Dobre"
+      ],
+      "days": "luni–miercuri, vineri",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Nono Semen",
+      "hosts": [
+        "Nono Semen"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–12:00"
+    },
+    {
+      "name": "Gabriel Cindea",
+      "hosts": [
+        "Gabriel Cindea"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "13:00–17:00"
+    },
+    {
+      "name": "Alice Tudor",
+      "hosts": [
+        "Alice Tudor"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "17:00–21:00"
+    },
+    {
+      "name": "TOP 20 DIGI FM",
+      "hosts": [
+        "Cetin"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Petrecerea lui Dan T",
+      "hosts": [
+        "Dan T"
+      ],
+      "days": "sâmbătă",
+      "time": "21:00–23:59"
     }
   ],
   "contact": {
@@ -237,7 +347,12 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Digi_FM",
     "https://www.digifm.ro",
-    "https://www.digifm.ro/contact"
+    "https://www.digifm.ro/contact",
+    "https://www.digifm.ro/on-air/program",
+    "https://www.digifm.ro/on-air/frecvente",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630",
+    "https://www.digi24.ro/stiri/actualitate/radiourile-campus-media-tv-isi-confirma-directia-in-valul-i-de-audienta-2026-aproape-22-milioane-de-ascultatori-zilnic-3776013",
+    "https://www.digi24.ro/stiri/actualitate/campus-media-tv-ramane-o-voce-puternica-in-presa-romaneasca-peste-22-milioane-de-ascultatori-zilnic-pe-frecvente-3406213"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Digi FM live, gratuit: „Newsic Radio”, postul Digi lansat în 2015, cu știri din jumătate în jumătate de oră și muzică Hot AC. În București îl găsești pe 97.9 FM, iar oriunde, online."

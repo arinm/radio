@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://stream.clever-host.ro/8008/stream",
     "homepage": "https://activ.fm/",
-    "genres": ["pop", "stiri"],
+    "genres": [
+      "pop",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/activ-fm.png",
     "frequency": "88.4 FM",
@@ -20,32 +23,130 @@
   "owner": "Activ Media Services SRL",
   "network": "Activ Media Services",
   "history": [
-    "Activ FM este un post de radio regional din nordul Moldovei, operat de compania Activ Media Services SRL. Site-ul îl prezintă drept „Feel Good Station”, cu accent pe știri locale, pe oameni și locuri, alături de muzică. Postul are studiouri și frecvențe la Iași, Suceava, Vatra Dornei, Gura Humorului și Câmpulung Moldovenesc și poate fi ascultat și online.",
-    "Compania Activ Media Services mai include publicația Metroul de munte, o agenție de media și proiectul RegioImpact. Grila include un matinal, emisiuni de zi cu informații și muzică, ediții de știri și canalul muzical Activ Vibe."
+    "Activ FM este un post de radio regional din nordul Moldovei, cu studiouri la Iași și Suceava. Marca aparține societății Activ Media Services SRL, cu sediul la Suceava, iar administrator și reprezentant legal este Dorin Moldovan. Site-ul îl prezintă drept „Feel Good Station”, cu sloganul „Feel gooood oriunde ești”, iar în regim de publicitate postul apare sub denumirea Activ FM Regional.",
+    "Pe frecvențele proprii, postul emite din Iași (88,4 MHz), Suceava (92,4 MHz), Vatra Dornei (91,4 MHz), Gura Humorului (93,5 MHz) și Câmpulung Moldovenesc (107,2 MHz). Site-ul mai indică un studiu în județul Neamț, pe 97,6 MHz, fără să precizeze localitatea. Pe pagina principală este menționată licența audiovizuală R1082.1, din 5 februarie 2020. Nu am găsit într-o sursă anul în care a început postul să emită.",
+    "Activ Media Services reunește, pe lângă radio, publicația Metroul de munte, agenția de media Activ și proiectul RegioImpact. Postul poate fi ascultat și online, iar în magazinul de aplicații Apple există o aplicație Activ FM.",
+    "Grila de zi începe cu „Matinal Activ”, prezentat de Ioana Rață, între 05:00 și 10:00, urmat de „Feel Good Station”, cu Liviu Macovei, „Activ Siesta”, cu Ștefan Coroyoung, și „Drive Time”, cu Sorin Cimbru. Știrile regionale, sub titlul „Știri și RADAR”, sunt semnate de Loredana Țifachi, iar în weekend „Știri de Weekend” este prezentat de Cătălina Coroamă. Seara, „Hit Experience”, cu Adi Jara, rulează joi–sâmbătă, iar canalul muzical Activ Vibe acoperă serile și nopțile. Ocazional, Dorin Moldovan prezintă „Talk Show ACTIV”, de la ora 18:00."
   ],
   "frequencies": [
-    { "city": "Iași", "county": "Iași", "mhz": "88.4" },
-    { "city": "Suceava", "county": "Suceava", "mhz": "92.4" },
-    { "city": "Vatra Dornei", "county": "Suceava", "mhz": "91.4" },
-    { "city": "Gura Humorului", "county": "Suceava", "mhz": "93.5" },
-    { "city": "Câmpulung Moldovenesc", "county": "Suceava", "mhz": "107.2" }
+    {
+      "city": "Iași",
+      "county": "Iași",
+      "mhz": "88.4"
+    },
+    {
+      "city": "Suceava",
+      "county": "Suceava",
+      "mhz": "92.4"
+    },
+    {
+      "city": "Vatra Dornei",
+      "county": "Suceava",
+      "mhz": "91.4"
+    },
+    {
+      "city": "Gura Humorului",
+      "county": "Suceava",
+      "mhz": "93.5"
+    },
+    {
+      "city": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "mhz": "107.2"
+    }
   ],
   "shows": [
-    { "name": "Matinal Activ", "hosts": ["Ioana Rață"], "days": "luni–vineri", "time": "05:00–10:00" },
-    { "name": "Feel Good Station", "hosts": ["Liviu Macovei"], "days": "luni–vineri", "time": "10:00–13:00" },
-    { "name": "Activ Siesta", "hosts": ["Ștefan Coroyoung"], "days": "luni–vineri", "time": "13:00–16:00" },
-    { "name": "Drive Time", "hosts": ["Sorin Cimbru"], "days": "luni–vineri", "time": "16:00–18:00" },
-    { "name": "Hit Experience", "hosts": ["Adi Jara"], "days": "joi–sâmbătă", "time": "19:30–21:30" }
+    {
+      "name": "Matinal Activ",
+      "hosts": [
+        "Ioana Rață"
+      ],
+      "days": "luni–vineri",
+      "time": "05:00–10:00"
+    },
+    {
+      "name": "Știri și RADAR",
+      "hosts": [
+        "Loredana Țifachi"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–18:00"
+    },
+    {
+      "name": "Feel Good Station",
+      "hosts": [
+        "Liviu Macovei"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Activ Siesta",
+      "hosts": [
+        "Ștefan Coroyoung"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Drive Time",
+      "hosts": [
+        "Sorin Cimbru"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Talk Show ACTIV",
+      "hosts": [
+        "Dorin Moldovan"
+      ],
+      "days": "ocazional",
+      "time": "de la 18:00"
+    },
+    {
+      "name": "Activ Vibe",
+      "hosts": [],
+      "days": "luni–miercuri",
+      "time": "19:30–21:30"
+    },
+    {
+      "name": "Hit Experience",
+      "hosts": [
+        "Adi Jara"
+      ],
+      "days": "joi–sâmbătă",
+      "time": "19:30–21:30"
+    },
+    {
+      "name": "Știri de Weekend",
+      "hosts": [
+        "Cătălina Coroamă"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–14:00"
+    },
+    {
+      "name": "Activ Vibe",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–19:30"
+    }
   ],
   "contact": {
     "phone": "+40 742 383 518",
-    "email": null,
+    "email": "office@radioregional.ro",
     "address": "Str. Hatman Șendrea nr. 42, etaj 1, Iași"
   },
   "social": {
     "facebook": "https://www.facebook.com/p/ACTIV-FM-61556321649830/",
     "instagram": "https://www.instagram.com/activ.fm/"
   },
-  "sources": ["https://activ.fm/"],
+  "sources": [
+    "https://activ.fm/",
+    "https://activ.fm/emisiuni",
+    "https://activ.fm/contact",
+    "https://apps.apple.com/us/app/activ-fm/id6746771499"
+  ],
   "checkedAt": "2026-12-18"
 }

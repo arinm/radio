@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://stream.noroc.tv/radiovb_aac",
     "homepage": "https://voceabasarabiei.md/",
-    "genres": ["stiri"],
+    "genres": [
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/vocea-basarabiei.png",
     "frequency": null,
@@ -17,25 +19,33 @@
   },
   "slogan": "Vocea care ne unește",
   "foundedYear": 2000,
-  "owner": null,
+  "owner": "Vocea Media SRL",
   "network": null,
   "history": [
-    "Vocea Basarabiei a început să emită la 18 iunie 2000, în orașul Nisporeni. Consiliul Coordonator al Audiovizualului a refuzat să o înregistreze în 2002 și în 2003, iar din 15 ianuarie 2005 postul emite din Chișinău. Este un post în limba română, cu acoperire în mai multe localități.",
-    "Astăzi Vocea Basarabiei funcționează ca radio și televiziune, cu un profil de știri, opinie, cultură, sport și actualitate. Printre emisiunile din grilă se numără Retrospectiva Săptămânii, Dimensiuni Culturale, Forum, Studio Politic și Economia Reală. Postul emite FM în Chișinău, Nisporeni, Soroca, Rezina și Strășeni, printre altele."
+    "Vocea Basarabiei a început să emită la 18 iunie 2000, în orașul Nisporeni. Consiliul Coordonator al Audiovizualului a refuzat să o înregistreze în 2002 și în 2003, iar din 15 ianuarie 2005 postul emite din Chișinău. Este un post în limba română, deținut de compania Vocea Media SRL.",
+    "Astăzi Vocea Basarabiei funcționează ca radio și televiziune (televiziunea a pornit la 7 ianuarie 2015), cu un profil de știri, opinie, cultură, sport și actualitate. Din grilă fac parte emisiuni precum Retrospectiva Săptămânii, Dimensiuni Culturale, Forum, Studio Politic, Economia Reală, Euroatlantica, Soluții juridice sau Realitatea românească.",
+    "Radioul se aude pe unde FM în mai multe localități din Republica Moldova: în Chișinău pe 71,57 MHz, iar în Nisporeni pe 105,7 MHz, în Soroca pe 103,1 MHz, în Rezina pe 101,9 MHz și în Strășeni pe 102,3 MHz. Redacția se află în Chișinău, pe strada Costiujeni, iar emisia poate fi urmărită și online."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
+    "phone": "022 922 422, 022 922 722",
     "email": null,
-    "address": null
+    "address": "strada Costiujeni 1 G, Chișinău"
   },
   "social": {
     "facebook": "https://www.facebook.com/voceabasarabiei.radiotv",
     "instagram": "https://www.instagram.com/vocea.basarabiei/",
     "youtube": "https://www.youtube.com/@vocea.basarabiei",
-    "tiktok": "https://www.tiktok.com/@vocea.basarabiei00"
+    "tiktok": "https://www.tiktok.com/@vocea.basarabiei00",
+    "telegram": "https://t.me/VB_TV_Radio"
   },
-  "sources": ["https://voceabasarabiei.md/", "https://en.wikipedia.org/wiki/Vocea_Basarabiei"],
+  "sources": [
+    "https://voceabasarabiei.md/",
+    "https://voceabasarabiei.md/despre-noi/",
+    "https://voceabasarabiei.md/contacte/",
+    "https://ro.wikipedia.org/wiki/Vocea_Basarabiei",
+    "https://en.wikipedia.org/wiki/Vocea_Basarabiei"
+  ],
   "checkedAt": "2026-12-18"
 }

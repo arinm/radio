@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://stream.clever-host.ro/8010/stream",
     "homepage": "https://www.getarum.com/",
-    "genres": ["dance"],
+    "genres": [
+      "dance"
+    ],
     "language": "en",
     "logoUrl": "/logos/getarum-radio.png",
     "frequency": null,
@@ -20,12 +22,18 @@
   "owner": null,
   "network": null,
   "history": [
-    "Getarum Radio este un post exclusiv online, care emite non-stop muzică goa trance din anii ’90. Site-ul său indică drept locație zona Moldovei, în județul Neamț, iar fluxul audio este oferit în format AAC+ la 64 kbps, disponibil și prin TuneIn. Pagina poartă mențiunea de drepturi de autor 2020–2026. Anul înființării și datele despre echipă nu sunt publicate pe site."
+    "Getarum Radio este un post exclusiv online, cu emisie non-stop, dedicat muzicii goa trance din anii ’90. Se prezintă ca emițând din România, din zona Moldovei, în județul Neamț. Fluxul audio este oferit în format AAC+ la 64 kbps și poate fi ascultat și prin TuneIn."
   ],
   "frequencies": [],
   "shows": [],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {},
-  "sources": ["https://www.getarum.com/"],
+  "sources": [
+    "https://www.getarum.com/"
+  ],
   "checkedAt": "2026-12-18"
 }

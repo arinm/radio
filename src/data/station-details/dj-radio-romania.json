@@ -6,11 +6,48 @@
   "owner": null,
   "network": null,
   "history": [
-    "DJ Radio Romania este un radio online cu sediul în București, care își descrie oferta ca muzică și mixuri de DJ din România, cu fluxuri live pe genuri precum house, techno sau trance. Site-ul are pagini de cerere de melodii, program, topul lunii și evenimente.",
-    "Grila include, de exemplu, blocul Daily Dance Hits, difuzat în zilele lucrătoare. Pe site nu am găsit proprietarul sau anul lansării, așa că rămân necunoscute."
+    "DJ Radio Romania este un radio online cu sediul în București, dedicat muzicii de dans și electronice. Postul oferă mixuri de DJ din România și fluxuri live pe genuri precum house, techno sau trance, iar în topul lunii și în programul său apar stiluri ca EDM, bass house, future house sau Afro house.",
+    "Grila include Daily Dance Hits, blocul de hituri de dans din zilele lucrătoare, și Morning Mood, dimineața. Vinerea seara se difuzează Punx Up The Volume, prezentat de Moguai, urmat de DJ Nick in the Mix, iar sâmbăta la 22:00 vine Goddess Is A DJ, semnat de Nathassia, o emisiune pe care site-ul o prezintă ca difuzată în 36 de țări. Ascultătorii pot cere melodii prin pagina de cereri, pot vedea videoclipuri și arhiva de evenimente, iar postul are aplicație Android și este disponibil pe TuneIn."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Morning Mood",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:00"
+    },
+    {
+      "name": "Daily Dance Hits",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "07:00–19:00"
+    },
+    {
+      "name": "Moguai – Punx Up The Volume",
+      "hosts": [
+        "Moguai"
+      ],
+      "days": "vineri",
+      "time": "21:00"
+    },
+    {
+      "name": "DJ Nick in the Mix",
+      "hosts": [
+        "DJ Nick"
+      ],
+      "days": "vineri",
+      "time": "22:00"
+    },
+    {
+      "name": "Goddess Is A DJ",
+      "hosts": [
+        "Nathassia"
+      ],
+      "days": "sâmbătă",
+      "time": "22:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": "office@djradio.ro",
@@ -22,7 +59,8 @@
   },
   "sources": [
     "https://djradio.ro",
-    "https://djradio.ro/contacts/"
+    "https://djradio.ro/contacts/",
+    "https://djradio.ro/show-schedule/"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă DJ Radio România live, gratuit: radio online din București cu mixuri de DJ din țară, fluxuri pe genuri precum house, techno sau trance și blocul Daily Dance Hits în zilele lucrătoare.",

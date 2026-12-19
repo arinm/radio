@@ -22,8 +22,9 @@
   "owner": "NRJ Group",
   "network": "NRJ Group",
   "history": [
-    "Rire & Chansons a fost creat la 14 noiembrie 1989 de Jean-Paul Baudecroux, la Paris, pe frecvența rețelei Pacific FM, cumpărată de grupul NRJ. Postul principal este tematic și național, iar programul alternează sketch-uri sau farse telefonice cu muzică pop/rock și șanson.",
-    "Sketches este una dintre cele aproximativ douăzeci de webradiouri specializate ale mărcii, alături de Canulars, Blagues, Stand-Up sau One Woman Show. Sloganul postului principal este „La radio du rire”. În anii 2003–2012, farsele telefonice ale lui Gérald Dahan i-au adus notorietate."
+    "Rire & Chansons a fost lansat la 14 noiembrie 1989, la Paris, de Jean-Paul Baudecroux, pe frecvența fostei rețele Pacific FM, cumpărată de grupul NRJ; frecvențele regionale ale acesteia au mers la Chérie FM. Postul se voia muzical, dar a difuzat mai ales emisiuni umoristice, pline de sketch-uri și glume. În 1995 NRJ a creat GIE RIRE, o structură care vindea publicitate pentru mai multe posturi locale ce difuzau același program, fără prezentatori identificați, sub sloganul „la radio du rire”.",
+    "Între 2003 și 2012, farsele telefonice ale lui Gérald Dahan, cu ținte precum Jean-Pierre Raffarin, Nicolas Sarkozy sau Zinédine Zidane, au fost una dintre mărcile postului. Colaborarea s-a încheiat în februarie 2012, după ce o farsă făcută candidatului Nicolas Dupont-Aignan a ajuns publică pe internet. Sloganul a fost „La radio officielle du rire !” în 2012–2016, iar din 2017 este din nou „La radio du rire !”. Capitalul aparține în întregime grupului NRJ, al cărui acționar majoritar, cu 75%, este Baudecroux.",
+    "Rire & Chansons Sketches este una dintre cele aproximativ douăzeci de webradiouri ale mărcii, alături de Canulars, Blagues, Duos, Stand-Up, Collectors, Nouveautés sau One Woman Show. Se poate asculta gratuit și în direct pe site-ul rireetchansons.fr, iar canalul se concentrează pe sketch-uri."
   ],
   "frequencies": [],
   "shows": [],
@@ -32,9 +33,15 @@
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/Rirechansons",
+    "instagram": "https://www.instagram.com/rireetchansons",
+    "youtube": "https://www.youtube.com/c/rireetchansons_officiel",
+    "tiktok": "https://www.tiktok.com/@rireetchansons"
+  },
   "sources": [
-    "https://fr.wikipedia.org/wiki/Rire_et_Chansons"
+    "https://fr.wikipedia.org/wiki/Rire_et_Chansons",
+    "https://www.rireetchansons.fr/webradios/mur-des-radios/rire-et-chansons-sketches"
   ],
   "checkedAt": "2026-12-18"
 }

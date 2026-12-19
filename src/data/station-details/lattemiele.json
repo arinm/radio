@@ -20,22 +20,142 @@
   },
   "slogan": "La tua musica italiana",
   "foundedYear": 1982,
-  "owner": "PRS S.r.l.",
+  "owner": "PRL S.r.l.",
   "network": "PRS Mediagroup",
   "history": [
-    "Lattemiele a început să emită în 1982, la Bologna. Azi este editat de PRS S.r.l., din grupul PRS Mediagroup, cu sediul la Milano. Programul se bazează în principal pe muzică italiană, atât clasici, cât și hituri actuale, și include rubrici precum horoscopul lui Paolo Fox. Emisia este în limba italiană, iar sloganul postului este „La tua musica italiana”. Se aude pe FM în Italia și prin internet."
+    "Lattemiele a început să emită în 1982 la Bologna. În 1987 a devenit rețea sub grupul Tecninvest, cu sediul nou la Castel Maggiore, în provincia Bologna. În anii 1990 s-a extins prin sindicalizare, adică prin preluarea programului de către posturi locale partenere, și prin frecvențe noi, ajungând la acoperire națională.",
+    "Audiența a crescut constant în acea perioadă. Potrivit datelor Audiradio, citate de Wikipedia, postul avea 1.368.000 de ascultători în ziua medie în 1994, 1.980.000 în 1998 și 2.175.000 în 2003, cu un maxim de peste două milioane la începutul anilor 2000. Postul organiza turnee promoționale prin discoteci și avea legături cu motorsportul și cu evenimentele live. Postul-frate Tam Tam Network, orientat spre dance și muzică electronică, s-a închis în octombrie 2015.",
+    "Acoperirea a fluctuat în ultimii douăzeci de ani. În iulie 2005, Arnoldo Mondadori Editore a cumpărat 62 de frecvențe pentru a-și întări postul R101, iar Lattemiele a recuperat ulterior acoperirea în multe dintre zonele respective. La 15 octombrie 2015, majoritatea frecvențelor din Emilia-Romagna, Lombardia, Toscana și Umbria au fost vândute lui Lorenzo Suraci pentru proiectul Radio Zeta l’Italiana. În septembrie 2016 emisia pe FM se concentra în Emilia-Romagna și în mare parte din sudul Italiei, parțial prin posturi locale în sindicare.",
+    "În 2018, după o schimbare de proprietar, postul s-a mutat de la Bologna la Milano, iar grila a fost în mare parte refăcută. În 2020 acoperirea FM s-a extins din nou în mare parte din Italia, pe măsură ce fostele posturi afiliate s-au întors în rețea, păstrând același nume. Pe site, în subsolul paginii, societatea care operează postul apare ca PRL S.r.l., înregistrată la Camera de Comerț din Milano.",
+    "Formatul este muzica italiană, clasici și hituri recente, completată de rubrici de psihologie, gătit, astrologie și medicină; horoscopul lui Paolo Fox rămâne o rubrică regulată. Site-ul prezintă postul ca „il miglior repertorio musicale dagli anni ’70 ad oggi”. Dimineața începe cu Colazione da Zanni, cu Alberto Zanni, între 6:00 și 8:00, urmată de Wake Up, un program de tip infotainment, între 8:00 și 10:30."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Colazione da Zanni",
+      "hosts": [
+        "Alberto Zanni"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–08:00"
+    },
+    {
+      "name": "Wake Up",
+      "hosts": [
+        "Francesco Bianco"
+      ],
+      "days": "luni–vineri",
+      "time": "08:00–10:30"
+    },
+    {
+      "name": "Caffè e Cliché",
+      "hosts": [
+        "Francesca Brianza"
+      ],
+      "days": "luni–vineri",
+      "time": "10:30–13:00"
+    },
+    {
+      "name": "Arena Lattemiele",
+      "hosts": [
+        "Andrea D’Agostino"
+      ],
+      "days": "luni–vineri",
+      "time": "15:30–17:30"
+    },
+    {
+      "name": "Open BAR",
+      "hosts": [
+        "Alessandra Tropiano"
+      ],
+      "days": "luni–vineri",
+      "time": "17:30–20:00"
+    },
+    {
+      "name": "Al centro della musica",
+      "hosts": [
+        "Anna Patti"
+      ],
+      "days": "luni–joi",
+      "time": "20:00–22:00"
+    },
+    {
+      "name": "Giovane Fuoriclasse",
+      "hosts": [
+        "Riccardo Danelli"
+      ],
+      "days": "vineri",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Tutti amano il weekend",
+      "hosts": [
+        "Francesco Carrubba"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–10:00"
+    },
+    {
+      "name": "LatteMiele a Casa Mia",
+      "hosts": [
+        "Danja Cericola",
+        "Guido Monti"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "La Dolce Vita",
+      "hosts": [
+        "Matteo Osso"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Mi fai stare bene",
+      "hosts": [
+        "Cristiana Banchetti"
+      ],
+      "days": "sâmbătă",
+      "time": "18:00–20:00"
+    },
+    {
+      "name": "I Numeri 1",
+      "hosts": [
+        "Anna Patti"
+      ],
+      "days": "duminică",
+      "time": "21:00–23:00"
+    }
+  ],
   "contact": {
-    "phone": null,
-    "email": null,
+    "phone": "335 787 1910",
+    "email": "info@lattemiele.com",
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/pages/Radio-LatteMiele/59309317463",
+    "instagram": "https://www.instagram.com/radio_lattemiele/",
+    "youtube": "https://www.youtube.com/user/RadioLatteMiele"
+  },
   "sources": [
     "https://it.wikipedia.org/wiki/Lattemiele",
-    "https://lattemiele.com/"
+    "https://lattemiele.com/",
+    "https://www.lattemiele.com/contatti/",
+    "https://www.lattemiele.com/palinsesto/",
+    "https://www.lattemiele.com/programmi/colazione-da-zanni/",
+    "https://www.lattemiele.com/programmi/wake-up/",
+    "https://www.lattemiele.com/programmi/caffe-e-cliche/",
+    "https://www.lattemiele.com/programmi/arena-lattemiele/",
+    "https://www.lattemiele.com/programmi/open-bar/",
+    "https://www.lattemiele.com/programmi/al-centro-della-musica/",
+    "https://www.lattemiele.com/programmi/giovane-fuoriclasse/",
+    "https://www.lattemiele.com/programmi/tutti-amano-il-weekend-2/",
+    "https://www.lattemiele.com/programmi/lattemiele-a-casa-mia/",
+    "https://www.lattemiele.com/programmi/la-dolce-vita/",
+    "https://www.lattemiele.com/programmi/mi-fai-stare-bene/",
+    "https://www.lattemiele.com/programmi/i-numeri-1/"
   ],
   "checkedAt": "2026-12-18"
 }

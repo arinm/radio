@@ -1,7 +1,7 @@
 {
   "slug": "70-80-italia",
   "name": "70-80 Italia",
-  "description": "Post italian dedicat muzicii anilor ’70 și ’80, marcă a companiei Planet s.r.l., cu emisie FM în mai multe regiuni, DAB și un clasament Top 40 pe ani.",
+  "description": "Post italian dedicat muzicii anilor ’70 și ’80, marcă a companiei Planet s.r.l., difuzat pe DAB în mai multe regiuni, pe canalul TV digital 351 și online, cu un Top 40 pe ani.",
   "city": "Legnano",
   "region": "Lombardia",
   "country": "IT",
@@ -18,23 +18,30 @@
     "frequency": null,
     "popularity": "low"
   },
-  "slogan": "ogni giorno un nuovo ricordo",
+  "slogan": "ogni giorno un nuovo ricordo. Non perderlo!",
   "foundedYear": null,
   "owner": "Planet s.r.l.",
   "network": null,
   "history": [
-    "70-80 este un post dedicat muzicii anilor ’70 și ’80, marcă a companiei Planet s.r.l., al cărei sediu este la Legnano, lângă Milano. Site-ul indică emisie FM în Lombardia, Piemont, Liguria, Emilia, Toscana, Marche, Umbria, Campania și Calabria, plus DAB și canalul 351 din televiziunea digitală terestră. Printre rubrici se numără un Top 40 al fiecărui an dintre 1970 și 1989. Sloganul postului este „ogni giorno un nuovo ricordo”."
+    "70-80 este un post dedicat muzicii anilor ’70 și ’80, marcă a companiei Planet s.r.l., cu sediul la Legnano, lângă Milano. Formatul „il mood degli anni 70 e 80” este înregistrat la SIAE de aceeași societate, iar emisia are licență prin A. Radio Tv 4.0. Pagina oficială a postului spune că a purtat înainte numele NBC Milano; publicația este înregistrată la Tribunalul din Milano din 21 septembrie 2016, cu o a doua înregistrare la Tribunalul din Busto Arsizio din 19 iulie 2022.",
+    "Postul se aude online și prin DAB în Lombardia, Piemont, Liguria și Lazio, plus în Insulele Canare. Cu semnal audio de calitate superioară, se difuzează și pe canalul 351 al televiziunii digitale terestre, în Lombardia, Piemont, Liguria, Emilia, Toscana, Marche, Umbria, Campania și Calabria. Din oferta sa fac parte un Top 40 al fiecărui an dintre 1970 și 1989, o secțiune de podcasturi și un canal TV, 70-80.tv.",
+    "Echipa include DJ-i de radio cu state de serviciu lungi: Roberto Lucchi, în echipă din 1982, și Roby Colombo, din 1983, când postul se numea încă NBC Milano. Patrizia Cavallin conduce grila de radio și TV și prezintă emisiuni precum „Top of the Pops” (alături de Marco De Domenico), „Juke-Box” (cu Roberto Lucchi), „Rock Hit” și „New Wave Collection”. Roby Colombo prezintă „Grazie a Dio è venerdì”, iar Roberto Lucchi, „We Mix Again”."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
     "phone": null,
-    "email": null,
-    "address": null
+    "email": "info@planetmedia.it",
+    "address": "Via Torquato Taramelli 11, 20025 Legnano (MI)"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://it-it.facebook.com/nbcmilano/",
+    "instagram": "https://www.instagram.com/7080.it/",
+    "youtube": "https://www.youtube.com/channel/UCaHNWhFZqIwkmwi9fVNTPyw"
+  },
   "sources": [
-    "https://www.70-80.it/"
+    "https://www.70-80.it/",
+    "https://www.70-80.it/redazione/"
   ],
   "checkedAt": "2026-12-18"
 }

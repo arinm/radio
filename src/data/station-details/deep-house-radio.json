@@ -1,13 +1,13 @@
 {
   "slug": "deep-house-radio",
   "type": "online",
-  "slogan": null,
+  "slogan": "Different Sounds. One Feeling.",
   "foundedYear": null,
   "owner": null,
   "network": null,
   "history": [
-    "Adresa dancemusic.ro găzduiește acum „DHR FM Collection”, un radio online cu trei fluxuri: Deep House, Lounge și Afro House, toate la 320 kbps, fără reclame, rulate pe platforma AzuraCast. Un director de radiouri listează postul ca Deep House Radio, cu București ca regiune.",
-    "Între 1 decembrie și 7 ianuarie site-ul mai oferă un stream de sezon, Happy Christmas Radio, realizat împreună cu HappyChristmasRadio.net. Nu am găsit pe site date despre proprietar sau despre anul lansării, așa că rămân necunoscute."
+    "Deep House Radio, cunoscut pe site ca DHR FM Collection, este un radio online cu trei fluxuri exclusive: Deep House, Lounge și Afro House. Toate se difuzează la 320 kbps, fără reclame, cu o selecție de muzică făcută cu grijă și cu artiști din toată lumea. Emisia rulează pe platforma AzuraCast, iar postul are aplicații pentru iPhone și Android.",
+    "Între 1 decembrie și 7 ianuarie, colecția mai include un stream de sezon, Happy Christmas Radio, realizat în colaborare cu HappyChristmasRadio.net."
   ],
   "frequencies": [],
   "shows": [],
@@ -22,6 +22,7 @@
     "youtube": "https://www.youtube.com/@dhrfm"
   },
   "sources": [
+    "https://dhr.fm/",
     "https://www.dancemusic.ro",
     "https://radio.dubbeh.net/stations/deep-house-radio-131"
   ],

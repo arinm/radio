@@ -9,7 +9,11 @@
   "seed": {
     "streamUrl": "https://live.gofm.ro:2000/stream/eveniment",
     "homepage": "https://evenimentfm.ro/",
-    "genres": ["pop", "dance", "stiri"],
+    "genres": [
+      "pop",
+      "dance",
+      "stiri"
+    ],
     "language": "ro",
     "logoUrl": "/logos/eveniment-fm-sibiu.png",
     "frequency": "103.2 FM",
@@ -17,25 +21,92 @@
   },
   "slogan": "Radio la maxim!",
   "foundedYear": null,
-  "owner": null,
+  "owner": "SC Scorpion Impex Evenimentul Sibian SRL",
   "network": null,
   "history": [
-    "Eveniment FM este un post de radio local din Sibiu, care emite pe 103,2 FM și online, sub sloganul „Radio la maxim!”. Pe site, echipa îl menționează drept proprietar pe Alin Calin, iar printre parteneri apar Eveniment TV, Sweet FM și Sweet TV. Anul lansării și istoricul postului nu sunt prezentate pe site.",
-    "Grila orientativă începe cu Info Matinal, între 7:00 și 10:00, continuă cu emisiuni de dedicații, magazin și știri, iar seara trece la muzică dance și de petrecere. Din echipă fac parte, printre alții, DJ-ii Ana Maria Voina și Diana Cerciu."
+    "Eveniment FM este un post de radio local din Sibiu, care emite pe 103,2 MHz în oraș și pe 88,5 MHz la Agnita, precum și online, sub sloganul „Radio la maxim!”. Licențele audiovizuale pentru Eveniment TV și Radio Eveniment FM Sibiu aparțin societății SC Scorpion Impex Evenimentul Sibian SRL, al cărei director general și asociat majoritar, cu 95% din capital, este Calin Lucian Alin. Anul lansării postului nu este menționat pe site.",
+    "Grila este aceeași în fiecare zi a săptămânii. Ziua începe cu Info Matinal, între 7:00 și 10:00, și continuă cu Muzica ta (dedicații), Radio Mall și La sueta, două emisiuni de tip magazin. După-amiaza urmează Salut Sibiu, de la 14:00 la 16:00, și Drive time, până la 18:00. Seara, Orele Serii aduc muzică dance între 19:00 și 22:00, apoi Petrecerea și Orele nopții, cu muzică de petrecere, până dimineața.",
+    "Din echipa afișată pe site fac parte DJ-ii Ana Maria Voina și Diana Cerciu, proprietarul Alin Calin și colaboratori pe zona de sunet, imagine și texte. Postul menționează ca parteneri Eveniment TV, Sweet FM și Sweet TV, iar pe pagina de contact figurează și o frecvență Eveniment FM, pe 96,9 MHz, pentru zona Vâlcea–Pitești."
   ],
   "frequencies": [
-    { "city": "Sibiu", "county": "Sibiu", "mhz": "103.2" }
+    {
+      "city": "Sibiu",
+      "county": "Sibiu",
+      "mhz": "103.2"
+    },
+    {
+      "city": "Agnita",
+      "county": "Sibiu",
+      "mhz": "88.5"
+    }
   ],
   "shows": [
-    { "name": "Info Matinal", "hosts": [], "days": "zilnic", "time": "07:00–10:00" },
-    { "name": "Muzica ta", "hosts": [], "days": "zilnic", "time": "10:00–11:00" },
-    { "name": "Radio Mall", "hosts": [], "days": "zilnic", "time": "11:00–12:00" },
-    { "name": "Salut Sibiu", "hosts": [], "days": "zilnic", "time": "14:00–16:00" },
-    { "name": "Drive time", "hosts": [], "days": "zilnic", "time": "16:00–18:00" },
-    { "name": "Orele Serii", "hosts": [], "days": "zilnic", "time": "19:00–22:00" }
+    {
+      "name": "Info Matinal",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Muzica ta",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Radio Mall",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "11:00–12:00"
+    },
+    {
+      "name": "La sueta",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Salut Sibiu",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "14:00–16:00"
+    },
+    {
+      "name": "Drive time",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Orele Serii",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Petrecerea",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "Orele nopții",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "00:00–07:00"
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": "0269 252 266",
+    "email": "eveniment@evenimentsibiu.ro",
+    "address": "Strada Alexandru Vlahuță nr. 9A, Sibiu"
+  },
   "social": {},
-  "sources": ["https://evenimentfm.ro/"],
+  "sources": [
+    "https://evenimentfm.ro/",
+    "https://evenimentfm.ro/index.php/shows-schedule/",
+    "https://evenimentfm.ro/index.php/contacts/",
+    "https://evenimentfm.ro/index.php/privacy-policy-2/"
+  ],
   "checkedAt": "2026-12-18"
 }

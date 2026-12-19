@@ -4,7 +4,9 @@
   "foundedYear": null,
   "owner": null,
   "network": null,
-  "history": [],
+  "history": [
+    "Radio Agape este un post creștin din România, care își formulează viziunea ca ajutor spiritual și moral pentru generația tânără. Prin programul difuzat zilnic și prin articolele de pe blogul său, postul urmărește să ofere ascultătorilor cercetare, încurajare, mângâiere și ridicare sufletească, cu ajutorul lui Dumnezeu, într-un format de emisie continuă pe internet."
+  ],
   "frequencies": [],
   "shows": [],
   "contact": {
@@ -13,7 +15,9 @@
     "address": null
   },
   "social": {},
-  "sources": [],
+  "sources": [
+    "https://www.resursecrestine.ro/linkuri/radiouri"
+  ],
   "slug": "radio-agape",
   "checkedAt": "2026-12-18",
   "description": "Ascultă Radio Agape live, gratuit: post de radio creștin disponibil online, cu emisie pe internet, pe care îl poți porni oricând, de acasă sau din mers, direct din browser."

@@ -23,8 +23,11 @@
   "owner": "NRJ Group",
   "network": "NRJ Group",
   "history": [
-    "Nostalgie a fost fondat la Lyon de Pierre Alberti împreună cu Frédéric Coste, sub numele Radio Nostalgie 105.1 FM; infoboxul indică data de 16 septembrie 1983. În anii ’80, RMC a intrat în capitalul postului și a ajuns ulterior acționar majoritar, iar după destrămarea grupului RMC proprietar a devenit NRJ Group.",
-    "Postul s-a recentrat pe melodii în 1998. Programul este dedicat cântecelor din a doua jumătate a secolului XX, cu circa 76% din muzică din anii ’80. În 2024 a ajuns pe locul trei ca cotă de audiență, iar sloganul actual este „Tous les tubes 80 !”. Sediul este la Paris."
+    "Nostalgie s-a născut la Lyon, în 1982–1983, din inițiativa lui Pierre Alberti, șeful unei firme de demolări, care finanțase postul cu banii obținuți din vânzarea lui Radio Contact, creat de el în 1981. Cofondator a fost Frédéric Coste, fost director la Radio Contact. Postul a început ca Radio Nostalgie 105.1 FM (data 16 septembrie 1983 apare în infobox) și țintea ascultători între 40 și 50 de ani, cu aproximativ 80% șanson francez în program.",
+    "O rețea națională a început să se formeze în 1985, iar în 1986 postul a ajuns în Île-de-France. RMC a intrat în capital cu 35% la mijlocul anilor ’80 și a urcat la 51% în 1989; în 1987 Alberti a fost inculpat pentru abuz de bunuri sociale și închis scurt timp, fără ca acest lucru să schimbe conceptul postului. Până în 1989 audiența cumulată era de circa 5%, iar Nostalgie începuse să se extindă în străinătate, printre altele în Liban, Belgia, Moscova și Portugalia.",
+    "În aprilie 1993, Générale occidentale a preluat 49% din capital, iar RMC a păstrat 51%. Când grupul RMC s-a destrămat, NRJ a licitat pentru post și a obținut aprobarea CSA; posturile locale independente au protestat, iar CSA a impus condiții pentru a limita dominația NRJ pe piața publicității locale. Din 1998 programul s-a recentrat pe șanson, mai ales hituri din anii ’50–’70 și câteva din anii ’80, sub directorul muzical Christian Savigny, iar audiența cumulată a urcat de la 6% la peste 8%.",
+    "Astăzi Nostalgie este deținut de NRJ Group, prin NRJ Digital, și emite programul național din Paris, plus 23 de antene locale care își fac propriul program în zilele lucrătoare între 12:00 și 16:00. Formatul s-a mutat spre anii ’80: aproximativ 76% din muzică provine din acel deceniu. Dimineața este a duo-ului Philippe & Sandy, între 6:00 și 10:00, iar Julien Clerc prezintă din 7 septembrie 2023 emisiunea săptămânală „Jeudi, c’est Julien”.",
+    "În Médiamétrie, aprilie–iunie 2023, Nostalgie avea circa 3,5 milioane de ascultători medii și o cotă de 5,9%, intrând în primele cinci posturi franceze. În noiembrie–decembrie 2023 a ajuns la 3,6 milioane pe zi, cea mai mare creștere dintre toate posturile, iar în septembrie–octombrie 2024 a urcat pe locul trei ca cotă de audiență, înaintea NRJ. Sloganul a trecut de la „Un amour de radio” (1983–1992) la „Bonne Humeur, Bonne Musique” (din 2024), iar din 2026 este „Tous les tubes 80 !”."
   ],
   "frequencies": [],
   "shows": [],
@@ -33,9 +36,16 @@
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/radionostalgie",
+    "instagram": "https://www.instagram.com/nostalgie",
+    "youtube": "https://www.youtube.com/channel/UC-OLGr8mJW6EfFbCt-E6yOg",
+    "tiktok": "https://www.tiktok.com/@nostalgie"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Nostalgie_(France)"
+    "https://en.wikipedia.org/wiki/Nostalgie_(France)",
+    "https://fr.wikipedia.org/wiki/Nostalgie_(France)",
+    "https://www.nostalgie.fr/"
   ],
   "checkedAt": "2026-12-18"
 }

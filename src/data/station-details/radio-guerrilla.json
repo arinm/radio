@@ -5,9 +5,11 @@
   "owner": "SC Radio Guerrilla SRL",
   "network": null,
   "history": [
-    "Radio Guerrilla a început să emită la 29 noiembrie 2004, în București, pe 94.8 MHz, frecvență pe care funcționase înainte Fan Radio. Proiectul a apărut din colaborarea dintre grupul Academia Cațavencu și compania Regent House, iar numele a fost ales prin vot intern dintre mai multe propuneri. Formatul combină muzica alternativă cu actualitatea, umorul și comentariul social. În prima zi de emisie, cei doi candidați rămași în cursa prezidențială, Adrian Năstase și Traian Băsescu, au prezentat câte un buletin de știri.",
-    "La 19 septembrie 2013, CNA a retras licențele postului, iar emisia FM s-a oprit după aproape nouă ani. Foști membri ai echipei, inclusiv Mihai Dobrovolschi și Adrian Popescu, au înființat Radio Guerrilla SRL și, în noiembrie 2015, au câștigat șapte licențe, după o petiție „Vreau Guerrilla înapoi” cu peste 30.000 de semnături. Postul a revenit pe FM la 27 mai 2016, sub sloganul „Binili învinge!”.",
-    "Matinalul Guerrilla de Dimineață rămâne emisiunea cea mai cunoscută, iar grila mai cuprinde emisiuni de cultură, știință și muzică alternativă. Azi postul se aude pe FM în București și în alte localități, prin licențe proprii și retransmisii locale, iar seara programul include emisiuni precum Avanpost Radio Guerrilla și Electrocord."
+    "Radio Guerrilla a intrat în emisie la 29 noiembrie 2004, în București, pe 94,8 MHz, frecvența pe care funcționase până atunci Fan Radio. Proiectul a pornit din colaborarea dintre grupul de presă Academia Cațavencu și compania Regent House, iar numele a fost ales prin vot intern dintre mai multe propuneri. În prima zi, în plină campanie prezidențială, cei doi candidați rămași în cursă, Adrian Năstase și Traian Băsescu, au prezentat câte un buletin de știri.",
+    "Formatul a îmbinat de la început muzica alternativă cu informația, satira și comentariul social, într-un stil moștenit din Academia Cațavencu. Postul a promovat și artiști români cu expunere redusă la alte radiouri, iar proiectul Guerrilive aduce în direct concerte ale unor formații românești. Printre sloganurile folosite de-a lungul timpului s-au numărat „Eliberadio”, „Deschidem minți din 2004” și, la revenirea din 2016, „Binili învinge!”.",
+    "La 19 septembrie 2013, Consiliul Național al Audiovizualului a retras licențele postului, în număr de 24, pentru că licențele aparținând oficial Realitatea Media erau exploatate de altă societate. Emisia FM s-a oprit după aproape nouă ani, iar o parte din echipă a continuat la Gold FM. Foștii colaboratori au înființat Radio Guerrilla SRL, iar petiția „Vreau Guerrilla înapoi” a strâns peste 30.000 de semnături.",
+    "La concursul CNA din noiembrie 2015, Radio Guerrilla SRL a câștigat șapte licențe: București, Bistrița, Brăila, Craiova, Darabani, Timișoara și Vaslui. Postul a revenit pe 94,8 MHz la 27 mai 2016, cu matinalul Guerrilla de Dimineață, realizat de Gilda Comârzan și Matei Oprina. În decembrie 2017, programul era retransmis și la Brașov și Suceava, prin radiodifuzori locali, iar astăzi rețeaua are frecvențe în 19 localități.",
+    "Grila de zi cuprinde Guerrilla de Dimineață (Matei, Gilda și Nic), Binili Învinge! cu Sidonia Doica, UPDATE cu Sorin Badea, Sinele Învinge! cu Mihai Dobrovolschi și Avanpost Radio Guerrilla cu Bogdan Șerban. Vinerea seara, Electrocord aduce muzică electronică de dans, cu NotSoCommonDJ. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, postul avea în București 44.400 de ascultători pe zi."
   ],
   "frequencies": [
     {
@@ -148,6 +150,14 @@
       ],
       "days": "luni–vineri",
       "time": "18:00–21:00"
+    },
+    {
+      "name": "Electrocord",
+      "hosts": [
+        "George Stanca (NotSoCommonDJ)"
+      ],
+      "days": "vineri",
+      "time": "21:00–22:00"
     }
   ],
   "contact": {
@@ -164,7 +174,12 @@
     "https://ro.wikipedia.org/wiki/Radio_Guerrilla",
     "https://www.guerrillaradio.ro/reteaua-radio-guerrilla/",
     "https://www.guerrillaradio.ro/emisiuni/",
-    "https://www.guerrillaradio.ro/contact/"
+    "https://www.guerrillaradio.ro/contact/",
+    "https://www.guerrillaradio.ro/emisiuni/guerrilla-de-dimineata/",
+    "https://www.guerrillaradio.ro/emisiuni/binili-invinge/",
+    "https://www.guerrillaradio.ro/emisiuni/update/",
+    "https://www.guerrillaradio.ro/emisiuni/electrocord/",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "slug": "radio-guerrilla",
   "checkedAt": "2026-12-18",

@@ -18,24 +18,34 @@
     "frequency": null,
     "popularity": "high"
   },
-  "slogan": null,
+  "slogan": "Csak igazi mai sláger megy",
   "foundedYear": 1996,
-  "owner": null,
+  "owner": "RadioFactory Kft.",
   "network": null,
   "history": [
-    "Radio1 (Rádió 1) este o rețea comercială din Ungaria, cunoscută pentru formatul CHR/Top 40: hituri europene și americane de actualitate, plus mixuri și emisiuni de dance. Printre prezentatorii cei mai populari se numără Sebestyén Balázs și Cooky. Rețeaua a început să emită în 1996. În 2012 a pierdut frecvența din Budapesta, iar în anii următori rețeaua s-a destrămat. Emisia din capitală a revenit în 2016, după ce Vajna András a cumpărat brandul, iar de atunci au aderat din nou numeroase posturi regionale, astfel încât rețeaua acoperă aproape toată țara."
+    "Radio1 (Rádió 1) a început să emită la 29 martie 1996 ca post comercial regional din Budapesta, lansat de grupurile media Lagardère (Franța) și Marquard (Elveția). La început împărțea frecvența de 100,3 MHz cu alte două posturi, iar din 1 septembrie 1997 a emis non-stop. Rețeaua s-a extins repede: în martie 2002 avea 12 frecvențe, limita legală de atunci, iar în 2011 ajunsese la 19. Pe 1 martie 2002 semnalul din capitală a trecut pe 103,9 MHz, pentru o recepție mai bună.",
+    "Formatul este CHR/Top 40: hituri europene și americane de actualitate, plus mixuri. În decembrie 2005 s-a alăturat Cooky, la emisiunea de după-amiază, iar echipa Disco's Hit, condusă de Bárány Attila, a venit în același an. În ianuarie 2008 controlul a trecut la un consorțiu condus de Marton Dávid și Dr. Erdélyi Krisztián. Sloganul „Csak igazi mai sláger megy” provine din „Csak mai sláger megy”, folosit din 2002.",
+    "La 20 decembrie 2011 Consiliul Media (Médiatanács) a hotărât că Radio1 pierde licența pentru 103,9 MHz din Budapesta, frecvență preluată de Juventus Rádió din 1 februarie 2012. Studioul din capitală s-a închis la 1 noiembrie 2012, iar sediul s-a mutat la Pécs. Multe licențe regionale au expirat sau au fost anulate și rețeaua s-a destrămat: între 2013 și 2016 postul s-a auzit doar în comitatele Baranya și Békés.",
+    "Pe 12 mai 2016 Radio Plus Kft., aflată pe atunci în proprietatea lui Andy Vajna, a anunțat că proiectul său DJ FM va deveni Radio1. Postul a revenit în Budapesta la 3 iunie 2016, pe 96,4 MHz, fosta frecvență a Roxy Rádió, iar rețeaua a fost refăcută prin noi licențe și afilieri. La 21 ianuarie 2020 proprietar a devenit Schmidt Zoltán, iar pe 5 mai 2021 emisia din capitală a trecut pe 89,5 MHz, cu o acoperire mult mai largă. Au urmat frecvențe noi, între altele la Székesfehérvár, Tatabánya, Kecskemét și Szeged.",
+    "Cei mai cunoscuți prezentatori sunt Sebestyén Balázs și Cooky. Matinalul se numește Balázsék, nume adoptat în 2017 în locul lui Reggeli Show. Din grila postului fac parte și Disco's Hit, World Is Mine, Rádió 1 Live Mix și Rádió 1 TOP 50."
   ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "06 20 4 500 550",
+    "email": "radio1@radio1.hu",
+    "address": "1016 Budapest, Hegyalja út 7-13"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/radio1hungary",
+    "instagram": "https://www.instagram.com/radio1hungary",
+    "youtube": "https://www.youtube.com/user/radio1hun",
+    "tiktok": "https://www.tiktok.com/@radio1hungary"
+  },
   "sources": [
     "https://hu.wikipedia.org/wiki/R%C3%A1di%C3%B3_1",
-    "https://radio1.hu/"
+    "https://radio1.hu/",
+    "https://radio1.hu/kapcsolat"
   ],
   "checkedAt": "2026-12-18"
 }

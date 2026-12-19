@@ -6,8 +6,10 @@
   "network": "Radio România",
   "history": [
     "Radio România Actualități este continuatoarea canalului de bază al radiodifuziunii publice, care a început să emită la 1 noiembrie 1928, pe vremea când instituția se numea Societatea de Difuziune Radio-Telefonică. Printre fondatori s-a numărat profesorul Dragomir Hurmuzescu, primul președinte al consiliului de administrație. Înainte de a primi numele actual, canalul era cunoscut ca Programul I.",
-    "De-a lungul deceniilor, postul a transmis în direct momente care au schimbat țara: anunțul asasinării premierului Armand Călinescu din 21 septembrie 1939, ordinul de trecere a Prutului din iunie 1941, întoarcerea armelor din 23 august 1944 și zilele Revoluției din decembrie 1989. Tot aici a avut loc, la 11 iunie 1933, prima transmisiune radiofonică în direct a unui meci de fotbal din România, România–Iugoslavia, iar Maria Tănase a debutat la microfon în februarie 1937.",
-    "Astăzi RRA este un post de informare cu format infotainment: buletine de știri la fiecare oră, Radiojurnalul ca emisiune-reper, rubrici de sport, trafic și meteo, dezbateri și transmisiuni sportive în exclusivitate. Se difuzează non-stop, pe unde medii și pe o rețea FM care acoperă peste 99% din teritoriu. Într-un studiu de audiență din 2023, postul a apărut pe locul al doilea în București."
+    "De-a lungul deceniilor, postul a transmis în direct momente care au schimbat țara: anunțul asasinării premierului Armand Călinescu din 21 septembrie 1939, când un grup de legionari a întrerupt un concert al Orchestrei Radio și a citit vestea în emisie, ordinul de trecere a Prutului din iunie 1941, întoarcerea armelor din 23 august 1944 și zilele Revoluției din decembrie 1989.",
+    "Tot aici a avut loc, la 11 iunie 1933, prima transmisiune radiofonică în direct a unui meci de fotbal din România, România–Iugoslavia, iar Maria Tănase a debutat la microfon în februarie 1937. În 2008, la 80 de ani de la înființare, instituția a primit Ordinul Ziariștilor, clasa I aur, de la Uniunea Ziariștilor Profesioniști din România, iar echipa Radiojurnalului de la ora 7:00 a câștigat premiul Clubului Român de Presă pentru știri de radio.",
+    "Astăzi RRA este un post de informare cu format infotainment, care amestecă știrile cu muzică din ultimele patru decenii. Buletinele de la fiecare oră au în prim-plan evenimentul zilei, apoi știri locale, sport, trafic și meteo, iar prezentatorii se schimbă la fiecare 20 de minute. Grila include Bună dimineața, România!, Matinal cu Cătălin Cîrnu, Prietenii de la radio, dezbaterea Probleme la zi, Contracronometru, Teatrul Național Radiofonic, iar în weekend Arena Națională, cu transmisiuni de la meciurile din Superligă.",
+    "Se difuzează non-stop, pe unde medii și pe o rețea FM care acoperă peste 99% din teritoriu. În vara lui 2013, studiul de audiență radio o plasa pe primul loc în București. În valul II din 2023 avea în București în jur de 170.000 de ascultători, locul doi, după Radio ZU, potrivit Wikipediei, care citează Pagina de Media. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația Radio Audiență, ajungea în București la 190.200 de ascultători pe zi, tot pe locul doi, în urma Radio ZU, cu 196.100, după Forbes România."
   ],
   "frequencies": [
     {
@@ -348,7 +350,7 @@
         "Ion Marinescu",
         "Dragoș Stoica"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "05:05–06:00"
     },
     {
@@ -356,7 +358,7 @@
       "hosts": [
         "Cătălin Cîrnu"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "07:20–10:00"
     },
     {
@@ -364,19 +366,81 @@
       "hosts": [
         "Daniela Mihai"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "10:10–13:00"
     },
     {
       "name": "Probleme la zi – Dezbaterea RRA",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Alexandra Andon"
+      ],
+      "days": null,
       "time": "13:20–14:00"
     },
     {
+      "name": "Weekend Fan",
+      "hosts": [
+        "Andra Gherega"
+      ],
+      "days": null,
+      "time": "14:05–15:00"
+    },
+    {
+      "name": "Poiana lui Johann",
+      "hosts": [
+        "Johann Pohrib"
+      ],
+      "days": null,
+      "time": "15:05–17:00"
+    },
+    {
+      "name": "Contracronometru",
+      "hosts": [
+        "Adrian Soare"
+      ],
+      "days": null,
+      "time": "17:05–19:00"
+    },
+    {
+      "name": "Smart Box",
+      "hosts": [
+        "Daniela Morari"
+      ],
+      "days": null,
+      "time": "19:05–19:30"
+    },
+    {
+      "name": "Alternative",
+      "hosts": [
+        "Dan Alexandru"
+      ],
+      "days": null,
+      "time": "19:30–20:00"
+    },
+    {
+      "name": "Ochiul interior",
+      "hosts": [
+        "Radu Sergiu Ruba"
+      ],
+      "days": null,
+      "time": "20:30–20:50"
+    },
+    {
+      "name": "Multi-Kulti",
+      "hosts": [
+        "Anca Șurian Caproș",
+        "Remus Rădulescu"
+      ],
+      "days": null,
+      "time": "21:05–21:30"
+    },
+    {
       "name": "Agenda globală",
-      "hosts": [],
-      "days": "vineri",
+      "hosts": [
+        "Victor Caraculacu",
+        "Radu Dobritoiu"
+      ],
+      "days": null,
       "time": "22:10–23:00"
     }
   ],
@@ -393,7 +457,9 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/Radio_România_Actualități",
     "https://www.romania-actualitati.ro/program/",
-    "https://www.romania-actualitati.ro"
+    "https://www.romania-actualitati.ro",
+    "https://www.romania-actualitati.ro/contact/",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
   ],
   "slug": "radio-romania-actualitati",
   "checkedAt": "2026-12-18",

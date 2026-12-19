@@ -6,8 +6,11 @@
   "owner": "EBS REI S.R.L.",
   "network": "Rețeaua EBS",
   "history": [
-    "EBS Radio este un post cu sediul în Cluj-Napoca, operat de EBS REI S.R.L., firmă înmatriculată în 2017. Postul emite pe FM în cinci orașe: Cluj-Napoca (90,4 MHz), Dej (94,8), Alba Iulia (102,3), Brașov (106,4) și Sighișoara (94,5). Site-ul anunță inițial emisia în Cluj-Napoca și Dej, de unde a pornit rețeaua.",
-    "Platforma editorială declarată pune accent pe informarea corectă, pe moralitate și pe independență editorială, fără linie politică și fără anchete jurnalistice. Pe lângă fluxul principal, cu muzică și programe de dimineață, de după-amiază și de seară, postul are online zeci de canale tematice, între care Jazz, Lounge, Blues, Nostalgie, Romanian Gold, Magyar Zene și Classical."
+    "EBS Radio este un post cu sediul în Cluj-Napoca, pe strada Anton Pann. Operatorul indicat în datele anterioare este EBS REI S.R.L., firmă înmatriculată în 2017, în timp ce nota de copyright de pe site-ul postului poartă numele Entire Broadcasting System SA. Sloganul „Cluj Sounds Better” apare în playerul de pe site, iar pagina „Despre noi” prezintă postul ca fiind al celor două orașe unde a pornit emisia, Cluj-Napoca și Dej.",
+    "Rețeaua EBS are acum cinci frecvențe FM: Cluj-Napoca (90,4 MHz), Dej (94,8), Alba Iulia (102,3), Brașov (106,4) și Sighișoara (94,5), toate listate pe pagina rețelei.",
+    "Redacția susține că nu are linie politică și nu face anchete jurnalistice, preferând o informare corectă, fără scandal. Printre valorile declarate se numără protecția minorilor, diversitatea opiniilor și independența editorială, invocând Legea audiovizualului nr. 504/2002. Postul publică un cod deontologic, are secțiuni de interviuri și concursuri și transmite știri la fiecare oră.",
+    "În zilele lucrătoare grila are cinci blocuri live: „The Breakfast Show” cu Angel Rusu (07:00–10:00), „City Drive” cu Dan Apetrei (10:00–15:00), „Focus EBS” cu Monica Avădănei, „Open Space” cu Andrei Maxim și „Tonomatul de seară” cu Iuliana Dabija, până la 21:00, după care urmează muzică non-stop, în „Night Music”. În weekend, dimineața revine lui Dan Apetrei, în „Matinal de weekend”, iar duminică seara postul dedică o oră muzicii franceze, în „La vie est Belle”.",
+    "Pe lângă fluxul principal, EBS găzduiește online zeci de canale tematice, între care Jazz, Lounge, Blues, Nostalgie, Romanian Gold, Magyar Zene și Classical. Postul poate fi ascultat în direct pe site și prin directoare de radio terțe, iar pe site sunt afișate siglele CNA și ANCOM."
   ],
   "frequencies": [
     {
@@ -76,6 +79,52 @@
       ],
       "days": "luni–vineri",
       "time": "19:00–21:00"
+    },
+    {
+      "name": "Matinal de weekend",
+      "hosts": [
+        "Dan Apetrei"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–12:00"
+    },
+    {
+      "name": "Weekend cu prietenii",
+      "hosts": [
+        "Monica Avădănei"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–16:00"
+    },
+    {
+      "name": "Jurnal de Weekend",
+      "hosts": [
+        "Iuliana Dabija"
+      ],
+      "days": "duminică",
+      "time": "12:00–16:00"
+    },
+    {
+      "name": "Muzica de 10",
+      "hosts": [
+        "Monica Avădănei"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "16:00–18:00"
+    },
+    {
+      "name": "Remember",
+      "hosts": [
+        "Monica Avădănei"
+      ],
+      "days": "sâmbătă",
+      "time": "18:00–19:00"
+    },
+    {
+      "name": "La vie est Belle",
+      "hosts": [],
+      "days": "duminică",
+      "time": "18:00–19:00"
     }
   ],
   "contact": {

@@ -18,24 +18,39 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Non-stop 80s feel good",
   "foundedYear": 2017,
   "owner": "Global",
   "network": "Global",
   "history": [
-    "Heart 80s a fost lansat la 14 martie 2017, ca spin-off digital al mărcii Heart, deținut de grupul Global. Curând după lansare, a înlocuit canalul Heart Extra pe platformele de televiziune.",
-    "Postul rulează muzică „feel-good” din anii 1980 într-un program în mare parte automatizat, cu o emisiune de dimineață în direct, prezentată din ianuarie 2024 de Simon Beale. La 28 august 2019 a trecut de la DAB mono la DAB+ stereo pe Digital One. Face parte din familia Heart, alături de Heart 70s, 90s, 00s și 10s."
+    "Heart 80s a fost lansat la 14 martie 2017 de grupul Global, ca derivat digital al mărcii Heart. A început să fie difuzat național pe DAB Digital One și online, alături de serviciul Heart Extra, pe care l-a înlocuit curând pe platformele de televiziune. Este transmis și prin satelit, pe Astra 2G, iar zona de acoperire include Regatul Unit și Tenerife. Emisia pleacă din sediul Global din Leicester Square, Londra.",
+    "Postul rulează muzică „feel good” din anii 1980 într-un flux în mare parte automatizat, cu o singură emisiune de dimineață în direct. Neil „Roberto” Williams a prezentat-o din 2017 până în 2023, iar din ianuarie 2024 ea îi aparține lui Simon Beale, care a înlocuit mai întâi, pe rețeaua principală Heart, un prezentator absent. Din mai 2024, Pat Sharp îl suplinește pe Beale. În emisiunea lui Beale au fost invitați artiști ai deceniului, printre care Boy George, Midge Ure, Tony Hadley și Andrew Ridgeley.",
+    "La 28 august 2019, serviciul Digital One a trecut de la DAB mono la DAB+ stereo, iar capacitatea eliberată a fost folosită a doua zi pentru fratele său Heart 90s. Heart 80s face parte din familia de canale Heart, alături de Heart 70s, 90s, 00s și 10s, Heart Dance, Heart Love, Heart Musicals și Heart Xmas."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Heart 80s Breakfast",
+      "hosts": [
+        "Simon Beale"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–10:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/heart80s",
+    "instagram": "https://instagram.com/heart80s",
+    "youtube": "https://www.youtube.com/user/HeartRadioMusic"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Heart_80s"
+    "https://en.wikipedia.org/wiki/Heart_80s",
+    "https://www.heart.co.uk/80s/"
   ],
   "checkedAt": "2026-12-18"
 }

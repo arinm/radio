@@ -18,24 +18,41 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Where Rock Lives",
   "foundedYear": 1999,
   "owner": "Bauer Media Audio UK",
   "network": "Bauer Media",
   "history": [
-    "Planet Rock a fost lansat la 15 noiembrie 1999 de grupul GWR, ca parte a primei serii de posturi de pe multiplexul Digital One. Formatul este clasic rock și heavy rock.",
-    "În 2008, GCap Media a anunțat că îl va închide dacă nu apare un cumpărător, iar în iunie acelui an a fost vândut unui consorțiu condus de Malcolm Bluemel. Bauer Media l-a preluat la 6 februarie 2013. În 2016 postul a trecut pe multiplexul Sound Digital, iar în octombrie 2023 a fost convertit la DAB+."
+    "Planet Rock a început să emită la 15 noiembrie 1999, lansat de grupul GWR printre primele posturi ale multiplexului național de radio digital Digital One. Formatul a rămas același de atunci: clasic rock și heavy rock, difuzat doar în digital. O vreme postul a avut și o frecvență FM în regiunea West Midlands, pe 105,2 MHz.",
+    "Soarta postului a fost în pericol la 11 februarie 2008, când proprietarul de atunci, GCap Media, a anunțat că îl închide până la 31 martie dacă nu apare un cumpărător. Motivul invocat nu era profitabilitatea postului, ci situația financiară a grupului. Ascultătorii au pornit o campanie, iar printre cei interesați s-a numărat un consorțiu condus public de chitaristul Queen, Brian May. La 4 iunie 2008 postul a fost vândut unui consorțiu al lui Malcolm Bluemel, susținut de Tony Iommi, Ian Anderson, Gary Moore și Fish, fără ca emisia să fie întreruptă.",
+    "La 6 februarie 2013 Planet Rock a fost cumpărat de Bauer Media, iar emisia a fost mutată integral la Londra. La 1 martie 2016 postul a părăsit multiplexul Digital One pentru Sound Digital, ceea ce l-a făcut inaccesibil în zone precum Devon, Cornwall sau părți din Scoția și Țara Galilor, unde a revenit parțial după montarea unor emițătoare noi în toamna lui 2018. Din 16 octombrie 2023 emite în DAB+, deci din nou în stereo după aproape un deceniu în mono. Pe 13 decembrie 2023 a dispărut de pe platformele TV Freesat, Sky și Virgin Media.",
+    "Încă din 2006 postul are drept semn distinctiv prezentatori care sunt ei înșiși muzicieni. Joe Elliott, de la Def Leppard, are o emisiune de sâmbătă seara din iunie 2010, iar în grilă au apărut și Duff McKagan (Guns N’ Roses), Danny Bowes (Thunder) și Toby Jepson. Până în septembrie 2023 postul a difuzat și emisiunea sindicalizată a lui Alice Cooper. Planet Rock organizează festivalul de interior Rockstock, iar între 2017 și 2020 a dat numele unei reviste de muzică a grupului Bauer.",
+    "Conform datelor RAJAR din decembrie 2024, Planet Rock avea o audiență săptămânală de 956.000 de ascultători, iar online se aude prin aplicația Rayo a grupului Bauer."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Friday Night Rocks",
+      "hosts": [
+        "Blaze Bayley"
+      ],
+      "days": "vineri",
+      "time": "19:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
     "address": null
   },
-  "social": {},
+  "social": {
+    "facebook": "https://facebook.com/planetrockradio",
+    "instagram": "https://instagram.com/planetrockradio",
+    "youtube": "https://youtube.com/PlanetRockRadio"
+  },
   "sources": [
-    "https://en.wikipedia.org/wiki/Planet_Rock_(radio_station)"
+    "https://en.wikipedia.org/wiki/Planet_Rock_(radio_station)",
+    "https://www.hellorayo.co.uk/planet-rock"
   ],
   "checkedAt": "2026-12-18"
 }

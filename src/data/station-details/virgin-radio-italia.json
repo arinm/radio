@@ -23,19 +23,77 @@
   "owner": "Virgin Radio Italy S.p.A.",
   "network": "RadioMediaset",
   "history": [
-    "Virgin Radio Italia a început să emită la 12 iulie 2007, după ce Finelco și Virgin Group au încheiat un acord pentru marca Virgin Radio, iar postul a preluat frecvențe rămase libere de la Play Radio. Azi este deținut de Virgin Radio Italy S.p.A., parte din RadioMediaset (grupul Mediaset), cu sediul la Milano. Programul este muzică rock internațională, 24 de ore din 24, iar prezentarea se face în italiană. Sloganul postului este „Style Rock”."
+    "Virgin Radio Italia a intrat în emisie la 12 iulie 2007, la ora 12:00, pe frecvențele rămase libere de la Play Radio. Brandul și frecvențele Play Radio trecuseră de la RCS Broadcast la grupul Finelco al lui Alberto Hazan, care deținea și Radio 105 și Radio Monte Carlo, iar RCS a luat o participație minoritară în Finelco. O scrisoare de intenție fusese schimbată în decembrie 2006, iar acordul dintre Hazan și Richard Branson, fondatorul Virgin Group, a fost finalizat la Londra, la 8 iunie 2007.",
+    "Postul împarte numele cu Virgin Radio din Marea Britanie, care a încetat emisia la 28 septembrie 2008 și a revenit la 30 martie 2016, printr-un parteneriat între grupul Virgin și UTVMedia. Site-ul italian a apărut în 2008, pentru a strânge în jurul postului o comunitate de ascultători. Formatul este muzică rock internațională, 24 de ore din 24, cu buletine de știri și rubrici despre istoria rockului. Sediul este la Milano, în Largo Donegani 1, iar operatorul este Virgin Radio Italy S.p.A., din grupul RadioMediaset.",
+    "Printre vocile postului se numără DJ Ringo, director artistic, cunoscut de mult timp de la Radio 105 și Radio RockFM, care prezintă emisiunea Revolver din 2009. Rock Bazar, prezentată de Massimo Cotto, a fost desemnată în 2016 cel mai bun program de radio al anului, cu premiul Targa Mei Musicletter. Din februarie 2018 funcționează proiectul „Rock Ambassador”, iar cel mai recent ambasador menționat este Mick Jagger. În 2020–2021 au fost difuzate pentru prima dată emisiuni internaționale: From My Home to Yours, a lui Bruce Springsteen, emisiunea radio a trupei Foo Fighters și Nights with Alice Cooper.",
+    "În 2010 a apărut canalul muzical Virgin Radio TV, cu DJ-ii postului. Din 2021 unele emisiuni sunt difuzate simultan la radio și la televiziune, iar din februarie 2025 aproape toată grila este simulcast, cu excepția câtorva emisiuni, printre care Virgin Motel, Virgin Rock Live și Rock Party. Canalul se vede pe DVB-T, pe Tivùsat și pe Sky Italia. La audiență, potrivit Audiradio, postul avea în primul bimestru din 2008 în jur de 1.651.000 de ascultători pe zi, iar în 2016, după Radio Monitor, 2.369.000, cu 40.000 mai mulți decât în 2015, adică locul opt printre radiourile cele mai ascultate din Italia."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Rock & Talk",
+      "hosts": [
+        "Dr. Feelgood",
+        "Francesco Allegretti",
+        "Antonello Piroso"
+      ],
+      "days": "luni–vineri",
+      "time": "06:30–09:00"
+    },
+    {
+      "name": "Morning Glory",
+      "hosts": [
+        "Alteria"
+      ],
+      "days": "luni–vineri",
+      "time": "09:00–11:00"
+    },
+    {
+      "name": "Personal Giulia",
+      "hosts": [
+        "Giulia Salvi"
+      ],
+      "days": "luni–vineri",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "Revolver",
+      "hosts": [
+        "Ringo"
+      ],
+      "days": "luni–vineri",
+      "time": "14:00–16:00"
+    },
+    {
+      "name": "Virgin Radio Generation",
+      "hosts": [
+        "Andrea Rock",
+        "Melissa Greta"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00–20:00"
+    }
+  ],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "+39 02 6596116",
+    "email": "info@virginradio.it",
+    "address": "Largo Donegani 1, 20121 Milano"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/virginradioitaly",
+    "instagram": "https://www.instagram.com/virginradioit/"
+  },
   "sources": [
     "https://it.wikipedia.org/wiki/Virgin_Radio_(Italia)",
-    "https://www.virginradio.it/"
+    "https://www.virginradio.it/",
+    "https://www.virginradio.it/programmi",
+    "https://www.virginradio.it/contatti/",
+    "https://www.virginradio.it/palinsesto/",
+    "https://www.virginradio.it/programmi/rock-talk",
+    "https://www.virginradio.it/programmi/morning-glory",
+    "https://www.virginradio.it/programmi/personal-giulia",
+    "https://www.virginradio.it/programmi/revolver",
+    "https://www.virginradio.it/programmi/virgin-radio-generation"
   ],
   "checkedAt": "2026-12-18"
 }

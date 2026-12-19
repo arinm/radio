@@ -17,15 +17,32 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Music. Pure.",
   "foundedYear": 1998,
   "owner": "SRG SSR (Swiss Satellite Radio)",
   "network": null,
   "history": [
-    "Radio Swiss Jazz este un post muzical al Swiss Satellite Radio, o divizie a corporației publice elvețiene SRG SSR. Programul este un amestec de jazz (circa 70%), soul și blues, iar canalul are ca surori pe Radio Swiss Pop și Radio Swiss Classic. Postul a început la 1 septembrie 1998 la Berna, sub numele Swiss Culture & Jazz, ca program mixt de cuvânt și muzică, născut din programul în limba engleză Channel1. Din 2001 a trecut la 100% muzică și poartă numele actual. Împreună cu festivalul JazzAscona, acordă anual Swiss Jazz Award."
+    "Radio Swiss Jazz a pornit la 1 septembrie 1998, la Berna, sub numele Swiss Culture & Jazz, ca program care amesteca muzica cu emisiuni de cuvânt. Înaintea lui, Elveția avea doar Channel1, un program în limba engleză distribuit prin Telefonrundspruch (radioul transmis pe linia telefonică, scos ulterior din uz) și, pentru scurt timp, prin Astra Digital Radio.",
+    "În 2001 postul a renunțat la partea vorbită, a trecut la un program exclusiv muzical și a primit numele actual. În vara lui 2005 a primit distincția „Goldene JAP-Note” pentru contribuția la viața jazzului, în special a celui elvețian. În fiecare an, împreună cu festivalul JazzAscona, acordă premiul Swiss Jazz Award. Postul este operat de Swiss Satellite Radio, divizie a corporației publice SRG SSR, și are ca surori Radio Swiss Classic și Radio Swiss Pop.",
+    "Programul este alcătuit din aproximativ 70% jazz, plus soul și blues, cu standarde din Great American Songbook, piese bebop, ritmuri latine și muzică din alte culturi. Repertoriul are în jur de 8.000 de titluri, iar muzica ce are legătură cu Elveția reprezintă în medie 50% din emisie. Piesele sunt alese de o mică echipă de redactori muzicali de la Studio Basel al SRF, iar la microfon nu apar prezentatori. Zilnic, între 11:00 și 14:00, rulează „Jazz Made in Switzerland”, cu producții elvețiene, iar între 19:00 și 22:00 „Jazz for Dinner”, cu jazz clasic.",
+    "Postul se aude în Elveția pe DAB și în rețelele de cablu, în Europa prin satelit (DVB-S, Eutelsat), în Tirolul de Sud pe DAB+ și oriunde în lume pe internet. Conform măsurătorilor Mediapulse pentru prima jumătate a lui 2021 (luni–duminică, persoane de peste 15 ani, toată Elveția), îl asculta zilnic în jur de 62.000 de oameni, în medie 42 de minute: aproximativ 35.800 în Elveția germană, 21.800 în Romandia și 4.400 în zona italiană.",
+    "La 17 septembrie 2026, SRG a anunțat că vinde cele trei posturi muzicale ale sale. Radio Swiss Jazz și Radio Swiss Classic urmează să treacă în iulie 2027 la Digris, operator de rețele DAB+, în timp ce Radio Swiss Pop merge la CH Media la 5 ianuarie 2027. Cumpărătorii s-au angajat să păstreze orientarea muzicală cel puțin doi ani, fără prezentatori și cu cel puțin 50% muzică elvețiană."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Jazz Made in Switzerland",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "11:00–14:00"
+    },
+    {
+      "name": "Jazz for Dinner",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "19:00–22:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
@@ -34,7 +51,9 @@
   "social": {},
   "sources": [
     "https://de.wikipedia.org/wiki/Radio_Swiss_Jazz",
-    "https://www.radioswissjazz.ch/de"
+    "https://www.radioswissjazz.ch/de",
+    "https://www.radioswissjazz.ch/de/ueber-uns",
+    "https://www.srf.ch/news/schweiz/radio-swiss-pop-und-co-srg-verkauft-ihre-drei-musikspartenradios"
   ],
   "checkedAt": "2026-12-18"
 }

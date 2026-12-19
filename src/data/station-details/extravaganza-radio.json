@@ -15,22 +15,30 @@
     "frequency": null,
     "popularity": "low"
   },
-  "slogan": "The finest music selection",
+  "slogan": null,
   "foundedYear": null,
   "owner": "Extravaganza Radio SRL",
   "network": null,
   "history": [
-    "Extravaganza Radio este un radio online de muzică electronică, orientat spre house, deep house și tech house. Site-ul indică drept titular al mărcii societatea Extravaganza Radio SRL și are aplicații pentru Android, iOS și Amazon.",
-    "În secțiunea de emisiuni, postul publică podcasturi cu DJ invitați, de exemplu seturi ale lui DJ Andi, Liviu Hodor și Christian Green, din septembrie 2023. Site-ul nu oferă o istorie a postului și nu precizează anul lansării."
+    "Extravaganza Radio este un radio online de muzică electronică, orientat spre house, deep house și tech house. Marca aparține societății Extravaganza Radio SRL, iar postul are aplicații pentru Android, iOS și Amazon.",
+    "Grila de emisie împarte ziua în blocuri: dimineața și după-amiaza rulează Extravaganza Lively, iar noaptea Extravaganza Radio Deep in the Night. Serile și weekendurile sunt completate cu seturi și emisiuni ale unor DJ și producători cunoscuți, printre care Defected Radio, Paul van Dyk, Martin Garrix și Above & Beyond. Pe site, postul publică și podcasturi cu DJ invitați, de exemplu seturi ale lui DJ Andi, Liviu Hodor și Christian Green."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    { "name": "Extravaganza Lively", "hosts": [], "days": "luni–joi", "time": "08:00–21:00" },
+    { "name": "Extravaganza Lively", "hosts": [], "days": "vineri–duminică", "time": "08:00–18:00" },
+    { "name": "Extravaganza Radio Deep in the Night", "hosts": [], "days": "marți–vineri", "time": "02:00–08:00" },
+    { "name": "Vibrations Podcast", "hosts": [], "days": "luni", "time": "21:00–22:00" },
+    { "name": "Social Gathering", "hosts": [], "days": "marți", "time": "21:00–23:00" },
+    { "name": "Extravaganza Spotlight", "hosts": [], "days": "miercuri", "time": "21:00–22:00" },
+    { "name": "Extravaganza Classics", "hosts": [], "days": "vineri", "time": "18:00–19:00" }
+  ],
   "contact": { "phone": "0040 725 544 447", "email": "contact@extravaganzaradio.com", "address": null },
   "social": {
     "facebook": "https://www.facebook.com/extravaganzaradio",
     "instagram": "https://www.instagram.com/extravaganza_radio",
     "youtube": "https://www.youtube.com/channel/UCTv6Uf_gNokbIbZeFrqk8oQ"
   },
-  "sources": ["https://extravaganzaradio.com/"],
+  "sources": ["https://extravaganzaradio.com/", "https://extravaganzaradio.com/our-shows/", "https://extravaganzaradio.com/contact-us/"],
   "checkedAt": "2026-12-18"
 }

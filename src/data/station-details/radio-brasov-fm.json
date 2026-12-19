@@ -18,13 +18,14 @@
     "frequency": "93.3 FM",
     "popularity": "medium"
   },
-  "slogan": null,
+  "slogan": "Mereu la înălțime!",
   "foundedYear": 2019,
   "owner": "Societatea Română de Radiodifuziune",
   "network": "Radio România",
   "history": [
-    "Radio România Brașov FM este postul regional al radioului public din Brașov, parte din rețeaua Radio România. Potrivit unui material publicat de Radio România în februarie 2019, emisia pe 93,3 FM a început la 1 martie 2019.",
-    "Postul are sediul în Brașov, pe bulevardul Eroilor. Nu trebuie confundat cu postul privat Radio Brașov, care emite pe 87,8 FM și are site-ul radiobrasov.ro."
+    "Radio România Brașov FM este postul regional al radioului public din Brașov și face parte din rețeaua Radio România Regional, alături de studiourile din București, Cluj, Constanța, Craiova, Iași, Reșița, Târgu Mureș și Timișoara. Emisia pe 93,3 MHz a început la 1 martie 2019, când postul a devenit cel mai nou membru al Societății Române de Radiodifuziune. Redacția lucrează la Brașov, în clădirea Modarom de pe bulevardul Eroilor.",
+    "Postul se prezintă ca un serviciu public pentru zona Brașovului, cu teme importante pentru comunitatea locală și pentru țară: actualitate, cultură, sănătate, divertisment și sport. Buletinele de știri se difuzează din oră în oră, de luni până vineri între 07:00 și 20:00, iar în weekend între 08:00 și 16:00. Sloganul postului este „Mereu la înălțime!”.",
+    "Dimineața rulează „Bună dimineața Transilvania”, urmată în timpul zilei de „De 10X România” și „Pulsul zilei”, iar după-amiaza de „Sens unic”. Seara sunt „Pasaj urban” și emisiunea sportivă „iSport”. Weekendul aduce „Weekend împreună”, „Top 30 Brașov FM”, „Călător pe unde și oriunde”, „Auto Radio” și „Party Time by DJ Rux”. Muzica românească și hiturile internaționale completează grila. Postul nu trebuie confundat cu Radio Brașov, post privat care emite pe 87,8 FM."
   ],
   "frequencies": [
     {
@@ -33,16 +34,100 @@
       "mhz": "93.3"
     }
   ],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Bună dimineața Transilvania",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:03–10:00"
+    },
+    {
+      "name": "De 10X România",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Pulsul zilei",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:03–14:00"
+    },
+    {
+      "name": "Sens unic",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "15:03–19:00"
+    },
+    {
+      "name": "Pasaj urban",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "19:05–21:00"
+    },
+    {
+      "name": "iSport",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "21:03–23:00"
+    },
+    {
+      "name": "Bună dimineața Transilvania de Weekend",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "06:00–10:00"
+    },
+    {
+      "name": "Weekend împreună",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "10:03–13:00"
+    },
+    {
+      "name": "Top 30 Brașov FM",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "13:03–15:00"
+    },
+    {
+      "name": "Călător pe unde și oriunde",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "15:03–17:00"
+    },
+    {
+      "name": "Auto Radio",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "17:03–19:00"
+    },
+    {
+      "name": "Party Time by DJ Rux",
+      "hosts": [
+        "DJ Rux"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "21:00–23:00"
+    }
+  ],
   "contact": {
-    "phone": null,
-    "email": null,
+    "phone": "0268 708 403",
+    "email": "secretariat@radiobrasovfm.ro",
     "address": "Bd. Eroilor nr. 17, clădirea Modarom, et. 5, Brașov"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/RadioRomaniaBrasov/",
+    "instagram": "https://www.instagram.com/radioromaniabrasov/",
+    "youtube": "https://www.youtube.com/@radioromaniabrasovfm",
+    "tiktok": "https://www.tiktok.com/@radioromaniabrasov"
+  },
   "sources": [
     "https://romania-actualitati.ro/news-in-english/radio-romania-brasov-starts-broadcasting-on-1-march-on-93-3-fm-id120571.html",
-    "https://static.srr.ro/files/DOCUMENT/2024/2024-05/2024-05-26/regulament_concurs_big_little_festival.pdf"
+    "https://static.srr.ro/files/DOCUMENT/2024/2024-05/2024-05-26/regulament_concurs_big_little_festival.pdf",
+    "https://ro.wikipedia.org/wiki/Radio_România_Brașov_FM",
+    "https://www.radiobrasovfm.ro/",
+    "https://www.radiobrasovfm.ro/program-radio-romania-brasov-fm/",
+    "https://www.radiobrasovfm.ro/contact.html"
   ],
   "checkedAt": "2026-12-18"
 }

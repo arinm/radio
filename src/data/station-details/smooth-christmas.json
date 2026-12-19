@@ -9,7 +9,10 @@
   "seed": {
     "streamUrl": "https://media-ice.musicradio.com/SmoothXmasMP3",
     "homepage": "https://www.smoothradio.com/",
-    "genres": ["craciun", "pop"],
+    "genres": [
+      "craciun",
+      "pop"
+    ],
     "language": "en",
     "logoUrl": "/logos/smooth-christmas.png",
     "frequency": null,
@@ -20,8 +23,8 @@
   "owner": "Global",
   "network": "Smooth Radio",
   "history": [
-    "Smooth Christmas este canalul de sărbători al Smooth Radio din Marea Britanie. O primă versiune, numită Smooth Xmas, a rulat pe rețeaua națională DAB Digital One în 2011 și 2012, pe vremea când Smooth aparținea grupului GMG. Ulterior, marca a trecut la Global, care a readus canalul la viață în 2024.",
-    "Postul este sezonier și difuzează non-stop muzică de Crăciun, cu nume precum Elton John, Whitney Houston, Slade, Mariah Carey sau Wham!. În 2025 a revenit pe 29 septembrie, pe DAB în Londra, și se poate asculta și pe Global Player și online, ori prin boxe inteligente. Intervalul exact de emisie variază de la un an la altul."
+    "Smooth Christmas este canalul de sărbători al Smooth Radio din Marea Britanie. Prima versiune, numită Smooth Xmas, a fost lansată de GMG Radio, pe atunci proprietarul Smooth, pe 1 noiembrie 2011 și a rulat până la 27 decembrie, pe multiplexul național DAB Digital One. Era un post temporar de Crăciun, fără știri și reclame, și a fost prezentat drept prima dată când un canal sezonier a fost difuzat național pe DAB. A revenit în 2012, tot pe Digital One, după care marca a lipsit din eter.",
+    "Odată cu trecerea mărcii Smooth la Global, canalul a fost reluat pe 25 septembrie 2024, ca ofertă pe Global Player, alături de Heart Xmas. Pe 29 septembrie 2025 a revenit pe DAB în Londra, iar muzica este una de sărbători, cu nume precum Elton John, Whitney Houston, Slade, Mariah Carey sau Wham!. Se poate asculta și online și prin boxe inteligente. Intervalul de emisie variază de la un an la altul, iar pentru Smooth Christmas nu s-a anunțat o dată de încheiere."
   ],
   "frequencies": [],
   "shows": [],
@@ -35,6 +38,11 @@
     "instagram": "https://instagram.com/smoothradio",
     "youtube": "https://www.youtube.com/smoothradio"
   },
-  "sources": ["https://radiotoday.co.uk/2025/09/heart-xmas-and-smooth-christmas-launch-on-dab-digital-radio/", "https://radiotoday.co.uk/2024/09/global-brings-back-heart-xmas-on-dab-and-revives-smooth-christmas/", "https://www.smoothradio.com/"],
+  "sources": [
+    "https://radiotoday.co.uk/2011/10/smooth-radio-launches-smooth-xmas-on-dab/",
+    "https://radiotoday.co.uk/2025/09/heart-xmas-and-smooth-christmas-launch-on-dab-digital-radio/",
+    "https://radiotoday.co.uk/2024/09/global-brings-back-heart-xmas-on-dab-and-revives-smooth-christmas/",
+    "https://www.smoothradio.com/"
+  ],
   "checkedAt": "2026-12-18"
 }

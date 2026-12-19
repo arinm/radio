@@ -6,9 +6,12 @@
   "owner": "Digi Romania",
   "network": "Digi",
   "history": [
-    "Pro FM a început să emită la 15 aprilie 1993, la București, și a fost multă vreme radioul grupului Pro TV. Din 2009 a primit frecvențe în mai multe orașe, iar în septembrie 2010 a preluat frecvențele postului InfoPro, care și-a încetat emisia. În 2008 postul a lansat și o divizie de radiouri exclusiv online, cu zeci de canale tematice pe genuri sau artiști, desființate în mare parte până în 2017.",
-    "În decembrie 2014, în urma tranzacției cu grupul CME, Pro FM a trecut în portofoliul RCS & RDS (azi Digi), împreună cu InfoPro, Music FM (fostul Pro FM Campus, ulterior Digi 24 FM) și Dance FM. Frecvențele InfoPro au fost folosite apoi pentru postul de știri Digi FM. Până în august 2015, Pro FM a avut o versiune și în Republica Moldova, înlocuită ulterior de Cool Radio.",
-    "De-a lungul timpului postul și-a schimbat de mai multe ori sloganul: „Star Station PRO FM” între 1997 și 2007, „The Hit Factory” până în 2011, „Legalize Joy” până în 2017, „Ești bine cu PRO FM” până în 2020, „OPEN RADIO” după aceea, iar în 2026 „Ascultă-ți muzica”. Grila include emisiunea de dimineață WTFun și programul de seară Seara după 7, prezentat de Gabriel Fereșteanu (Fere)."
+    "Pro FM a început să emită la 15 aprilie 1993, la București, iar din primii ani până în 2014 a aparținut Pro TV SRL, fiind radioul grupului Pro TV. Între 1993 și 1997 sloganul a fost „Un radio care te ascultă”, apoi, până în 2007, „Star Station PRO FM”.",
+    "Rețeaua a crescut după 2008. În acel an postul a lansat o divizie de radiouri exclusiv online, cu zeci de canale tematice pe genuri sau artiști, desființate sau redenumite în mare parte până în 2017. Din 2009 Pro FM a primit frecvențe în mai multe orașe, iar pe 12 septembrie 2010 a preluat frecvențele postului InfoPro, care și-a încetat emisia.",
+    "În decembrie 2014, după tranzacția cu grupul CME, Pro FM a trecut în portofoliul RCS & RDS (azi Digi), împreună cu InfoPro, Music FM (fostul Pro FM Campus, ulterior Digi24 FM) și Dance FM. În ședința CNA din februarie 2015, RCS & RDS a descris noul Digi FM drept un radio de informare cu redacție proprie, care folosește frecvențele fostului InfoPro. Versiunea moldovenească a Pro FM a funcționat până pe 31 august 2015, când a devenit Cool Radio.",
+    "Sloganul s-a schimbat de mai multe ori: „The Hit Factory” între 2007 și 2011, „Legalize Joy” până în 2017, „Ești bine cu PRO FM” până în 2020, „OPEN RADIO” după aceea, iar din 2026 „Ascultă-ți muzica”. Matinalul WTFun rulează luni–vineri între 7:00 și 10:00, urmat de Venger de la 10, Miruna până la 4 și de emisiunea lui Liza și Cucu. Seara, Gabriel Fereșteanu (Fere) prezintă Seara după 7.",
+    "Weekendul are propriul program: Florin Goldic la ProFM Breakfast Weekend, Mircea Ivan la Open Weekend, topul The Official 40 cu Venger și, sâmbăta seara, petreceri ProFM Party Mix cu DJ Dark și Mose N. Vinerea târziu, Marc Rayen prezintă Lost Control, de la 22:00 la miezul nopții.",
+    "La audiență, în valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Pro FM avea în București 69.400 de ascultători pe zi, locul nouă dintre cele 23 de posturi din clasament, după cum a scris Forbes România. Pentru valul I din 2026 (12 ianuarie–26 aprilie, aceiași măsurători), comunicatul grupului Campus Media, preluat de Digi24, indică peste 740.000 de ascultători zilnic pentru Pro FM."
   ],
   "frequencies": [
     {
@@ -184,12 +187,93 @@
       "time": "07:00–10:00"
     },
     {
+      "name": "Venger de la 10",
+      "hosts": [
+        "Andrei Vendura (Venger)"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Miruna până la 4",
+      "hosts": [
+        "Miruna Gherasim"
+      ],
+      "days": "luni–vineri",
+      "time": "13:00–16:00"
+    },
+    {
+      "name": "Liza și Cucu",
+      "hosts": [
+        "Liza Sabău",
+        "Horațiu Cuc"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
       "name": "Seara după 7",
       "hosts": [
         "Gabriel Fereșteanu"
       ],
       "days": "luni–vineri",
       "time": "19:00–22:00"
+    },
+    {
+      "name": "Lost Control",
+      "hosts": [
+        "Marc Rayen"
+      ],
+      "days": "vineri",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "ProFM Breakfast Weekend",
+      "hosts": [
+        "Florin Goldic"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Open Weekend",
+      "hosts": [
+        "Mircea Ivan"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "10:00–12:00"
+    },
+    {
+      "name": "The Official 40",
+      "hosts": [
+        "Andrei Vendura (Venger)"
+      ],
+      "days": "sâmbătă",
+      "time": "12:00–15:00"
+    },
+    {
+      "name": "Cozy Tunes",
+      "hosts": [
+        "Liviu Hodor"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "20:00–22:00"
+    },
+    {
+      "name": "ProFM Party Mix",
+      "hosts": [
+        "DJ Dark"
+      ],
+      "days": "sâmbătă",
+      "time": "22:00–23:00"
+    },
+    {
+      "name": "ProFM Party Mix",
+      "hosts": [
+        "Mose N"
+      ],
+      "days": "sâmbătă",
+      "time": "23:00–24:00"
     }
   ],
   "contact": {
@@ -205,7 +289,10 @@
   "sources": [
     "https://ro.wikipedia.org/wiki/PRO_FM",
     "https://www.profm.ro",
-    "https://www.profm.ro/contact"
+    "https://www.profm.ro/contact",
+    "https://www.profm.ro/emisiuni",
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630",
+    "https://www.digi24.ro/stiri/actualitate/radiourile-campus-media-tv-isi-confirma-directia-in-valul-i-de-audienta-2026-aproape-22-milioane-de-ascultatori-zilnic-3776013"
   ],
   "checkedAt": "2026-12-18",
   "description": "Ascultă Pro FM live, gratuit: radioul pornit pe 15 aprilie 1993, azi în portofoliul Digi, cu sloganul „Ascultă-ți muzica”. În București îl găsești pe 102.8 FM, iar oriunde, online."

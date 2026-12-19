@@ -23,8 +23,10 @@
   "owner": null,
   "network": "Radio Vocea Evangheliei",
   "history": [
-    "RVE Cluj este postul clujean al Radio Vocea Evangheliei, o rețea de zece posturi FM locale din România. Emite pe 88,3 FM în Cluj-Napoca și online, non-stop, pe rvecluj.ro și în aplicația RVE.",
-    "Postul spune că vrea să transmită Evanghelia și să contribuie, prin valorile Bibliei, la schimbarea spirituală, morală și culturală a societății. Programul include devoționale zilnice, „Itinerar biblic”, știri locale și o emisiune pentru copii, iar duminica, un program în limba maghiară."
+    "RVE Cluj este postul clujean al Radio Vocea Evangheliei, organizație creștină evanghelică înființată în 1992 de trei culte: baptist, Biserica Creștină după Evanghelie și penticostal. Rețeaua este condusă de o adunare generală formată din reprezentanți ai celor trei culte, iar directorul general este Daniel Grigoriciuc. Site-ul stației clujene amintește de o gală dedicată împlinirii a 30 de ani de emisie.",
+    "Postul emite pe 88,3 MHz în Cluj-Napoca și online, non-stop, pe rvecluj.ro și în aplicația RVE. Alte stații ale rețelei, enumerate pe site-ul clujean, sunt la București (94,2 MHz), Brașov (94,6), Constanța (104,4), Hunedoara (98,0), Oradea (92,1), Sibiu (89,4) și Suceava (102,7). Echipa locală este condusă de directoarea Alina Macarie, alături de crainicele și redactoarele Carmen Mureșan și Raluca Neamțiu.",
+    "Postul spune că vrea să transmită mesajul împăcării omului cu Dumnezeu prin credința în Isus Hristos și să contribuie, prin valorile Bibliei, la binele spiritual, moral și cultural al societății, fără deosebire de confesiune. Grila cuprinde devoționale zilnice, studii biblice, meditații pe psalmi, emisiuni despre educația copiilor, sănătate și familie, muzică și știri locale pentru județul Cluj, plus buletinele RadioJurnalul România.",
+    "Unele emisiuni sunt realizate de bisericile clujene, de exemplu „În căutarea adevărului”, cu pastori penticostali, și „Meditând la Cer”, cu pastori baptiști, iar „Aventuri în lumea Bibliei” vine de la Trans World Radio România. Duminică seara, la 20:15, rulează o emisiune în limba maghiară, cu mesaje biblice și muzică. Postul le propune ascultătorilor să doneze, să redirecționeze 3,5% din impozit sau să se implice ca voluntari."
   ],
   "frequencies": [
     {
@@ -38,19 +40,91 @@
       "name": "Cuvântul lui Dumnezeu pentru astăzi",
       "hosts": [],
       "days": "zilnic",
-      "time": null
+      "time": "08:20 și 19:05"
+    },
+    {
+      "name": "Fereastra dinspre Psalmi",
+      "hosts": [],
+      "days": "zilnic",
+      "time": "08:30"
+    },
+    {
+      "name": "Surprize muzicale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "09:30"
+    },
+    {
+      "name": "RadioJurnalul România Actualități",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "10:00, 18:00 și 19:00"
+    },
+    {
+      "name": "Știri locale",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:00 și 17:20"
     },
     {
       "name": "Itinerar biblic",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "luni–vineri",
+      "time": "11:20"
+    },
+    {
+      "name": "Cu brațele deschise",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "18:15"
     },
     {
       "name": "Cheițe pentru copii",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "luni–vineri",
+      "time": "19:30"
+    },
+    {
+      "name": "Meditând la Cer",
+      "hosts": [
+        "Daniel Darie"
+      ],
+      "days": "marți",
+      "time": "09:00"
+    },
+    {
+      "name": "Un strop de viață",
+      "hosts": [
+        "Alina Macarie"
+      ],
+      "days": "marți",
+      "time": "19:15"
+    },
+    {
+      "name": "Cărți care te îmbogățesc",
+      "hosts": [
+        "Ioan-Călin Hurgoiu"
+      ],
+      "days": "marți",
+      "time": "10:20"
+    },
+    {
+      "name": "Aventuri în lumea Bibliei",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "10:30"
+    },
+    {
+      "name": "Armonii sacre",
+      "hosts": [],
+      "days": "duminică",
+      "time": "10:00"
+    },
+    {
+      "name": "Emisiunea în limba maghiară",
+      "hosts": [],
+      "days": "duminică",
+      "time": "20:15"
     }
   ],
   "contact": {
@@ -64,7 +138,11 @@
     "youtube": "https://www.youtube.com/@rve-cluj"
   },
   "sources": [
-    "https://rvecluj.ro/"
+    "https://rvecluj.ro/",
+    "https://rvecluj.ro/despre-noi",
+    "https://rvecluj.ro/emisiuni",
+    "https://rvecluj.ro/echipa-rve-cluj",
+    "https://radiovoceaevangheliei.ro/"
   ],
   "checkedAt": "2026-12-18"
 }

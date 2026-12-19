@@ -9,7 +9,9 @@
   "seed": {
     "streamUrl": "https://radiocdn.nxthost.com/radio-deea",
     "homepage": "https://radiodeea.ro/",
-    "genres": ["dance"],
+    "genres": [
+      "dance"
+    ],
     "language": "ro",
     "logoUrl": "/logos/radio-deea.png",
     "frequency": null,
@@ -20,19 +22,33 @@
   "owner": null,
   "network": null,
   "history": [
-    "Radio Deea a apărut în 1997 la Onești și a devenit o rețea radio cu format CHR Party Radio, prezentat de Wikipedia drept prima aplicare a acestui format în România. În iulie 2007, rețeaua emitea în 21 de localități.",
-    "Licențele FM au fost preluate în 2007 de Lagardère, fără brand, iar unele au fost folosite în 2008 pentru lansarea Vibe FM. Brandul și site-ul au fost cumpărate în ianuarie 2008 de un fost angajat al postului. Astăzi Radio Deea funcționează online, cu secțiuni de interviuri și invitați în studio."
+    "Radio Deea a apărut în 1997 la Onești și a devenit o rețea radio cu format CHR Party Radio, prezentat de Wikipedia drept prima aplicare a acestui format în România. În primăvara lui 2005 a ajuns la București, cu o investiție de 250.000 de euro, iar în iulie 2007 rețeaua emitea în 21 de localități. Sloganul „feel good! feel dance!” este folosit din 2005.",
+    "În 2007, Lagardère a preluat licențele FM fără brand, iar unele dintre ele au fost folosite în aprilie 2008 pentru lansarea Vibe FM. Brandul și site-ul au fost cumpărate în ianuarie 2008 de un fost angajat al postului. În 2011, Radio Deea a fost invitat la Festivalul Internațional de Radio de la Zürich, singurul post românesc prezent acolo până în 2014.",
+    "Astăzi Radio Deea funcționează online, cu format dance și muzică electronică, și se prezintă drept proiect non-profit din 2007. Site-ul publică interviuri cu DJ și producători, știri și reportaje de la evenimente."
   ],
   "frequencies": [],
   "shows": [
-    { "name": "DEEA Spotlight", "hosts": [], "days": null, "time": null }
+    {
+      "name": "DEEA Spotlight",
+      "hosts": [],
+      "days": null,
+      "time": null
+    }
   ],
-  "contact": { "phone": null, "email": null, "address": null },
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": null
+  },
   "social": {
     "facebook": "https://www.facebook.com/radiodeea",
     "instagram": "https://www.instagram.com/radiodeea",
     "youtube": "https://www.youtube.com/user/radiodeearo"
   },
-  "sources": ["https://ro.wikipedia.org/wiki/Radio_Deea", "https://radiodeea.ro/"],
+  "sources": [
+    "https://ro.wikipedia.org/wiki/Radio_Deea",
+    "https://radiodeea.ro/",
+    "https://radiodeea.ro/live-streaming"
+  ],
   "checkedAt": "2026-12-18"
 }

@@ -22,7 +22,11 @@
   "owner": "RTVE (Corporación Radiotelevisión Española)",
   "network": null,
   "history": [
-    "Radio Nacional de España a început să emită la 19 ianuarie 1937, la Salamanca, în timpul Războiului Civil Spaniol, fiind înființată de José Millán-Astray. Face parte din RTVE, radioteleviziunea publică, iar studiourile sunt la Prado del Rey, lângă Madrid. Postul a purtat până la 1 septembrie 2008 numele Radio 1. Programul este generalist, de serviciu public, cu segmente regionale și provinciale, iar emisia este în spaniolă. Streamul de aici este varianta pentru Madrid a canalului principal."
+    "Radio Nacional de España a fost înființată la 19 ianuarie 1937 la Salamanca, în plin Război Civil, de José Millán-Astray, sub Delegación del Estado para Prensa y Propaganda. Studiourile erau în Palacio de Anaya, primul director a fost jurnalistul Jacinto Miquelarena, iar primul emițător, de 20 kW, era un cadou al Germaniei naziste. La 14 iunie 1937 postul a înlocuit Radio Castilla din Burgos ca principală stație a taberei rebele.",
+    "După război, un decret din 6 octombrie 1939 a supus programele posturilor private cenzurii prealabile și a rezervat statului controlul asupra știrilor. Celelalte stații erau obligate să retransmită buletinul oficial, cunoscut drept „El Parte”, care începea cu un semnal de goarnă și se încheia cu imnul național. Radio Exterior de España a fost creat oficial la 15 martie 1942, iar emisia pe unde scurte din Arganda del Rey a început în aprilie 1945.",
+    "În 1964 a fost creată o rețea de emițătoare regionale, iar în noiembrie 1965 Segundo Programa, azi Radio Clásica, a început să emită pe FM. La 20 octombrie 1972 prințul Juan Carlos a inaugurat Casa de la Radio din Pozuelo de Alarcón, iar în 1973 RNE a intrat în Ente Público RTVE. Obligația posturilor private de a retransmite buletinele de stat a dispărut la 25 octombrie 1977, ceea ce a pus capăt monopolului statului asupra informației.",
+    "Tercer Programa, devenit Radio 3, a ajuns la acoperire națională în 1979. În 1988 Radiocadena Española a fost integrată în RNE, iar în 1989 rețeaua s-a reorganizat pe canale tematice. La 18 aprilie 1994 Radio 5 a devenit post de știri, Radio 5 Todo Noticias. Corporación RTVE s-a constituit la 1 ianuarie 2007, iar la 1 septembrie 2008 canalul Radio 1 a primit numele Radio Nacional.",
+    "Radio Nacional este canalul generalist, bazat în principal pe vorbire, cu emisiuni precum Las mañanas de RNE, 14 horas, 24 horas, Radiogaceta de los deportes, Tablero deportivo și Las tardes de RNE. Din 13 februarie 2024 emite și pe DAB+. În noiembrie 2025 RTVE a anunțat că renunță la undele medii înainte de sfârșitul anului, după 88 de ani de folosire. Directorul canalului este din decembrie 2024 Roberto Santamaría."
   ],
   "frequencies": [],
   "shows": [],
@@ -34,7 +38,7 @@
   "social": {},
   "sources": [
     "https://es.wikipedia.org/wiki/Radio_Nacional_de_Espa%C3%B1a",
-    "https://www.rtve.es/play/audios/programa/rne_mad-live/3893534/"
+    "https://en.wikipedia.org/wiki/Radio_Nacional_de_Espa%C3%B1a"
   ],
   "checkedAt": "2026-12-18"
 }
