@@ -21,7 +21,7 @@
   },
   "slogan": null,
   "foundedYear": null,
-  "owner": null,
+  "owner": "The Mean Team SRL",
   "network": null,
   "history": [
     "Black Rhino Radio este un proiect de radio independent cu sediul în București, care promovează artiști, muzică și cultura din jurul sunetului. Provine din platforma de evenimente și editorială Black Rhino Music, ulterior transformată în radio. Emite online, la 192 kbps, o paletă largă de stiluri: ambient, electronic, experimental, hip-hop, house, indie, jazz, reggae, soul și techno.",
@@ -49,7 +49,8 @@
   "sources": [
     "https://blackrhinoradio.com/",
     "https://www.mixcloud.com/BlackRhinoRadio",
-    "https://podcasts.apple.com/podcast/id1435473013"
+    "https://podcasts.apple.com/podcast/id1435473013",
+    "https://apps.apple.com/ro/app/black-rhino-radio/id1569162668"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

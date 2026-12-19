@@ -126,7 +126,8 @@
   },
   "sources": [
     "https://es.wikipedia.org/wiki/Rock_FM",
-    "https://www.rockfm.fm/"
+    "https://www.rockfm.fm/",
+    "https://www.rockfm.fm/programacion/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

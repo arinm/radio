@@ -3,14 +3,14 @@
   "type": "national",
   "slogan": "Cea mai bună muzică românească",
   "foundedYear": 2004,
-  "owner": "Ioan și Viorel Micula",
+  "owner": "ABC Plus Media S.A.",
   "network": "Centrul Național Media",
   "history": [
-    "Național FM a început să emită la 2 august 2004, pe frecvențele pe care funcționase până atunci Radio Son Vest. Sediul este la București, iar postul aparține fraților Ioan și Viorel Micula, prin trustul Centrul Național Media, din care mai fac parte Național TV, Național 24 Plus, Favorit TV și ziarul Realitatea Românească. Post înrudit în grup este Favorit FM.",
+    "Național FM a început să emită la 2 august 2004, pe frecvențele pe care funcționase până atunci Radio Son Vest. Sediul este la București, iar postul este operat de societatea ABC Plus Media S.A., din Oradea, a fraților Ioan și Viorel Micula, prin trustul Centrul Național Media, din care mai fac parte Național TV, Național 24 Plus, Favorit TV și ziarul Realitatea Românească. Post înrudit în grup este Favorit FM.",
     "La începutul lui 2009 postul a devenit rețea națională, cu semnal pentru peste 60% din populația țării. În același an și-a schimbat profilul și a rămas cu muzică exclusiv românească, formulă pe care site-ul o prezintă drept unică printre radiourile importante din România.",
-    "Astăzi Național FM difuzează non-stop piese vechi și noi ale artiștilor români, de la pop la rock. După ora 21:00 rămâne, în general, doar muzică. Pe site, rețeaua este descrisă ca având 34 de frecvențe în 36 de județe, iar pagina despre postul însuși vorbește de 40, deci cifra diferă de la o pagină la alta. Tabelul de frecvențe de pe Wikipedia, cu peste 30 de orașe, se sprijină pe emițătoare de putere mare ale SNR Radiocom. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Național FM a avut în București 20.500 de ascultători pe zi, potrivit Forbes România.",
+    "Astăzi Național FM difuzează non-stop piese vechi și noi ale artiștilor români, de la pop la rock. După ora 21:00 rămâne, în general, doar muzică. Rețeaua are 34 de frecvențe și acoperă 36 de județe, datorită unor emițătoare de mare putere, precum cel de la Constanța. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Național FM a avut în București 20.500 de ascultători pe zi, potrivit Forbes România.",
     "Ziua începe cu matinalul „3 ore cu Cap!”, prezentat de Daniela Cap (07:00–10:00), continuă cu „Stația de 10” cu Mihai Dacin (10:00–13:00), apoi „Ziua-i bună cu Roxana!” și „Pauza de Masă” după-amiaza, iar „Schimbul 2”, între 16:00 și 19:00, cu informații proaspete. Seara, între 19:00 și 21:00, fiecare zi are o emisiune tematică, de la „Poveste Folk” (joi) la „Valuri noi”, despre industria muzicală (miercuri), și „Între noi fie vorba” (vineri).",
-    "În weekend, „Bunăstarea de Weekend” umple dimineața de sâmbătă și duminică, iar sâmbătă la 11:00 vine „Generația Alpha”. Pagina cu datele companiei indică drept societate operatoare S.C. ABC Plus Media S.A., cu adresa la Oradea, pe strada Teatrului. Site-ul publică și un cod de etică ARCA, precum și regulamentele concursurilor."
+    "În weekend, „Bunăstarea de Weekend” umple dimineața de sâmbătă și duminică, iar sâmbătă la 11:00 vine „Generația Alpha”. Societatea operatoare, S.C. ABC Plus Media S.A., are sediul la Oradea, pe strada Teatrului."
   ],
   "frequencies": [
     {
@@ -66,7 +66,7 @@
     {
       "city": "Craiova",
       "county": "Dolj",
-      "mhz": "107.6"
+      "mhz": "107.5"
     },
     {
       "city": "Drăgășani",
@@ -172,6 +172,11 @@
       "city": "Vaslui",
       "county": "Vaslui",
       "mhz": "89.2"
+    },
+    {
+      "city": "Tulcea",
+      "county": "Tulcea",
+      "mhz": "90.9"
     }
   ],
   "shows": [
@@ -277,9 +282,10 @@
     "https://www.nationalfm.ro/emisiuni",
     "https://www.nationalfm.ro/reteaua-national-fm",
     "https://www.nationalfm.ro/date-companie",
-    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630",
+    "https://www.nationalfm.ro/emisiuni-schimbul-2"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Național FM live, gratuit: „Cea mai bună muzică românească”, de la pop la rock, non-stop, din 2004. În București îl prinzi pe 91.7 FM, cu Stația de 10 și alte emisiuni, sau online.",
   "name": "Național FM"
 }

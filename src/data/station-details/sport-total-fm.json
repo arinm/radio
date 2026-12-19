@@ -113,8 +113,7 @@
       "name": "Liga de weekend",
       "hosts": [
         "Narcis Drejan",
-        "Daniel Nazare",
-        "Dragoș Borchină"
+        "Daniel Nazare"
       ],
       "days": "sâmbătă",
       "time": "16:00–21:00"
@@ -127,7 +126,7 @@
         "Florin Chivulete"
       ],
       "days": "duminică",
-      "time": "15:30–21:00"
+      "time": "până la 21:00"
     },
     {
       "name": "So… Music",
@@ -151,6 +150,6 @@
     "https://sptfm.ro/contact/",
     "https://sptfm.ro/program/"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Sport Total FM live, gratuit: se prezintă ca singurul radio românesc specializat pe sport, pornit pe 13 martie 2007, cu comentarii și discuții despre fotbal. În București, pe 105.8 FM, și online."
 }

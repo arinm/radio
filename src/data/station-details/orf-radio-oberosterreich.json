@@ -34,31 +34,31 @@
     {
       "name": "Guten Morgen Oberösterreich",
       "hosts": [],
-      "days": "luni–vineri",
+      "days": null,
       "time": "05:00–09:00"
     },
     {
       "name": "Radio Oberösterreich bei der Arbeit",
       "hosts": [],
-      "days": "luni–vineri",
+      "days": null,
       "time": "09:00–14:00"
     },
     {
       "name": "Radio Oberösterreich von 2 bis frei",
       "hosts": [],
-      "days": "luni–vineri",
+      "days": null,
       "time": "14:00–19:00"
     },
     {
       "name": "Der Radio Oberösterreich Schlager-Cocktail",
       "hosts": [],
-      "days": "vineri",
+      "days": null,
       "time": "21:00–22:00"
     },
     {
       "name": "Arcimboldo – Treffpunkt Markt",
       "hosts": [],
-      "days": "sâmbătă",
+      "days": null,
       "time": "10:00–12:00"
     },
     {
@@ -66,25 +66,25 @@
       "hosts": [
         "Eberhard Forcher"
       ],
-      "days": "sâmbătă",
+      "days": null,
       "time": "19:00–21:00"
     },
     {
       "name": "Linzer Torte",
       "hosts": [],
-      "days": "duminică",
+      "days": null,
       "time": "08:00–10:00"
     },
     {
       "name": "Frühschoppen",
       "hosts": [],
-      "days": "duminică",
+      "days": null,
       "time": "11:00–12:00"
     },
     {
       "name": "Radio Oberösterreich Kulturzeit",
       "hosts": [],
-      "days": "duminică",
+      "days": null,
       "time": "19:00–20:00"
     }
   ],
@@ -98,5 +98,5 @@
     "https://de.wikipedia.org/wiki/Radio_Ober%C3%B6sterreich",
     "https://ooe.orf.at/player/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

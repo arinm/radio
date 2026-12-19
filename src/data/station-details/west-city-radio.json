@@ -19,11 +19,11 @@
     "popularity": "low"
   },
   "slogan": "Un radio pentru Timișoara",
-  "foundedYear": null,
+  "foundedYear": 1995,
   "owner": "Media Sound SRL",
   "network": null,
   "history": [
-    "West City Radio este un post local din Timișoara, care emite pe 88,8 MHz și online, pe site-ul propriu. Pe pagina „Despre noi”, redacția spune că este „de peste 30 de ani” un radio pentru Timișoara, sub sloganul „Un radio pentru Timișoara”. Societatea care operează postul este Media Sound SRL, cu sediul redacției în centrul Timișoarei, pe strada Coriolan Brediceanu.",
+    "West City Radio este un post local din Timișoara, care emite pe 88,8 MHz și online, pe site-ul propriu. Pe pagina „Despre noi”, redacția spune că este „de peste 30 de ani” un radio pentru Timișoara, sub sloganul „Un radio pentru Timișoara”. Societatea care operează postul este Media Sound SRL, cu sediul redacției în centrul Timișoarei, pe strada Coriolan Brediceanu. Potrivit Wikipedia, emisia a început la 24 ianuarie 1995, sub numele Radio Vest, iar în 2005 postul a trecut la numele West City Radio.",
     "Formatul combină informația și dezbaterile cu muzica: știri, emisiuni locale de discuții și o selecție de șlagăre din ultimii 40–50 de ani. Postul spune că se adresează în primul rând ascultătorilor de 22–55 de ani, dintr-un public mai larg de 18–65 de ani, iar semnalul ajunge în Timișoara și în localități apropiate, precum Dumbrăvița, Giroc și Săcălaz, dar și Jimbolia, Deta și Lipova.",
     "Grila de zi de luni până vineri începe cu „Împreună în Timișoara”, prezentată de Stelian Grigorescu, și continuă cu „La Pas prin Timișoara”, cu Andrei Glăvan, „West Side Story”, interviurile cu invitați ale Andreei Oance, și „Expresul de Timișoara”, cu Jasmina Mitrici. Seara și noaptea rulează muzică. Sâmbăta și duminica dimineața apar „Casa Soarelui Răsare” și „Infuzia de cultură”, cu Dani Bárdos, iar sâmbătă „Topul celor mai frumoși ani”. Știrile zilei și episoadele „West Side Story” sunt disponibile și pe site."
   ],
@@ -118,7 +118,8 @@
     "https://www.westcityradio.ro/",
     "https://www.westcityradio.ro/despre-noi",
     "https://www.westcityradio.ro/program",
-    "https://www.westcityradio.ro/contact"
+    "https://www.westcityradio.ro/contact",
+    "https://ro.wikipedia.org/wiki/West_City_Radio"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

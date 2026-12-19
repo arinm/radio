@@ -788,7 +788,7 @@ export const seedStationsExtended: SeedStation[] = [
     bitrate: 80,
     codec: 'aac',
     frequency: null,
-    isActive: true,
+    isActive: false, // retired 19 Dec 2026: redirected to magic-fm (next.config.ts)
     isFeatured: false,
     listenScore: 58,
     socialLinks: null,
@@ -934,7 +934,7 @@ export const seedStationsExtended: SeedStation[] = [
     brandColor: '#2b6fac',
     bitrate: 48,
     codec: 'mp3',
-    frequency: '95.3 FM',
+    frequency: '88.5 FM',
     isActive: true,
     isFeatured: false,
     listenScore: 62,

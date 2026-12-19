@@ -26,7 +26,7 @@
     "Postul a ajuns repede și pe internet: din noiembrie 1995 este disponibil online, printre primele posturi de radio ale ARD care au făcut acest pas. În septembrie 2015 Bayerischer Rundfunk a lansat portalul BR24, unde știrile se citesc și se ascultă, iar în martie 2019 postul și-a întărit acoperirea regională, sub deviza „Aus Bayern für Bayern”. Printre sloganurile mai vechi se numără „Alles, was man wissen muss” și „Hören, wie es wirklich ist”.",
     "La 1 iulie 2021, B5 aktuell a primit numele BR24, odată cu o identitate comună a tuturor ofertelor de știri ale Bayerischer Rundfunk. Canalul-soră B5 plus, un program digital de evenimente, a devenit în aceeași zi BR24live și a transmis, printre altele, ședințe ale Bundestagului și ale parlamentului bavarez, plus meciuri de fotbal, până la 16 iunie 2026.",
     "Formatul este de știri non-stop: blocuri informative de 8–13 minute la începutul și la sfârșitul fiecărei ore, buletine scurte la fix și un sfert, respectiv fără un sfert, plus rubrici de economie, sport, cultură, trafic și meteo. Duminica, între 11:05 și 12:00, rulează emisiunea cu telefoane în direct „Sonntags um 11”. Între 22:00 și 6:00 postul preia ARD-Infonacht, produs de NDR Info; până în iunie 2024 schimbul se făcea la miezul nopții.",
-    "În München BR24 emite pe 90,0 MHz, de la emițătorul din Ismaning, iar în Bavaria are numeroase alte frecvențe, printre care 105,7 MHz de la Wendelstein. Se recepționează și prin DAB+, cablu, satelit și online. La Media-Analyse Audio 2019 postul a atins o acoperire zilnică de 6,9% în zilele lucrătoare, adică în jur de 820.000 de ascultători pe zi în toată Germania, cea mai mare valoare de la lansare. A primit Deutscher Radiopreis în 2011 și 2020."
+    "În München BR24 emite pe 90,0 MHz, de la emițătorul din Ismaning, iar în Bavaria are numeroase alte frecvențe, printre care 105,7 MHz de la Wendelstein. Se recepționează și prin DAB+, cablu, satelit și online. Potrivit Media-Analyse ma 2026 Audio II, în Bavaria BR24 a avut în zilele lucrătoare (luni–vineri) o acoperire zilnică de 5,5% în rândul persoanelor de peste 14 ani, adică în jur de 619.000 de ascultători pe zi. A primit Deutscher Radiopreis în 2011 și 2020."
   ],
   "frequencies": [],
   "shows": [],
@@ -37,7 +37,9 @@
   },
   "social": {},
   "sources": [
-    "https://de.wikipedia.org/wiki/B5_aktuell"
+    "https://de.wikipedia.org/wiki/B5_aktuell",
+    "https://www.blm.de/files/pdf2/ma-2026-audio-ii-ergebnisse.pdf",
+    "https://www.netzwelt.de/news/259278-ard-radio-reform-br-stellt-911-dab-plus-sender-hoerer-aendert.html"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

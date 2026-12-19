@@ -27,7 +27,7 @@
     "Postul a folosit unde medii din 1945, iar un emițător pe unde lungi, instalat la Roumoules în 1974, i-a triplat acoperirea. Între octombrie 1974 și iunie 1975 audiența a crescut de la circa 1,2 milioane la 2,75 milioane de ascultători, iar la sfârșitul anilor 1970 postul ajungea la aproape 14% dintre ascultătorii francezi. Din anii 1980 a decăzut, încercările de privatizare din 1986, 1992, 1994 și 1996 au eșuat, iar în 1998 a fost preluat de Sud Communication. În Paris are frecvență FM, 103,1 MHz, din 1987. Înainte de relansare, în 2000, avea doar 1,9% din audiență, după Médiamétrie.",
     "Alain Weill, împreună cu foști oameni din NRJ, a relansat postul la 22 ianuarie 2001 cu un format de știri și dezbateri inspirat de radioul american, rezumat prin „Info, talk, sport”. În iunie 2001 a primit numele RMC Info, iar din 2002, când studiourile s-au mutat la Paris, s-a numit din nou simplu RMC. Jean-Jacques Bourdin a venit în 2001 pentru emisiunea de dimineață. În 2003, după aproape douăzeci de ani de pierderi, postul a revenit pe profit. Emisia pe unde lungi s-a încheiat la 28 martie 2020.",
     "Din 2000 postul a aparținut NextRadioTV, grupul lui Weill, care l-a condus până în 2021. În 2015 Altice a cumpărat 49% din NextRadioTV, iar în 2018 grupul era deținut integral de Altice France. În 2024 CMA CGM a cumpărat divizia media a Altice, inclusiv RMC și BFM, tranzacția fiind încheiată la 2 iulie 2024 după aprobarea Arcom. Din 1 iulie 2025 președinte este Régis Ravanas. Sloganul „Bien plus qu’une radio” este folosit din 2022, iar logoul actual din 17 decembrie 2025.",
-    "Grila din sezonul 2024–2025 cuprinde dimineața Apolline Matin, cu Apolline de Malherbe, dezbaterea Les Grandes Gueules, cu Alain Marschall și Olivier Truchot, și, după-amiaza, emisiunile sportive Super Moscato Show, cu Vincent Moscato, și Rothen s’enflamme, cu Jérôme Rothen. Seara, între 20:00 și miezul nopții, rulează în fiecare zi dezbaterea de fotbal After Foot. Câteva emisiuni sunt difuzate simultan pe canalul de televiziune RMC Story."
+    "Grila sezonului 2026–2027, anunțată la sfârșitul lui august 2026, cuprinde în zilele lucrătoare dimineața Apolline Matin, cu Apolline de Malherbe, între 7:00 și 9:00, apoi Les Grandes Gueules, cu Olivier Truchot și Alain Marschall, Estelle Midi, cu Estelle Denis, Super Moscato Show, cu Vincent Moscato, care împlinește 20 de ani, și Rothen s’enflamme, cu Jérôme Rothen. Seara, After Foot rulează între 22:00 și miezul nopții. Weekendul domină sportul, cu Les Grandes Gueules du Sport, Les Paris RMC, Stephen Brunch și Bartoli Time."
   ],
   "frequencies": [],
   "shows": [
@@ -37,21 +37,56 @@
         "Apolline de Malherbe"
       ],
       "days": "luni–vineri",
-      "time": "06:30–08:30"
+      "time": "07:00–09:00"
+    },
+    {
+      "name": "Les Grandes Gueules",
+      "hosts": [
+        "Olivier Truchot",
+        "Alain Marschall"
+      ],
+      "days": "luni–vineri",
+      "time": "09:00–12:00"
+    },
+    {
+      "name": "Estelle Midi",
+      "hosts": [
+        "Estelle Denis",
+        "Charles Magnien"
+      ],
+      "days": "luni–vineri",
+      "time": "12:00–15:00"
+    },
+    {
+      "name": "Super Moscato Show",
+      "hosts": [
+        "Vincent Moscato"
+      ],
+      "days": "luni–vineri",
+      "time": "15:00–18:00"
+    },
+    {
+      "name": "Rothen s’enflamme",
+      "hosts": [
+        "Jérôme Rothen",
+        "Benoît Boutron"
+      ],
+      "days": "luni–vineri",
+      "time": "18:00–20:00"
     },
     {
       "name": "After Foot",
       "hosts": [
         "Gilbert Brisbois",
-        "Nicolas Vilas"
+        "Daniel Riolo"
       ],
-      "days": "zilnic",
-      "time": "20:00–00:00"
+      "days": "luni–vineri",
+      "time": "22:00–00:00"
     },
     {
       "name": "Les Grandes Gueules du Sport",
       "hosts": [
-        "Jean-Christophe Drouet",
+        "Georges Quirino",
         "Christophe Cessieux"
       ],
       "days": "sâmbătă–duminică",
@@ -60,7 +95,9 @@
     {
       "name": "Les Paris RMC",
       "hosts": [
-        "Jean-Christophe Drouet"
+        "Yohan Bredow",
+        "Lionel Charbonnier",
+        "Pascal Dupraz"
       ],
       "days": "sâmbătă–duminică",
       "time": "12:00–13:00"
@@ -68,7 +105,8 @@
     {
       "name": "Stephen Brunch",
       "hosts": [
-        "Stephen Brun"
+        "Stephen Brun",
+        "Alex Biggerstaff"
       ],
       "days": "duminică",
       "time": "13:00–15:00"
@@ -76,10 +114,9 @@
     {
       "name": "Bartoli Time",
       "hosts": [
-        "Marion Bartoli",
-        "Benoît Boutron"
+        "Marion Bartoli"
       ],
-      "days": "duminică",
+      "days": "sâmbătă–duminică",
       "time": "19:30–20:30"
     }
   ],
@@ -92,7 +129,8 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Radio_Monte_Carlo",
     "https://rmc.bfmtv.com/",
-    "https://fr.wikipedia.org/wiki/RMC_info"
+    "https://fr.wikipedia.org/wiki/RMC_info",
+    "https://www.cbnews.fr/node/102646"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

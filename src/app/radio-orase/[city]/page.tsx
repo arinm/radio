@@ -8,7 +8,7 @@ import { FAQSection } from '@/components/FAQSection';
 import { PlayMini } from '@/components/station/PlayMini';
 import { getCityPages, getCityPage, citiesInCounty, type CityPage } from '@/lib/city-pages';
 import { getAllActiveStations } from '@/lib/stations';
-import { getStationDetails, formatFrequency } from '@/lib/station-details';
+import { bandLabel, getStationDetails, formatFrequency, isAM } from '@/lib/station-details';
 import { slugify } from '@/lib/utils';
 import { SITE_URL, GENRES } from '@/lib/constants';
 import { breadcrumbJsonLd, faqJsonLd, openGraphMeta } from '@/lib/seo';
@@ -40,18 +40,44 @@ async function loadCity(page: CityPage) {
   return { rows, online };
 }
 
+/** One row per station (its first, lowest-FM row), in row order: a station can have several frequencies in a city. */
+function distinctStations(rows: Row[]): Row[] {
+  const seen = new Set<string>();
+  return rows.filter((r) => !seen.has(r.station.slug) && seen.add(r.station.slug));
+}
+
+/** "95.6 FM, 98.8 FM și 909 kHz AM": every frequency a station has in this city. */
+function stationFrequencies(rows: Row[], slug: string): string {
+  const list = rows.filter((r) => r.station.slug === slug).map((r) => formatFrequency(r.mhz));
+  return list.length > 1 ? `${list.slice(0, -1).join(', ')} și ${list[list.length - 1]}` : list[0];
+}
+
+/** "pe FM de la 88.0 FM la 107.5 FM, iar pe AM pe 909 kHz AM": rows are sorted FM first, then AM. */
+function frequencyRange(rows: Row[]): string {
+  const fm = rows.filter((r) => !isAM(r.mhz));
+  const am = rows.filter((r) => isAM(r.mhz)).map((r) => formatFrequency(r.mhz));
+  const amText = am.length > 1 ? `${am.slice(0, -1).join(', ')} și ${am[am.length - 1]}` : am[0];
+  const fmText =
+    fm.length > 1
+      ? `de la ${formatFrequency(fm[0].mhz)} la ${formatFrequency(fm[fm.length - 1].mhz)}`
+      : fm.length === 1
+        ? `pe ${formatFrequency(fm[0].mhz)}`
+        : '';
+  if (!am.length) return fmText;
+  return fmText ? `pe FM ${fmText}, iar pe AM pe ${amText}` : `pe ${amText}`;
+}
+
 function cityTitle(page: CityPage): string {
   return `Radio ${page.name} - Posturi și Frecvențe FM`;
 }
 
 function cityDescription(page: CityPage, rows: Row[]): string {
-  const names = rows
-    .slice()
+  const names = distinctStations(rows)
     .sort((a, b) => b.station.listenScore - a.station.listenScore)
     .slice(0, 3)
     .map((r) => r.station.name)
     .join(', ');
-  const text = `${rows.length} posturi de radio cu frecvențe FM în ${page.name}: ${names}. Vezi pe ce frecvență se aude fiecare și ascultă-le live, gratuit, online.`;
+  const text = `${distinctStations(rows).length} posturi de radio cu frecvențe ${bandLabel(rows)} în ${page.name}: ${names}. Vezi pe ce frecvență se aude fiecare și ascultă-le live, gratuit, online.`;
   return text.length <= 155 ? text : `${text.slice(0, 152).replace(/\s+\S*$/, '')}…`;
 }
 
@@ -77,23 +103,24 @@ export async function generateMetadata({
 
 function cityFaqs(page: CityPage, rows: Row[], online: Station[]): FAQItem[] {
   const faqs: FAQItem[] = [];
-  const byScore = rows.slice().sort((a, b) => b.station.listenScore - a.station.listenScore);
+  const stations = distinctStations(rows);
+  const byScore = stations.slice().sort((a, b) => b.station.listenScore - a.station.listenScore);
   if (rows.length > 0) {
     faqs.push({
       question: `Ce posturi de radio se prind în ${page.name}?`,
-      answer: `În ${page.name} poți asculta pe FM ${rows.length} dintre posturile de pe RadioVibe, între ${formatFrequency(rows[0].mhz)} și ${formatFrequency(rows[rows.length - 1].mhz)}: ${byScore
+      answer: `În ${page.name} poți asculta pe ${bandLabel(rows)} ${stations.length} dintre posturile de pe RadioVibe, ${frequencyRange(rows)}: ${byScore
         .slice(0, 8)
         .map((r) => `${r.station.name} (${formatFrequency(r.mhz)})`)
-        .join(', ')}${rows.length > 8 ? ' și altele' : ''}.`,
+        .join(', ')}${stations.length > 8 ? ' și altele' : ''}.`,
     });
   }
   for (const r of byScore.slice(0, 3)) {
     faqs.push({
       question: `Pe ce frecvență se aude ${r.station.name} în ${page.name}?`,
-      answer: `${r.station.name} emite în ${page.name} pe ${formatFrequency(r.mhz)}. Dacă nu ai semnal bun, îl poți asculta online, gratuit, pe pagina postului.`,
+      answer: `${r.station.name} emite în ${page.name} pe ${stationFrequencies(rows, r.station.slug)}. Dacă nu ai semnal bun, îl poți asculta online, gratuit, pe pagina postului.`,
     });
   }
-  const local = rows.filter((r) => {
+  const local = stations.filter((r) => {
     const t = getStationDetails(r.station.slug)?.type;
     return t === 'local' || t === 'regional';
   });
@@ -101,7 +128,7 @@ function cityFaqs(page: CityPage, rows: Row[], online: Station[]): FAQItem[] {
     faqs.push({
       question: `Ce posturi de radio locale are ${page.name}?`,
       answer: `Posturile locale și regionale care se aud în ${page.name} sunt ${local
-        .map((r) => `${r.station.name} (${formatFrequency(r.mhz)})`)
+        .map((r) => `${r.station.name} (${stationFrequencies(rows, r.station.slug)})`)
         .join(', ')}${online.length > 0 ? `. Online, din ${page.name} emite și ${online.map((s) => s.name).join(', ')}` : ''}.`,
     });
   }
@@ -126,7 +153,8 @@ export default async function CityPageView({ params }: { params: Promise<{ city:
   ];
   const faqs = cityFaqs(page, rows, online);
   const neighbours = citiesInCounty(page).slice(0, 12);
-  const nationals = rows.filter((r) => getStationDetails(r.station.slug)?.type === 'national');
+  const stations = distinctStations(rows);
+  const nationals = stations.filter((r) => getStationDetails(r.station.slug)?.type === 'national');
 
   const collectionJsonLd = {
     '@context': 'https://schema.org',
@@ -137,8 +165,8 @@ export default async function CityPageView({ params }: { params: Promise<{ city:
     about: { '@type': 'City', name: page.name, containedInPlace: { '@type': 'Country', name: 'România' } },
     mainEntity: {
       '@type': 'ItemList',
-      numberOfItems: rows.length + online.length,
-      itemListElement: [...rows.map((r) => r.station), ...online].map((s, i) => ({
+      numberOfItems: stations.length + online.length,
+      itemListElement: [...stations.map((r) => r.station), ...online].map((s, i) => ({
         '@type': 'ListItem',
         position: i + 1,
         url: `${SITE_URL}/radio/${s.slug}-online`,
@@ -176,7 +204,7 @@ export default async function CityPageView({ params }: { params: Promise<{ city:
             <h1 className="text-foreground text-3xl font-bold sm:text-4xl">Radio {page.name}: posturi și frecvențe FM</h1>
             <p className="text-muted-foreground text-sm">
               {page.county && page.county !== page.name ? `Județul ${page.county} · ` : ''}
-              {rows.length} posturi pe FM{online.length > 0 ? ` · ${online.length} online` : ''}
+              {stations.length} posturi pe {bandLabel(rows)}{online.length > 0 ? ` · ${online.length} online` : ''}
             </p>
           </div>
         </div>
@@ -184,8 +212,8 @@ export default async function CityPageView({ params }: { params: Promise<{ city:
         <div className="text-muted-foreground mt-6 max-w-3xl space-y-3 leading-relaxed">
           {rows.length > 0 && (
             <p>
-              În {page.name} se aud pe FM {rows.length} dintre posturile de pe RadioVibe, de la{' '}
-              {formatFrequency(rows[0].mhz)} la {formatFrequency(rows[rows.length - 1].mhz)}.
+              În {page.name} se aud pe {bandLabel(rows)} {stations.length} dintre posturile de pe RadioVibe,{' '}
+              {frequencyRange(rows)}.
               {nationals.length > 0 &&
                 ` Rețelele naționale cu emițător în oraș sunt ${nationals
                   .slice(0, 6)

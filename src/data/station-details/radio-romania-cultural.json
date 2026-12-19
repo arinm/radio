@@ -77,11 +77,6 @@
       "mhz": "100.7"
     },
     {
-      "city": "Văratec (Maramureș)",
-      "county": "Maramureș",
-      "mhz": "100.8"
-    },
-    {
       "city": "Focșani",
       "county": "Vrancea",
       "mhz": "101.0"
@@ -119,11 +114,6 @@
     {
       "city": "Suceava",
       "county": "Suceava",
-      "mhz": "101.6"
-    },
-    {
-      "city": "Văcăreni (Galați–Brăila)",
-      "county": "Tulcea",
       "mhz": "101.6"
     },
     {
@@ -182,11 +172,6 @@
       "mhz": "103.7"
     },
     {
-      "city": "Vârful Coștila (Munții Bucegi)",
-      "county": "Prahova",
-      "mhz": "104.1"
-    },
-    {
       "city": "Slobozia",
       "county": "Ialomița",
       "mhz": "104.5"
@@ -219,11 +204,6 @@
     {
       "city": "Drobeta-Turnu-Severin",
       "county": "Mehedinți",
-      "mhz": "105.8"
-    },
-    {
-      "city": "Vârful Curcubăta Mare (Bihor)",
-      "county": "Bihor",
       "mhz": "105.8"
     },
     {
@@ -358,7 +338,7 @@
     "https://www.radioromaniacultural.ro/podcast/gala-premiilor-rrc-2025/"
   ],
   "slug": "radio-romania-cultural",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Radio România Cultural live, gratuit: al doilea canal național al SRR, din 1952, cu teatru radiofonic, știri culturale, emisiuni pentru copii și elevi și Orașul vorbește. În București, pe 101.3 FM.",
   "name": "Radio România Cultural"
 }

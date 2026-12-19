@@ -6,8 +6,8 @@
   "network": null,
   "history": [
     "Smart Radio a început în iulie 2007 sub numele Smart FM, înființat la București de Valentin Nicolau, fost președinte al TVR și proprietar al editurii Nemira. După moartea lui, în 2015, jurnalistul Marius Tucă a preluat postul de la familie și a prezentat emisiunea de dimineață, mai întâi alături de Marius Manole, apoi de Rodica Mandache.",
-    "În februarie 2019, Adrian Sârbu a intrat în proiect ca asociat al lui Tucă, iar în vara aceluiași an postul a devenit Smart Radio, cu format orientat spre jurnalism de știri și cultură și o echipă în care au fost Vlad Craioveanu, Alexandru Anghel, George Mihalcea, Ioana Voicu și Iulia Pârlea. În 2022, după ruptura dintre cei doi asociați, firma a acumulat datorii la stat, iar postul a pierdut licențele pentru 103,1 MHz (Snagov), 95,9 MHz (Ploiești) și 88,7 MHz (Târgoviște), rămânând doar cu 107,3 MHz în București.",
-    "Societatea Radio Smart SRL, titulara licenței, a intrat în faliment, iar emisia FM s-a încheiat la 3 martie 2025. Site-ul smartradio.ro rămâne activ și oferă mai multe fluxuri online tematice, de exemplu SMART In Lounge, SMART N’Roll, SMART on Soundtrack sau SMART Street."
+    "În februarie 2019, Adrian Sârbu a intrat în proiect ca asociat al lui Tucă, iar în vara aceluiași an postul a devenit Smart Radio, cu format orientat spre jurnalism de știri și cultură și o echipă în care au fost Vlad Craioveanu, Alexandru Anghel, George Mihalcea, Ioana Voicu și Iulia Pârlea. După ruptura dintre cei doi asociați, petrecută în 2022, firma a acumulat datorii la stat, iar postul a pierdut pe rând licențele pentru 103,1 MHz (Snagov), 95,9 MHz (Ploiești) și 88,7 MHz (Târgoviște), rămânând doar cu 107,3 MHz în București.",
+    "Societatea Radio Smart SRL, titulara licenței, a intrat în faliment, iar lichidatorul a notificat Consiliul Național al Audiovizualului că emisia FM încetează începând cu 3 martie 2025. Site-ul smartradio.ro rămâne activ și oferă mai multe fluxuri online tematice, de exemplu SMART In Lounge, SMART N’Roll, SMART on Soundtrack sau SMART Street."
   ],
   "frequencies": [],
   "shows": [],
@@ -28,6 +28,6 @@
     "https://www.smartradio.ro"
   ],
   "slug": "smart-radio",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Smart Radio live, gratuit: „Ascultă ce gândești!”, fost post din București, a cărui emisie FM s-a încheiat în martie 2025, dar care rămâne online, cu fluxuri tematice precum SMART In Lounge."
 }

@@ -24,7 +24,7 @@
   "network": "Radio Vocea Evangheliei",
   "history": [
     "RVE Cluj este postul clujean al Radio Vocea Evangheliei, organizație creștină evanghelică înființată în 1992 de trei culte: baptist, Biserica Creștină după Evanghelie și penticostal. Rețeaua este condusă de o adunare generală formată din reprezentanți ai celor trei culte, iar directorul general este Daniel Grigoriciuc. Site-ul stației clujene amintește de o gală dedicată împlinirii a 30 de ani de emisie.",
-    "Postul emite pe 88,3 MHz în Cluj-Napoca și online, non-stop, pe rvecluj.ro și în aplicația RVE. Alte stații ale rețelei, enumerate pe site-ul clujean, sunt la București (94,2 MHz), Brașov (94,6), Constanța (104,4), Hunedoara (98,0), Oradea (92,1), Sibiu (89,4) și Suceava (102,7). Echipa locală este condusă de directoarea Alina Macarie, alături de crainicele și redactoarele Carmen Mureșan și Raluca Neamțiu.",
+    "Frecvența de 88,3 MHz din Cluj-Napoca este folosită în comun cu Agnus Rádió, postul comunității maghiare: RVE are pe FM intervalele 08:00–12:00 și 17:00–21:00, iar Agnus Rádió, după propriul site, 03:00–08:00 și 12:00–15:00. Online, RVE Cluj transmite 24 de ore din 24 pe rvecluj.ro și în aplicația RVE. Alte stații ale rețelei, enumerate pe site-ul clujean, sunt la București (94,2 MHz), Brașov (94,6), Constanța (104,4), Hunedoara (98,0), Oradea (92,1), Sibiu (89,4) și Suceava (102,7). Echipa locală este condusă de directoarea Alina Macarie, alături de crainicele și redactoarele Carmen Mureșan și Raluca Neamțiu.",
     "Postul spune că vrea să transmită mesajul împăcării omului cu Dumnezeu prin credința în Isus Hristos și să contribuie, prin valorile Bibliei, la binele spiritual, moral și cultural al societății, fără deosebire de confesiune. Grila cuprinde devoționale zilnice, studii biblice, meditații pe psalmi, emisiuni despre educația copiilor, sănătate și familie, muzică și știri locale pentru județul Cluj, plus buletinele RadioJurnalul România.",
     "Unele emisiuni sunt realizate de bisericile clujene, de exemplu „În căutarea adevărului”, cu pastori penticostali, și „Meditând la Cer”, cu pastori baptiști, iar „Aventuri în lumea Bibliei” vine de la Trans World Radio România. Duminică seara, la 20:15, rulează o emisiune în limba maghiară, cu mesaje biblice și muzică. Postul le propune ascultătorilor să doneze, să redirecționeze 3,5% din impozit sau să se implice ca voluntari."
   ],
@@ -142,7 +142,8 @@
     "https://rvecluj.ro/despre-noi",
     "https://rvecluj.ro/emisiuni",
     "https://rvecluj.ro/echipa-rve-cluj",
-    "https://radiovoceaevangheliei.ro/"
+    "https://radiovoceaevangheliei.ro/",
+    "https://agnusradio.ro"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

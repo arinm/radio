@@ -69,7 +69,7 @@
         "Andreea Berghea"
       ],
       "days": "sâmbătă",
-      "time": "13:00–16:00"
+      "time": "10:00–13:00"
     },
     {
       "name": "Top 40 Kiss'N'Dance",
@@ -77,11 +77,53 @@
         "Cristi Nitzu"
       ],
       "days": "duminică",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Kiss Kiss in The Mix",
+      "hosts": [
+        "DJ Yaang",
+        "OLiX"
+      ],
+      "days": "luni–joi",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Hit Hit in the Mix",
+      "hosts": [
+        "Marian Boba",
+        "DJ Jonnessey"
+      ],
+      "days": "vineri",
+      "time": "19:00–22:00"
+    },
+    {
+      "name": "Kiss Music",
+      "hosts": [
+        "Cristi Neacșu"
+      ],
+      "days": "sâmbătă–duminică",
       "time": "13:00–16:00"
+    },
+    {
+      "name": "Hai să Weekend",
+      "hosts": [
+        "Dan Fințescu"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Weekend Kiss Kiss in the Mix",
+      "hosts": [
+        "DJ Soop"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "19:00–22:00"
     }
   ],
   "contact": {
-    "phone": "079259995",
+    "phone": "022 66 00 30",
     "email": "info@kissfm.md",
     "address": "str. Ismail 33, of. 601-603, Chișinău, MD-2001"
   },
@@ -96,7 +138,8 @@
     "https://en.wikipedia.org/wiki/Kiss_FM_(Romania)",
     "https://www.kissfm.md/pagini/4/Date-furnizor-de-servicii-de-programe",
     "https://www.kissfm.md/retea",
-    "https://www.kissfm.md/grila"
+    "https://www.kissfm.md/grila",
+    "https://consiliuaudiovizual.md/registers/registrul-furnizorilor-de-servicii-media-de-radiodifuziune-sonora/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

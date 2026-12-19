@@ -1,7 +1,7 @@
 {
   "slug": "radio-romania-international-3",
   "name": "Radio România Internațional 3",
-  "description": "Canalul RRI 3 al Radio România Internațional, serviciul extern al radioului public, cu emisiuni în limbi străine, printre care italiană și germană.",
+  "description": "Al treilea canal live al Radio România Internațional, serviciul extern al radioului public, care emite pentru străinătate în română și în limbi străine.",
   "city": "București",
   "region": "București",
   "country": "RO",
@@ -24,17 +24,11 @@
   "history": [
     "Radio România Internațional, serviciul extern al Societății Române de Radiodifuziune, își trage rădăcinile din 1927, când au fost difuzate emisiuni muzicale experimentale pentru ascultători din afara țării, cu un an înainte de înființarea Societății Române de Radio. Emițătorul fusese construit la Institutul Electrotehnic Universitar din București, iar anunțurile se făceau în română, franceză, germană și italiană, cu o rază de aproximativ 1.000 km.",
     "Serviciul s-a dezvoltat treptat: din martie 1933 a apărut o emisiune bisăptămânală în franceză și germană, iar după 23 august 1944 postul a funcționat sub numele „Dacia romană”, cu emisiuni în engleză, rusă, franceză, maghiară și germană. La 1 decembrie 1946 s-a desprins România Liberă, un serviciu în limba română pentru străinătate. În 1975 a fost creată o secție în limba rusă, iar la 23 martie 1991 au început emisiunile în dialectul aromân; cele în maghiară au rulat între 14 august 1993 și 27 martie 2004.",
-    "În martie 2001 serviciul a fost împărțit în două canale. RRI 1 s-a adresat comunităților de români din străinătate, cu emisiunea „În direct, România”, iar RRI 2 a transmis în limbi străine, sub titlul „Punți radiofonice”. Redacțiile actuale ale RRI 2 sunt cele de arabă, chineză, engleză, franceză, germană, italiană, sârbă, spaniolă, rusă și ucraineană. Transmisia clasică se face pe unde scurte, la 07:20, 18:20 și 22:20, ora locală.",
-    "RRI 3 este al treilea canal audio al serviciului, ascultat online. Pe site-ul rri.ro, la 18 decembrie 2026, în fereastra „Ascultă live” a acestui canal apărea emisiunea redacției sârbe, a treia ediție a zilei, la 22:30–22:56, un indiciu că grila canalului cuprinde emisiuni ale redacțiilor în limbi străine. Sediul serviciului este pe strada General Berthelot 60–64, la București."
+    "Potrivit site-ului rri.ro, în 2004 serviciul s-a reorganizat în două canale. RRI 1 se adresează comunităților de români din străinătate, cu emisiunea „În direct, România”, iar RRI 2 transmite în limbi străine, sub titlul „Punți radiofonice”. Redacțiile actuale ale RRI 2 sunt cele de arabă, chineză, ebraică, engleză, franceză, germană, italiană, sârbă, spaniolă, rusă și ucraineană. Transmisia clasică se face pe unde scurte, la 07:20, 18:20 și 22:20, ora locală.",
+    "Pe pagina „Ascultă live” de pe rri.ro apare, alături de RRI 1 și RRI 2, un al treilea flux, „Radio România Internațional 3”, ascultat online. La 18 decembrie 2026, în fereastra sa apărea emisiunea redacției sârbe, a treia ediție a zilei, la 22:30–22:56, un indiciu că grila cuprinde emisiuni ale redacțiilor în limbi străine. Sediul serviciului este pe strada General Berthelot 60–64, la București."
   ],
   "frequencies": [],
   "shows": [
-    {
-      "name": "Italiano 3",
-      "hosts": [],
-      "days": null,
-      "time": null
-    },
     {
       "name": "Srpska redakcija, treća emisija",
       "hosts": [],
@@ -56,7 +50,8 @@
     "https://ro.wikipedia.org/wiki/Radio_România_Internațional",
     "https://www.rri.ro",
     "https://www.rri.ro/contact",
-    "https://www.rri.ro/live-radio-rri3-ro"
+    "https://www.rri.ro/live-radio-rri3-ro",
+    "https://www.rri.ro/istoria-radio-romania-international"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

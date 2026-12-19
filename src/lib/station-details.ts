@@ -42,11 +42,28 @@ export function slugsForCountry(country: string): string[] {
     .map((d) => d.slug);
 }
 
+/** Medium-wave values are stored in MHz below 30 ("1.314" = 1314 kHz). */
+export function isAM(mhz: string): boolean {
+  const n = Number(mhz);
+  return n > 0 && n < 30;
+}
+
 /** "90.8 FM", or "1314 kHz AM" for medium-wave values stored in MHz. */
 export function formatFrequency(mhz: string): string {
-  const n = Number(mhz);
-  if (n > 0 && n < 30) return `${Math.round(n * 1000)} kHz AM`;
+  if (isAM(mhz)) return `${Math.round(Number(mhz) * 1000)} kHz AM`;
   return `${mhz} FM`;
+}
+
+/** Distinct cities in a frequency list (a city can carry several frequencies). */
+export function cityCount(freqs: StationFrequency[]): number {
+  return new Set(freqs.map((f) => f.city)).size;
+}
+
+/** "FM", "AM" or "FM și AM", for wording like "se aude pe FM și AM în 7 orașe". */
+export function bandLabel(freqs: { mhz: string }[]): string {
+  const am = freqs.some((f) => isAM(f.mhz));
+  const fm = freqs.some((f) => !isAM(f.mhz));
+  return am && fm ? 'FM și AM' : am ? 'AM' : 'FM';
 }
 
 /** The station's frequency in a given city (by city slug), if it has one there. */
@@ -94,7 +111,8 @@ export function getCityFrequencyIndex(): Map<string, CityFrequencies> {
     }
   }
   for (const city of index.values()) {
-    city.entries.sort((a, b) => Number(a.mhz) - Number(b.mhz));
+    // FM by MHz first, then AM: a city page's list and range start with FM.
+    city.entries.sort((a, b) => Number(isAM(a.mhz)) - Number(isAM(b.mhz)) || Number(a.mhz) - Number(b.mhz));
   }
   cityIndex = index;
   return index;

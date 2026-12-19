@@ -10,7 +10,7 @@ import {
   CONTACT_EMAIL,
 } from './constants';
 import type { Station, Genre, FAQItem, StationDetails } from '@/types';
-import { formatFrequency } from './station-details';
+import { bandLabel, cityCount, formatFrequency } from './station-details';
 import { postCount } from './utils';
 
 // Stable @id for the brand Organization entity, referenced across pages so
@@ -85,8 +85,9 @@ export function stationDescription(station: Station, details?: StationDetails | 
   const parts = [`Ascultă ${station.name} live online, gratuit și fără cont.`];
   if (details?.slogan) parts.push(`„${details.slogan}”.`);
   const nFreq = details?.frequencies.length ?? 0;
-  if (nFreq > 1) parts.push(`Frecvențe FM în ${nFreq} orașe,`);
-  else if (nFreq === 1) parts.push(`${formatFrequency(details!.frequencies[0].mhz)} în ${details!.frequencies[0].city},`);
+  const nCities = cityCount(details?.frequencies ?? []);
+  if (nCities > 1) parts.push(`Frecvențe ${bandLabel(details!.frequencies)} în ${nCities} orașe,`);
+  else if (nFreq >= 1) parts.push(`${formatFrequency(details!.frequencies[0].mhz)} în ${details!.frequencies[0].city},`);
   else if (genreNames) parts.push(`${genreNames},`);
   parts.push(details?.history.length ? 'istoric și ce melodie se aude acum.' : 'non-stop, 24/7.');
   return clip(parts.join(' '));
@@ -408,16 +409,16 @@ export function generateStationFAQs(station: Station, details?: StationDetails |
     answer: `Apasă butonul de play de pe această pagină și ${name} pornește imediat, direct în browser, pe telefon sau pe calculator. Nu ai nevoie de aplicație, cont sau abonament.`,
   });
 
-  if (freqs.length > 1) {
+  if (cityCount(freqs) > 1) {
     const sample = freqs
       .slice(0, 6)
       .map((f) => `${f.city} ${formatFrequency(f.mhz)}`)
       .join(', ');
     faqs.push({
       question: `Pe ce frecvență se aude ${name}?`,
-      answer: `${name} emite pe FM în ${freqs.length} orașe, de exemplu ${sample}. Lista completă este în secțiunea „Frecvențe ${name}” de pe această pagină.`,
+      answer: `${name} emite pe ${bandLabel(freqs)} în ${cityCount(freqs)} orașe, de exemplu ${sample}. Lista completă este în secțiunea „Frecvențe ${name}” de pe această pagină.`,
     });
-  } else if (freqs.length === 1 || station.frequency) {
+  } else if (freqs.length >= 1 || station.frequency) {
     const f = freqs[0];
     const where = f ? ` în ${f.city}` : station.city ? ` în ${station.city}` : '';
     faqs.push({

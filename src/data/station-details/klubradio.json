@@ -24,7 +24,7 @@
   "history": [
     "Klubrádió a început să emită la 12 aprilie 1999, la ora 6:00, pe 95,3 MHz în Budapesta, ca post al Automobil Clubului Maghiar (MAK). Frecvența îi fusese atribuită de regulatorul ORTT la 16 decembrie 1998, iar postul era prezentat drept primul radio de trafic din Ungaria. Studioul se afla în sediul MAK. În 2001 clubul a vândut acțiuni companiei Monográf Rt., în jurul omului de afaceri Arató András. Formatul de trafic a fost abandonat, iar din 10 decembrie 2001 postul a trecut pe știri și opinii.",
     "După 2004 rețeaua s-a extins: Kecskemét (97,7 MHz), prin cumpărarea postului Partner Rádió, Gyöngyös (88,9 MHz), Esztergom, mai multe frecvențe din Transdanubia, apoi Debrecen (93,5 MHz) în 2007. Până în 2010 acoperea cam jumătate din țară. Din 2011 situația s-a întors: pe 14 octombrie 2011 a încetat emisia pe cinci frecvențe transdanubiene, iar frecvența din Budapesta a fost pierdută la licitație. Până în 2014 aproape toate frecvențele din provincie au dispărut, iar din 14 februarie 2014 postul a emis în Budapesta pe 92,9 MHz, ca furnizor comunitar.",
-    "Pe 11 septembrie 2020 Consiliul Media a anunțat că licența expiră la 14 februarie 2021. După o hotărâre judecătorească definitivă, semnalul de pe 92,9 MHz a fost oprit în acea zi, la 23:59, iar din 15 februarie 2021 Klubrádió se aude doar pe internet. În septembrie 2021 Curtea Supremă (Kúria) a confirmat că Consiliul Media a procedat legal. În decembrie 2023 postul a lansat canalul muzical Zebrádió. Sloganul este „Tények, vélemények”, iar din aprilie 2025 redactor-șef este Dési János. Conform Wikipedia engleză, la 26 februarie 2026 Curtea de Justiție a UE a decis că Ungaria a încălcat dreptul european prin scoaterea postului din eter."
+    "Pe 11 septembrie 2020 Consiliul Media a anunțat că licența expiră la 14 februarie 2021. După o hotărâre judecătorească definitivă, semnalul de pe 92,9 MHz a fost oprit în acea zi, la 23:59, iar din 15 februarie 2021 Klubrádió se aude doar pe internet. În septembrie 2021 Curtea Supremă (Kúria) a confirmat că Consiliul Media a procedat legal. În decembrie 2023 postul a lansat canalul muzical Zebrádió. Sloganul este „Tények, vélemények”, iar din aprilie 2025 redactor-șef este Dési János. La 26 februarie 2026 Curtea de Justiție a UE, potrivit comunicatului Curții și presei maghiare, a decis că Ungaria a încălcat dreptul european prin scoaterea postului din eter."
   ],
   "frequencies": [],
   "shows": [
@@ -164,7 +164,10 @@
     "https://hu.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
     "https://en.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
     "https://www.klubradio.hu/",
-    "https://www.klubradio.hu/musorok"
+    "https://www.klubradio.hu/musorok",
+    "https://curia.europa.eu/site/upload/docs/application/pdf/2026-02/cp260019hu.pdf",
+    "https://444.hu/2026/02/26/az-eu-birosaga-szerint-unios-jogot-sertve-vettek-el-a-klubradio-frekvenciajat",
+    "https://telex.hu/kulfold/2026/02/26/eu-europai-unio-birosaga-klubradio-kotelezettsegszegesi-eljaras-per-itelet"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

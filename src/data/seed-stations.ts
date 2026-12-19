@@ -443,7 +443,7 @@ export const seedStations: SeedStation[] = [
     logoUrl: null,
     bitrate: 128,
     codec: 'mp3',
-    frequency: '95.3 FM',
+    frequency: '88.5 FM',
     isActive: true,
     isFeatured: false,
     listenScore: 55,

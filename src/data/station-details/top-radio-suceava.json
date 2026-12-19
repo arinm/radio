@@ -1,7 +1,7 @@
 {
   "slug": "top-radio-suceava",
   "name": "Radio Top Suceava",
-  "description": "Post local din Suceava, pe 104 FM, cu muzică de tip top 40, știri scurte și un site de actualitate locală cu rubrici despre administrație, social, sport și timp liber.",
+  "description": "Post local din Suceava, pe 104 FM, cu muzică adult contemporary (pop, rock și pop-rock, fără muzică românească), știri scurte și un site de actualitate locală.",
   "city": "Suceava",
   "region": "Suceava",
   "country": "RO",
@@ -20,10 +20,10 @@
   },
   "slogan": null,
   "foundedYear": 1991,
-  "owner": null,
+  "owner": "S.C. Radio Top91 S.R.L.",
   "network": null,
   "history": [
-    "Radio TOP Suceava a avut prima zi de emisie la 6 decembrie 1991 și se prezintă drept al patrulea post de radio privat înființat în România. Emite pe 104 FM, din Suceava, iar pe site își descrie tonul ca „cool, fresh, funny și chilli”, cu știri scurte și la obiect.",
+    "Radio TOP Suceava a avut prima zi de emisie la 6 decembrie 1991 și se prezintă drept al patrulea post de radio privat înființat în România. Postul este operat de S.C. Radio Top91 S.R.L., cu sediul pe strada Grigore Ureche nr. 19. Emite pe 104 FM, din Suceava, iar pe site își descrie tonul ca „cool, fresh, funny și chilli”, cu știri scurte și la obiect.",
     "Formatul muzical este adult contemporary, cu pop, rock și pop-rock; postul spune că nu difuzează muzică românească. Programul îmbină muzica cu știri sociale, economice, politice, sportive și culturale. Postul se declară singurul din Suceava cu adevărat local, fiindcă nu are contract de colaborare pentru programe cu vreun post din București.",
     "Potrivit paginii „Despre noi”, semnalul FM ajunge pe o rază de 35 de kilometri în linie dreaptă, inclusiv la Rădăuți, Siret și Gura Humorului. Postul se aude și online, în rețeaua de cablu UPC și în alte rețele de cablu din județ. Echipa include jurnaliști de la presa locală, între care redactorul-șef al săptămânalului JUPÂNU' și editorialistul de la „Monitorul de Suceava”. Portalul radiotop.ro publică, pe lângă radio, știri de actualitate locală."
   ],
@@ -47,7 +47,8 @@
     "https://www.radiotop.ro/",
     "https://www.radiotop.ro/despre-noi",
     "https://www.radiotop.ro/contact",
-    "https://www.radiotop.ro/publicitate"
+    "https://www.radiotop.ro/publicitate",
+    "https://www.radiotop.ro/cod-de-conduita"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

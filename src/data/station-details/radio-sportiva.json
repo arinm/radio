@@ -1,7 +1,7 @@
 {
   "slug": "radio-sportiva",
   "name": "Radio Sportiva",
-  "description": "Radio Sportiva, post privat de discuții sportive lansat în 2010, din grupul toscan Mediahit, cu acoperire interregională și emisie în limba italiană.",
+  "description": "Radio Sportiva, post privat de discuții sportive lansat în 2010 la Ponsacco, cu acoperire interregională și emisie în limba italiană.",
   "city": "Ponsacco",
   "region": "Toscana",
   "country": "IT",
@@ -21,9 +21,9 @@
   "slogan": "Raccontiamo emozioni",
   "foundedYear": 2010,
   "owner": "Priverno S.a.s. di Boddi Marzia & C.",
-  "network": "Mediahit",
+  "network": null,
   "history": [
-    "Radio Sportiva a început să emită la 1 decembrie 2010, din ideea lui Loriano Bessi și a Marzia Boddi. Postul este editat de Priverno S.a.s. di Boddi Marzia & C., cu sediul la Ponsacco, în provincia Pisa, iar redacția de emisie lucrează la Prato. Wikipedia în italiană îl include în grupul editorial toscan Mediahit. Sloganul este „Raccontiamo emozioni”, iar site-ul oficial îl prezintă ca primul radio italian dedicat tifosilor, cu știri și analize în timp real despre Serie A, B și C și despre marile evenimente din alte sporturi.",
+    "Radio Sportiva a început să emită la 1 decembrie 2010, din ideea lui Loriano Bessi și a Marzia Boddi. Postul este editat de Priverno S.a.s. di Boddi Marzia & C., cu sediul la Ponsacco, în provincia Pisa, iar redacția de emisie lucrează la Prato. Sloganul este „Raccontiamo emozioni”, iar site-ul oficial îl prezintă ca primul radio italian dedicat tifosilor, cu știri și analize în timp real despre Serie A, B și C și despre marile evenimente din alte sporturi.",
     "Postul are un statut de „superstație”, adică acoperire interregională fără a fi rețea națională. În FM se aude în mai multe regiuni, inclusiv pe 94,2 MHz în zona Pisa–Lucca–Livorno–Empoli–Florența și pe 105,8 MHz la Roma. În 2018–2019 a fost difuzat și pe frecvențele Radio Padre Pio din Abruzzo, Molise și Puglia, iar din aprilie 2021 acoperă și Rimini și Riccione. Mai este disponibil prin satelit Hot Bird 13° Est, pe Tivùsat și Sky, precum și prin DAB+, unde a intrat în Mux EuroDab Italia pe 15 iulie 2021 și a ieșit din el la începutul lui 2022.",
     "Până în februarie 2017 postul transmitea în direct 16 ore pe zi, între 8:00 și 24:00. Din martie 2017 revista presei a fost mutată la ora 7, iar seara a fost scurtată. Grila actuală se sprijină pe Microfono aperto, în care ascultătorii intervin în direct, și pe Il Processo di Sportiva, Fantagame, făcută cu Fantagazzetta și apoi cu fantacalcio.it din iunie 2019, și Passione Sportiva. Printre opinioniștii din Microfono aperto au fost menționați Fabrizio Biasin, Enzo Bucchioni, Marco Bucciantini, Francesco Graziani, Carlo Nesti și Sandro Sabatini.",
     "Direcția redacției a trecut de la Michele Plastino, în funcție din 3 mai 2017 până la 11 septembrie 2026, la Andrea Capretti, director responsabil din 12 septembrie 2026. În studiul TER pentru primul semestru din 2022, postul avea 1.134.000 de ascultători, conform Wikipedia în italiană."
@@ -118,5 +118,5 @@
     "https://www.radiosportiva.com/chi-siamo/",
     "https://www.radiosportiva.com/palinsesto/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

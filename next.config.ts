@@ -128,6 +128,13 @@ const nextConfig: NextConfig = {
         destination: '/blog/istoria-radioului-romanesc',
         permanent: true,
       },
+      // Retired stations (set inactive in the DB) go to their closest live page.
+      // Listed before the -online rule below so old URLs take one hop.
+      {
+        source: '/radio/:slug(magic-sunset|magic-sunset-online)',
+        destination: '/radio/magic-fm-online',
+        permanent: true,
+      },
       // Station URLs always end in -online; the lookahead keeps this from looping.
       {
         source: '/radio/:slug((?!.*-online$)[^/]+)',

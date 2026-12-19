@@ -11,7 +11,7 @@ import { ShareButton } from '@/components/station/ShareButton';
 import { NowPlaying } from '@/components/station/NowPlaying';
 import { StationFeedback } from '@/components/station/StationFeedback';
 import { StationDetailsSections } from '@/components/station/StationDetailsSections';
-import { getStationDetails } from '@/lib/station-details';
+import { cityCount, getStationDetails } from '@/lib/station-details';
 import { getNowPlaying, getRecentSongs } from '@/lib/now-playing';
 import { getRatingSummary, MIN_RATINGS_SHOWN } from '@/lib/feedback';
 import {
@@ -245,7 +245,7 @@ export default async function StationPage({ params }: StationPageProps) {
                     >
                       <Signal className="h-4 w-4" style={{ color: bc }} />
                       {frequency}
-                      {details && details.frequencies.length > 1 && ` · ${details.frequencies.length} orașe`}
+                      {details && cityCount(details.frequencies) > 1 && ` · ${cityCount(details.frequencies)} orașe`}
                     </a>
                   )}
                   {station.codec && station.bitrate && (

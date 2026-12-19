@@ -2,13 +2,13 @@
   "type": "national",
   "slogan": null,
   "foundedYear": 2021,
-  "owner": "RCS & RDS",
+  "owner": "Campus Media TV S.R.L. (Digi România)",
   "network": "Digi24 / Digi Communications",
   "history": [
     "Digi24 FM este canalul de radio al televiziunii de știri Digi24, lansată la București la 1 martie 2012 de RCS & RDS. Postul radio a început să emită la 1 octombrie 2021, pe 103.8 MHz în București, frecvență pe care până atunci funcționa Chill FM, un post de muzică. Consiliul Național al Audiovizualului aprobase modificarea licenței la jumătatea lui mai 2021, cu aproape cinci luni înainte de schimbare.",
     "Transformarea a fost prezentată chiar de reprezentantul RCS-RDS, Lucian Mihai, ca un experiment: un radio tematic muzical devenea unul tematic de știri, iar o parte din personal urma să fie transferată de la televiziunea Digi24. Potrivit anunțului din Pagina de Media, aproximativ 80% din conținutul televiziunii se auzea și la radio, restul de 20% fiind publicitate proprie a Digi24.",
     "Grila de azi cuprinde buletine de știri, dezvoltarea subiectelor cele mai căutate ale zilei, emisiuni de autor și podcasturi, iar postul este prezentat ca o variantă pentru cei care nu pot urmări televiziunea. Rezultatele de audiență ale postului sunt comentate în comunicatele grupului de redactorul-șef al televiziunii, Marius Tian. Emisia FM acoperă doar București, iar în restul țării postul se ascultă online, pe site-ul digi24.ro.",
-    "La audiență, într-un comunicat din septembrie 2024, Digi24 a spus că aproape 30.000 de bucureșteni ascultă zilnic postul, pe baza Studiului de Audiență Radio, valul II 2024 (29 aprilie–18 august 2024), realizat de Mercury Research și IRES. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de aceiași cercetători pentru Asociația Radio Audiență, Digi24 FM avea în București 54.100 de ascultători pe zi, potrivit tabelului publicat de Forbes România, pe locul 10 din 21 de posturi. Digi24 FM face parte din grupul de radiouri alături de Digi FM, Pro FM și Dance FM."
+    "La audiență, într-un comunicat din septembrie 2024, Digi24 a spus că aproape 30.000 de bucureșteni ascultă zilnic postul, pe baza Studiului de Audiență Radio, valul II 2024 (29 aprilie–18 august 2024), realizat de Mercury Research și IRES. În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de aceiași cercetători pentru Asociația Radio Audiență, Digi24 FM avea în București 54.100 de ascultători pe zi, potrivit tabelului publicat de Forbes România, pe locul 10 din 21 de posturi. Digi24 FM face parte din portofoliul de radiouri al Campus Media TV S.R.L., societate din grupul Digi România, alături de Digi FM, Pro FM și Dance FM."
   ],
   "frequencies": [
     {
@@ -38,6 +38,6 @@
     "https://www.digi24.ro/contact"
   ],
   "slug": "digi24-fm",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Digi24 FM live, gratuit: versiunea radio a televiziunii de știri Digi24, în direct de pe 103.8 FM în București din octombrie 2021, cu buletine, dezbateri și actualitate, și online."
 }

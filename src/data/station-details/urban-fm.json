@@ -24,7 +24,7 @@
   "owner": null,
   "network": null,
   "history": [
-    "Urban FM este un post de radio din București dedicat muzicii urbane, hip-hop-ului și R&B-ului, cu emisie online. Pe site se prezintă drept „The City's #1 Urban Music Station”, iar în descrierea paginii promite știri despre muzica urbană, cultura hip-hop și conținut exclusiv. Pe pagina principală nu sunt publicate date despre proprietar, echipă sau anul lansării, așa că acestea rămân necunoscute.",
+    "Urban FM este un post de radio din București dedicat muzicii urbane, hip-hop-ului și R&B-ului, cu emisie online. Pe site se prezintă drept „The City's #1 Urban Music Station”, iar în descrierea paginii promite știri despre muzica urbană, cultura hip-hop și conținut exclusiv.",
     "Frecvența de 92,7 MHz din București a fost atribuită postului în concursul organizat de Consiliul Național al Audiovizualului în 2025. Concursul, cu 56 de frecvențe scoase la licitație, a fost deschis la 30 iunie, iar rezultatele au fost votate la 3 iulie 2025. În București au câștigat trei posturi: Nostalgia Radio (90,2 MHz), Urban FM (92,7 MHz) și Euronews Radio (107,3 MHz). Frecvența figura deja în anexa la Decizia CNA nr. 489 din 21 mai 2025, privind organizarea concursului."
   ],
   "frequencies": [
@@ -36,16 +36,21 @@
   ],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
-    "address": null
+    "phone": "+40 745 927 927",
+    "email": "radio@urbanfm.ro",
+    "address": "Strada Antiaeriană 6A30, Sector 5, București"
   },
-  "social": {},
+  "social": {
+    "facebook": "https://www.facebook.com/UrbanFMRomania/",
+    "instagram": "https://www.instagram.com/urbanfmromania",
+    "tiktok": "https://www.tiktok.com/@urbanfmromania",
+    "youtube": "https://www.youtube.com/@urbanfmromania"
+  },
   "sources": [
     "https://urbanfm.ro/",
     "https://cna.ro/IMG/pdf/Anexa_la_Decizia_489-21.05.2025_concurs_radio.pdf",
     "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325",
     "https://agerpres.ro/cultura-media/2025/06/30/cna-a-inceput-concursul-pentru-atribuirea-a-56-de-frecvente-radio--1464073"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

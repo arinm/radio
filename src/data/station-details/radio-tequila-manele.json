@@ -2,12 +2,12 @@
   "slug": "radio-tequila-manele",
   "type": "online",
   "slogan": null,
-  "foundedYear": 2006,
-  "owner": "Radio Tequila Media",
+  "foundedYear": null,
+  "owner": null,
   "network": "Radio Tequila România",
   "history": [
     "Radio Tequila Manele este canalul de manele al rețelei online Radio Tequila România, un post cu muzică non-stop și fără publicitate. Pe site, rețeaua are canale separate pentru manele, dance, hip-hop, petrecere, muzică 100% românească și colinde, plus o transmisie video și un formular pentru cereri de manele.",
-    "Potrivit directorului Streema, Radio Tequila România a fost lansat în 2006 de Radio Tequila Media și emite exclusiv pe internet; data provine dintr-o singură sursă. Ascultătorii pot trimite dedicații și pot intra în chat, iar rețeaua oferă și aplicații pentru telefon. Site-ul trimite către posturi partenere precum Radio Hot Style, Radio Nebunya și Radio Mega-Hit."
+    "Radio Tequila România emite exclusiv pe internet, fără publicitate, și își descrie oferta drept muzică non-stop: manele vechi, dance, hip-hop și muzică populară. Ascultătorii pot trimite dedicații în direct și pot intra în chat, iar canalele de radio sunt completate de Tequila Music TV, o transmisie video separată, și de aplicații pentru telefon. Site-ul trimite și către posturi partenere precum Radio Hot Style, Radio Nebunya și Radio Mega-Hit."
   ],
   "frequencies": [],
   "shows": [],
@@ -22,9 +22,8 @@
   },
   "sources": [
     "https://www.radiotequila.ro",
-    "https://www.radiotequila.ro/contact/",
-    "https://streema.com/radios/Radio_Tequila_Romania_Petrecere"
+    "https://www.radiotequila.ro/contact/"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Radio Tequila Manele live, gratuit: canalul de manele al rețelei Radio Tequila România, doar online, non-stop și fără publicitate, cu formular pentru cereri de manele și transmisie video."
 }

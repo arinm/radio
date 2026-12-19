@@ -20,8 +20,14 @@
     {
       "name": "Daily Dance Hits",
       "hosts": [],
-      "days": "luni–vineri",
-      "time": "07:00–19:00"
+      "days": "luni–joi",
+      "time": "12:00–19:00"
+    },
+    {
+      "name": "Daily Dance Hits",
+      "hosts": [],
+      "days": "vineri",
+      "time": "12:00–20:00"
     },
     {
       "name": "Moguai – Punx Up The Volume",
@@ -62,7 +68,7 @@
     "https://djradio.ro/contacts/",
     "https://djradio.ro/show-schedule/"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă DJ Radio România live, gratuit: radio online din București cu mixuri de DJ din țară, fluxuri pe genuri precum house, techno sau trance și blocul Daily Dance Hits în zilele lucrătoare.",
   "name": "DJ Radio România"
 }

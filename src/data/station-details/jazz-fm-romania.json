@@ -23,7 +23,7 @@
   "network": null,
   "history": [
     "Jazz FM România este un post de radio dedicat jazzului, soulului și blues-ului, cu sediul în București, pe Calea Victoriei. Grila de pe site începe zilnic la 06:00 cu Good Morning Jazz și se încheie la 23:00 cu Jazz by Night, iar seara, în slotul de la 21:00, fiecare zi are emisiunea ei, de la Taxi Blues, luni, la Love Story, duminică.",
-    "Un articol Romania Insider din 2017 îl prezenta ca radio de jazz care emite online și care solicitase licență FM pentru Sibiu și Brașov. Pe site, printre orașele de difuzare sunt enumerate Brașov, București, Cluj-Napoca, Constanța, Craiova, Iași, Oradea, Timișoara și Sibiu."
+    "Un articol Romania Insider din 2017 îl prezenta ca radio de jazz care emite online și care solicitase licență FM pentru Sibiu și Brașov. Pe site, la rubrica „How to listen”, postul enumeră orașele Brașov, București, Cluj-Napoca, Constanța, Craiova, Iași, Oradea, Timișoara și Sibiu, iar alte orașe apar cu mențiunea „Online”."
   ],
   "frequencies": [],
   "shows": [
@@ -94,6 +94,18 @@
       "time": "21:00–23:00"
     },
     {
+      "name": "Espresso",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "09:00–13:00"
+    },
+    {
+      "name": "Lazy weekend",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "13:00–21:00"
+    },
+    {
       "name": "Jazz by Night",
       "hosts": [],
       "days": "zilnic",
@@ -112,5 +124,5 @@
     "https://jazzfm.ro/",
     "https://www.romania-insider.com/radio-list-romania-2017/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

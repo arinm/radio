@@ -24,7 +24,9 @@ export default function CitiesPage() {
     { name: 'Radio pe orașe', url: `${SITE_URL}/radio-orase` },
   ];
   const cities = getCityPages();
-  const top = [...cities].sort((a, b) => b.entries.length - a.entries.length).slice(0, 12);
+  // A station can have several frequencies in a city: count stations, not frequencies.
+  const stationCount = (c: (typeof cities)[number]) => new Set(c.entries.map((e) => e.stationSlug)).size;
+  const top = [...cities].sort((a, b) => stationCount(b) - stationCount(a)).slice(0, 12);
   // Every city, grouped by county (județ), counties in alphabetical order.
   const byCounty = new Map<string, typeof cities>();
   for (const c of cities) {
@@ -66,7 +68,7 @@ export default function CitiesPage() {
                 <div>
                   <h3 className="text-foreground group-hover:text-primary font-semibold">Radio {city.name}</h3>
                   <p className="text-muted-foreground text-xs">
-                    {city.entries.length} frecvențe FM{city.county !== city.name ? ` · județul ${city.county}` : ''}
+                    {stationCount(city)} posturi{city.county !== city.name ? ` · județul ${city.county}` : ''}
                   </p>
                 </div>
               </div>

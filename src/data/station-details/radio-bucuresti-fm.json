@@ -26,7 +26,7 @@
     "Postul a început emisia la 17 aprilie 1990, sub numele Antena Bucureștilor, din stația Herăstrău, pe 70,4 MHz, în banda OIRT folosită în țările din blocul comunist. Inițiativa le-a aparținut lui Eugen Preda, considerat refondatorul radioului public, și lui Răzvan Theodorescu, pe atunci președintele TVR. Primul mesaj în aer, „Ascultați Antena Bucureștilor!”, a fost difuzat la ora 13:00 din studioul 26 al Radiodifuziunii Române.",
     "La început, postul emitea în mai multe limbi străine și vorbea doar despre viața de zi cu zi din București. Până în martie 1994 a avut doar cinci ore de emisie pe zi, de luni până sâmbătă. Din 21 aprilie 1994 a trecut la emisie zilnică, între 6:55 și 20:00, pe 70,4 MHz și pe 98,3 MHz, frecvența de azi. După ora 20:00 se auzea Radio România Actualități, iar programele în maghiară și germană au rămas pe 70,4 MHz. Un sondaj IRSOP din iunie 1992 dădea postului 12% audiență în București, locul nouă între posturile din țară.",
     "Numele s-a schimbat de mai multe ori: la 2 decembrie 2002 postul a devenit Radio București, în 2007 a fost scurtat la București FM (BFM), iar în 2010 identitatea sa vizuală a fost aliniată la cea a celorlalte posturi Radio România, care primiseră propriul rebranding în 2008. Postul face parte din Radio România Regional, iar semnalul acoperă Bucureștiul, Ilfovul și Giurgiu, plus zone din județele învecinate.",
-    "Astăzi formatul este Contemporary Hit Radio: hituri actuale și recurente din ultimii zece ani, alături de emisiuni locale. Pe site sunt listate, între altele, „Bună dimineața, București!”, „În Comunitate”, „Generația Z”, „Fabricat în București”, „Întâlniri Capitale” și „Cum Să…?”. În vara lui 2025, postul a găzduit „Caravana Teatrului Radiofonic”, un maraton nocturn de teatru radiofonic difuzat în mai multe orașe."
+    "Astăzi formatul este Contemporary Hit Radio: hituri actuale și recurente din ultimii zece ani, alături de emisiuni locale. Grila de pe site, în varianta din toamna lui 2026, începe în zilele lucrătoare cu „Bună dimineața, București!” (06:00–10:00), urmat de „De 10xRomânia”, „Ore deschise”, „În Comunitate” și „Sens unic”. Seara rulează „Play the Day”, „Întâlniri Capitale” și, vinerea, „Generația Z”, „Clubul Miliardelor” și „Studio Rock”. Weekendul aduce „City Break”, „Fabricat în București” și „Istoria Rockului”. Pe site există și podcastul „Cum Să…?”, realizat de Flavia Voinea și Amada Bălțățeanu. În vara lui 2025, postul a găzduit „Caravana Teatrului Radiofonic”, un maraton nocturn de teatru radiofonic."
   ],
   "frequencies": [
     {
@@ -39,66 +39,142 @@
     {
       "name": "Bună dimineața, București!",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "luni–vineri",
+      "time": "06:00–10:00"
+    },
+    {
+      "name": "De 10xRomânia",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "10:00–11:00"
+    },
+    {
+      "name": "Ore deschise",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "11:00–14:00"
     },
     {
       "name": "În Comunitate",
       "hosts": [
         "Ioana Brușten"
       ],
-      "days": null,
-      "time": null
+      "days": "luni–vineri",
+      "time": "14:00–15:00"
     },
     {
-      "name": "Generația Z",
+      "name": "Sens unic",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "luni–vineri",
+      "time": "15:00–19:00"
     },
     {
-      "name": "Fabricat în București",
+      "name": "Play the Day",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "luni–joi",
+      "time": "19:00–22:00"
     },
     {
       "name": "Întâlniri Capitale",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "luni–joi",
+      "time": "22:00–22:30"
+    },
+    {
+      "name": "Generația Z",
+      "hosts": [],
+      "days": "vineri",
+      "time": "19:00–20:00"
+    },
+    {
+      "name": "Clubul Miliardelor",
+      "hosts": [],
+      "days": "vineri",
+      "time": "20:00–22:00"
+    },
+    {
+      "name": "Studio Rock",
+      "hosts": [],
+      "days": "vineri",
+      "time": "22:00–24:00"
+    },
+    {
+      "name": "City Break",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "08:00–12:00"
     },
     {
       "name": "Spectacol@bucuresti.ro",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "sâmbătă",
+      "time": "12:00–13:00"
     },
     {
-      "name": "De 10x România",
+      "name": "Start-up Music",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "sâmbătă",
+      "time": "13:00–15:00"
     },
     {
-      "name": "EU aleg ROmânia",
+      "name": "Zoom In",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "sâmbătă",
+      "time": "18:00–19:00"
     },
     {
-      "name": "Cum Să…?",
-      "hosts": [
-        "Flavia Voinea"
-      ],
-      "days": null,
-      "time": null
-    },
-    {
-      "name": "Stai Sigur Pe Net",
+      "name": "În stare de folk",
       "hosts": [],
-      "days": null,
-      "time": null
+      "days": "sâmbătă",
+      "time": "19:00–20:00"
+    },
+    {
+      "name": "Hit Single Rock",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "21:00–24:00"
+    },
+    {
+      "name": "City Break",
+      "hosts": [],
+      "days": "duminică",
+      "time": "08:00–12:00"
+    },
+    {
+      "name": "Fabricat în București",
+      "hosts": [],
+      "days": "duminică",
+      "time": "12:00–13:00"
+    },
+    {
+      "name": "Top București FM",
+      "hosts": [],
+      "days": "duminică",
+      "time": "13:00–15:00"
+    },
+    {
+      "name": "Femei umăr la umăr",
+      "hosts": [],
+      "days": "duminică",
+      "time": "18:00–19:00"
+    },
+    {
+      "name": "Music Hub",
+      "hosts": [],
+      "days": "duminică",
+      "time": "19:00–20:00"
+    },
+    {
+      "name": "Întâlniri Capitale",
+      "hosts": [],
+      "days": "duminică",
+      "time": "20:00–21:00"
+    },
+    {
+      "name": "Istoria Rockului",
+      "hosts": [],
+      "days": "duminică",
+      "time": "21:00–24:00"
     }
   ],
   "contact": {
@@ -117,7 +193,9 @@
     "https://www.bucurestifm.ro",
     "https://www.bucurestifm.ro/program/",
     "https://www.puterea.ro/?p=50544",
-    "https://bucurestifm.substack.com/p/capitala-in-inbox-ul-tau-5"
+    "https://bucurestifm.substack.com/p/capitala-in-inbox-ul-tau-5",
+    "https://www.bucurestifm.ro/home-nou/program-radio-romania-bucuresti-fm-98-3-fm-live-online/",
+    "https://www.bucurestifm.ro/articole/cum-sa/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

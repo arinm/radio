@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Calendar, Building2, Quote, MapPin, Mic2, Phone, Mail, Home, Globe } from 'lucide-react';
-import { formatFrequency, getCityFrequencyIndex } from '@/lib/station-details';
+import { bandLabel, cityCount, formatFrequency, getCityFrequencyIndex } from '@/lib/station-details';
 import { cityPageSlugs } from '@/lib/city-pages';
 import { slugify } from '@/lib/utils';
 import type { Station, StationDetails } from '@/types';
@@ -51,11 +51,12 @@ export function StationDetailsSections({
   if (details.network && details.network !== details.owner)
     facts.push({ icon: <Building2 className="h-4 w-4" />, label: 'Grup', value: details.network });
   facts.push({ icon: <MapPin className="h-4 w-4" />, label: 'Tip', value: TYPE_LABEL[details.type] });
-  if (details.frequencies.length > 0)
+  const nCities = cityCount(details.frequencies);
+  if (nCities > 0)
     facts.push({
       icon: <MapPin className="h-4 w-4" />,
       label: 'Frecvențe',
-      value: `${details.frequencies.length} ${details.frequencies.length === 1 ? 'oraș' : 'orașe'}`,
+      value: `${nCities} ${nCities === 1 ? 'oraș' : 'orașe'}`,
     });
 
   const freqs = [...details.frequencies].sort((a, b) => a.city.localeCompare(b.city, 'ro'));
@@ -127,7 +128,9 @@ export function StationDetailsSections({
           <p className="text-muted-foreground mt-2 text-sm">
             {freqs.length === 1
               ? `${name} emite pe ${formatFrequency(freqs[0].mhz)} în ${freqs[0].city}.`
-              : `${name} se aude pe FM în ${freqs.length} orașe. Dacă nu prinzi postul la radio, îl asculți online pe această pagină.`}
+              : nCities === 1
+                ? `${name} emite pe ${freqs.map((f) => formatFrequency(f.mhz)).join(' și ')} în ${freqs[0].city}.`
+                : `${name} se aude pe ${bandLabel(freqs)} în ${nCities} orașe. Dacă nu prinzi postul la radio, îl asculți online pe această pagină.`}
           </p>
           <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
             {freqs.map((f) => {

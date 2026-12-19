@@ -1,7 +1,7 @@
 {
   "slug": "lattemiele",
   "name": "Lattemiele",
-  "description": "Lattemiele, post de muzică italiană înființat în 1982 la Bologna, cu sediul la Milano, cu hituri clasice și actuale, horoscop și sloganul „La tua musica italiana”.",
+  "description": "Lattemiele, post de muzică italiană înființat în 1982 la Bologna, cu sediul la Milano, cu hituri italiene din anii '70 până azi și horoscop.",
   "city": "Milano",
   "region": "Lombardia",
   "country": "IT",
@@ -18,7 +18,7 @@
     "frequency": null,
     "popularity": "medium"
   },
-  "slogan": "La tua musica italiana",
+  "slogan": null,
   "foundedYear": 1982,
   "owner": "PRL S.r.l.",
   "network": "PRS Mediagroup",
@@ -155,7 +155,8 @@
     "https://www.lattemiele.com/programmi/lattemiele-a-casa-mia/",
     "https://www.lattemiele.com/programmi/la-dolce-vita/",
     "https://www.lattemiele.com/programmi/mi-fai-stare-bene/",
-    "https://www.lattemiele.com/programmi/i-numeri-1/"
+    "https://www.lattemiele.com/programmi/i-numeri-1/",
+    "https://www.lattemiele.com/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

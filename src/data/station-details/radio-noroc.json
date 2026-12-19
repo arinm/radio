@@ -20,12 +20,12 @@
   },
   "slogan": "Din Inima Moldovei!",
   "foundedYear": 2005,
-  "owner": "Noroc Media",
+  "owner": "Noroc Media SRL",
   "network": "Noroc Media",
   "history": [
     "Radio Noroc a început să emită în direct la 16 noiembrie 2005, din Chișinău. Ideea îi aparține lui Nichifor Banzari, iar scopul a fost să aducă la public muzica populară autentică, adesea ocolită de alte posturi. Emblema postului este vocea lui Dumitru Chicu, iar logoul în formă de potcoavă simbolizează norocul.",
     "Programul combină muzica populară veche și noutățile, romanțele și pop-folkul cu emisiuni de dimineață, rubrici culturale, sfaturi pentru părinți și buletine de știri din oră în oră. Postul organizează concerte live cu orchestre populare și acordă trofeul Potcoava de Aur, primul fiind primit de Zinaida Julea și Ion Suruceanu. Echipa include nume ca Andrei și Sanda Porubin, Diana Meaun sau Valeria Oțel.",
-    "Radio Noroc face parte din Noroc Media, grup care mai include televiziunea Noroc TV; în iulie 2022, omul de afaceri Ces Ciuhrii a preluat Noroc Media. Postul emite în Chișinău pe 99,7 MHz, iar rețeaua are 16 emițători FM, printre care Bălți (107,2), Comrat (99,5), Orhei (98,3), Hîncești (106,2) și Ungheni (106,0). Site-ul lui indică o audiență de aproximativ un milion de moldoveni din diaspora."
+    "Radio Noroc face parte din Noroc Media, grup care mai include televiziunea Noroc TV; în iulie 2022, omul de afaceri Ces Ciuhrii a preluat Noroc Media. Postul emite în Chișinău pe 99,7 MHz, iar rețeaua are 18 emițători FM, printre care Bălți (107,2), Comrat (99,5), Orhei (98,3), Hîncești (106,2) și Ungheni (106,0). Site-ul lui indică o audiență de aproximativ un milion de moldoveni din diaspora."
   ],
   "frequencies": [],
   "shows": [
@@ -133,7 +133,9 @@
     "https://www.radionoroc.md/despre-noi",
     "https://www.radionoroc.md/contact",
     "https://ro.wikipedia.org/wiki/Radio_Noroc",
-    "https://en.wikipedia.org/wiki/Radio_Noroc"
+    "https://en.wikipedia.org/wiki/Radio_Noroc",
+    "https://consiliuaudiovizual.md/registers/registrul-furnizorilor-de-servicii-media-de-radiodifuziune-sonora/",
+    "https://media-azi.md/en/?p=5501"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

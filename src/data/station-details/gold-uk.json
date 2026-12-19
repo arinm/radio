@@ -36,7 +36,7 @@
       "hosts": [
         "James Bassam"
       ],
-      "days": "luni–joi",
+      "days": "luni–vineri",
       "time": "07:00–11:00"
     },
     {
@@ -44,8 +44,16 @@
       "hosts": [
         "Kirsty Gallacher"
       ],
-      "days": "luni–vineri",
+      "days": "luni–joi",
       "time": "16:00–19:00"
+    },
+    {
+      "name": "Gold Radio Drive",
+      "hosts": [
+        "Kirsty Gallacher"
+      ],
+      "days": "vineri",
+      "time": "16:00–18:00"
     },
     {
       "name": "Simon Rimmer",
@@ -78,5 +86,5 @@
     "https://www.goldradio.com/radio/schedule/",
     "https://www.goldradio.com/contact/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

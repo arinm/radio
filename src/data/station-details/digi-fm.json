@@ -239,7 +239,7 @@
       "hosts": [
         "Alice Tudor"
       ],
-      "days": "luni–marți",
+      "days": null,
       "time": "10:00–13:00"
     },
     {
@@ -247,7 +247,7 @@
       "hosts": [
         "Gabriel Cindea"
       ],
-      "days": "miercuri",
+      "days": null,
       "time": "10:00–13:00"
     },
     {
@@ -255,7 +255,7 @@
       "hosts": [
         "Alex Vidia"
       ],
-      "days": "vineri",
+      "days": null,
       "time": "10:00–13:00"
     },
     {
@@ -289,7 +289,7 @@
       "hosts": [
         "Marius Dobre"
       ],
-      "days": "luni–miercuri, vineri",
+      "days": null,
       "time": "19:00–22:00"
     },
     {
@@ -354,6 +354,6 @@
     "https://www.digi24.ro/stiri/actualitate/radiourile-campus-media-tv-isi-confirma-directia-in-valul-i-de-audienta-2026-aproape-22-milioane-de-ascultatori-zilnic-3776013",
     "https://www.digi24.ro/stiri/actualitate/campus-media-tv-ramane-o-voce-puternica-in-presa-romaneasca-peste-22-milioane-de-ascultatori-zilnic-pe-frecvente-3406213"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Digi FM live, gratuit: „Newsic Radio”, postul Digi lansat în 2015, cu știri din jumătate în jumătate de oră și muzică Hot AC. În București îl găsești pe 97.9 FM, iar oriunde, online."
 }

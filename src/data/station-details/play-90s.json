@@ -3,11 +3,11 @@
   "type": "online",
   "slogan": null,
   "foundedYear": 2008,
-  "owner": null,
+  "owner": "Play Broadcasting Media SRL",
   "network": "Play Radio",
   "history": [
     "Play Radio a pornit pe 1 aprilie 2008 la Buzău, ca post exclusiv online cu format CHR. Pe 31 octombrie 2008, după mutarea la Constanța, a fost relansat cu un format dedicat muzicii dance, electronice și eurodance din anii ’90. Canalul Play 90’s difuzează non-stop piese lansate între 1990 și 1999 și se adresează ascultătorilor de 28–49 de ani.",
-    "Play Radio mai operează Play Café, care folosește sloganul „Muzică… La Superlativ”, și Play Urban, lansat pe 10 mai 2021. Postul se prezintă ca primul radio din România dedicat exclusiv muzicii dance. În iunie 2022 a câștigat un concurs CNA pentru o frecvență în Constanța și a anunțat că va emite pe 91,6 FM; postul spune că nu are alte planuri FM în alte orașe."
+    "Play Radio mai operează canalele online Play Café, care folosește sloganul „Muzică… La Superlativ”, și Play Urban, lansat pe 10 mai 2021. Pe 30 iunie 2022 postul a câștigat concursul CNA pentru frecvența 91,6 MHz din Constanța, iar pe 3 aprilie 2023 a început să emită pe 91,6 FM, după ce funcționase doar online. Play 90’s rămâne un canal exclusiv online, separat de emisia FM din Constanța. Sigla Play Radio România este o marcă înregistrată a Play Broadcasting Media SRL."
   ],
   "frequencies": [],
   "shows": [],
@@ -24,8 +24,10 @@
   },
   "sources": [
     "https://playradio.org/despre-noi/",
-    "https://www.playradio.org"
+    "https://www.playradio.org",
+    "https://playradio.ro/despre-noi/",
+    "https://www.media-max.ro/castigatori-frecvente-radio-iunie-2022/"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Play 90s live, gratuit: canalul online Play Radio cu piese lansate între 1990 și 1999, dance, electronic și eurodance, pentru nostalgici. Retrăiește non-stop atmosfera anilor ’90."
 }

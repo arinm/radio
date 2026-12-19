@@ -8,7 +8,7 @@
   "history": [
     "Rock FM a pornit luni, 25 octombrie 2010, după ce lansarea fusese anunțată vineri, 22 octombrie, de SBS Broadcasting Media. Postul a preluat cele opt frecvențe ale lui One FM, un post lansat la 4 august 2007 din rebrandingul Mix FM, care din 1 octombrie 2010 a rămas doar online. Aparatura de emisie nu s-a schimbat, pentru că grupul își conducea stațiile integrat.",
     "Formatul ales de la început este classic rock: o selecție de muzică rock de calitate, atât din repertoriul internațional, cât și din cel românesc. Conducerea rețelei vedea în rock o nișă neacoperită de piață, cu succes dovedit. Din echipa de la lansare făceau parte Cristi Hrubaru, director de programe, Alin Dincă, Mihai Georgescu, Coiotu’, solistul trupei Trooper, Claudiu Cârțână și Ionuț Scutariu.",
-    "Postul aparține astăzi grupului Antenna Entertainment, din care fac parte și Kiss FM, Magic FM și One FM. Semnalul se aude în București, pe 100,6 MHz, și în Bistrița, Brașov, Cluj-Napoca, Constanța, Galați și Brăila, Sibiu, Sighișoara, Suceava, Târgu Mureș și Vaslui, iar programul poate fi ascultat și online. Pe site apar știri despre artiști rock clasici și noi, precum și rubrici proprii despre concerte și albume.",
+    "Postul aparține astăzi grupului Antenna Entertainment, din care fac parte și Kiss FM, Magic FM și One FM. Semnalul se aude în București, pe 100,6 MHz, și în Arad (90,6 MHz, frecvență câștigată la concursul CNA din iulie 2025), Bistrița, Brașov, Cluj-Napoca, Constanța, Galați și Brăila, Sibiu, Sighișoara, Suceava, Târgu Mureș și Vaslui, iar programul poate fi ascultat și online. Pe site apar știri despre artiști rock clasici și noi, precum și rubrici proprii despre concerte și albume.",
     "În grila de azi, de luni până vineri, ascultătorii au Rock In the Morning cu Ciprian Muntele, Rockaholic cu Alin Dincă, Rock This Way cu Lucian Boariu și Rock Driver cu Cristian Hrubaru, fiecare cu câte trei ore de emisie. Sâmbăta și duminica, între 12:00 și 16:00, este Rock Weekend, tot cu Alin Dincă, care a început în radio în 2001, la un post din Târgoviște, și a înființat trupa Trooper.",
     "În valul al treilea din 2025 (1 septembrie–14 decembrie), măsurat de Mercury Research și IRES pentru Asociația pentru Radio Audiență, Rock FM a avut în București o audiență zilnică de 153.500 de ascultători, locul șase, după Radio ZU, Radio România Actualități, Magic FM, Europa FM și Kiss FM. La nivel național, în aceeași perioadă, postul a avut 496.200 de ascultători pe zi, locul opt."
   ],
@@ -17,6 +17,11 @@
       "city": "București",
       "county": "București",
       "mhz": "100.6"
+    },
+    {
+      "city": "Arad",
+      "county": "Arad",
+      "mhz": "90.6"
     },
     {
       "city": "Bistrița",
@@ -138,8 +143,9 @@
     "https://www.rockfm.ro/emisiune/12/rock-weekend",
     "https://www.cotidianul.ro/postul-de-radio-rock-fm-va-fi-lansat-luni-pe-frecventele-one-fm/",
     "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630",
-    "https://www.forbes.ro/?p=484288"
+    "https://www.forbes.ro/?p=484288",
+    "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Rock FM live, gratuit: „It Rocks!”, post de classic rock pornit pe 25 octombrie 2010, cu piese din anii ’60–’90 și rock mai recent. În București îl găsești pe 100.6 FM, sau online."
 }

@@ -32,25 +32,19 @@
     {
       "name": "Zenemix",
       "hosts": [],
-      "days": "joi–sâmbătă",
+      "days": null,
       "time": "00:00–03:00"
     },
     {
       "name": "Komment",
       "hosts": [],
-      "days": "joi–sâmbătă",
+      "days": null,
       "time": "07:00–08:00"
-    },
-    {
-      "name": "Vezércikk",
-      "hosts": [],
-      "days": "joi–vineri",
-      "time": "08:00–09:00"
     },
     {
       "name": "Napindító",
       "hosts": [],
-      "days": "joi–vineri",
+      "days": null,
       "time": "10:00–11:30"
     },
     {
@@ -58,13 +52,13 @@
       "hosts": [
         "Jeszenszky Zsolt"
       ],
-      "days": "joi",
+      "days": null,
       "time": "12:00–13:00"
     },
     {
       "name": "Láncreakció",
       "hosts": [],
-      "days": "joi–vineri",
+      "days": null,
       "time": "14:00–15:00"
     },
     {
@@ -77,27 +71,19 @@
         "Szabó Gergely",
         "Czirják Imre"
       ],
-      "days": "joi–sâmbătă",
+      "days": null,
       "time": "15:30–18:00"
-    },
-    {
-      "name": "Morál",
-      "hosts": [
-        "Hal Melinda"
-      ],
-      "days": "vineri",
-      "time": "06:00–07:00"
     },
     {
       "name": "Magyar Hangok",
       "hosts": [],
-      "days": "sâmbătă",
+      "days": null,
       "time": "08:00–09:00"
     },
     {
       "name": "Szabad Magyarok",
       "hosts": [],
-      "days": "sâmbătă",
+      "days": null,
       "time": "09:00–10:00"
     },
     {
@@ -105,13 +91,13 @@
       "hosts": [
         "Bálint Botond"
       ],
-      "days": "sâmbătă",
+      "days": null,
       "time": "12:00–13:00"
     },
     {
       "name": "Hang-adó",
       "hosts": [],
-      "days": "sâmbătă",
+      "days": null,
       "time": "14:00–15:00"
     }
   ],
@@ -125,7 +111,9 @@
     "https://hu.wikipedia.org/wiki/H%C3%ADr_FM",
     "https://hirfm.hu/",
     "https://hirfm.hu/adasrend",
-    "https://hirfm.hu/impresszum"
+    "https://hirfm.hu/impresszum",
+    "https://nmhh.hu/dokumentum/256361/mediatanacs_2025_12_02_ules_jegyzokonyv.pdf",
+    "https://444.hu/2021/07/10/tovabb-hizik-a-kesma-birodalom"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

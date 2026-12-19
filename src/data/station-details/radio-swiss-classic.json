@@ -18,14 +18,14 @@
     "popularity": "medium"
   },
   "slogan": "MUSIC. PURE.",
-  "foundedYear": 1956,
+  "foundedYear": 1998,
   "owner": "SRG SSR (Swiss Satellite Radio)",
   "network": null,
   "history": [
     "Radio Swiss Classic, cunoscut înainte simplu ca „Classic”, aparține diviziei Swiss Satellite Radio din cadrul corporației publice elvețiene SRG SSR. Între 1956 și 1998 a existat ca program special al Telefonului Rundspruch elvețian, iar sub forma actuală emite din 1998. Postul are două surori, Radio Swiss Pop și Radio Swiss Jazz.",
     "Formatul este muzică clasică non-stop, fără știri, fără reclame și fără prezentatori: piesele sunt anunțate pe scurt, în germană, franceză și italiană, de vorbitori profesioniști care înregistrează anunțurile. Selecția și succesiunea pieselor sunt făcute de o echipă mică de editori muzicali din studioul SRF din Basel. Repertoriul numără în medie circa 6.500 de titluri, iar aproximativ jumătate din muzică are legătură cu Elveția.",
     "Noaptea, frecvența găzduiește „Notturno”, programul de noapte comun al posturilor Radio SRF 2 Kultur și Rete Due. Semnalul ajunge în Elveția prin cablu, DAB+, internet și satelit, iar în restul Europei prin satelitul Eutelsat Hotbird; în Tirolul de Sud este difuzat de Rundfunk-Anstalt Südtirol, în DAB+.",
-    "În prima jumătate a anului 2021, potrivit Mediapulse, postul avea la nivel național 125.510 ascultători pe zi (luni–duminică, persoane de peste 15 ani), cu o durată medie de ascultare de aproximativ 62 de minute. Cei mai mulți, circa 89.000, erau în Elveția germană. În septembrie 2026 Swiss Satellite Radio a anunțat vânzarea diviziei: operatorul de rețea DAB+ Digris urmează să preia Radio Swiss Classic și Radio Swiss Jazz din iulie 2027."
+    "În prima jumătate a anului 2021, potrivit Mediapulse, postul avea la nivel național 125.510 ascultători pe zi (luni–duminică, persoane de peste 15 ani), cu o durată medie de ascultare de aproximativ 62 de minute. Cei mai mulți, circa 89.000, erau în Elveția germană. La 17 septembrie 2026 SRG SSR a anunțat vânzarea posturilor sale muzicale: operatorul de rețele DAB+ Digris urmează să preia Radio Swiss Classic și Radio Swiss Jazz din iulie 2027."
   ],
   "frequencies": [],
   "shows": [],
@@ -39,7 +39,8 @@
     "https://de.wikipedia.org/wiki/Radio_Swiss_Classic",
     "https://www.radioswissclassic.ch/de",
     "https://www.radioswissclassic.ch/de/ueber-uns",
-    "https://www.radioswissclassic.ch/de/kontakt"
+    "https://www.radioswissclassic.ch/de/kontakt",
+    "https://www.srf.ch/news/schweiz/radio-swiss-pop-und-co-srg-verkauft-ihre-drei-musikspartenradios"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

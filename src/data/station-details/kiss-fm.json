@@ -44,11 +44,6 @@
       "mhz": "88.5"
     },
     {
-      "city": "Bârlad",
-      "county": "Vaslui",
-      "mhz": "88.0"
-    },
-    {
       "city": "Bistrița",
       "county": "Bistrița-Năsăud",
       "mhz": "92.0"
@@ -74,29 +69,14 @@
       "mhz": "91.3"
     },
     {
-      "city": "Caracal",
-      "county": "Olt",
-      "mhz": "93.8"
-    },
-    {
       "city": "Caransebeș",
       "county": "Caraș-Severin",
-      "mhz": "93.8"
+      "mhz": "92.0"
     },
     {
       "city": "Călărași",
       "county": "Călărași",
       "mhz": "98.5"
-    },
-    {
-      "city": "Câmpia Turzii",
-      "county": "Cluj",
-      "mhz": "97.8"
-    },
-    {
-      "city": "Câmpulung Muscel",
-      "county": "Argeș",
-      "mhz": "95.9"
     },
     {
       "city": "Cluj-Napoca",
@@ -121,7 +101,7 @@
     {
       "city": "Drobeta-Turnu Severin",
       "county": "Mehedinți",
-      "mhz": "101.1"
+      "mhz": "101.2"
     },
     {
       "city": "Focșani",
@@ -139,16 +119,6 @@
       "mhz": "96.5"
     },
     {
-      "city": "Harghita-Băi",
-      "county": "Harghita",
-      "mhz": "104.7"
-    },
-    {
-      "city": "Hârlău",
-      "county": "Iași",
-      "mhz": "87.6"
-    },
-    {
       "city": "Hunedoara",
       "county": "Hunedoara",
       "mhz": "92.1"
@@ -157,21 +127,6 @@
       "city": "Iași",
       "county": "Iași",
       "mhz": "91.9"
-    },
-    {
-      "city": "Lugoj",
-      "county": "Timiș",
-      "mhz": "91.9"
-    },
-    {
-      "city": "Mahmudia",
-      "county": "Tulcea",
-      "mhz": "96.8"
-    },
-    {
-      "city": "Mangalia",
-      "county": "Constanța",
-      "mhz": "89.0"
     },
     {
       "city": "Miercurea Ciuc",
@@ -209,11 +164,6 @@
       "mhz": "92.8"
     },
     {
-      "city": "Predeal",
-      "county": "Brașov",
-      "mhz": "92.1"
-    },
-    {
       "city": "Râmnicu Vâlcea",
       "county": "Vâlcea",
       "mhz": "99.2"
@@ -222,11 +172,6 @@
       "city": "Reșița",
       "county": "Caraș-Severin",
       "mhz": "97.1"
-    },
-    {
-      "city": "Roman",
-      "county": "Neamț",
-      "mhz": "92.9"
     },
     {
       "city": "Satu Mare",
@@ -246,12 +191,12 @@
     {
       "city": "Sighișoara",
       "county": "Mureș",
-      "mhz": "107.3"
+      "mhz": "107.0"
     },
     {
       "city": "Sinaia",
       "county": "Prahova",
-      "mhz": "104.7"
+      "mhz": "104.0"
     },
     {
       "city": "Suceava",
@@ -272,11 +217,6 @@
       "city": "Târgoviște",
       "county": "Dâmbovița",
       "mhz": "98.0"
-    },
-    {
-      "city": "Târgu Bujor",
-      "county": "Galați",
-      "mhz": "90.8"
     },
     {
       "city": "Târgu Jiu",
@@ -307,6 +247,11 @@
       "city": "Zalău",
       "county": "Sălaj",
       "mhz": "91.5"
+    },
+    {
+      "city": "Sulina",
+      "county": "Tulcea",
+      "mhz": "96.8"
     }
   ],
   "shows": [
@@ -420,8 +365,9 @@
     "https://www.kissfm.ro/contact",
     "https://www.kissfm.ro/grila",
     "https://www.kissfm.ro/retea",
-    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630"
+    "https://www.forbes.ro/radiourile-cu-cele-mai-mari-audiente-in-bucuresti-1-septembrie-14-decembrie-2025-484630",
+    "https://api.kissfm.ro/api/v2/bootstrap-config"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Kiss FM live, gratuit: „#1 Hit Radio” din 1990, cu hiturile momentului, DesKiss Dimineața și topul Kiss TOP 40. În București îl găsești pe 96.1 FM, iar oriunde, online."
 }
