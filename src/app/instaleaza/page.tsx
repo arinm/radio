@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { SITE_NAME, SITE_URL } from '@/lib/constants';
 import { breadcrumbJsonLd } from '@/lib/seo';
+import { InstallNowButton } from '@/components/InstallNowButton';
 
 export const metadata: Metadata = {
   title: 'Instalează Aplicația',
@@ -91,6 +92,7 @@ export default function InstaleazaPage() {
             Adaugă aplicația pe ecranul principal al telefonului sau
             calculatorului. Fără App Store, fără descărcare — direct din browser.
           </p>
+          <InstallNowButton />
         </div>
 
         {/* Benefits */}

@@ -28,6 +28,11 @@ const nextConfig: NextConfig = {
   // Performance: Enable React strict mode for catching issues early
   reactStrictMode: true,
 
+  // Service worker cache generation: the deployed commit on Vercel, a fixed value elsewhere.
+  env: {
+    NEXT_PUBLIC_SW_VERSION: process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 12) || 'v2',
+  },
+
   // Images: every logo is local (/logos). No remotePatterns, so /_next/image
   // cannot be used to optimize images from other sites on our quota.
   images: {

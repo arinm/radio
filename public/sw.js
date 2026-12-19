@@ -1,19 +1,36 @@
 /// <reference lib="webworker" />
 
-const CACHE_VERSION = 'v1';
+// One cache generation per deploy: ServiceWorkerRegister registers /sw.js?v=<commit>, so each deploy
+// installs a new worker, which re-caches the offline page and deletes the previous generation (old
+// build files, pages pointing at them, replaced logos). The v1 caches also held other hosts' files
+// (HLS segments of live streams) without limit; they go the same way.
+const CACHE_VERSION = new URL(self.location.href).searchParams.get('v') || 'v2';
 const STATIC_CACHE = `static-${CACHE_VERSION}`;
 const DYNAMIC_CACHE = `dynamic-${CACHE_VERSION}`;
 const IMAGE_CACHE = `images-${CACHE_VERSION}`;
+// Its own cache, so trimming the others never removes it.
+const OFFLINE_CACHE = `offline-${CACHE_VERSION}`;
+// Entry caps, oldest out first: pages and API answers kept for offline use, and logos (one entry per
+// size). Build files are not capped: a generation holds one build's files, and capping them could
+// remove the ones the cached offline page needs.
+const MAX_ENTRIES = { [DYNAMIC_CACHE]: 80, [IMAGE_CACHE]: 300 };
 
 const PRECACHE_URLS = ['/offline'];
 
 // Install: pre-cache offline page
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(STATIC_CACHE).then((cache) => cache.addAll(PRECACHE_URLS))
-  );
+  event.waitUntil(precacheOfflinePage());
   self.skipWaiting();
 });
+
+// The offline page and the build files it uses (CSS, JS), so it renders without the network.
+async function precacheOfflinePage() {
+  const cache = await caches.open(OFFLINE_CACHE);
+  await cache.addAll(PRECACHE_URLS);
+  const html = await (await cache.match(PRECACHE_URLS[0])).text();
+  const assets = [...new Set(html.match(/\/_next\/static\/[^"'\s<>]+?\.(?:css|js)/g) || [])];
+  await cache.addAll(assets).catch(() => {}); // best effort: the page itself is what matters
+}
 
 // Activate: clean old caches
 self.addEventListener('activate', (event) => {
@@ -21,12 +38,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter(
-            (key) =>
-              key !== STATIC_CACHE &&
-              key !== DYNAMIC_CACHE &&
-              key !== IMAGE_CACHE
-          )
+          .filter((key) => ![STATIC_CACHE, DYNAMIC_CACHE, IMAGE_CACHE, OFFLINE_CACHE].includes(key))
           .map((key) => caches.delete(key))
       )
     )
@@ -42,16 +54,14 @@ self.addEventListener('fetch', (event) => {
   // Skip non-GET requests
   if (request.method !== 'GET') return;
 
-  // Skip chrome-extension and other non-http(s)
-  if (!url.protocol.startsWith('http')) return;
+  // Only this site's own files. Live streams (and their HLS segments), Google Analytics and
+  // every other host go straight to the network and are never cached.
+  if (url.origin !== self.location.origin) return;
 
-  // Skip audio streams (don't cache live radio)
-  if (
-    request.headers.get('accept')?.includes('audio') ||
-    url.pathname.includes('/stream')
-  ) {
-    return;
-  }
+  // Next's RSC payloads (client navigation and <Link> prefetches) are not kept: a page prefetches dozens,
+  // which would push out the pages saved for offline use. Offline, Next then loads the page itself,
+  // which comes from the cache (or the offline page).
+  if (request.headers.get('RSC') === '1' || url.searchParams.has('_rsc')) return;
 
   // Static assets: cache-first
   if (
@@ -63,9 +73,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Images (logos): cache-first
+  // Images (logos, also through the image optimizer): cache-first
   if (
     url.pathname.startsWith('/logos/') ||
+    url.pathname.startsWith('/_next/image') ||
     url.pathname.match(/\.(png|jpg|jpeg|svg|webp|avif|ico)$/)
   ) {
     event.respondWith(cacheFirst(request, IMAGE_CACHE));
@@ -88,6 +99,27 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(networkFirst(request, DYNAMIC_CACHE));
 });
 
+// Store a copy, then trim the cache to its cap.
+async function store(cacheName, request, response) {
+  const cache = await caches.open(cacheName);
+  await cache.put(request, response);
+  if (MAX_ENTRIES[cacheName]) trim(cacheName);
+}
+
+// Trims run one after another per cache, so the last one sees every finished put. Keys come oldest
+// first; a put replaces an older entry for the same URL and moves it to the end.
+const trimQueue = {};
+function trim(cacheName) {
+  trimQueue[cacheName] = (trimQueue[cacheName] || Promise.resolve())
+    .then(async () => {
+      const cache = await caches.open(cacheName);
+      const keys = await cache.keys();
+      const excess = keys.length - MAX_ENTRIES[cacheName];
+      if (excess > 0) await Promise.all(keys.slice(0, excess).map((key) => cache.delete(key)));
+    })
+    .catch(() => {});
+}
+
 // Cache-first strategy
 async function cacheFirst(request, cacheName) {
   const cached = await caches.match(request);
@@ -96,8 +128,7 @@ async function cacheFirst(request, cacheName) {
   try {
     const response = await fetch(request);
     if (response.ok) {
-      const cache = await caches.open(cacheName);
-      cache.put(request, response.clone());
+      store(cacheName, request, response.clone()).catch(() => {});
     }
     return response;
   } catch {
@@ -110,8 +141,7 @@ async function networkFirst(request, cacheName) {
   try {
     const response = await fetch(request);
     if (response.ok) {
-      const cache = await caches.open(cacheName);
-      cache.put(request, response.clone());
+      store(cacheName, request, response.clone()).catch(() => {});
     }
     return response;
   } catch {
@@ -125,8 +155,7 @@ async function networkFirstWithOffline(request) {
   try {
     const response = await fetch(request);
     if (response.ok) {
-      const cache = await caches.open(DYNAMIC_CACHE);
-      cache.put(request, response.clone());
+      store(DYNAMIC_CACHE, request, response.clone()).catch(() => {});
     }
     return response;
   } catch {

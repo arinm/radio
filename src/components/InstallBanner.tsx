@@ -2,26 +2,24 @@
 
 import { useState, useEffect, useSyncExternalStore } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Download, X } from 'lucide-react';
 import { readConsentCookie, subscribeConsent } from '@/hooks/useConsent';
-
-interface BeforeInstallPromptEvent extends Event {
-  prompt: () => Promise<void>;
-  userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
-}
-
-const DISMISSED_KEY = 'radiovibe_install_dismissed';
-const DISMISS_DURATION = 7 * 24 * 60 * 60 * 1000; // 7 days
+import {
+  DISMISSED_KEY,
+  getInstallPrompt,
+  isAppInstalled,
+  promptInstall,
+  subscribeInstallPrompt,
+} from '@/lib/install-prompt';
 
 const hasConsentCookie = () => readConsentCookie() !== null;
-const subscribeNothing = () => () => {};
 
-/** Not installed and not dismissed in the last 7 days. Read in the browser only. */
+/** Not installed and never refused. Read in the browser only. */
 function isEligible(): boolean {
+  if (isAppInstalled()) return false;
   try {
-    if (window.matchMedia('(display-mode: standalone)').matches) return false;
-    const dismissed = parseInt(localStorage.getItem(DISMISSED_KEY) || '', 10);
-    return !(dismissed && Date.now() - dismissed < DISMISS_DURATION);
+    return localStorage.getItem(DISMISSED_KEY) === null;
   } catch {
     return false;
   }
@@ -31,25 +29,15 @@ const isMobileDevice = () =>
   /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
 
 export function InstallBanner() {
-  const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
-  const [isInstalling, setIsInstalling] = useState(false);
+  const pathname = usePathname();
   const [timerDone, setTimerDone] = useState(false);
   const [closed, setClosed] = useState(false);
   // The banner waits until the cookie choice is made (the cookie is read again on 'consent-updated').
   const hasConsent = useSyncExternalStore(subscribeConsent, hasConsentCookie, () => false);
-  const eligible = useSyncExternalStore(subscribeNothing, isEligible, () => false);
-
-  // Chrome fires beforeinstallprompt once, early: catch it from the first render, even
-  // before the cookie choice, and keep it for the "Instalează" button.
-  useEffect(() => {
-    if (!isEligible()) return; // leave the browser's own install UI alone
-    const handleBeforeInstallPrompt = (e: Event) => {
-      e.preventDefault();
-      setDeferredPrompt(e as BeforeInstallPromptEvent);
-    };
-    window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
-    return () => window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
-  }, []);
+  // Re-read when the install prompt arrives or the app gets installed.
+  const eligible = useSyncExternalStore(subscribeInstallPrompt, isEligible, () => false);
+  // Chrome's install prompt, caught in <head> before hydration (src/lib/install-prompt.ts).
+  const deferredPrompt = useSyncExternalStore(subscribeInstallPrompt, getInstallPrompt, () => null);
 
   // iOS/Safari has no install prompt: on mobile, show the "Vezi cum" banner 2 s after the cookie choice.
   useEffect(() => {
@@ -58,23 +46,7 @@ export function InstallBanner() {
     return () => clearTimeout(mobileTimeout);
   }, [hasConsent]);
 
-  const handleInstall = async () => {
-    if (deferredPrompt) {
-      setIsInstalling(true);
-      try {
-        await deferredPrompt.prompt();
-        const { outcome } = await deferredPrompt.userChoice;
-        if (outcome === 'accepted') {
-          setClosed(true);
-        }
-      } catch {
-        // User cancelled or error
-      }
-      setIsInstalling(false);
-      setDeferredPrompt(null);
-    }
-  };
-
+  /** Closed for good: we ask once. /instaleaza and the footer link remain. */
   const handleDismiss = () => {
     setClosed(true);
     try {
@@ -84,7 +56,18 @@ export function InstallBanner() {
     }
   };
 
-  if (!hasConsent || !eligible || closed || !(deferredPrompt || timerDone)) return null;
+  // The native dialog takes over at once. If it is cancelled, that counts as "Nu";
+  // if it is accepted, appinstalled marks the app as installed.
+  const handleInstall = async () => {
+    setClosed(true);
+    if ((await promptInstall()) === 'dismissed') handleDismiss();
+  };
+
+  // /instaleaza is the instructions page itself (with its own install button).
+  if (pathname === '/instaleaza') return null;
+  // Mobile only: with Chrome's prompt right after the cookie choice, otherwise ("Vezi cum") after 2 s.
+  if (!hasConsent || !eligible || closed) return null;
+  if (!timerDone && !(deferredPrompt && isMobileDevice())) return null;
 
   return (
     <aside aria-label="Instalează RadioVibe" className="install-banner fixed right-4 bottom-4 left-4 z-50 md:hidden">
@@ -115,14 +98,14 @@ export function InstallBanner() {
           {deferredPrompt ? (
             <button
               onClick={handleInstall}
-              disabled={isInstalling}
-              className="flex-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-50"
+              className="flex-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
             >
-              {isInstalling ? 'Se instalează...' : 'Instalează'}
+              Instalează
             </button>
           ) : (
             <Link
               href="/instaleaza"
+              onClick={handleDismiss}
               className="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
             >
               Vezi cum
@@ -132,7 +115,7 @@ export function InstallBanner() {
             onClick={handleDismiss}
             className="rounded-lg border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
           >
-            Nu acum
+            Nu
           </button>
         </div>
       </div>

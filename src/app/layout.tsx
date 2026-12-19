@@ -11,6 +11,7 @@ import { ServiceWorkerRegister } from '@/components/ServiceWorkerRegister';
 import { AnalyticsWrapper } from '@/components/AnalyticsWrapper';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, DEFAULT_LANGUAGE } from '@/lib/constants';
 import { DEFAULT_OG_IMAGE, homeTitle } from '@/lib/seo';
+import { INSTALL_PROMPT_SCRIPT } from '@/lib/install-prompt';
 import './globals.css';
 
 const inter = Inter({
@@ -114,6 +115,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang={DEFAULT_LANGUAGE.split('-')[0]} className={inter.variable} suppressHydrationWarning>
+      <head>
+        {/* Catches Chrome's install prompt before hydration (it fires once, early) */}
+        <script id="install-prompt" dangerouslySetInnerHTML={{ __html: INSTALL_PROMPT_SCRIPT }} />
+      </head>
       <body className="bg-background text-foreground min-h-screen font-sans antialiased">
         <ThemeProvider>
           <PlayerProvider>
