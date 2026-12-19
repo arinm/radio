@@ -1,21 +1,38 @@
 import type { NextConfig } from 'next';
 
+// Content Security Policy, static (no nonce, so pages stay prerendered and cached).
+// 'unsafe-inline' scripts: Next.js inline bootstrap and the next-themes script need it without a nonce.
+// Streams come from many hosts over HTTPS: hls.js fetches them (connect-src) and plays them
+// through MediaSource blobs (media-src), with its transmuxing worker on a blob: URL (worker-src);
+// it also loads an empty `data:,WEBVTT` caption track.
+// GA4 loads gtag.js from googletagmanager.com after consent and sends hits to google-analytics.com.
+const isDev = process.env.NODE_ENV !== 'production';
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} https://www.googletagmanager.com`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com",
+  "font-src 'self'",
+  "connect-src 'self' https: https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+  "media-src 'self' https: blob: data:",
+  "worker-src 'self' blob:",
+  "manifest-src 'self'",
+  "frame-src 'none'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+].join('; ');
+
 const nextConfig: NextConfig = {
   // Performance: Enable React strict mode for catching issues early
   reactStrictMode: true,
 
-  // Performance: Optimize images with allowed external domains
+  // Images: every logo is local (/logos). No remotePatterns, so /_next/image
+  // cannot be used to optimize images from other sites on our quota.
   images: {
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 86400, // 24h
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-        // In production, restrict to known logo CDN domains:
-        // hostname: 'cdn.radiovibe.ro',
-      },
-    ],
   },
 
   // Performance: Enable compression
@@ -33,11 +50,11 @@ const nextConfig: NextConfig = {
   // Security headers
   async headers() {
     const securityHeaders = [
+      { key: 'Content-Security-Policy', value: contentSecurityPolicy },
       { key: 'X-DNS-Prefetch-Control', value: 'on' },
       { key: 'X-Content-Type-Options', value: 'nosniff' },
       { key: 'X-Frame-Options', value: 'DENY' },
       { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-      { key: 'X-XSS-Protection', value: '1; mode=block' },
       {
         key: 'Permissions-Policy',
         value: 'camera=(), microphone=(), geolocation=(), payment=()',

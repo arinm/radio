@@ -20,24 +20,19 @@
     "popularity": "low"
   },
   "slogan": "Radio la maxim!",
-  "foundedYear": null,
+  "foundedYear": 1996,
   "owner": "SC Scorpion Impex Evenimentul Sibian SRL",
   "network": null,
   "history": [
-    "Eveniment FM este un post de radio local din Sibiu, care emite pe 103,2 MHz în oraș și pe 88,5 MHz la Agnita, precum și online, sub sloganul „Radio la maxim!”. Licențele audiovizuale pentru Eveniment TV și Radio Eveniment FM Sibiu aparțin societății SC Scorpion Impex Evenimentul Sibian SRL, al cărei director general și asociat majoritar, cu 95% din capital, este Calin Lucian Alin. Anul lansării postului nu este menționat pe site.",
+    "Eveniment FM este un post de radio local din Sibiu, care emite pe 103,2 MHz în oraș și online, sub sloganul „Radio la maxim!”. Licențele audiovizuale pentru Eveniment TV și Radio Eveniment FM Sibiu aparțin societății SC Scorpion Impex Evenimentul Sibian SRL, al cărei director general și asociat majoritar, cu 95% din capital, este Calin Lucian Alin. Prima emisie a postului a avut loc pe 1 martie 1996, la Sibiu.",
     "Grila este aceeași în fiecare zi a săptămânii. Ziua începe cu Info Matinal, între 7:00 și 10:00, și continuă cu Muzica ta (dedicații), Radio Mall și La sueta, două emisiuni de tip magazin. După-amiaza urmează Salut Sibiu, de la 14:00 la 16:00, și Drive time, până la 18:00. Seara, Orele Serii aduc muzică dance între 19:00 și 22:00, apoi Petrecerea și Orele nopții, cu muzică de petrecere, până dimineața.",
-    "Din echipa afișată pe site fac parte DJ-ii Ana Maria Voina și Diana Cerciu, proprietarul Alin Calin și colaboratori pe zona de sunet, imagine și texte. Postul menționează ca parteneri Eveniment TV, Sweet FM și Sweet TV, iar pe pagina de contact figurează și o frecvență Eveniment FM, pe 96,9 MHz, pentru zona Vâlcea–Pitești."
+    "Din echipa afișată pe site fac parte DJ-ii Ana Maria Voina și Diana Cerciu, proprietarul Alin Calin și colaboratori pe zona de sunet, imagine și texte. Postul menționează ca parteneri Eveniment TV, Sweet FM și Sweet TV. Postul a mai avut două frecvențe: 88,5 MHz la Agnita, din 2008, și 96,9 MHz pentru zona Vâlcea–Pitești, obținută în 2017 și transmisă de pe vârful Cozia. În 2023 ambele au trecut la Sweet FM, postul regional al aceluiași grup de presă."
   ],
   "frequencies": [
     {
       "city": "Sibiu",
       "county": "Sibiu",
       "mhz": "103.2"
-    },
-    {
-      "city": "Agnita",
-      "county": "Sibiu",
-      "mhz": "88.5"
     }
   ],
   "shows": [
@@ -106,7 +101,9 @@
     "https://evenimentfm.ro/",
     "https://evenimentfm.ro/index.php/shows-schedule/",
     "https://evenimentfm.ro/index.php/contacts/",
-    "https://evenimentfm.ro/index.php/privacy-policy-2/"
+    "https://evenimentfm.ro/index.php/privacy-policy-2/",
+    "https://www.oradesibiu.ro/2017/06/27/radio-eveniment-sibiu-se-extinde-postul-va-emite-pe-969-la-rm-valcea-si-pitesti/",
+    "https://sweetfm.ro/category/despre-noi/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

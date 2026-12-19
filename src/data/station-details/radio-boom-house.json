@@ -3,20 +3,26 @@
   "type": "online",
   "slogan": null,
   "foundedYear": null,
-  "owner": null,
+  "owner": "TV Sat 2002",
   "network": null,
-  "history": [],
+  "history": [
+    "Radio Boom House Music este unul dintre cele patru canale de radio online ale brandului BOOM, alături de Boom Energy, Boom Gold și Boom Rock. Postul difuzează house, tech house și muzică de club, în flux MP3 de înaltă calitate, la 320 kbps. Brandul BOOM aparține companiei TV Sat 2002, care operează și canalul de televiziune Boom TV, anunțat în decembrie 2024 ca parte a aceleiași familii de canale."
+  ],
   "frequencies": [],
   "shows": [],
   "contact": {
-    "phone": null,
-    "email": null,
+    "phone": "+40 338 569 898",
+    "email": "office@radioboom.ro",
     "address": null
   },
   "social": {},
   "sources": [
-    "https://radioboom.ro"
+    "https://radioboom.ro",
+    "https://live.radioboom.ro/main.html",
+    "https://playtech.ro/2024/se-lanseaza-o-noua-televiziune-in-romania-ce-va-difuza-si-cum-planuieste-sa-cucereasca-telespectatorii-romani/",
+    "https://www.bugetul.ro/grila-tv-din-romania-se-modifica-prin-aparitia-unui-nou-post-tv-se-asteapta-ca-telespectatorii-sa-devoreze-programele-noului-canal-de-televiziune/",
+    "https://live.radioboom.ro/meniu.html"
   ],
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "description": "Ascultă Radio Boom House Music live, gratuit: post online românesc de house, tech house și muzică de club, difuzat în MP3 de înaltă calitate, la 320 kbps, pentru dansat sau pentru fundal de lucru."
 }

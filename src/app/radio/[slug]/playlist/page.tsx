@@ -48,6 +48,7 @@ export default async function PlaylistPage({ params }: Props) {
 
   const [now, day, top] = await Promise.all([
     getNowPlaying(station.slug),
+    // eslint-disable-next-line react-hooks/purity -- server component, one render per ISR revalidation
     getSongsSince(station.slug, new Date(Date.now() - DAY_MS), 400),
     getTopSongs(station.slug, 7, 20),
   ]);

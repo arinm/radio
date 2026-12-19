@@ -48,6 +48,16 @@
       "city": "Rupea",
       "county": "Brașov",
       "mhz": "90.3"
+    },
+    {
+      "city": "Dorohoi",
+      "county": "Botoșani",
+      "mhz": "93.9"
+    },
+    {
+      "city": "Costești",
+      "county": "Argeș",
+      "mhz": "94.8"
     }
   ],
   "shows": [
@@ -102,7 +112,8 @@
     "https://radiosomes.ro/contact",
     "https://radiosomes.ro/emisiuni",
     "https://www.forbes.ro/?p=454282",
-    "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325"
+    "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325",
+    "https://radio-tv.ro/peste-50-de-posturi-noi-de-radio-in-ce-orase-le-vom-putea-asculta-4859.html"
   ],
   "checkedAt": "2026-12-19"
 }

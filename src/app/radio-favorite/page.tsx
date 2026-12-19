@@ -17,6 +17,7 @@ export default function FavoritesPage() {
         Posturile de radio salvate în favorite. Datele sunt stocate local în browserul tău.
       </p>
       <div className="mt-8">
+        <h2 className="sr-only">Posturile tale favorite</h2>
         <FavoritesContent />
       </div>
     </div>

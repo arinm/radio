@@ -40,7 +40,6 @@
 | `/disclaimer` | Static | — | Disclaimer |
 | `/api/search` | API | — | Search endpoint |
 | `/api/stations` | API | — | Station listing/fetch |
-| `/api/health` | API | — | Stream health check |
 | `/sitemap.xml` | Generated | — | SEO sitemap |
 | `/robots.txt` | Generated | — | SEO robots |
 
@@ -86,7 +85,7 @@ Station {
 
 ### Security Checklist
 
-- [x] CSP headers with connect-src allowlist for stream domains
+- [x] Static CSP (next.config.ts): connect-src/media-src allow any https origin (streams come from hundreds of hosts), no unsafe-eval in production
 - [x] HSTS with max-age=63072000, includeSubDomains, preload
 - [x] X-Content-Type-Options: nosniff
 - [x] X-Frame-Options: DENY + frame-ancestors 'none' in CSP
@@ -95,7 +94,6 @@ Station {
 - [x] Rate limiting on all API routes (in-memory, upgradeable to Redis)
 - [x] Input validation with Zod on all API endpoints
 - [x] URL sanitization (protocol whitelist, no credentials)
-- [x] SSRF protection (private IP blocking, timeout, redirect limits)
 - [x] Bot protection (suspicious user-agent blocking)
 - [x] No secrets in client code (env vars pattern)
 - [x] Secure cookie attributes (SameSite, Secure, Path)
@@ -177,7 +175,7 @@ Put behind Nginx/Caddy reverse proxy with:
 - Web Vitals: use `useReportWebVitals` (behind analytics consent)
 - Error tracking: Sentry (optional, configure as necessary-only processing)
 - Server logs: structured JSON format via Next.js logging
-- Health checks: `/api/health` endpoint for uptime monitoring
+- Health checks: none at the moment (the `/api/health` stream checker was removed in Dec 2026)
 
 ### Database Migration (SQLite → PostgreSQL)
 
@@ -276,7 +274,6 @@ Station page:
 - [x] HSTS header present
 - [x] X-Frame-Options: DENY
 - [x] Rate limiting on API routes
-- [x] SSRF protection on health check
 - [x] Input validation (Zod) on all API inputs
 - [x] URL sanitization for all external URLs
 - [x] No secrets in client bundle

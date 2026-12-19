@@ -2,11 +2,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Globe2 } from 'lucide-react';
 import { StationGrid } from '@/components/StationGrid';
-import { Pagination } from '@/components/Pagination';
 import { FAQSection } from '@/components/FAQSection';
 import { getStations } from '@/lib/stations';
 import { breadcrumbJsonLd, faqJsonLd, stationListJsonLd } from '@/lib/seo';
-import { SITE_URL, DEFAULT_PAGE_SIZE, GENRES } from '@/lib/constants';
+import { SITE_URL, FULL_LIST_SIZE, GENRES } from '@/lib/constants';
 import { COUNTRIES, type CountryInfo } from '@/lib/countries';
 import type { FAQItem } from '@/types';
 import { postCount } from '@/lib/utils';
@@ -22,10 +21,9 @@ export function countryTitle(c: CountryInfo): string {
 }
 
 /** Station list for one country, shared by /radio-moldova and /radio-international/[country]. */
-export async function CountryStations({ country, page }: { country: CountryInfo; page: number }) {
-  const result = await getStations({ country: country.code }, page, DEFAULT_PAGE_SIZE);
-  const totalPages = Math.ceil(result.total / DEFAULT_PAGE_SIZE);
-  if (totalPages === 0 || page > totalPages) notFound();
+export async function CountryStations({ country }: { country: CountryInfo }) {
+  const result = await getStations({ country: country.code }, 1, FULL_LIST_SIZE);
+  if (result.total === 0) notFound();
 
   const path = countryPath(country);
   const url = `${SITE_URL}${path}`;
@@ -103,11 +101,6 @@ export async function CountryStations({ country, page }: { country: CountryInfo;
         <div className="mt-8">
           <StationGrid stations={result.stations} />
         </div>
-        {totalPages > 1 && (
-          <div className="mt-8">
-            <Pagination currentPage={page} totalPages={totalPages} basePath={path} />
-          </div>
-        )}
 
         <div className="border-border mt-12 border-t pt-12">
           <FAQSection faqs={faqs} title={`Întrebări frecvente: radio ${isMd ? 'din Moldova' : `din ${country.name}`}`} />

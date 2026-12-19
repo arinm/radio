@@ -2,9 +2,12 @@
  * Seed station descriptions. Writes a unique SEO description for each active station.
  * Run with: npx tsx prisma/seed-descriptions.ts
  */
-import { PrismaClient } from '@prisma/client';
+import { config } from 'dotenv';
+import { createPrismaClient } from '../src/lib/prisma-client';
 
-const prisma = new PrismaClient();
+// Prisma 7 no longer loads env files; .env.local (vercel env pull) wins over .env.
+config({ path: ['.env.local', '.env'], quiet: true });
+const prisma = createPrismaClient();
 
 const DESCRIPTIONS: Record<string, string> = {
   'kiss-fm':
@@ -140,7 +143,7 @@ async function main() {
   console.log(`Found ${stations.length} active stations`);
 
   let updated = 0;
-  let missing: string[] = [];
+  const missing: string[] = [];
 
   for (const station of stations) {
     const description = DESCRIPTIONS[station.slug];

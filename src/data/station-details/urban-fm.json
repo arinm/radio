@@ -20,12 +20,13 @@
     "popularity": "low"
   },
   "slogan": "The City's #1 Urban Music Station",
-  "foundedYear": null,
+  "foundedYear": 2025,
   "owner": null,
   "network": null,
   "history": [
-    "Urban FM este un post de radio din București dedicat muzicii urbane, hip-hop-ului și R&B-ului, cu emisie online. Pe site se prezintă drept „The City's #1 Urban Music Station”, iar în descrierea paginii promite știri despre muzica urbană, cultura hip-hop și conținut exclusiv.",
-    "Frecvența de 92,7 MHz din București a fost atribuită postului în concursul organizat de Consiliul Național al Audiovizualului în 2025. Concursul, cu 56 de frecvențe scoase la licitație, a fost deschis la 30 iunie, iar rezultatele au fost votate la 3 iulie 2025. În București au câștigat trei posturi: Nostalgia Radio (90,2 MHz), Urban FM (92,7 MHz) și Euronews Radio (107,3 MHz). Frecvența figura deja în anexa la Decizia CNA nr. 489 din 21 mai 2025, privind organizarea concursului."
+    "Urban FM este un post de radio din București dedicat muzicii urbane, hip-hop-ului și R&B-ului, care emite pe FM și online. Pe site se prezintă drept „The City's #1 Urban Music Station”, iar în descrierea paginii promite știri despre muzica urbană, cultura hip-hop și conținut exclusiv.",
+    "Frecvența de 92,7 MHz din București a fost atribuită postului în concursul organizat de Consiliul Național al Audiovizualului în 2025. Concursul, cu 56 de frecvențe scoase la licitație, a fost deschis la 30 iunie, iar rezultatele au fost votate la 3 iulie 2025. În București au câștigat trei posturi: Nostalgia Radio (90,2 MHz), Urban FM (92,7 MHz) și Euronews Radio (107,3 MHz). Frecvența figura deja în anexa la Decizia CNA nr. 489 din 21 mai 2025, privind organizarea concursului.",
+    "Potrivit site-ului postului, Urban FM emite pe frecvență de la 15 decembrie 2025 și se prezintă ca primul post de radio cu muzică urbană (R&B, hip-hop, trap, afro) validat de CNA. Este și un post generalist, cu buletin de știri în fiecare oră, iar acoperirea include Bucureștiul și zonele apropiate, plus emisia online. Echipa este condusă de Vlad Popescu (director de programe) și Alice Oproiu (station manager), iar printre prezentatori se numără Silviu Mircescu, Iulia Beceanu, Matei Dan, Sorin Predincea și Denis Lungoci."
   ],
   "frequencies": [
     {
@@ -34,7 +35,146 @@
       "mhz": "92.7"
     }
   ],
-  "shows": [],
+  "shows": [
+    {
+      "name": "THIS de Dimineață",
+      "hosts": [
+        "Silviu Mircescu",
+        "Iulia Beceanu"
+      ],
+      "days": "luni–vineri",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Shot-ul de dimineață",
+      "hosts": [
+        "Matei Dan",
+        "Sorin Predincea"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "08:00–10:30"
+    },
+    {
+      "name": "Playlist Urban",
+      "hosts": [
+        "Denis Lungoci"
+      ],
+      "days": "luni–vineri",
+      "time": "10:00–13:00"
+    },
+    {
+      "name": "Law in the city",
+      "hosts": [
+        "Adrian Roșeți"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "10:30–11:00"
+    },
+    {
+      "name": "Urban 30",
+      "hosts": [
+        "George Purcăruș"
+      ],
+      "days": "sâmbătă",
+      "time": "11:00–15:00"
+    },
+    {
+      "name": "Invitație la Educație Financiară",
+      "hosts": [
+        "Dragoș Macarin"
+      ],
+      "days": "sâmbătă",
+      "time": "15:00–17:00"
+    },
+    {
+      "name": "From The Block",
+      "hosts": [
+        "Jennifer Dumitrașcu"
+      ],
+      "days": "luni–vineri",
+      "time": "16:00–19:00"
+    },
+    {
+      "name": "Young and Fresh",
+      "hosts": [
+        "Alexandra",
+        "Carla",
+        "Sabin",
+        "Andreea",
+        "Eva"
+      ],
+      "days": "duminică",
+      "time": "17:00–19:00"
+    },
+    {
+      "name": "HipHopKulture",
+      "hosts": [
+        "Ciprian",
+        "Alexa"
+      ],
+      "days": "luni",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Real Talk",
+      "hosts": [
+        "Bia"
+      ],
+      "days": "marți",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "Zero Stres",
+      "hosts": [
+        "Mădălina Crețan",
+        "Romina Dumitru"
+      ],
+      "days": "marți",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Linia Urbană",
+      "hosts": [
+        "Andrei Constantinescu"
+      ],
+      "days": "miercuri",
+      "time": "21:00–23:00"
+    },
+    {
+      "name": "808",
+      "hosts": [
+        "Andone",
+        "Kappa"
+      ],
+      "days": "joi",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Soul District",
+      "hosts": [
+        "DJ Chillwill",
+        "DJ Oldskull"
+      ],
+      "days": "joi",
+      "time": "21:00–00:00"
+    },
+    {
+      "name": "Studio 54",
+      "hosts": [
+        "Marian Dicu"
+      ],
+      "days": "duminică",
+      "time": "19:00–21:00"
+    },
+    {
+      "name": "Safe Space",
+      "hosts": [
+        "Alice Andreea"
+      ],
+      "days": "duminică",
+      "time": "21:00–22:00"
+    }
+  ],
   "contact": {
     "phone": "+40 745 927 927",
     "email": "radio@urbanfm.ro",
@@ -50,7 +190,9 @@
     "https://urbanfm.ro/",
     "https://cna.ro/IMG/pdf/Anexa_la_Decizia_489-21.05.2025_concurs_radio.pdf",
     "https://agerpres.ro/cultura-media/2025/07/03/cna-concursul-de-acordare-a-licentelor-finalizat-europa-fm-kiss-fm-si-euronews-radio---printre-casti--1465325",
-    "https://agerpres.ro/cultura-media/2025/06/30/cna-a-inceput-concursul-pentru-atribuirea-a-56-de-frecvente-radio--1464073"
+    "https://agerpres.ro/cultura-media/2025/06/30/cna-a-inceput-concursul-pentru-atribuirea-a-56-de-frecvente-radio--1464073",
+    "https://urbanfm.ro/about",
+    "https://urbanfm.ro/emisiuni"
   ],
   "checkedAt": "2026-12-19"
 }

@@ -3,10 +3,13 @@
  * Unlike seed.ts it leaves descriptions (seed-descriptions.ts) and everything else untouched.
  * Run with: npx tsx prisma/sync-stations.ts
  */
-import { PrismaClient } from '@prisma/client';
+import { config } from 'dotenv';
+import { createPrismaClient } from '../src/lib/prisma-client';
 import { seedStationsExtended } from '../src/data/seed-stations-extended';
 
-const prisma = new PrismaClient();
+// Prisma 7 no longer loads env files; .env.local (vercel env pull) wins over .env.
+config({ path: ['.env.local', '.env'], quiet: true });
+const prisma = createPrismaClient();
 
 async function main() {
   let updated = 0;

@@ -1,5 +1,9 @@
 import { z } from 'zod';
 
+// Zod 4 probes `new Function` to compile schemas; under our CSP (no 'unsafe-eval') the probe is
+// refused and reported as a violation. Jitless mode skips the probe; our schemas are tiny.
+z.config({ jitless: true });
+
 // Strict URL validation - prevents injection and XSS
 const safeUrlSchema = z
   .string()
@@ -82,11 +86,6 @@ export const searchQuerySchema = z.object({
 export const paginationSchema = z.object({
   page: z.coerce.number().int().min(1).max(1000).default(1),
   pageSize: z.coerce.number().int().min(1).max(100).default(24),
-});
-
-// Health check URL validation
-export const healthCheckUrlSchema = z.object({
-  url: streamUrlSchema,
 });
 
 // Station slug param validation

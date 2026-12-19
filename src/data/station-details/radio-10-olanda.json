@@ -73,7 +73,15 @@
       "time": "16:00–19:00"
     },
     {
-      "name": "Happy Hours",
+      "name": "Edwin Ouwehand",
+      "hosts": [
+        "Edwin Ouwehand"
+      ],
+      "days": "luni–vineri",
+      "time": "21:00–00:00"
+    },
+    {
+      "name": "Dennis Verheugd",
       "hosts": [
         "Dennis Verheugd"
       ],
@@ -81,12 +89,29 @@
       "time": "19:00–21:00"
     },
     {
-      "name": "Top 4000 Classics met Johnny",
+      "name": "Dennis Verheugd",
       "hosts": [
-        "Johnny de Mol"
+        "Dennis Verheugd"
       ],
-      "days": "sâmbătă",
-      "time": "21:00–00:00"
+      "days": "sâmbătă–duminică",
+      "time": "15:00–18:00"
+    },
+    {
+      "name": "Eriks Top 40 Hitdossier",
+      "hosts": [
+        "Erik de Zwart"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "10:00–12:00"
+    },
+    {
+      "name": "Radio 10 Weekendshow",
+      "hosts": [
+        "Robert Feller",
+        "Kimberly van de Berkt"
+      ],
+      "days": "sâmbătă–duminică",
+      "time": "12:00–15:00"
     }
   ],
   "contact": {
@@ -102,7 +127,11 @@
   "sources": [
     "https://nl.wikipedia.org/wiki/Radio_10_(Nederland)",
     "https://en.wikipedia.org/wiki/Radio_10_(Netherlands)",
-    "https://www.radio10.nl/"
+    "https://www.radio10.nl/",
+    "https://www.radio10.nl/djs",
+    "https://www.radio10.nl/shows/r10-martijn-kolkman",
+    "https://www.radio10.nl/shows/edwin-ouwehand",
+    "https://www.radio10.nl/djs/dennis-verheugd"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

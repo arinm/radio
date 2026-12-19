@@ -45,6 +45,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
       {query && (
         <div className="mt-8">
+          <h2 className="sr-only">Rezultatele căutării</h2>
           <p className="mb-4 text-sm text-muted-foreground">
             {result.total} rezultate pentru <span className="font-medium text-foreground">&ldquo;{query}&rdquo;</span>
           </p>

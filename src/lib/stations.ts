@@ -3,7 +3,7 @@
  * Abstracts database queries with caching for performance.
  */
 
-import { Prisma } from '@prisma/client';
+import type { Prisma } from '@/generated/prisma/client';
 import { prisma } from './db';
 import { cached } from './cache';
 import { CACHE_TTL, DEFAULT_PAGE_SIZE, GENRES } from './constants';

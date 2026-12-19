@@ -29,12 +29,18 @@
   "frequencies": [],
   "shows": [
     {
+      "name": "Takeoff",
+      "hosts": [],
+      "days": "luni–vineri",
+      "time": "06:00–09:00"
+    },
+    {
       "name": "Rise and Shine",
       "hosts": [
         "Paul Oprea"
       ],
       "days": "luni–vineri",
-      "time": "08:00–12:00"
+      "time": "09:00–12:00"
     },
     {
       "name": "În dublă comandă",
@@ -84,6 +90,12 @@
       "time": "00:00–04:00"
     },
     {
+      "name": "Takeoff",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "07:00–09:00"
+    },
+    {
       "name": "Super povești",
       "hosts": [],
       "days": "sâmbătă–duminică",
@@ -122,7 +134,9 @@
     "https://supersonicradio.ro/",
     "https://supersonicradio.ro/program/",
     "https://supersonicradio.ro/echipaj/",
-    "https://supersonicradio.ro/a-fi-supersonic/"
+    "https://supersonicradio.ro/a-fi-supersonic/",
+    "https://supersonicradio.ro/emisiune/rise-and-shine/",
+    "https://supersonicradio.ro/emisiune/takeoff/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

@@ -1,9 +1,9 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { Download, X } from 'lucide-react';
-import { CONSENT_COOKIE_NAME } from '@/lib/constants';
+import { readConsentCookie, subscribeConsent } from '@/hooks/useConsent';
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -13,74 +13,49 @@ interface BeforeInstallPromptEvent extends Event {
 const DISMISSED_KEY = 'radiovibe_install_dismissed';
 const DISMISS_DURATION = 7 * 24 * 60 * 60 * 1000; // 7 days
 
-function hasConsentCookie(): boolean {
+const hasConsentCookie = () => readConsentCookie() !== null;
+const subscribeNothing = () => () => {};
+
+/** Not installed and not dismissed in the last 7 days. Read in the browser only. */
+function isEligible(): boolean {
   try {
-    const cookies = document.cookie.split(';');
-    return cookies.some((c) => c.trim().startsWith(`${CONSENT_COOKIE_NAME}=`));
+    if (window.matchMedia('(display-mode: standalone)').matches) return false;
+    const dismissed = parseInt(localStorage.getItem(DISMISSED_KEY) || '', 10);
+    return !(dismissed && Date.now() - dismissed < DISMISS_DURATION);
   } catch {
     return false;
   }
 }
 
+const isMobileDevice = () =>
+  /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
 export function InstallBanner() {
-  const [isVisible, setIsVisible] = useState(false);
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalling, setIsInstalling] = useState(false);
-  const [hasConsent, setHasConsent] = useState(false);
+  const [timerDone, setTimerDone] = useState(false);
+  const [closed, setClosed] = useState(false);
+  // The banner waits until the cookie choice is made (the cookie is read again on 'consent-updated').
+  const hasConsent = useSyncExternalStore(subscribeConsent, hasConsentCookie, () => false);
+  const eligible = useSyncExternalStore(subscribeNothing, isEligible, () => false);
 
-  // Check for consent cookie and listen for consent changes
+  // Chrome fires beforeinstallprompt once, early: catch it from the first render, even
+  // before the cookie choice, and keep it for the "Instalează" button.
   useEffect(() => {
-    setHasConsent(hasConsentCookie());
-
-    const handleConsentUpdate = () => {
-      setHasConsent(true);
-    };
-
-    window.addEventListener('consent-updated', handleConsentUpdate);
-    return () => window.removeEventListener('consent-updated', handleConsentUpdate);
-  }, []);
-
-  // Only proceed with install banner logic after consent is given
-  useEffect(() => {
-    if (!hasConsent) return;
-
-    // Check if already installed (standalone mode)
-    if (window.matchMedia('(display-mode: standalone)').matches) {
-      return;
-    }
-
-    // Check if dismissed recently
-    const dismissed = localStorage.getItem(DISMISSED_KEY);
-    if (dismissed) {
-      const dismissedTime = parseInt(dismissed, 10);
-      if (Date.now() - dismissedTime < DISMISS_DURATION) {
-        return;
-      }
-    }
-
-    // Listen for the beforeinstallprompt event (Chrome/Edge/etc.)
+    if (!isEligible()) return; // leave the browser's own install UI alone
     const handleBeforeInstallPrompt = (e: Event) => {
       e.preventDefault();
       setDeferredPrompt(e as BeforeInstallPromptEvent);
-      setIsVisible(true);
     };
-
     window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
+    return () => window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
+  }, []);
 
-    // For iOS/Safari - show banner after delay on mobile
-    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-
-    let mobileTimeout: NodeJS.Timeout | null = null;
-    if (isMobile) {
-      mobileTimeout = setTimeout(() => {
-        setIsVisible(true);
-      }, 2000);
-    }
-
-    return () => {
-      window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
-      if (mobileTimeout) clearTimeout(mobileTimeout);
-    };
+  // iOS/Safari has no install prompt: on mobile, show the "Vezi cum" banner 2 s after the cookie choice.
+  useEffect(() => {
+    if (!hasConsent || !isMobileDevice()) return;
+    const mobileTimeout = setTimeout(() => setTimerDone(true), 2000);
+    return () => clearTimeout(mobileTimeout);
   }, [hasConsent]);
 
   const handleInstall = async () => {
@@ -90,7 +65,7 @@ export function InstallBanner() {
         await deferredPrompt.prompt();
         const { outcome } = await deferredPrompt.userChoice;
         if (outcome === 'accepted') {
-          setIsVisible(false);
+          setClosed(true);
         }
       } catch {
         // User cancelled or error
@@ -101,15 +76,18 @@ export function InstallBanner() {
   };
 
   const handleDismiss = () => {
-    setIsVisible(false);
-    localStorage.setItem(DISMISSED_KEY, Date.now().toString());
+    setClosed(true);
+    try {
+      localStorage.setItem(DISMISSED_KEY, Date.now().toString());
+    } catch {
+      // Storage blocked: closed for this page only
+    }
   };
 
-  // Don't show if no consent yet or not visible
-  if (!hasConsent || !isVisible) return null;
+  if (!hasConsent || !eligible || closed || !(deferredPrompt || timerDone)) return null;
 
   return (
-    <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
+    <aside aria-label="Instalează RadioVibe" className="install-banner fixed right-4 bottom-4 left-4 z-50 md:hidden">
       <div className="relative rounded-xl border border-border bg-card p-4 shadow-lg">
         <button
           onClick={handleDismiss}
@@ -158,6 +136,6 @@ export function InstallBanner() {
           </button>
         </div>
       </div>
-    </div>
+    </aside>
   );
 }

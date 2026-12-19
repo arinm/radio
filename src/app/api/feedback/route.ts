@@ -14,6 +14,8 @@ const bodySchema = z
   .refine((b) => b.rating !== undefined || b.issue !== undefined, 'rating sau issue');
 
 const FEEDBACK_LIMIT = { max: 10, windowMs: 60_000 };
+/** Rows one visitor may write per hour, counted in the DB so the cap holds across serverless instances. */
+const FEEDBACK_HOURLY_MAX = 30;
 
 /** GET /api/feedback?slug=magic-fm → { average, count } or null */
 export async function GET(request: NextRequest) {
@@ -37,11 +39,28 @@ export async function POST(request: NextRequest) {
   const parsed = bodySchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: 'date invalide' }, { status: 400 });
   const { slug, rating, issue } = parsed.data;
+  const ipHash = dailyIpHash(ip);
 
-  const station = await prisma.station.findUnique({ where: { slug }, select: { isActive: true } });
+  try {
+    // The in-memory limiter above is per instance; this one is shared.
+    const lastHour = await prisma.stationFeedback.count({
+      where: { ipHash, createdAt: { gte: new Date(Date.now() - 3_600_000) } },
+    });
+    if (lastHour >= FEEDBACK_HOURLY_MAX) {
+      return NextResponse.json({ error: 'Prea multe cereri' }, { status: 429, headers: { 'Retry-After': '3600' } });
+    }
+  } catch {
+    return NextResponse.json({ error: 'Feedbackul nu este disponibil momentan' }, { status: 503 });
+  }
+
+  let station: { isActive: boolean } | null;
+  try {
+    station = await prisma.station.findUnique({ where: { slug }, select: { isActive: true } });
+  } catch {
+    return NextResponse.json({ error: 'Feedbackul nu este disponibil momentan' }, { status: 503 });
+  }
   if (!station?.isActive) return NextResponse.json({ error: 'post negăsit' }, { status: 404 });
 
-  const ipHash = dailyIpHash(ip);
   const since = new Date(Date.now() - 86_400_000);
   try {
     const already = await prisma.stationFeedback.findFirst({

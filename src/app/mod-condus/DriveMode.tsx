@@ -16,7 +16,8 @@ type WakeLockSentinelLike = { release: () => Promise<void> };
 export function DriveMode({ stations }: { stations: Station[] }) {
   const { station: current, isPlaying, isLoading, play, togglePlay } = usePlayerContext();
   const { favorites, mounted } = useFavorites();
-  const [song, setSong] = useState<string | null>(null);
+  // Now-playing text, tagged with its station so a station change hides the old song.
+  const [nowPlaying, setNowPlaying] = useState<{ slug: string; song: string | null } | null>(null);
   const [wakeOn, setWakeOn] = useState(false);
   const wakeRef = useRef<WakeLockSentinelLike | null>(null);
 
@@ -83,14 +84,19 @@ export function DriveMode({ stations }: { stations: Station[] }) {
 
   // What's playing on the current station.
   useEffect(() => {
-    if (!current) return setSong(null);
+    if (!current) return;
+    const slug = current.slug;
     let stop = false;
     const load = async () => {
       try {
-        const res = await fetch(`/api/now-playing?slug=${encodeURIComponent(current.slug)}`);
+        const res = await fetch(`/api/now-playing?slug=${encodeURIComponent(slug)}`);
         if (!res.ok || stop) return;
         const data = await res.json();
-        setSong(data.now ? `${data.now.artist ? `${data.now.artist} – ` : ''}${data.now.title}` : null);
+        if (stop) return;
+        setNowPlaying({
+          slug,
+          song: data.now ? `${data.now.artist ? `${data.now.artist} – ` : ''}${data.now.title}` : null,
+        });
       } catch {}
     };
     load();
@@ -102,6 +108,7 @@ export function DriveMode({ stations }: { stations: Station[] }) {
   }, [current]);
 
   const isCurrent = shown && current?.slug === shown.slug;
+  const song = current && nowPlaying?.slug === current.slug ? nowPlaying.song : null;
   const big = 'flex items-center justify-center rounded-full transition-transform active:scale-95';
 
   return (

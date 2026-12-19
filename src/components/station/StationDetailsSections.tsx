@@ -108,12 +108,14 @@ export function StationDetailsSections({
             <h3 className="text-foreground mb-3 font-semibold">Pe scurt</h3>
             <dl className="space-y-3 text-sm">
               {facts.map((f) => (
-                <div key={f.label} className="flex gap-3">
-                  <span className="text-primary mt-0.5">{f.icon}</span>
-                  <div>
-                    <dt className="text-muted-foreground text-xs">{f.label}</dt>
-                    <dd className="text-foreground font-medium">{f.value}</dd>
-                  </div>
+                <div key={f.label} className="relative pl-7">
+                  <dt className="text-muted-foreground text-xs">
+                    <span aria-hidden="true" className="text-primary absolute top-0.5 left-0">
+                      {f.icon}
+                    </span>
+                    {f.label}
+                  </dt>
+                  <dd className="text-foreground font-medium">{f.value}</dd>
                 </div>
               ))}
             </dl>

@@ -30,31 +30,31 @@
     {
       "name": "Rugăciunea Tatăl Nostru",
       "hosts": [],
-      "days": null,
+      "days": "zilnic",
       "time": "07:10"
     },
     {
       "name": "Meditația Zilei",
       "hosts": [],
-      "days": null,
+      "days": "zilnic",
       "time": "08:00"
     },
     {
       "name": "Biblia pentru azi",
       "hosts": [],
-      "days": null,
+      "days": "zilnic",
       "time": "09:00"
     },
     {
       "name": "Cartea pe unde radio",
       "hosts": [],
-      "days": null,
+      "days": "zilnic",
       "time": "13:00"
     },
     {
       "name": "Psalmii și Proverbe",
       "hosts": [],
-      "days": null,
+      "days": "zilnic",
       "time": "21:30"
     }
   ],
@@ -73,5 +73,5 @@
     "https://rcvcluj.ro/echipa-rcvcluj/",
     "https://rcvcluj.ro/resurse-spirituale/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

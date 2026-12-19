@@ -10,11 +10,13 @@
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { PrismaClient } from '@prisma/client';
-import { withAccelerate } from '@prisma/extension-accelerate';
+import { config } from 'dotenv';
+import { createPrismaClient } from '../src/lib/prisma-client';
 import type { StationDetails } from '../src/types';
 
-const prisma = new PrismaClient().$extends(withAccelerate());
+// Prisma 7 no longer loads env files; .env.local (vercel env pull) wins over .env.
+config({ path: ['.env.local', '.env'], quiet: true });
+const prisma = createPrismaClient();
 const DIR = join(__dirname, '..', 'src', 'data', 'station-details');
 const SCORE = { high: 55, medium: 35, low: 20 } as const;
 

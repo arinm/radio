@@ -6,6 +6,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { MiniPlayer } from '@/components/MiniPlayer';
 import { ConsentBanner } from '@/components/ConsentBanner';
+import { InstallBanner } from '@/components/InstallBanner';
 import { ServiceWorkerRegister } from '@/components/ServiceWorkerRegister';
 import { AnalyticsWrapper } from '@/components/AnalyticsWrapper';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, DEFAULT_LANGUAGE } from '@/lib/constants';
@@ -123,6 +124,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <MiniPlayer />
             </div>
             <ConsentBanner />
+            {/* Mobile only, once the cookie choice is made (accept or necessary only) */}
+            <InstallBanner />
             <ServiceWorkerRegister />
             <AnalyticsWrapper />
           </PlayerProvider>

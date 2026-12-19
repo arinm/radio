@@ -30,7 +30,34 @@
     "Brandul organizează evenimente mari: Premios 40 Principales, create în 2006 și înlocuite în 2016 de LOS40 Music Awards, festivalul LOS40 Primavera Pop și turneul LOS40 Summer Live, lansat în 2017. La audiență, în al doilea val EGM din 2026, publicat de AIMC, postul a avut 2,7 milioane de ascultători pe zi și a condus clasamentul posturilor tematice, înaintea Cadenei 100 (1,6 milioane) și a Cadenei Dial (1,4 milioane). Locul întâi între posturile tematice l-a păstrat și în al treilea val din 2026."
   ],
   "frequencies": [],
-  "shows": [],
+  "shows": [
+    {
+      "name": "Anda Ya",
+      "hosts": [
+        "Dani Moreno \"El Gallo\"",
+        "Cristina Boscá"
+      ],
+      "days": "luni–vineri",
+      "time": "06:00–11:00"
+    },
+    {
+      "name": "Anda Ya",
+      "hosts": [
+        "Dani Moreno \"El Gallo\"",
+        "Cristina Boscá"
+      ],
+      "days": "sâmbătă",
+      "time": "07:00–10:00"
+    },
+    {
+      "name": "Del 40 al 1",
+      "hosts": [
+        "Tony Aguilar"
+      ],
+      "days": "sâmbătă",
+      "time": "10:00–14:00"
+    }
+  ],
   "contact": {
     "phone": null,
     "email": null,
@@ -42,7 +69,10 @@
     "https://es.wikipedia.org/wiki/Anexo:Frecuencias_de_Los_40_(Espa%C3%B1a)",
     "https://theobjective.com/medios/radio/2026-06-30/ser-radio-espanola-egm-onda-cero/",
     "https://www.marketingdirecto.com/anunciantes-general/medios/tercera-ola-egm-2026-internet-sigue-frente-mientras-television-remonta-radio-retrocede",
-    "https://los40.com/"
+    "https://los40.com/",
+    "https://los40.com/los40/anda_ya/",
+    "https://los40.com/los40/del_40_al_1/",
+    "https://los40.com/los40/programacion/"
   ],
   "checkedAt": "2026-12-19"
 }

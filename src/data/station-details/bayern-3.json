@@ -26,7 +26,7 @@
     "La început, grila era în mare parte preînregistrată și adesea fără prezentator: știri la oră, informații rutiere și buletine pentru public specializat, de pildă meteo pentru zborul cu planorul sau avertizări de avalanșă. Uneori programul prelua știri sau emisiuni de la Bayern 1, iar pauzele de câteva minute erau umplute doar cu semnalul postului și cu melodia „Solang der alte Peter”, care deschide și azi jingle-ul de trafic.",
     "În anii 1980 postul a trecut la muzică moderată, combinată cu informație jurnalistică. La începutul anilor 1990 selecția muzicală a încetat să mai depindă de redactori și prezentatori și a căpătat un sunet unitar de tip adult contemporary, iar jurnalul de dimineață Morgentelegramm a fost scos din grilă. Noaptea, Bayern 3 a preluat programe de la alți radiodifuzori până la 6 ianuarie 2008, când și-a produs primul program propriu de noapte; din 6 mai 2025 emisia nocturnă este automatizată, iar știrile de trafic sunt citite de o voce generată de inteligență artificială.",
     "În 2013, intervalul de vineri de la 22:00 până sâmbătă la 05:00 a fost preluat de la postul pentru tineret Puls, iar din 2015 au apărut emisiuni tematice de seară și Bayern 3 Spätschicht, încheiată în decembrie 2018. Pe antenă au trecut Thomas Gottschalk, Günther Jauch, Peter Illmann sau Fritz Egner. Episodul „Die Stefans” despre religie și umor a câștigat în 2015 Deutscher Radiopreis. Postul organizează din 2006 excursiile cu Partyschiff, iar între 2008 și 2018 a ținut festivalul Dorffest.",
-    "Formatul actual este Hot AC, cu un public-țintă de 14–49 de ani. Potrivit studiului ma Audio 2025 I, Bayern 3 este ascultat zilnic de aproximativ 2,23 milioane de oameni, iar în Bavaria are o acoperire zilnică de 17,7%. Emițătorul din Ismaning, lângă München, funcționează pe 97,3 MHz, iar la nivel național postul este pe DAB+, canalul 11D. Dimineața rulează Die Bayern 3 Frühaufdreher, iar în 2021 un prezentator al postului a stârnit o controversă după remarci despre trupa BTS."
+    "Formatul actual este Hot AC, cu un public-țintă de 14–49 de ani. Potrivit studiului ma Audio 2026 II, Bayern 3 are o audiență zilnică de aproximativ 2,32 milioane de ascultători (luni–vineri, între 05:00 și 24:00, la persoane de peste 14 ani), iar în Bavaria are o acoperire zilnică de 18,2%. Emițătorul din Ismaning, lângă München, funcționează pe 97,3 MHz, iar la nivel național postul este pe DAB+, canalul 11D. Dimineața rulează Die Bayern 3 Frühaufdreher, iar în 2021 un prezentator al postului a stârnit o controversă după remarci despre trupa BTS."
   ],
   "frequencies": [],
   "shows": [
@@ -37,7 +37,7 @@
         "Sebastian Winkler"
       ],
       "days": "luni–vineri",
-      "time": "05:00–09:00"
+      "time": "06:00–09:00"
     },
     {
       "name": "Die Bayern 3 Crasher",
@@ -47,11 +47,20 @@
       ],
       "days": "luni–joi",
       "time": "16:00–18:00"
+    },
+    {
+      "name": "Die Bayern 3 Crasher",
+      "hosts": [
+        "Stefan Kreutzer",
+        "Sebastian Schaffstein"
+      ],
+      "days": "sâmbătă",
+      "time": "09:00–12:00"
     }
   ],
   "contact": {
-    "phone": null,
-    "email": null,
+    "phone": "0800 800 3 800",
+    "email": "studio@bayern3.de",
     "address": null
   },
   "social": {},
@@ -59,7 +68,10 @@
     "https://en.wikipedia.org/wiki/Bayern_3",
     "https://de.wikipedia.org/wiki/Bayern_3",
     "https://www.turi2.de/?p=3928447",
-    "https://www.buzzfeednews.com/article/eleanorbate/bts-german-radio-host-coronavirus-racism-apology"
+    "https://www.buzzfeednews.com/article/eleanorbate/bts-german-radio-host-coronavirus-racism-apology",
+    "https://www.bayern3.de/die-fruehaufdreher",
+    "https://www.bayern3.de/diecrasher",
+    "https://www.ard.de/die-ard/aufgaben-der-ard/hoerfunknutzung-100.html"
   ],
   "checkedAt": "2026-12-19"
 }

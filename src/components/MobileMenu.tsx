@@ -1,18 +1,15 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { useHydrated } from '@/hooks/useBrowserState';
 import Link from 'next/link';
 import { Menu, X, Heart, Music, Download, Sun, Moon, Search, MapPin, Car } from 'lucide-react';
 import { useTheme } from 'next-themes';
 
 export function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
+  const mounted = useHydrated();
   const { theme, setTheme } = useTheme();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   useEffect(() => {
     if (isOpen) {

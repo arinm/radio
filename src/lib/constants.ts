@@ -23,6 +23,9 @@ export const CONTENT_LAST_UPDATED = '2026-06-01T00:00:00.000Z';
 // Pagination
 export const DEFAULT_PAGE_SIZE = 24;
 export const MAX_PAGE_SIZE = 100;
+// Genre and country pages list every station on one static page: reading ?page
+// made them render per request (no cache), so each click waited on the database.
+export const FULL_LIST_SIZE = 1000;
 
 // Player
 export const DEFAULT_VOLUME = 0.8;
@@ -40,14 +43,12 @@ export const CACHE_TTL = {
   GENRE_LIST: 3600, // 1 hour
   SEARCH: 60, // 1 minute
   SITEMAP: 86400, // 24 hours
-  HEALTH_CHECK: 300, // 5 minutes
 } as const;
 
 // Rate limiting
 export const RATE_LIMIT = {
   SEARCH: { max: 30, windowMs: 60_000 },
   API: { max: 60, windowMs: 60_000 },
-  HEALTH: { max: 10, windowMs: 60_000 },
 } as const;
 
 // Genres with Romanian translations

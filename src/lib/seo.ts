@@ -113,16 +113,6 @@ export function genreCanonical(slug: string): string {
   return `${SITE_URL}/radio-genuri/${slug}`;
 }
 
-/**
- * Build a self-referencing canonical for a paginated list page.
- * Page 1 (or no page) → the base URL; page N>1 → base?page=N.
- * Prevents deep pages from being canonicalised back to page 1, which would
- * leave their stations under-discovered.
- */
-export function paginatedCanonical(baseUrl: string, page: number): string {
-  return page > 1 ? `${baseUrl}?page=${page}` : baseUrl;
-}
-
 // JSON-LD Structured Data
 
 /**

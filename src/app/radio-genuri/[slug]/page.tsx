@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { StationGrid } from '@/components/StationGrid';
-import { Pagination } from '@/components/Pagination';
 import { FAQSection } from '@/components/FAQSection';
 import { getStations, getGenresWithCounts, getForeignStationsByGenre } from '@/lib/stations';
 import { getPostsByGenre } from '@/lib/blog';
@@ -10,14 +9,13 @@ import {
   genreTitle,
   genreDescription,
   genreCanonical,
-  paginatedCanonical,
   breadcrumbJsonLd,
   stationListJsonLd,
   openGraphMeta,
   faqJsonLd,
   generateGenreFAQs,
 } from '@/lib/seo';
-import { GENRES, SITE_URL, DEFAULT_PAGE_SIZE } from '@/lib/constants';
+import { GENRES, SITE_URL, FULL_LIST_SIZE } from '@/lib/constants';
 import { postCount } from '@/lib/utils';
 
 export const revalidate = 300;
@@ -25,9 +23,11 @@ export const revalidate = 300;
 // Only slugs from generateStaticParams exist; anything else is a real 404.
 export const dynamicParams = false;
 
+// No searchParams: reading them made every visit a fresh server render. All of a
+// genre's stations fit on one page; an old ?page=N URL gets the same page, whose
+// canonical is the bare genre URL.
 interface GenrePageProps {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ page?: string }>;
 }
 
 export async function generateStaticParams() {
@@ -35,13 +35,8 @@ export async function generateStaticParams() {
   return genres.map((genre) => ({ slug: genre.slug }));
 }
 
-export async function generateMetadata({
-  params,
-  searchParams,
-}: GenrePageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: GenrePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const { page: pageStr } = await searchParams;
-  const page = Math.max(1, parseInt(pageStr || '1', 10) || 1);
   const genreInfo = GENRES[slug];
   if (!genreInfo) return { title: 'Gen negasit' };
 
@@ -53,12 +48,9 @@ export async function generateMetadata({
     stationCount: 0,
   };
 
-  const baseTitle = genreTitle(genre);
-  const title = page > 1 ? `${baseTitle} - Pagina ${page}` : baseTitle;
+  const title = genreTitle(genre);
   const description = genreDescription(genre);
-  // Self-referencing canonical that includes ?page=N for N>1, so deep pages
-  // aren't canonicalised back to page 1 (which would hide their stations).
-  const canonical = paginatedCanonical(genreCanonical(slug), page);
+  const canonical = genreCanonical(slug);
 
   return {
     title,
@@ -68,22 +60,18 @@ export async function generateMetadata({
   };
 }
 
-export default async function GenrePage({ params, searchParams }: GenrePageProps) {
+export default async function GenrePage({ params }: GenrePageProps) {
   const { slug } = await params;
-  const { page: pageStr } = await searchParams;
   const genreInfo = GENRES[slug];
   if (!genreInfo) notFound();
 
-  const page = Math.max(1, parseInt(pageStr || '1', 10) || 1);
   const [result, foreign, genreCounts] = await Promise.all([
-    getStations({ genre: slug }, page, DEFAULT_PAGE_SIZE),
-    page === 1 ? getForeignStationsByGenre(slug) : Promise.resolve([]),
+    getStations({ genre: slug }, 1, FULL_LIST_SIZE),
+    getForeignStationsByGenre(slug),
     getGenresWithCounts(),
   ]);
-  const totalPages = Math.ceil(result.total / DEFAULT_PAGE_SIZE);
-  // The route renders dynamically (searchParams), so dynamicParams alone doesn't
-  // reject unknown params: a genre without stations is out of the sitemap and 404s.
-  if ((totalPages === 0 && foreign.length === 0) || page > Math.max(1, totalPages)) notFound();
+  // A genre left without stations (after an ISR revalidation) is out of the sitemap and 404s.
+  if (result.total === 0 && foreign.length === 0) notFound();
 
   const genre = {
     slug,
@@ -156,6 +144,9 @@ export default async function GenrePage({ params, searchParams }: GenrePageProps
         </p>
 
         <div className="mt-8">
+          <h2 className="text-foreground mb-4 text-2xl font-bold">
+            Radio {genre.nameRo.toLowerCase()} din România
+          </h2>
           <StationGrid
             stations={result.stations}
             emptyMessage={`Nu avem încă posturi românești cu genul ${genre.nameRo}.`}
@@ -172,16 +163,6 @@ export default async function GenrePage({ params, searchParams }: GenrePageProps
             </p>
             <StationGrid stations={foreign} />
           </section>
-        )}
-
-        {totalPages > 1 && (
-          <div className="mt-8">
-            <Pagination
-              currentPage={page}
-              totalPages={totalPages}
-              basePath={`/radio-genuri/${slug}`}
-            />
-          </div>
         )}
 
         {guides.length > 0 && (

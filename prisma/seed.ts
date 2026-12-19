@@ -1,7 +1,10 @@
-import { PrismaClient } from '@prisma/client';
+import { config } from 'dotenv';
+import { createPrismaClient } from '../src/lib/prisma-client';
 import { seedStationsExtended } from '../src/data/seed-stations-extended';
 
-const prisma = new PrismaClient();
+// Prisma 7 no longer loads env files; .env.local (vercel env pull) wins over .env.
+config({ path: ['.env.local', '.env'], quiet: true });
+const prisma = createPrismaClient();
 
 async function main() {
   console.log('Seeding database with extended station list...');

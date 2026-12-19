@@ -1,26 +1,19 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
 import { StationGrid } from '@/components/StationGrid';
-import { Pagination } from '@/components/Pagination';
 import { getStations, getStationCount } from '@/lib/stations';
-import { browseTitle, breadcrumbJsonLd, openGraphMeta, paginatedCanonical } from '@/lib/seo';
-import { SITE_URL, DEFAULT_PAGE_SIZE } from '@/lib/constants';
+import { browseTitle, breadcrumbJsonLd, openGraphMeta } from '@/lib/seo';
+import { SITE_URL, FULL_LIST_SIZE } from '@/lib/constants';
 
 export const revalidate = 300;
 
 const browseDescription = (count: number) =>
   `Lista completă cu ${count} de posturi de radio online din România. Caută și ascultă live pop, rock, manele, dance, știri și sport, gratuit, pe orice dispozitiv.`;
 
-interface BrowsePageProps {
-  searchParams: Promise<{ page?: string }>;
-}
-
-export async function generateMetadata({ searchParams }: BrowsePageProps): Promise<Metadata> {
-  const { page: pageStr } = await searchParams;
-  const page = Math.max(1, parseInt(pageStr || '1', 10) || 1);
-  const baseTitle = browseTitle();
-  const title = page > 1 ? `${baseTitle} - Pagina ${page}` : baseTitle;
-  const canonical = paginatedCanonical(`${SITE_URL}/cauta-radio-romania`, page);
+// One static page with every station, like the genre pages: reading ?page made it
+// render per request. An old ?page=N URL gets the full list, canonical without it.
+export async function generateMetadata(): Promise<Metadata> {
+  const title = browseTitle();
+  const canonical = `${SITE_URL}/cauta-radio-romania`;
   const description = browseDescription(await getStationCount());
 
   return {
@@ -31,12 +24,8 @@ export async function generateMetadata({ searchParams }: BrowsePageProps): Promi
   };
 }
 
-export default async function BrowsePage({ searchParams }: BrowsePageProps) {
-  const { page: pageStr } = await searchParams;
-  const page = Math.max(1, parseInt(pageStr || '1', 10) || 1);
-  const result = await getStations({}, page, DEFAULT_PAGE_SIZE);
-  const totalPages = Math.ceil(result.total / DEFAULT_PAGE_SIZE);
-  if (page > Math.max(1, totalPages)) notFound();
+export default async function BrowsePage() {
+  const result = await getStations({}, 1, FULL_LIST_SIZE);
 
   const breadcrumbs = [
     { name: 'Acasă', url: SITE_URL },
@@ -59,18 +48,9 @@ export default async function BrowsePage({ searchParams }: BrowsePageProps) {
         </p>
 
         <div className="mt-8">
+          <h2 className="sr-only">Lista posturilor de radio</h2>
           <StationGrid stations={result.stations} />
         </div>
-
-        {totalPages > 1 && (
-          <div className="mt-8">
-            <Pagination
-              currentPage={page}
-              totalPages={totalPages}
-              basePath="/cauta-radio-romania"
-            />
-          </div>
-        )}
       </div>
     </>
   );

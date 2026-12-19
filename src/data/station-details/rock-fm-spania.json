@@ -114,7 +114,7 @@
     }
   ],
   "contact": {
-    "phone": null,
+    "phone": "+34 915 951 200",
     "email": "rockfm@rockfm.fm",
     "address": "C/ Alfonso XI, 4, 28014 Madrid"
   },
@@ -127,7 +127,8 @@
   "sources": [
     "https://es.wikipedia.org/wiki/Rock_FM",
     "https://www.rockfm.fm/",
-    "https://www.rockfm.fm/programacion/"
+    "https://www.rockfm.fm/programacion/",
+    "https://www.rockfm.fm/aviso-legal.html"
   ],
   "checkedAt": "2026-12-19"
 }

@@ -49,3 +49,6 @@ prisma/dev.db-journal
 
 .claude
 .env*
+
+# Prisma 7 generated client (prisma generate, run on install and build)
+/src/generated/

@@ -20,8 +20,8 @@
   },
   "slogan": "Die Nummer 1 aus der Hauptstadt",
   "foundedYear": 2010,
-  "owner": "Ringier AG",
-  "network": "NRJ",
+  "owner": "Energy Bern AG",
+  "network": "Energy Schweiz Holding AG (Ringier 65%, NRJ)",
   "history": [
     "Înaintea lui Energy Bern, pe aceleași frecvențe a existat Radio Förderband, căruia i-a urmat în 2001 Radio BE1, post aflat în proprietatea Ringier și Publigroupe. La 9 aprilie 2010 emisia a trecut sub marca Energy, iar Berna a devenit a doua stație NRJ din Elveția germană, după Energy Zürich (15 august 2003). Energy Basel a venit la 13 ianuarie 2012.",
     "Postul se adresează în principal tinerilor adulți și difuzează hituri actuale, pop și dance. Dimineața, în emisiunea Energy Mein Morgen, de luni până vineri între 05:00 și 10:00, îi au la microfon pe Simon Moser și Michel Schelker, iar după-amiaza Roger Schürch prezintă Energy Downtown. Programul de zi și cel de weekend sunt realizate în comun cu stațiile din Zürich, Basel, Lucerna și St. Gallen. În Berna semnalul de pe 101,7 MHz pornește din turnul Bantiger, completat de 101,0 MHz în nordul orașului și 105,6 MHz în zona Mühleberg.",
@@ -40,9 +40,9 @@
     }
   ],
   "contact": {
-    "phone": null,
+    "phone": "0848 001 005",
     "email": null,
-    "address": null
+    "address": "Energy Bern AG, Dammweg 3, 3013 Berna"
   },
   "social": {
     "instagram": "https://www.instagram.com/energy_ch/",
@@ -51,7 +51,9 @@
   },
   "sources": [
     "https://de.wikipedia.org/wiki/Energy_Bern",
-    "https://energy.ch/stations/energy-bern"
+    "https://energy.ch/stations/energy-bern",
+    "https://www.ringier.com/wp-content/uploads/2025/04/EN_Ringier_JB_2024.pdf",
+    "https://energy.ch/kontakt"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

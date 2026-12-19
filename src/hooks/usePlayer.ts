@@ -7,6 +7,20 @@ import { DEFAULT_VOLUME } from '@/lib/constants';
 import { sanitizeStreamUrl } from '@/lib/url-sanitizer';
 
 const PLAYER_STORAGE_KEY = 'radio_player_state';
+
+/** The volume saved by setVolume, or the default (always on the server). */
+function readSavedVolume(): number {
+  if (typeof window === 'undefined') return DEFAULT_VOLUME;
+  try {
+    const saved = localStorage.getItem(PLAYER_STORAGE_KEY);
+    const volume = saved ? JSON.parse(saved).volume : undefined;
+    // Clamped: audio.volume throws outside 0–1 (a hand-edited value would break the player)
+    if (typeof volume === 'number' && Number.isFinite(volume)) return Math.min(1, Math.max(0, volume));
+  } catch {
+    // Ignore storage errors
+  }
+  return DEFAULT_VOLUME;
+}
 const RECENTLY_PLAYED_KEY = 'radio_recently_played';
 const MAX_RECENTLY_PLAYED = 20;
 
@@ -33,15 +47,17 @@ export function usePlayer(): UsePlayerReturn {
   const failRef = useRef<(errorMsg: string) => void>(() => {});
   const maxRetries = 3;
 
-  const [state, setState] = useState<PlayerState>({
+  // The saved volume is read here, not in an effect: nothing shows the volume until a
+  // station is picked (MiniPlayer renders null), so the server default can't mismatch.
+  const [state, setState] = useState<PlayerState>(() => ({
     station: null,
     isPlaying: false,
     isLoading: false,
     isBuffering: false,
-    volume: DEFAULT_VOLUME,
+    volume: readSavedVolume(),
     isMuted: false,
     error: null,
-  });
+  }));
 
   // Update Media Session metadata for lock screen / background controls
   const updateMediaSession = useCallback((station: Station | null, playing: boolean) => {
@@ -128,19 +144,8 @@ export function usePlayer(): UsePlayerReturn {
     // stream whose server sends no CORS headers fail to load.
     audioRef.current = audio;
 
-    // Restore volume from storage
-    try {
-      const saved = localStorage.getItem(PLAYER_STORAGE_KEY);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (typeof parsed.volume === 'number') {
-          audio.volume = parsed.volume;
-          setState((s) => ({ ...s, volume: parsed.volume }));
-        }
-      }
-    } catch {
-      // Ignore storage errors
-    }
+    // The saved volume (state.volume was initialised from the same value)
+    audio.volume = readSavedVolume();
 
     // Media Session action handlers (lock screen, headphone buttons)
     if ('mediaSession' in navigator) {

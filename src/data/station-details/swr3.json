@@ -32,7 +32,16 @@
   "frequencies": [],
   "shows": [
     {
-      "name": "Morningshow",
+      "name": "POPNACHT",
+      "hosts": [
+        "Michael Reufsteck",
+        "Ben Streubel"
+      ],
+      "days": "luni–vineri",
+      "time": "00:00–05:00"
+    },
+    {
+      "name": "Die Morningshow",
       "hosts": [
         "Sabrina Kemmer",
         "Florian Brückner",
@@ -45,49 +54,79 @@
     {
       "name": "NOW",
       "hosts": [
-        "Nicola Müntefering",
-        "Dennis Tinat"
+        "Dennis Tinat",
+        "Nicola Müntefering"
       ],
       "days": "luni–vineri",
       "time": "10:00–13:00"
     },
     {
-      "name": "PUSH",
-      "hosts": [],
+      "name": "Die Consi Show",
+      "hosts": [
+        "Constantin Zöller"
+      ],
       "days": "luni–vineri",
       "time": "13:00–16:00"
     },
     {
       "name": "MOVE",
-      "hosts": [],
+      "hosts": [
+        "Michael Wirbitzky",
+        "Sascha Zeus"
+      ],
       "days": "luni–vineri",
       "time": "16:00–20:00"
     },
     {
       "name": "POP",
-      "hosts": [],
+      "hosts": [
+        "Michael Reufsteck",
+        "Marcus Barsch"
+      ],
       "days": "luni–vineri",
       "time": "20:00–00:00"
     },
     {
+      "name": "POPNACHT",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "00:00–06:00"
+    },
+    {
       "name": "FIT",
       "hosts": [],
-      "days": "sâmbătă și duminică",
+      "days": "sâmbătă–duminică",
       "time": "06:00–09:00"
     },
     {
-      "name": "TALK",
-      "hosts": [
-        "Kristian Thees"
-      ],
-      "days": "duminică",
+      "name": "NOW",
+      "hosts": [],
+      "days": "sâmbătă",
       "time": "09:00–13:00"
+    },
+    {
+      "name": "PUSH",
+      "hosts": [],
+      "days": "sâmbătă",
+      "time": "13:00–16:00"
     },
     {
       "name": "EASY",
       "hosts": [],
-      "days": "sâmbătă și duminică",
+      "days": "sâmbătă",
       "time": "16:00–19:00"
+    },
+    {
+      "name": "EASY",
+      "hosts": [],
+      "days": "duminică",
+      "time": "09:00–19:00"
+    },
+    {
+      "name": "POP",
+      "hosts": [],
+      "days": "sâmbătă–duminică",
+      "time": "19:00–00:00"
     }
   ],
   "contact": {
@@ -99,7 +138,8 @@
   "sources": [
     "https://de.wikipedia.org/wiki/SWR3",
     "https://en.wikipedia.org/wiki/S%C3%BCdwestrundfunk",
-    "https://www.echo24.de/welt/swr3-morningshow-moderations-duo-hoert-auf-nachfolger-fix-zr-94256806.html"
+    "https://www.echo24.de/welt/swr3-morningshow-moderations-duo-hoert-auf-nachfolger-fix-zr-94256806.html",
+    "https://www.swr3.de/sendungen/index.html"
   ],
   "checkedAt": "2026-12-18"
 }

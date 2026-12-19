@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useMemo, useState } from 'react';
+import { useStoredString } from '@/hooks/useBrowserState';
 import { Star, Check } from 'lucide-react';
 
 const ISSUES: { key: string; label: string }[] = [
@@ -16,6 +17,22 @@ interface Summary {
   count: number;
 }
 
+interface SavedFeedback {
+  rated: number | null;
+  reported: string[];
+}
+
+/** What this visitor already sent today, from localStorage (nothing on another day). */
+function parseToday(raw: string | null | undefined): SavedFeedback {
+  try {
+    const saved = JSON.parse(raw || '{}');
+    if (saved.day === new Date().toDateString()) {
+      return { rated: saved.rated ?? null, reported: saved.reported ?? [] };
+    }
+  } catch {}
+  return { rated: null, reported: [] };
+}
+
 interface StationFeedbackProps {
   slug: string;
   stationName: string;
@@ -26,21 +43,16 @@ interface StationFeedbackProps {
 /** Rate the station (1–5) and report what went wrong. One vote per day per visitor. */
 export function StationFeedback({ slug, stationName, initialSummary, minShown }: StationFeedbackProps) {
   const [summary, setSummary] = useState(initialSummary);
-  const [rated, setRated] = useState<number | null>(null);
   const [hover, setHover] = useState(0);
-  const [reported, setReported] = useState<string[]>([]);
   const [error, setError] = useState<string | null>(null);
   const storeKey = `rv-feedback:${slug}`;
-
-  useEffect(() => {
-    try {
-      const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
-      if (saved.day === new Date().toDateString()) {
-        setRated(saved.rated ?? null);
-        setReported(saved.reported ?? []);
-      }
-    } catch {}
-  }, [storeKey]);
+  const savedRaw = useStoredString(storeKey);
+  const saved = useMemo(() => parseToday(savedRaw), [savedRaw]);
+  // Sent on this page; wins over what was saved (and still works if localStorage is blocked).
+  const [ratedNow, setRatedNow] = useState<number | null>(null);
+  const [reportedNow, setReportedNow] = useState<string[] | null>(null);
+  const rated = ratedNow ?? saved.rated;
+  const reported = reportedNow ?? saved.reported;
 
   const save = (next: { rated?: number | null; reported?: string[] }) => {
     try {
@@ -72,7 +84,7 @@ export function StationFeedback({ slug, stationName, initialSummary, minShown }:
   const rate = async (n: number) => {
     if (rated) return;
     if (await send({ rating: n })) {
-      setRated(n);
+      setRatedNow(n);
       save({ rated: n });
     }
   };
@@ -81,7 +93,7 @@ export function StationFeedback({ slug, stationName, initialSummary, minShown }:
     if (reported.includes(key)) return;
     if (await send({ issue: key })) {
       const next = [...reported, key];
-      setReported(next);
+      setReportedNow(next);
       save({ reported: next });
     }
   };

@@ -19,12 +19,12 @@
     "popularity": "medium"
   },
   "slogan": "Feel gooood oriunde ești",
-  "foundedYear": null,
+  "foundedYear": 2003,
   "owner": "Activ Media Services SRL",
   "network": "Activ Media Services",
   "history": [
-    "Activ FM este un post de radio regional din nordul Moldovei, cu studiouri la Iași și Suceava. Marca aparține societății Activ Media Services SRL, cu sediul la Suceava, iar administrator și reprezentant legal este Dorin Moldovan. Site-ul îl prezintă drept „Feel Good Station”, cu sloganul „Feel gooood oriunde ești”, iar în regim de publicitate postul apare sub denumirea Activ FM Regional.",
-    "Pe frecvențele proprii, postul emite din Iași (88,4 MHz), Suceava (92,4 MHz), Vatra Dornei (91,4 MHz), Gura Humorului (93,5 MHz) și Câmpulung Moldovenesc (107,2 MHz). Site-ul mai indică un studiu în județul Neamț, pe 97,6 MHz, fără să precizeze localitatea. Pe pagina principală este menționată licența audiovizuală R1082.1, din 5 februarie 2020. Nu am găsit într-o sursă anul în care a început postul să emită.",
+    "Activ FM este un post de radio regional din nordul Moldovei, cu studiouri la Iași și Suceava. Marca aparține societății Activ Media Services SRL, cu sediul la Suceava, iar administrator și reprezentant legal este Dorin Moldovan. Site-ul îl prezintă drept „Feel Good Station”, cu sloganul „Feel gooood oriunde ești”, iar în regim de publicitate postul apare sub denumirea Activ FM Regional. Postul emite în Moldova din noiembrie 2003 și s-a numit Impact FM până în 2018, când a devenit Activ FM – Un Radio Regional.",
+    "Pe frecvențele proprii, postul emite din Iași (88,4 MHz), Suceava (92,4 MHz), Târgu Neamț (97,6 MHz), Vatra Dornei (91,4 MHz), Gura Humorului (93,5 MHz) și Câmpulung Moldovenesc (107,2 MHz). Semnalul de pe 97,6 MHz acoperă zona Târgu Neamț și Agapia, în județul Neamț. Pe pagina principală este menționată licența audiovizuală R1082.1, din 5 februarie 2020.",
     "Activ Media Services reunește, pe lângă radio, publicația Metroul de munte, agenția de media Activ și proiectul RegioImpact. Postul poate fi ascultat și online, iar în magazinul de aplicații Apple există o aplicație Activ FM.",
     "Grila de zi începe cu „Matinal Activ”, prezentat de Ioana Rață, între 05:00 și 10:00, urmat de „Feel Good Station”, cu Liviu Macovei, „Activ Siesta”, cu Ștefan Coroyoung, și „Drive Time”, cu Sorin Cimbru. Știrile regionale, sub titlul „Știri și RADAR”, sunt semnate de Loredana Țifachi, iar în weekend „Știri de Weekend” este prezentat de Cătălina Coroamă. Seara, „Hit Experience”, cu Adi Jara, rulează joi–sâmbătă, iar canalul muzical Activ Vibe acoperă serile și nopțile. Ocazional, Dorin Moldovan prezintă „Talk Show ACTIV”, de la ora 18:00."
   ],
@@ -38,6 +38,11 @@
       "city": "Suceava",
       "county": "Suceava",
       "mhz": "92.4"
+    },
+    {
+      "city": "Târgu Neamț",
+      "county": "Neamț",
+      "mhz": "97.6"
     },
     {
       "city": "Vatra Dornei",
@@ -146,7 +151,9 @@
     "https://activ.fm/",
     "https://activ.fm/emisiuni",
     "https://activ.fm/contact",
-    "https://apps.apple.com/us/app/activ-fm/id6746771499"
+    "https://apps.apple.com/us/app/activ-fm/id6746771499",
+    "https://radioregional.ro/radio-din-neamt/",
+    "https://radioregional.ro/hotel-carol-19-ani-de-impact/"
   ],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }
