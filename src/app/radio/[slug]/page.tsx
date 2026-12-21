@@ -6,7 +6,7 @@ import { Globe, MapPin, Signal, ExternalLink, Radio } from 'lucide-react';
 import { getStationBySlug, getSimilarStations, getAllStationSlugs } from '@/lib/stations';
 import { StationGrid } from '@/components/StationGrid';
 import { FAQSection } from '@/components/FAQSection';
-import { StationPlayButton } from './StationPlayButton';
+import { StationListenPill, StationPlayButton } from './StationPlayButton';
 import { ShareButton } from '@/components/station/ShareButton';
 import { NowPlaying } from '@/components/station/NowPlaying';
 import { StationFeedback } from '@/components/station/StationFeedback';
@@ -230,6 +230,8 @@ export default async function StationPage({ params }: StationPageProps) {
                 <h1 className="text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl">
                   Ascultă {station.name} <span className="text-primary">Live Online</span>
                 </h1>
+
+                <StationListenPill station={station} />
 
                 <div className="mt-3 flex flex-wrap items-center justify-center gap-3 text-sm text-muted-foreground sm:justify-start">
                   {station.city && (
